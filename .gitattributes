@@ -1,3 +1,6 @@
 documents/**/*.pdf filter=lfs diff=lfs merge=lfs -text
 archive/**/*.pdf filter=lfs diff=lfs merge=lfs -text
 *.json.gz binary
+# Signed law bundle, keys and test fixtures: byte-for-byte on every OS (a CRLF checkout on Windows would break the signatures)
+bundle/** -text
+keys/** -text
