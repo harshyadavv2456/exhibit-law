@@ -24,7 +24,7 @@ MIN_GAP = 4.0
 MAX_BYTES = 2_000_000
 _ctx = ssl.create_default_context(cafile=certifi.where() if certifi else None)
 # egazette.gov.in sends only its leaf certificate: the public Let's Encrypt intermediates are added as chain-building material (the same file and
-# rule as scripts/ingest_official_pdfs.py). Partial-chain trust stays off, so every chain must still end at a certifi root; hostnames are checked.
+# rule as exhibit-law scripts/ingest_official_pdfs.py). Partial-chain trust stays off, so every chain must still end at a certifi root; hostnames are checked.
 _INTERMEDIATES = Path(__file__).resolve().parents[1] / "config" / "ca" / "egazette-intermediates.pem"
 if _INTERMEDIATES.exists():
     _ctx.load_verify_locations(cafile=str(_INTERMEDIATES))

@@ -19,7 +19,7 @@ INSTRUMENTS = [
     ("CGSTR", "Central Goods and Services Tax Rules, 2017", "cgst-rules-2017-part-a-rules-consolidated", 162, "rule"),
     ("ITR2026", "Income-tax Rules, 2026", "income-tax-rules-2026-final-notified", 333, "rule"),
     ("ITA1961", "Income-tax Act, 1961", "income-tax-act-1961-finance-act-2026", 298, "section"),
-    # queued by scripts/queue_official_portal_backfill.py (law_index_gap_candidates); indexed as soon as the collector archives them
+    # queued by exhibit-law scripts/queue_official_portal_backfill.py (law_index_gap_candidates); indexed as soon as the collector archives them
     ("ITR1962", "Income-tax Rules, 1962", "income-tax-rules-1962-consolidated", 130, "rule"),
     ("COA2013", "Companies Act, 2013", "companies-act-2013", 470, "section"),
     ("FEMA1999", "Foreign Exchange Management Act, 1999", "fema-1999", 49, "section"),
