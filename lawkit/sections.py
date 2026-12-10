@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import re
 import sqlite3
+from pathlib import Path
 
 from . import config
 
@@ -155,9 +156,29 @@ def build() -> dict:
     return report
 
 
+def index_available() -> bool:
+    """True when the law index file exists and opens. Without it every lookup degrades to "no citation" instead of crashing the engine that
+    asked (fix 11 Dec 2026: a missing index raised OperationalError in every engine that cites a section)."""
+    p = Path(str(config.SEARCH_DB))
+    if not p.is_file():
+        return False
+    try:
+        with sqlite3.connect(f"file:{p}?mode=ro", uri=True, timeout=30) as c:
+            c.execute("SELECT 1 FROM sqlite_master LIMIT 1").fetchone()
+        return True
+    except sqlite3.Error:
+        return False
+
+
+def _ro():
+    return sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30)
+
+
 def get(code: str, number):
     number = str(number).upper()
-    with sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30) as c:
+    if not index_available():
+        return None
+    with _ro() as c:
         row = c.execute("SELECT heading, page_start, page_end, text, path FROM sections WHERE code=? AND number=?", (code, number)).fetchone()
     if row is None and code == "CGSTR":       # a rule inserted after the index was built: its text from the inserting notification
         try:
@@ -239,7 +260,9 @@ def search(query: str, limit: int = 5):
         return []
     words = [w for w in re.findall(r"[A-Za-z0-9]{3,}", q) if w.lower() not in FUNCTION_WORDS][:12]
     match = " OR ".join(f'"{w}"' for w in words)
-    with sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30) as c:
+    if not index_available():
+        return []
+    with _ro() as c:
         try:
             cands = c.execute("SELECT code, number, heading, snippet(sections_fts, 3, '[', ']', ' … ', 40) FROM sections_fts "
                               "WHERE sections_fts MATCH ? ORDER BY bm25(sections_fts, 0, 0, 6, 1) LIMIT 80", (match,)).fetchall()
@@ -272,7 +295,9 @@ FRAGMENT_LEADS = ("for the purposes", "in respect of", "where ", "if ", "notwith
 
 def ambiguous_fragment(code: str, number: str) -> int:
     """If this section's 'heading' is really the opening words of the text (shared by several sections), return how many share it."""
-    with sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30) as c:
+    if not index_available():
+        return 0
+    with _ro() as c:
         try:
             r = c.execute("SELECT heading_norm FROM sections WHERE code=? AND number=?", (code, str(number))).fetchone()
             if not r or not r[0] or not r[0].startswith(FRAGMENT_LEADS):
@@ -285,7 +310,9 @@ def ambiguous_fragment(code: str, number: str) -> int:
 
 def counterparts(code: str, number: str):
     """Sections in other Acts carrying the same (normalised) heading, e.g. 1961 s.281 <-> 2025 s.499."""
-    with sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30) as c:
+    if not index_available():
+        return []
+    with _ro() as c:
         try:
             return c.execute("SELECT b.code, b.number FROM sections a JOIN sections b ON a.heading_norm = b.heading_norm AND a.heading_norm != '' "
                              "AND (b.code != a.code) WHERE a.code=? AND a.number=?", (code, str(number))).fetchall()
@@ -345,7 +372,9 @@ def build_overlay() -> dict:
 
 
 def overlay_for(number: str):
-    with sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30) as c:
+    if not index_available():
+        return []
+    with _ro() as c:
         try:
             return c.execute("SELECT fa_code, fa_year, fa_section, text, page, path FROM cgst_amendments WHERE target=? ORDER BY fa_year, CAST(fa_section AS INTEGER)",
                              (str(number),)).fetchall()
@@ -355,7 +384,9 @@ def overlay_for(number: str):
 
 def commencement_notes(year: int):
     """Archived notifications that bring a Finance Act's GST provisions into force (title-matched, quoted as-is)."""
-    with sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30) as c:
+    if not index_available():
+        return []
+    with _ro() as c:
         rows = c.execute("SELECT path, title FROM documents WHERE path LIKE 'documents/official/gst/%' AND title LIKE ? "
                          "AND (title LIKE '%come into force%' OR title LIKE '%ommencement%' OR title LIKE '%notify%') GROUP BY title",
                          (f"%Finance Act, {year}%",)).fetchall()
@@ -377,7 +408,9 @@ def it_overlay() -> dict:
         return _IT_OVERLAY
     import re
     out = {}
-    with sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30) as c:
+    if not index_available():
+        return {}                     # not cached: the index may be installed later
+    with _ro() as c:
         for frag, label, marker in IT_FINANCE_ACTS:
             act = "ITA1961"
             for (t,) in c.execute("SELECT content FROM pages WHERE path LIKE ? ORDER BY page_no", (f"%{frag}%",)):
@@ -421,7 +454,9 @@ def gst_overlay() -> dict:
     from datetime import date
     acts, rules, subst, ins = {}, {}, {}, {}
     mon = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"], 1)}
-    with sqlite3.connect(f"file:{config.SEARCH_DB}?mode=ro", uri=True, timeout=30) as c:
+    if not index_available():
+        return {"acts": {}, "rules": {}, "subst": {}, "ins": {}}
+    with _ro() as c:
         for frag, label, marker in GST_FINANCE_ACTS:
             t = re.sub(r"\s+", " ", " ".join(x or "" for (x,) in c.execute("SELECT content FROM pages WHERE path LIKE ? ORDER BY page_no", (f"%{frag}%",))))
             for m in re.finditer(r"(?:In|for|after) section (\d+[A-Z]{0,3}) of the (Central|Integrated) Goods and Services Tax Act"
