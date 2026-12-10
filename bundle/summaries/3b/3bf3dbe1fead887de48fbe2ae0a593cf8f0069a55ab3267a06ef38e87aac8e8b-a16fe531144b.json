@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-66-central-tax-english-2019-575a86ca-3bf3dbe1fead.pdf",
+   "target_date": "2019-11-26",
+   "target_number": "60/2019 – Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-60-central-tax-english-2019-babd52b3-1028a0652e94.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2004,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-12-12",
+  "kind": "Notification",
+  "note": "issued 2019-12-12",
+  "number": "66/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-66-central-tax-english-2019-575a86ca-3bf3dbe1fead.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 66/2019 – Central Tax New Delhi, the 12th December, 2019 G.S.R.....(E).–In exercise of the powers conferred by section 168 of the Central Goods and Services Tax Act, 2017 (12 of 201",
+ "provenance": {
+  "bytes": 209549,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-66-central-tax-english-2019-575a86ca",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-66-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-66-central-tax-english-2019-575a86ca-3bf3dbe1fead.pdf",
+  "publication_date": "2019-12-12",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "3bf3dbe1fead887de48fbe2ae0a593cf8f0069a55ab3267a06ef38e87aac8e8b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "66/2019-Central Tax, dt. 12-12-2019 View (205 KB) View (421 KB) Seeks to extend the due date for furnishing of return in FORM GSTR-3B for registered persons in Jammu and Kashmir for the months of July, 2019 to September, 2019",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-66-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 66/2019-Central Tax, dt. 12-12-2019 View (205 KB) View (421 KB) Seeks to extend the due date for furnishing of return in FORM GSTR-3B for registered persons in Jammu and Kashmir for the months of July, 2019 to September, 2019. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-12-12. 1 of 1 page(s) carry searchable text (2,004 characters). Registered as Notification 66/2019-Central Tax dated 2019-12-12; status: issued_instrument. It amends 60/2019 – Central Tax of 2019-11-26. Historical reference copy: not the law in force after its consolidation date."
+}

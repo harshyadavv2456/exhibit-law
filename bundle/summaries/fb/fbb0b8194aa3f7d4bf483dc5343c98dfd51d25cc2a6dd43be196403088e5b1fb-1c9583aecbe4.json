@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17558,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 26,
+  "pages_with_text": 26,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/project-manual-registration-taxcollector-fbb0b8194aa3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Ver.Rev.0.01 “GSTN Internal & Confidential” Page 1 of 26 GST System Project: User Manual: Registration as Tax Collector Goods and Services Tax Network 6/16/2017 Version No. 1.0 Authorized by Snigdha Tayal",
+ "provenance": {
+  "bytes": 1316124,
+  "collection_permission": "public_official_document",
+  "document_id": "project-manual-registration-taxcollector",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://cbic-gst.gov.in/pdf/faq-manual/project-manual-registration-taxcollector.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/project-manual-registration-taxcollector-fbb0b8194aa3.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "fbb0b8194aa3f7d4bf483dc5343c98dfd51d25cc2a6dd43be196403088e5b1fb",
+  "source_page_url": "https://cbic-gst.gov.in/faqs-user-manual-new-gst-registration.html",
+  "title": "Project Manual Registration as Tax Collector",
+  "url": "https://cbic-gst.gov.in/pdf/faq-manual/project-manual-registration-taxcollector.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): Project Manual Registration as Tax Collector. Issued by GST Council Secretariat / CBIC. 26 of 26 page(s) carry searchable text (17,558 characters). Historical reference copy: not the law in force after its consolidation date."
+}

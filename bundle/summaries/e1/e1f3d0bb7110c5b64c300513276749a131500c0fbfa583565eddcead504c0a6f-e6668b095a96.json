@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3916,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2022/cbic-adv-2022-819a6802-e1f3d0bb7110.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Directorate General of Systems and Data Management CENTRAL BOARD OF INDIRECT TAXES & CUSTOMS Date: November 28, 2022 Category: Customs Issued by: ICEGATE Subject: Advisory for ECCS users for registration on ICEGATE. The ICEGATE User Registration module registers users on ICEGATE website including Custom Broker License Holder s (F-card and G -card holders), IEC holders (and IEC authorized persons),",
+ "provenance": {
+  "bytes": 2174737,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-adv-2022-819a6802",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2023/Adv--2022.pdf",
+  "path": "documents/official/official-law/2022/cbic-adv-2022-819a6802-e1f3d0bb7110.pdf",
+  "publication_date": "2022-11-28",
+  "sha256": "e1f3d0bb7110c5b64c300513276749a131500c0fbfa583565eddcead504c0a6f",
+  "title": "Advisory for ECCS Users for Registration on ICEGATE",
+  "url": "https://courier.cbic.gov.in/advisory/2023/Adv--2022.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: Advisory for ECCS Users for Registration on ICEGATE. Published 2022-11-28. 6 of 6 page(s) carry searchable text (3,916 characters)."
+}

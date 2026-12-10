@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9409,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular252016-1f151c2b-3d39c0b4f67a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Circular No.25 of 2016 F.No.142/8/2016-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (TPL Division) *** Dated 30th of June, 2016 Clarifications on the Income Declaration Scheme, 2016 The Income Declaration Scheme, 2016 (hereinafter referred to as ‘the Scheme’) incorporated as Chapter IX of the Finance Act, 2016 provides an opportunity t",
+ "provenance": {
+  "bytes": 230738,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular252016-1f151c2b",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular252016.pdf/f4139038-6ef6-f0bb-c884-6323ddc62a71",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular252016-1f151c2b-3d39c0b4f67a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3d39c0b4f67a4ac8d2fc2b33dbda5e955cf5544d44af3b34d10334e8aaf7d3a8",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular252016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular252016.pdf/f4139038-6ef6-f0bb-c884-6323ddc62a71"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular252016.pdf. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (9,409 characters). Historical reference copy: not the law in force after its consolidation date."
+}

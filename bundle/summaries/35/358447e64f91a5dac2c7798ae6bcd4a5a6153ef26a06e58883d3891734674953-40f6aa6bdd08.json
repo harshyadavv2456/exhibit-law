@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2024/cgst-circular-235-29-2024-358447e64f91.pdf",
+   "target_date": "2017-06-28",
+   "target_number": "01/2017-CT (Rate)",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6495,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-10-11",
+  "kind": "Circular",
+  "note": "issued 2024-10-11",
+  "number": "235/29/2024-GST",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-235-29-2024-358447e64f91.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 235/29/2024-GST F. No. CBIC-190354/149/2024-TO(TRU-II)-CBEC Government of India Ministry of Finance Department of Revenue (Tax Research Unit) North Block, New Delhi Dated the 11 th October 2024 To, The Principal Chief Commissioners/ Principal Directors General, The Chief Commissioners/ Directors General, The Principal Commissioners/ Commissioners of Central Excise & Central Tax Subjec",
+ "provenance": {
+  "bytes": 95452,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-235-29-2024",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-10/cir-cgst-235-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-235-29-2024-358447e64f91.pdf",
+  "publication_date": "2024-10-11",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "358447e64f91a5dac2c7798ae6bcd4a5a6153ef26a06e58883d3891734674953",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 235/29/2024-GST dated 2024-10-11 — Clarification regarding GST rates & classification (goods) based on the recommendations of the GST Council in its 54th meeting held on 9 th September 2024 at New Delhi",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-10/cir-cgst-235-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 235/29/2024-GST dated 2024-10-11 — Clarification regarding GST rates & classification (goods) based on the recommendations of the GST Council in its 54th meeting held on 9 th September 2024 at New Delhi. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2024-10-11. 4 of 4 page(s) carry searchable text (6,495 characters). Registered as Circular 235/29/2024-GST dated 2024-10-11; status: issued_instrument. It amends 01/2017-CT (Rate) of 2017-06-28. Historical reference copy: not the law in force after its consolidation date."
+}

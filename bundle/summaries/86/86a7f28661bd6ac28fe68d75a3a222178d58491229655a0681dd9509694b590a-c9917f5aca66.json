@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7579,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-61-faqs-37fdf5fb-86a7f28661bd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 61 – Frequently Asked Questions Name of form as per I.T. Rules, 1962 Form No. 10FC Name of form as per I.T. Rules, 2026 Form No. 61 Corresponding section of I.T. Act, 1961 94A Corresponding section of I.T. Act, 2025 176 Corresponding Rule of I.T. Rules, 1962 21AC Corresponding Rule of I.T. Rules, 2026 125 1. What is Form No. 61? Ans. Form No. 61 is an authorisation given by an assessee to",
+ "provenance": {
+  "bytes": 236439,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-61-faqs-37fdf5fb",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-61-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-61-faqs-37fdf5fb-86a7f28661bd.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "86a7f28661bd6ac28fe68d75a3a222178d58491229655a0681dd9509694b590a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "61 10FC Authorisation for claiming deduction in respect of any payment made to any financial institution located in a notified jurisdictional area click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-61-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 61 10FC Authorisation for claiming deduction in respect of any payment made to any financial institution located in a notified jurisdictional area click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,579 characters). Historical reference copy: not the law in force after its consolidation date."
+}

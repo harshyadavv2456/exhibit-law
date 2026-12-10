@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5527,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-12-31",
+  "kind": "Circular",
+  "note": "issued 2018-12-31",
+  "number": "78/52/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-78-52-2018-c593559fd175.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 78/52/2018-GST Page 1 of 4 F. No. CBEC-20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, Dated the 31st December, 2018 To, The Principal Chief Commissioners/ Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All)/ The Principal Directors General/ Director",
+ "provenance": {
+  "bytes": 114848,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-78-52-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-78.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-78-52-2018-c593559fd175.pdf",
+  "publication_date": "2018-12-31",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "c593559fd175a2a6381da2463ce98409cc3d33b0fc8097b0a47fa31f0913e647",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 78/52/2018-GST dated 2018-12-31 — Clarification on export of services under GST",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-78.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 78/52/2018-GST dated 2018-12-31 — Clarification on export of services under GST. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-12-31. 4 of 4 page(s) carry searchable text (5,527 characters). Registered as Circular 78/52/2018-GST dated 2018-12-31; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

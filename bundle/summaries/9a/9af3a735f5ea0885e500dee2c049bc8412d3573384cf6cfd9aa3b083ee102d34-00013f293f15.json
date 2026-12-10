@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 39606,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 16,
+  "pages_with_text": 16,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-13072024-255395-9af3a735f5ea.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4227 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 12 िुलाई, 2024 संख् या 02/2024-क ें द्रीय कर (िर) सा.का.जन. 396(अ).— क ें द्रीय माल एिं सेिाकर अजधजनयम, 2017 (2017 का 12), क",
+ "provenance": {
+  "bytes": 1890445,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-13072024-255395",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/255395.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-13072024-255395-9af3a735f5ea.pdf",
+  "publication_date": "13-Jul-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "9af3a735f5ea0885e500dee2c049bc8412d3573384cf6cfd9aa3b083ee102d34",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "GST rate notifications 53rd GST COuncil",
+  "url": "https://egazette.gov.in/WriteReadData/2024/255395.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: GST rate notifications 53rd GST COuncil. Issued by Ministry of Finance / GST authorities, Government of India. Published 13-Jul-2024. 16 of 16 page(s) carry searchable text (39,606 characters). Historical reference copy: not the law in force after its consolidation date."
+}

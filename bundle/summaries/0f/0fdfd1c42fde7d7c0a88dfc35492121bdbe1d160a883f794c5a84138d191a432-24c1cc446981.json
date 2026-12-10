@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3853,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-154-faqs-91acf2f3-0fdfd1c42fde.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 154– Frequently Asked Questions Form of undertaking to be furnished under section 420(1) of the Act Name of form as per I.T. Rules, 1962 Form 30A Name of form as per I.T. Rules, 2026 154 Corresponding section of I.T. Act, 1961 230(1) Corresponding section of I.T. Act, 2025 420(1) Corresponding Rule of I.T. Rules, 1962 43 Corresponding Rule of I.T. Rules, 2026 228 1. What is Form 154? Ans: For",
+ "provenance": {
+  "bytes": 85327,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-154-faqs-91acf2f3",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-154-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-154-faqs-91acf2f3-0fdfd1c42fde.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0fdfd1c42fde7d7c0a88dfc35492121bdbe1d160a883f794c5a84138d191a432",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "154 30A Form of undertaking to be furnished under section 420(1) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-154-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 154 30A Form of undertaking to be furnished under section 420(1) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,853 characters). Historical reference copy: not the law in force after its consolidation date."
+}

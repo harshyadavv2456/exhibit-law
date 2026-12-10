@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4497,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2020/cbic-adv-iv-10-63a2ef45-26aa8a2502d2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 OFFICE OF THE ADDITIONAL DIRECTOR GENERAL (SYSTEMS) [ADDRESS-1] Phone Number: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in F. No. IV (10)/01/2020/WZU Date: 01.12.2020 To, The Principal Commissioner of Customs, 1st Floor, Custom House, Income Tax Circle, Navrangpura, [ADDRESS-2] Sir, Sub: Advisory for Roll-out of ECCS at Ahmedabad ICT- reg. The Express Cargo Clearance System (ECCS) ",
+ "provenance": {
+  "bytes": 287516,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-adv-iv-10-63a2ef45",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2020/Adv-IV(10).pdf",
+  "path": "documents/official/official-law/2020/cbic-adv-iv-10-63a2ef45-26aa8a2502d2.pdf",
+  "publication_date": "2020-12-01",
+  "sha256": "26aa8a2502d2c98262393e6b4c5055c54772c6f6c876b02a4dbad6df992b27bf",
+  "title": "Advisory for Roll-out of ECCS at Ahmedabad ICT",
+  "url": "https://courier.cbic.gov.in/advisory/2020/Adv-IV(10).pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: Advisory for Roll-out of ECCS at Ahmedabad ICT. Published 2020-12-01. 2 of 2 page(s) carry searchable text (4,497 characters)."
+}

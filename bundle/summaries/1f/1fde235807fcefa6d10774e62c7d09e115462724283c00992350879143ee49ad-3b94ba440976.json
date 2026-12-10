@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1647,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-08-29",
+  "kind": "Notification",
+  "note": "issued 2021-08-29",
+  "number": "33/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-33-central-tax-english-2021-1a5e790e-1fde235807fc.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 33/2021 – Central Tax New Delhi, the 29th August, 2021 G.S.R.....(E).— In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 20",
+ "provenance": {
+  "bytes": 206628,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-33-central-tax-english-2021-1a5e790e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-33-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-33-central-tax-english-2021-1a5e790e-1fde235807fc.pdf",
+  "publication_date": "2021-08-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "1fde235807fcefa6d10774e62c7d09e115462724283c00992350879143ee49ad",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "33/2021-Central Tax dated 29.08.2021 View (202 KB) View (489 KB) Seeks to extend FORM GSTR-3B late fee Amnesty Scheme from 31.08.2021 upto 30.11.2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-33-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 33/2021-Central Tax dated 29.08.2021 View (202 KB) View (489 KB) Seeks to extend FORM GSTR-3B late fee Amnesty Scheme from 31.08.2021 upto 30.11.2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-08-29. 1 of 1 page(s) carry searchable text (1,647 characters). Registered as Notification 33/2021-Central Tax dated 2021-08-29; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

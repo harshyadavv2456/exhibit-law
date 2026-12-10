@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4318,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/labour/2026/esic-contribution-page-1bb839d34338.html",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India",
+ "opening_text": "ESIC Contribution | Employees' State Insurance Corporation कर्मचारी राज्य बीमा निगम में आपका स्वागत है Welcome to Employees' State Insurance Corporation वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English कर्मचारी राज्य बीमा निगम Employees' State Insurance Corporation श्रम एवं रोजगार मंत्रालय, भारत सरकार Ministry of Labour",
+ "provenance": {
+  "bytes": 69962,
+  "collection_permission": "public_official_document",
+  "document_id": "esic-contribution-page",
+  "document_type": "official web page",
+  "final_url": "https://esic.gov.in/contribution",
+  "legal_status_note": "Official web page as published by the government host named in url (verified TLS), captured on the date shown. Pages change: re-check the live page and later notifications before relying on it.",
+  "path": "documents/official/labour/2026/esic-contribution-page-1bb839d34338.html",
+  "publication_date": "2026",
+  "publisher": "Employees' State Insurance Corporation",
+  "sha256": "1bb839d34338a95ab669df23ed8d46cfc88282bcb98224580c3c0dd5da65a7e3",
+  "source_page_url": "https://esic.gov.in/",
+  "title": "ESIC: rates of contribution",
+  "url": "https://esic.gov.in/contribution"
+ },
+ "schema": 1,
+ "summary": "Official web page: ESIC: rates of contribution. Issued by Employees' State Insurance Corporation. Published 2026. 2 of 2 page(s) carry searchable text (4,318 characters)."
+}

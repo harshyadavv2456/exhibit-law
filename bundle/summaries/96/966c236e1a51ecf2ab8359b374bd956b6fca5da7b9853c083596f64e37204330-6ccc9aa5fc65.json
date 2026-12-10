@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6861,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2023-10-27",
+  "kind": "Circular",
+  "note": "issued 2023-10-27",
+  "number": "202/14/2023-GST",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-202-14-2023-966c236e1a51.pdf",
+  "status": "issued_instrument",
+  "year": 2023
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 202/14/2023-GST F.No. 20/06/22/2023-GST-CBEC Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ****** New Delhi, the 27th October, 2023 To The Pr. Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors General (All) Madam",
+ "provenance": {
+  "bytes": 507867,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-202-14-2023",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-202-14-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-202-14-2023-966c236e1a51.pdf",
+  "publication_date": "2023-10-27",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "966c236e1a51ecf2ab8359b374bd956b6fca5da7b9853c083596f64e37204330",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 202/14/2023-GST dated 2023-10-27 — Clarification relating to export of services – sub-clause (iv) of the Section 2 (6) of the IGST Act 2017",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-202-14-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 202/14/2023-GST dated 2023-10-27 — Clarification relating to export of services – sub-clause (iv) of the Section 2 (6) of the IGST Act 2017. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2023-10-27. 3 of 3 page(s) carry searchable text (6,861 characters). Registered as Circular 202/14/2023-GST dated 2023-10-27; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

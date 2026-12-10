@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1307,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/gstcouncil-notification-4-2018-central-tax-e32667b0bd23.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Excise and Customs Notification No. 4/2018 – Central Tax New Delhi, the 23rd January, 2018 G.S.R……(E):- In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereafte",
+ "provenance": {
+  "bytes": 144016,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-4-2018-central-tax",
+  "document_type": "notification",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-4-2018-central_tax-english.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/gstcouncil-notification-4-2018-central-tax-e32667b0bd23.pdf",
+  "publication_date": "2018",
+  "publisher": "CBIC / GST Council",
+  "sha256": "e32667b0bd2337e2f817ff56b9cca1f94192e00807c2eaaac72854e823d35d79",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "Notification 4/2018-Central Tax (GSTR-1 late fee reduction)",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-4-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification 4/2018-Central Tax (GSTR-1 late fee reduction). Issued by CBIC / GST Council. Published 2018. 1 of 1 page(s) carry searchable text (1,307 characters)."
+}

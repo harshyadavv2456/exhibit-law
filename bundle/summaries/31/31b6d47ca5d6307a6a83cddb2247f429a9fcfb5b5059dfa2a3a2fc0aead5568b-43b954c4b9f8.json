@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2024,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project AY 2026-27 - ITR 3 - Schema Change Document Version 1.1 30 June 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1] Page 1",
+ "provenance": {
+  "bytes": 291781,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-31b6d47ca5d6307a",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/ITR%203_Schema%20change%20document_AY2026-27_V1.1_0.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/31b6d47ca5d6307a6a83cddb2247f429a9fcfb5b5059dfa2a3a2fc0aead5568b.pdf",
+  "sha256": "31b6d47ca5d6307a6a83cddb2247f429a9fcfb5b5059dfa2a3a2fc0aead5568b",
+  "title": "Central Board of Direct Taxes, e-Filing Project AY 2026-27 - ITR 3 - Schema Change Document Version 1.1 30 June 2026 Dir",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/ITR%203_Schema%20change%20document_AY2026-27_V1.1_0.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Central Board of Direct Taxes, e-Filing Project AY 2026-27 - ITR 3 - Schema Change Document Version 1.1 30 June 2026 Dir. 5 of 5 page(s) carry searchable text (2,024 characters)."
+}

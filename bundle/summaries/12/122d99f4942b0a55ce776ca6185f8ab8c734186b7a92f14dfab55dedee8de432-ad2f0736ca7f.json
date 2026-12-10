@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4937,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-5-7d225c0e-122d99f4942b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note on Form 5 Form 5 is an Income-tax Form used by an assessee claiming deduction for preliminary expenses under Section 44(3) of the Income-tax Act, 2025, and is required to be furnished as a statement of particulars in accordance with Rule 27. Purpose of Form 5 The primary purpose of filing Form 5 is to: • Furnish a statement of preliminary expenses incurred in connection with setting ",
+ "provenance": {
+  "bytes": 201387,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-5-7d225c0e",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-5",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-5-7d225c0e-122d99f4942b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "122d99f4942b0a55ce776ca6185f8ab8c734186b7a92f14dfab55dedee8de432",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "5 3AF Statement regarding preliminary expenses incurred by the assessee to be furnished under Section 44(3) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-5"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 5 3AF Statement regarding preliminary expenses incurred by the assessee to be furnished under Section 44(3) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,937 characters). Historical reference copy: not the law in force after its consolidation date."
+}

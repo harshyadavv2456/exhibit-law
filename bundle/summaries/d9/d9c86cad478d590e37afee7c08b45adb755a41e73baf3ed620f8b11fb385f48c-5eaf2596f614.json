@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-28-central-tax-english-2021-8d8dd2b9-d9c86cad478d.pdf",
+   "target_date": "2020-03-21",
+   "target_number": "14/2020 – Central Tax",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1481,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-30",
+  "kind": "Notification",
+  "note": "issued 2021-06-30",
+  "number": "28/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-28-central-tax-english-2021-8d8dd2b9-d9c86cad478d.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS Notification No. 28/2021 – Central Tax New Delhi, the 30th June, 2021 G.S.R……(E).- In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (he",
+ "provenance": {
+  "bytes": 128018,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-28-central-tax-english-2021-8d8dd2b9",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-28-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-28-central-tax-english-2021-8d8dd2b9-d9c86cad478d.pdf",
+  "publication_date": "2021-06-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d9c86cad478d590e37afee7c08b45adb755a41e73baf3ed620f8b11fb385f48c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "28/2021-Central Tax dated 30.06.2021 View (126 KB) View (114 KB) Seeks to waive penalty payable for non-compliance of provisions of Notification No. 14/2020 dated 21st March 2020",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-28-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 28/2021-Central Tax dated 30.06.2021 View (126 KB) View (114 KB) Seeks to waive penalty payable for non-compliance of provisions of Notification No. 14/2020 dated 21st March 2020. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-30. 1 of 1 page(s) carry searchable text (1,481 characters). Registered as Notification 28/2021-Central Tax dated 2021-06-30; status: issued_instrument. It supersedes 14/2020 – Central Tax of 2020-03-21. Historical reference copy: not the law in force after its consolidation date."
+}

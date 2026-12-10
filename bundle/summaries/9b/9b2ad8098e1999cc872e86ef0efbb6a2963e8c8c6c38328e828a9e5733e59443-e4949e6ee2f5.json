@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 216634,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 374,
+  "pages_with_text": 300,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India",
+ "opening_text": "Annexure to report Annexure A to M to Main Report of Objectives Accomplishments in Phase II",
+ "provenance": {
+  "bytes": 36314262,
+  "category": "judiciary-admin",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host ecourts.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9b2ad8098e1999cc",
+  "document_type": "guidance",
+  "final_url": "https://ecourts.gov.in/ecourts2.0/static/docs/Annexures_of_the_report.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/ecourts_judgments/9b2ad8098e1999cc872e86ef0efbb6a2963e8c8c6c38328e828a9e5733e59443.pdf",
+  "sha256": "9b2ad8098e1999cc872e86ef0efbb6a2963e8c8c6c38328e828a9e5733e59443",
+  "title": "Annexure to report Annexure A to M to Main Report of Objectives Accomplishments in Phase II",
+  "url": "https://ecourts.gov.in/ecourts2.0/static/docs/Annexures_of_the_report.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Annexure to report Annexure A to M to Main Report of Objectives Accomplishments in Phase II. 300 of 374 page(s) carry searchable text (216,634 characters)."
+}

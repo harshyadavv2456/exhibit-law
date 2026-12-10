@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2610,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 58/32 /2018 - GST Page 1 of 2 CBEC - 20/16/4/2018 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, D ated the 4 th September , 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director s General/ Director",
+ "provenance": {
+  "bytes": 95802,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-87b71786bac24703",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_58-32_Recovery_Circular.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/25794a9b1c3b/87b71786bac24703_Circular_58-32_Recovery_Circular.pdf",
+  "sha256": "87b71786bac24703290e5c22d7be4e63501262f54f763bb5004a49eaa1d3111a",
+  "title": "Circular_58-32_Recovery_Circular",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_58-32_Recovery_Circular.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_58-32_Recovery_Circular. 2 of 2 page(s) carry searchable text (2,610 characters)."
+}

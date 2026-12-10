@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8642,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-04-23",
+  "kind": "Notification",
+  "note": "issued 2019-04-23",
+  "number": "20/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-20-central-tax-english-2019-58b3c42c-4d91ee293924.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 20/2019 – Central Tax New Delhi, the 23rd April, 2019 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), ",
+ "provenance": {
+  "bytes": 248745,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-20-central-tax-english-2019-58b3c42c",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-20-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-20-central-tax-english-2019-58b3c42c-4d91ee293924.pdf",
+  "publication_date": "2019-04-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "4d91ee293924d203f5174c0357ee78d335196dc98ff06f6c82696f0d8b8c511c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "20/2019-Central Tax ,dt. 23-04-2019 View (243 KB) View (226 KB) Seeks to make Third amendment, 2019 to the CGST Rules.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-20-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 20/2019-Central Tax ,dt. 23-04-2019 View (243 KB) View (226 KB) Seeks to make Third amendment, 2019 to the CGST Rules.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-04-23. 6 of 6 page(s) carry searchable text (8,642 characters). Registered as Notification 20/2019-Central Tax dated 2019-04-23; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

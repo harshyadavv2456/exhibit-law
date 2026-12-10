@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-08T10:37:42Z",
+  "observation_type": "GitHub Actions status recheck; no collector execution",
+  "latest_ingestion_runs": [
+    {
+      "run_number": 874,
+      "run_id": 42472039947,
+      "event": "workflow_dispatch",
+      "created_at_utc": "2026-11-08T10:35:01Z",
+      "conclusion": "failure_before_steps",
+      "job_id": 128704850620,
+      "steps": 0,
+      "log_error": "404 BlobNotFound",
+      "collector_executed": false
+    },
+    {
+      "run_number": 875,
+      "run_id": 42472055741,
+      "event": "workflow_dispatch",
+      "created_at_utc": "2026-11-08T10:35:13Z",
+      "conclusion": "failure_before_steps",
+      "job_id": 128704902142,
+      "steps": 0,
+      "log_error": "404 BlobNotFound",
+      "collector_executed": false
+    },
+    {
+      "run_number": 873,
+      "run_id": 42467808545,
+      "event": "workflow_dispatch",
+      "attempt": 2,
+      "conclusion": "failure_before_steps",
+      "steps": 0,
+      "log_error": "404 BlobNotFound",
+      "collector_executed": false
+    }
+  ],
+  "latest_observed_scheduled_run": {
+    "run_number": 868,
+    "run_id": 42453820525,
+    "created_at_utc": "2026-11-08T06:12:58Z",
+    "conclusion": "failure"
+  },
+  "workflow_yaml_cron": "21 * * * * UTC",
+  "workflow_enabled_state_exposed": false,
+  "live_state_before_supplement_commit": {
+    "main_sha": "f361211bd77692e0a083f081dffffc9558052d0b",
+    "queue_blob_sha": "3e7829e1dcdb8e42a3471d53833ec96b58b3173c",
+    "queue_records": 885,
+    "queue_unique": 885,
+    "queue_duplicates": 0,
+    "manifest_blob_sha": "68234aa4eaa1efd5788f6c3ee53cd10062244682",
+    "manifest_records": 2708,
+    "manifest_downloaded": 2707,
+    "manifest_pending": 1,
+    "manifest_pdf_records": 2697,
+    "manifest_declared_bytes": 1816515074
+  },
+  "media_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_uploaded": 0
+  },
+  "collector_attempts_this_supplement": 0,
+  "collector_failures_this_supplement": 0,
+  "note": "Repeated pre-step workflow failures do not constitute collector attempts. No runner-side host checks or downloads occurred."
+}

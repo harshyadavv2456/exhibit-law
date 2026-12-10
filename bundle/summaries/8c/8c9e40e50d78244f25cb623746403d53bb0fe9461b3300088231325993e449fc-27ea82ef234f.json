@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11594,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faqs-gst-practitioner-8c9e40e50d78.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Ver.Rev.0.01 “GSTN Internal & Confidential” Page 1 of 13 GST System Project: FAQs: GST Practitioner Goods and Services Tax Network 5/30/2017 Version No. 1.0 Authorized by Snigdha Tayal",
+ "provenance": {
+  "bytes": 425490,
+  "collection_permission": "public_official_document",
+  "document_id": "faqs-gst-practitioner",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://cbic-gst.gov.in/pdf/faq-manual/faqs-gst-practitioner.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faqs-gst-practitioner-8c9e40e50d78.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "8c9e40e50d78244f25cb623746403d53bb0fe9461b3300088231325993e449fc",
+  "source_page_url": "https://cbic-gst.gov.in/faqs-user-manual-new-gst-registration.html",
+  "title": "FAQs GST Practitioner",
+  "url": "https://cbic-gst.gov.in/pdf/faq-manual/faqs-gst-practitioner.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs GST Practitioner. Issued by GST Council Secretariat / CBIC. 13 of 13 page(s) carry searchable text (11,594 characters). Historical reference copy: not the law in force after its consolidation date."
+}

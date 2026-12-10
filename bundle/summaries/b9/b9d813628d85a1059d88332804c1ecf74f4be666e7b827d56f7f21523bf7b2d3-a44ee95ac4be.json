@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 301726,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 223,
+  "pages_with_text": 223,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "CENTRAL BOARD OF EXCISE & CUSTOMS NEW DELHI FREQUENTLY ASKED QUESTIONS (FAQs) ON GOODS AND SERVICES TAX (GST) 2nd Edition. 31st March, 2017",
+ "provenance": {
+  "bytes": 2453978,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-b9d813628d85a105",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/new-faq-on-gst-second-edition.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/71c9d6835ddd/b9d813628d85a105_document.pdf",
+  "sha256": "b9d813628d85a1059d88332804c1ecf74f4be666e7b827d56f7f21523bf7b2d3",
+  "title": "जीएसटी संबंधी अक्सर पूछे जाने वाले प्रश्न (अंग्रेज़ी)",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/new-faq-on-gst-second-edition.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: जीएसटी संबंधी अक्सर पूछे जाने वाले प्रश्न (अंग्रेज़ी). 223 of 223 page(s) carry searchable text (301,726 characters)."
+}

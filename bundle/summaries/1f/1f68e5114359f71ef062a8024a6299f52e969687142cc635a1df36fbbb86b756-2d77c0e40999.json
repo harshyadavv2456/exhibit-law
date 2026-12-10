@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 106415,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 64,
+  "pages_with_text": 64,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2022/itr-7-validation-rules-ay2022-23-v1-1-1f68e5114359.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_ITR 7_Validation Rules for AY 2022-23 V 1.1 CBDT_e-Filing_ITR 7_Validation Rules_V 1.1 Assistant Director Central Board of Direct Taxes, e-Filing Project ITR 7 – Validation Rules for AY 2022-23 Version 1.1 25th July 2022 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1] Document Revision List Document Name: ITR 7 – Validation Rules",
+ "provenance": {
+  "bytes": 577835,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-7-validation-rules-ay2022-23-v1.1",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2022-07/Validations.pdf",
+  "path": "documents/official/income-tax/2022/itr-7-validation-rules-ay2022-23-v1-1-1f68e5114359.pdf",
+  "publication_date": "2022-07-25",
+  "sha256": "1f68e5114359f71ef062a8024a6299f52e969687142cc635a1df36fbbb86b756",
+  "title": "ITR 7 – Validation Rules for AY 2022-23, Version 1.1",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2022-07/Validations.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 7 – Validation Rules for AY 2022-23, Version 1.1. Published 2022-07-25. 64 of 64 page(s) carry searchable text (106,415 characters)."
+}

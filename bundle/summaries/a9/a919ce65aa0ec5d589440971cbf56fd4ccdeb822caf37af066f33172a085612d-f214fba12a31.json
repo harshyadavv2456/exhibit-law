@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 50177,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 31,
+  "pages_with_text": 31,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-12-27",
+  "kind": "Circular",
+  "note": "issued 2018-12-27",
+  "number": "75/49/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-75-49-2018-a919ce65aa0e.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 75/49/2018-GST Page 1 of 16 F. No. CBEC-20/16/05/2018 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 27th December, 2018 To, The Principal Chief Commissioners / The Principal Directors General / Chief Commissioners / Directors General (All) / Principal Commissioners / Commissione",
+ "provenance": {
+  "bytes": 691317,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-75-49-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-75.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-75-49-2018-a919ce65aa0e.pdf",
+  "publication_date": "2018-12-27",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "a919ce65aa0ec5d589440971cbf56fd4ccdeb822caf37af066f33172a085612d",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 75/49/2018-GST dated 2018-12-27 — Guidelines for processing of applications for financial assistance under the Central Sector Scheme named 'Seva Bhoj Yojna' of the Ministry of Culture",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-75.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 75/49/2018-GST dated 2018-12-27 — Guidelines for processing of applications for financial assistance under the Central Sector Scheme named 'Seva Bhoj Yojna' of the Ministry of Culture. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-12-27. 31 of 31 page(s) carry searchable text (50,177 characters). Registered as Circular 75/49/2018-GST dated 2018-12-27; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

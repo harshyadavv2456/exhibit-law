@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1515,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-07-05",
+  "kind": "Notification",
+  "note": "issued 2022-07-05",
+  "number": "11/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-11-2022-hindi-3da1837d-53230e041fcf.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग 2, खंड 3, उऩखंड (i) में प्रकाशनाथथ] भारत सरकार वित् त मंत्राऱय (राजस् ि विभाग केन्‍द रीय अप्रत् यक्ष कर रर सममा शल्‍ क बोडथ अधधसूचना स०11/2022-केन्‍द रीय कर नई दद्‍ ऱी, तारीख 5 जलऱाई, 2022 सा.का.नन........(अ) सयकाय, केन्‍द रीम भार ेय सेरा कय अयधननमभ 2017 (2017 का 12) की धाया 148 द्राया प्रदत् त क्‍त तमक का प्रम ग कयते ह , ऩरयषद की ससपारयकक ऩय, बायत सयकाय, वरत् त भत्ा",
+ "provenance": {
+  "bytes": 261788,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-11-2022-hindi-3da1837d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-11-2022-Hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-11-2022-hindi-3da1837d-53230e041fcf.pdf",
+  "publication_date": "2022-07-05",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "53230e041fcf4db1166bd38914177ca324f93e5eaccfd17ca8699ffae9c9efc0",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "11/2022- Central Tax, dated 05.07.2022 View (225 KB) View (256 KB) Seeks to extend due date of furnishing FORM GST CMP-08 for the quarter ending June, 2022 till 31.07.2022",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-11-2022-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 11/2022- Central Tax, dated 05.07.2022 View (225 KB) View (256 KB) Seeks to extend due date of furnishing FORM GST CMP-08 for the quarter ending June, 2022 till 31.07.2022. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-07-05. 1 of 1 page(s) carry searchable text (1,515 characters). Registered as Notification 11/2022- Central Tax dated 2022-07-05; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

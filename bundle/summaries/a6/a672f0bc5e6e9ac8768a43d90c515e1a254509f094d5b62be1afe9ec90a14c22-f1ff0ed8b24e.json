@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 19239,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/email-faq-2-a672f0bc5e6e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Email FAQs The emails were received by the GST Policy Wing from various sources and were scrutinized and developed into a short FAQ of 100 emails. It should be noted that the emails received or the replies quoted are only for educational and guidance purposes and do not hold any legal validity. S.No. Query Reply Levy 51 What is the taxable treatment of the services provided by a Service Provider i",
+ "provenance": {
+  "bytes": 514449,
+  "collection_permission": "public_official_document",
+  "document_id": "email-faq-2",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/email-faq-2.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/email-faq-2-a672f0bc5e6e.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "a672f0bc5e6e9ac8768a43d90c515e1a254509f094d5b62be1afe9ec90a14c22",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST e-mail FAQs FAQ-II",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/email-faq-2.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST e-mail FAQs FAQ-II. Issued by GST Council Secretariat / CBIC. 8 of 8 page(s) carry searchable text (19,239 characters). Historical reference copy: not the law in force after its consolidation date."
+}

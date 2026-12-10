@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2645,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-05-05",
+  "kind": "Notification",
+  "note": "issued 2020-05-05",
+  "number": "42/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-42-central-tax-english-2020-34b6490f-9bc9b8b38649.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 42/2020 – Central Tax New Delhi, the 5th May, 2020 G.S.R.....(E).–In exercise of the powers conferred by section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017) rea",
+ "provenance": {
+  "bytes": 76500,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-42-central-tax-english-2020-34b6490f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-42-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-42-central-tax-english-2020-34b6490f-9bc9b8b38649.pdf",
+  "publication_date": "2020-05-05",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9bc9b8b3864918792dd61d92bdbb8f8d05a0f608363f36377ceec705bef5d488",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "42/2020-Central Tax, dt. 05-05-2020 View (75 KB) View (519 KB) Seeks to extend the due date for furnishing FORM GSTR-3B, Jan-March, 2020 returns for the taxpayers registered in Ladakh.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-42-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 42/2020-Central Tax, dt. 05-05-2020 View (75 KB) View (519 KB) Seeks to extend the due date for furnishing FORM GSTR-3B, Jan-March, 2020 returns for the taxpayers registered in Ladakh.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-05-05. 1 of 1 page(s) carry searchable text (2,645 characters). Registered as Notification 42/2020-Central Tax dated 2020-05-05; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

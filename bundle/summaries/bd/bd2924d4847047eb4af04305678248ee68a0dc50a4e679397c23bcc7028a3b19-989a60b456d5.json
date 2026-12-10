@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 75700,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 25,
+  "pages_with_text": 25,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/cbic-hsns-act-no-35-of-2025-59d45f00-bd2924d48470.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "REGISTERED NO. DL—(N)04/0007/2003—25jftLVªh lañ Mhñ ,yñ—¼,u½04@0007@2003—25 xxxGIDHxxx xxxGIDExxx vlk/kkj.k EXTRAORDINARY Hkkx II — [k.M 1 PART II — Section 1 izkf/kdkj ls izdkf'kr PUBLISHED BY AUTHORITY lañ 59] ubZ fnYyh] eaxyokj] fnlEcj 16] 2025@vxzgk.; 25] 1947 ¼'kd½ No. 59] NEW DELHI, TUESDAY, DECEMBER 16, 2025/AGRAHAYANA 25, 1947 (Saka) bl Hkkx esa fHkUu i`\"B la[;k nh tkrh gS ftlls fd ;g vyx ",
+ "provenance": {
+  "bytes": 631071,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-hsns-act-no-35-of-2025-59d45f00",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/HSNS ACT No 35 of 2025.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2025/cbic-hsns-act-no-35-of-2025-59d45f00-bd2924d48470.pdf",
+  "publication_date": "2025",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "bd2924d4847047eb4af04305678248ee68a0dc50a4e679397c23bcc7028a3b19",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "HSNS ACT No 35 of 2025",
+  "url": "https://cbic-gst.gov.in/pdf/HSNS ACT No 35 of 2025.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: HSNS ACT No 35 of 2025. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2025. 25 of 25 page(s) carry searchable text (75,700 characters). Historical reference copy: not the law in force after its consolidation date."
+}

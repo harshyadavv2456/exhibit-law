@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 71242,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 27,
+  "pages_with_text": 27,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-synthesised-text-of-the-mli-and-india-canada-dtaa-69d299b7-d95960e41c68.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 27 SYNTHESISED TEXT OF THE MULTILATERAL CONVENTION TO IMPLEMENT TAX TREATY RELATED MEASURES TO PREVENT BASE EROSION AND PROFIT SHIFTING (MLI) AND THE AGREEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDIA AND THE GOVERNMENT OF CANADA FOR THE AVOIDANCE OF DOUBLE TAXATION AND THE PREVENTION OF FISCAL EVASION WITH RESPECT TO TAXES ON INCOME AND ON CAPITAL This document was prepared by In",
+ "provenance": {
+  "bytes": 837514,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-synthesised-text-of-the-mli-and-india-canada-dtaa-69d299b7",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/Synthesised-Text-of-the-MLI-and-India-Canada-DTAA.pdf/e9360dfe-0934-bab7-bf23-8b1504b9d72a",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-synthesised-text-of-the-mli-and-india-canada-dtaa-69d299b7-d95960e41c68.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d95960e41c68e6db8c2218240e7c5fbb372705eea346d015dd5ff97b3b9b2fca",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "Synthesised-Text-of-the-MLI-and-India-Canada-DTAA.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/Synthesised-Text-of-the-MLI-and-India-Canada-DTAA.pdf/e9360dfe-0934-bab7-bf23-8b1504b9d72a"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: Synthesised-Text-of-the-MLI-and-India-Canada-DTAA.pdf. Issued by Income Tax Department / CBDT, Government of India. 27 of 27 page(s) carry searchable text (71,242 characters). Historical reference copy: not the law in force after its consolidation date."
+}

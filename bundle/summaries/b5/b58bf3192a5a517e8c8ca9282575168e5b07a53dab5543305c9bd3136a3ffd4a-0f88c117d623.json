@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4903,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-27-68f32623-b58bf3192a5a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GUIDANCE NOTE Form 27 – Details of amount attributed to capital asset remaining with the specified entity Purpose: Form 27 is prescribed under Rule 50 of the Income Tax Rules, 2026 and is required to be filed by the specified entity to furnish details of amount attributed to the capital asset remaining with the specified entity under section 48 (iii) of the Income Tax Act (Section 72(5) of ITA 202",
+ "provenance": {
+  "bytes": 509264,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-27-68f32623",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-27",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-27-68f32623-b58bf3192a5a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b58bf3192a5a517e8c8ca9282575168e5b07a53dab5543305c9bd3136a3ffd4a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "27 5C Details of amount attributed to capital asset remaining with the specified entity click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-27"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 27 5C Details of amount attributed to capital asset remaining with the specified entity click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,903 characters). Historical reference copy: not the law in force after its consolidation date."
+}

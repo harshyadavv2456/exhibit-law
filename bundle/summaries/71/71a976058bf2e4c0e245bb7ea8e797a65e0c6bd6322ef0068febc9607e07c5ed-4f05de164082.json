@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16876,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2025/dgtr-pty-20english-20initiation-0d104b05-71a976058bf2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part-1 Section-l of the Gazette of India Extraordinary F. No. 6/57/2025-DGTR Government of India, Department of Commerce Ministry of Commerce & Industry Directorate General of Trade Remedies 4th Floor, Jeevan Tara Building, [ADDRESS-1] Dated: 20 November, 2025 INITIATION NOTIFICATION Case No. AD(OI) 50/2025 Subject: Initiation of Anti-dumping Investigation Concerning Imports of ",
+ "provenance": {
+  "bytes": 2904041,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-pty-20english-20initiation-0d104b05",
+  "document_type": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2025-11/PTY%20English%20Initiation.pdf",
+  "path": "documents/official/official-law/2025/dgtr-pty-20english-20initiation-0d104b05-71a976058bf2.pdf",
+  "publication_date": "2025-11-20",
+  "sha256": "71a976058bf2e4c0e245bb7ea8e797a65e0c6bd6322ef0068febc9607e07c5ed",
+  "title": "1 Initiation Notification Download (2.77 MB) 20/11/2025 6/57/2025-DGTR Product : Polyester Textured Yarn (PTY) Country : China PR S.no Timeline for completion of investigation Details Publish Date 1 Initiation Notification Anti-dumping Investigation Concerning Imports of “Polyester Textured Yarn” (PTY) originating in or exported from the People’s Republic of China. | Directorate General of Trade Remedies, MOCI, GOI Download (2.77 MB) PTY%20English%20Initiation.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2025-11/PTY%20English%20Initiation.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument: 1 Initiation Notification Download (2.77 MB) 20/11/2025 6/57/2025-DGTR Product : Polyester Textured Yarn (PTY) Country : China PR S.no Timeline for completion of investigation Details Publish Date 1 Initiation Notification Anti-dumping Investigation Concerning Imports of “Polyester Textured Yarn” (PTY) originating in or exported from the People’s Republic of China. | Directorate General of Trade Remedies, MOCI, GOI Download (2.77 MB) PTY%20English%20Initiation.pdf. Published 2025-11-20. 8 of 8 page(s) carry searchable text (16,876 characters)."
+}

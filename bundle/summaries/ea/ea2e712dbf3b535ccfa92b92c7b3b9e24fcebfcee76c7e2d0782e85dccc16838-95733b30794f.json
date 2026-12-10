@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7848,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. GST/INV/DGOV Reference/ 20-21 Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST-Investigation Wing Dated: 02.02.2021 Instructions No. 01/2020-21 |GST-Investigation| SUBJECT: Instructions / Guidelines regarding procedures to be followed during Search Operation - regarding. Specific instances have come to the notice of the Board and Central Vigilance Co",
+ "provenance": {
+  "bytes": 2236533,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-ea2e712dbf3b535c",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-01-20-21.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/92a62e4c793a/ea2e712dbf3b535c_Instruction-01-20-21.pdf",
+  "sha256": "ea2e712dbf3b535ccfa92b92c7b3b9e24fcebfcee76c7e2d0782e85dccc16838",
+  "title": "Instruction-01-20-21",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-01-20-21.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instruction-01-20-21. 4 of 4 page(s) carry searchable text (7,848 characters)."
+}

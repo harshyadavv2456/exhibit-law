@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 220137,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 116,
+  "pages_with_text": 115,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/memorandum-explaining-finance-bill-2024-2024-25-e590279f98a9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MEMORANDUM EXPLAINING THE PROVISIONS IN THE FINANCE BILL, 2024 (Clauses referred to are clauses in the Bill) ºÉiªÉàÉä´É VÉªÉiÉä GOVERNMENT OF INDIA",
+ "provenance": {
+  "bytes": 2451861,
+  "collection_permission": "public_official_document",
+  "document_id": "memorandum-explaining-finance-bill-2024-2024-25",
+  "document_type": "Memorandum explaining Finance Bill provisions",
+  "final_url": "https://www.indiabudget.gov.in/budget2024-25/doc/memo.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory memorandum for the Bill as introduced; not law. Provisions may have changed at enactment.",
+  "path": "documents/official/income-tax/2024/memorandum-explaining-finance-bill-2024-2024-25-e590279f98a9.pdf",
+  "publication_date": "2024",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "e590279f98a9ec698e3e5855b5732341aafec11fdf42b5f5eed4b1cd4cfc95a1",
+  "title": "Memorandum explaining the provisions in the Finance",
+  "url": "https://www.indiabudget.gov.in/budget2024-25/doc/memo.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions: Memorandum explaining the provisions in the Finance. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2024. 115 of 116 page(s) carry searchable text (220,137 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1807,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-notification-16-2023-central-tax-75ecf0a33251.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION NO. 16/2023–CENTRAL TAX New Delhi, the 19th June, 2023 G.S.R.....(E).–In exercise of the powers conferred by sub -section (6) of section 39 read with section 168 of the Central Goods an",
+ "provenance": {
+  "bytes": 225589,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-16-2023-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-16-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-notification-16-2023-central-tax-75ecf0a33251.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "75ecf0a332512ce8c3efc1502a3babf5aad68455df93dba4f15d5fef8d12ea7b",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 16/2023-Central Tax — Seeks to extend the due date for furnishing FORM GSTR-7 for April and May, 2023 for registered persons whose principal place of business is in the State of Manipur.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-16-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 16/2023-Central Tax — Seeks to extend the due date for furnishing FORM GSTR-7 for April and May, 2023 for registered persons whose principal place of business is in the State of Manipur.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 1 of 1 page(s) carry searchable text (1,807 characters). Historical reference copy: not the law in force after its consolidation date."
+}

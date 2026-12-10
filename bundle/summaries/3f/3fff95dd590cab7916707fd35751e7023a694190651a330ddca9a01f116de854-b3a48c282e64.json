@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-68-central-tax-english-2018-97ddd1c3-cefe7cd41b18.pdf",
+   "target_date": "2017-08-08",
+   "target_number": "21/2017– Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-21-central-tax-english-4cbdc083-3fff95dd590c.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1155,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-08-08",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "21/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-21-central-tax-english-4cbdc083-3fff95dd590c.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) (Central Board of Excise and Customs) Notification No. 21/2017 – Central Tax New Delhi, 08th August, 2017 G.S.R. …..(E).— In exercise of the powers conferred by sub-rule (5) of rule 61 of the Central Goods and Services Tax Rules, 2017, read w",
+ "provenance": {
+  "bytes": 498097,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-21-central-tax-english-4cbdc083",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-21-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-21-central-tax-english-4cbdc083-3fff95dd590c.pdf",
+  "publication_date": "2017-08-08",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "3fff95dd590cab7916707fd35751e7023a694190651a330ddca9a01f116de854",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "21/2017-Central Tax,dt. 08-08-2017 View (358 KB) देखें (259 KB) Seeks to introduce date for filing of GSTR-3B for months of July and August.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-21-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 21/2017-Central Tax,dt. 08-08-2017 View (358 KB) देखें (259 KB) Seeks to introduce date for filing of GSTR-3B for months of July and August.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-08-08. 1 of 1 page(s) carry searchable text (1,155 characters). Registered as Notification 21/2017-Central Tax dated 2017-08-08; status: amended_by_later_instrument. Later instruments: cbic-notfctn-68-central-tax-english-2018-97ddd1c3-cefe7cd41b18.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

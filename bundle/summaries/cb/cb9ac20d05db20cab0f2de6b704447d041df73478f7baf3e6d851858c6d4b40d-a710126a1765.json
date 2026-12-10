@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3184,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-circular-antrix-d21c22eb-cb9ac20d05db.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 2/1/2017-IGST F. No. 354/173/2017-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** North Block, New Delhi 27th September 2017 To, The Principal Chief Commissioners/Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Clarification on supply ",
+ "provenance": {
+  "bytes": 160871,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circular-antrix-d21c22eb",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-antrix.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-circular-antrix-d21c22eb-cb9ac20d05db.pdf",
+  "publication_date": "2017-01-02",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "cb9ac20d05db20cab0f2de6b704447d041df73478f7baf3e6d851858c6d4b40d",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "2/1/2017-IGST View (157 KB) 27-09-2017 Clarification on supply of satellite launch services by ANTRIX Corporation Ltd - regarding",
+  "url": "https://cbic-gst.gov.in/pdf/circular-antrix.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 2/1/2017-IGST View (157 KB) 27-09-2017 Clarification on supply of satellite launch services by ANTRIX Corporation Ltd - regarding. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-01-02. 2 of 2 page(s) carry searchable text (3,184 characters). Historical reference copy: not the law in force after its consolidation date."
+}

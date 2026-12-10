@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4888,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-09-11",
+  "kind": "Circular",
+  "note": "issued 2024-09-11",
+  "number": "233/27/2024-GST",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-233-27-2024-2c9edc4be34d.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Circular No. 233/27/2024-GST F. No. CBIC-20001/6/2024-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing *** New Delhi, dated the 10th September, 2024 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax and Central Tax (Audit) (All) The Principal D",
+ "provenance": {
+  "bytes": 480068,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-233-27-2024",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-10/cir-cgst-233-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-233-27-2024-2c9edc4be34d.pdf",
+  "publication_date": "2024-09-11",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "2c9edc4be34d01422600bfce8622fb821d864ad2c6713cb7b2f5d3466d5b1867",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 233/27/2024-GST dated 2024-09-11 — Clarification regarding regularization of refund of IGST availed in contravention of rule 96(10) of CGST Rules, 2017, in cases where the exporters had imported certain inputs without payment of integrated taxes and compensation cess.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-10/cir-cgst-233-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 233/27/2024-GST dated 2024-09-11 — Clarification regarding regularization of refund of IGST availed in contravention of rule 96(10) of CGST Rules, 2017, in cases where the exporters had imported certain inputs without payment of integrated taxes and compensation cess.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2024-09-11. 2 of 2 page(s) carry searchable text (4,888 characters). Registered as Circular 233/27/2024-GST dated 2024-09-11; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

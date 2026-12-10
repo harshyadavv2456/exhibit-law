@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4025,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/cbic-circular-no-3-igst-a5194f57-c1c5d7d7e474.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Circular No. 3/1/2018-IGST F. No. CBEC/20/16/03/2017- GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 25th May, 2018 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All)/ The Principal Directors General/ Directors General ",
+ "provenance": {
+  "bytes": 102438,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circular-no-3-igst-a5194f57",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_No_3_IGST.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-circular-no-3-igst-a5194f57-c1c5d7d7e474.pdf",
+  "publication_date": "2018-01-03",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c1c5d7d7e47402a5d8aeb521408e810d87681116de15b4dccc9a433ef798e689",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "3/1/2018-IGST View (101 KB) 25-05-2018 Applicability of Integrated Goods and Services Tax (integrated tax) on goods supplied while being deposited in a custom bonded warehouse-reg.",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_No_3_IGST.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 3/1/2018-IGST View (101 KB) 25-05-2018 Applicability of Integrated Goods and Services Tax (integrated tax) on goods supplied while being deposited in a custom bonded warehouse-reg.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-01-03. 2 of 2 page(s) carry searchable text (4,025 characters). Historical reference copy: not the law in force after its consolidation date."
+}

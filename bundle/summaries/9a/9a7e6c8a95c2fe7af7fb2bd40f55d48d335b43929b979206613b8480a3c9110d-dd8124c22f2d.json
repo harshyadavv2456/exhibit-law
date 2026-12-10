@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5267,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 105/24/2019-जीएसटी Page 1 of 3 सीबीईसी-20/16/04/2018-जीएसटी भारत सरकार वित्त मत्ाांलय राजस्ि विभाग क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड जीएसटी पॉललसी विांग **** नई दिल्ली, दिनाांक 28 जून, 2019 सेवा में, प्रधान मुख्य आयुक्त / मुख्य आयुक्त / प्रधान आयुक्त / आयुक्त, क ें द्रीय कि (सभी) प्रधान महाननदेशक /महाननदेशक (सभी) महोदया/महोदय, विषय: जीएसटी के तहत माध्यलमक या बबक्री के बाि छू",
+ "provenance": {
+  "bytes": 105614,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9a7e6c8a95c2fe7a",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-105-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/f1adbb495102/9a7e6c8a95c2fe7a_104_KB.pdf",
+  "sha256": "9a7e6c8a95c2fe7af7fb2bd40f55d48d335b43929b979206613b8480a3c9110d",
+  "title": "देखें (104 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-105-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (104 KB). 3 of 3 page(s) carry searchable text (5,267 characters)."
+}

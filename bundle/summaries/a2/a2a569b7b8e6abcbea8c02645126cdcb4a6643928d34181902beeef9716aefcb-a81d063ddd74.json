@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10903,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-52-f34d7767-a2a569b7b8e6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 7 Name of form as per I.T. Rules, 1962 Form 3CEF Name of form as per I.T. Rules, 2026 52 Corresponding section of I.T. Act, 1961 92CD Corresponding section of I.T. Act, 2025 169 Corresponding Rule of I.T. Rules, 1962 10-O Corresponding Rule of I.T. Rules, 2026 113 Form FN052- Annual Compliance Report on Advance Pricing Agreement Purpose: Form 52 is an Annual Compliance Report on Advance ",
+ "provenance": {
+  "bytes": 351321,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-52-f34d7767",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-52",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-52-f34d7767-a2a569b7b8e6.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "a2a569b7b8e6abcbea8c02645126cdcb4a6643928d34181902beeef9716aefcb",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "52 3CEF Annual Compliance Report on Advance Pricing Agreement click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-52"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 52 3CEF Annual Compliance Report on Advance Pricing Agreement click here click here. Issued by Income Tax Department / CBDT, Government of India. 7 of 7 page(s) carry searchable text (10,903 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13473,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-31122025-268978-602cffc59754.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8881 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 31 दिसम् बर, 2025 सं. 19/2025- क ें द्रीय कर (िर) सा.का.जन. 946(अ).—क ें द्रीय माल और सेिा कर अजधजनयम, 2017 (2017 का 12) की ",
+ "provenance": {
+  "bytes": 743275,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-31122025-268978",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/268978.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-31122025-268978-602cffc59754.pdf",
+  "publication_date": "31-Dec-2025",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "602cffc59754dbe85e7098bf9cd1e25dee81acd022618a48d1c68879e5505106",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "GST Rates notification",
+  "url": "https://egazette.gov.in/WriteReadData/2025/268978.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: GST Rates notification. Issued by Ministry of Finance / GST authorities, Government of India. Published 31-Dec-2025. 7 of 7 page(s) carry searchable text (13,473 characters). Historical reference copy: not the law in force after its consolidation date."
+}

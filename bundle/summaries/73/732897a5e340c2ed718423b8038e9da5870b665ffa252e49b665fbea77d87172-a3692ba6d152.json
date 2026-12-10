@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1946,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-hncircular23-2015-dd24619e-732897a5e340.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "न्यायालयों के निर्देश पर की गई सावधि जमा पर ब्याज पर िारा 194क के अंतगगत टीडीएस पररपत्र संख्या 23/2015 [F .NO.279/MISC/140/2015-ITJ], दर्दिांक 28-12-2015 आयकर अधिनियम, 1961 (\"अधिनियम\") की िारा 194क प्रनिभूनियों पर ब्याज के अलावा अन्य ब्याज पर स्रोि पर कर (टीडीएस) की कटौिी का प्राविाि करिी है, यदि ववत्तीय वर्ष के िौराि प्राप्िकिाष के खािे में जमा या भुगिाि ककए गए ऐसे ब्याज की कु ल राशि निदिषष्ट राश",
+ "provenance": {
+  "bytes": 94017,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular23-2015-dd24619e",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular23-2015.pdf/f75045d2-1cdb-4c4a-fdac-cda2576dc42f",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-hncircular23-2015-dd24619e-732897a5e340.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "732897a5e340c2ed718423b8038e9da5870b665ffa252e49b665fbea77d87172",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HnCircular23-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular23-2015.pdf/f75045d2-1cdb-4c4a-fdac-cda2576dc42f"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: HnCircular23-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 1 of 1 page(s) carry searchable text (1,946 characters). Historical reference copy: not the law in force after its consolidation date."
+}

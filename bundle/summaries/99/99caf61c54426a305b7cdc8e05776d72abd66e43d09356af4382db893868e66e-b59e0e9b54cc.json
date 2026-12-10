@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3874,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, ऄसाधारण, भाग 2, खंड 3, ईपखंड (ii) में प्रकाशनाथथ] भारत सरकार वित्् त मंत्रालय (राजस्् ि विभाग) क े न्द्रीय्ऄप्रत्यक्ष्कर्और्सीमाशुल्क्बोडथ अदेश सं 02/2018-क े न्द्रीय कर नइ ददल्् ली, 31 ददसम्बर, 2018 का.अ.............(ऄ).- चूंदक, क े न्द्रीय माल और सेिा कर ऄवधवनयम, 2017 (2017 का 12) (वजसे आस अदेश में आसक े पश्चात् ईक्त ऄवधवनयम कहा गया है) की धारा 16 की ईपधारा (4) यह ईपबंध करती है",
+ "provenance": {
+  "bytes": 651345,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-99caf61c54426a30",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD-2-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/324b27f756a4/99caf61c54426a30_ROD-2-Hindi.pdf",
+  "sha256": "99caf61c54426a305b7cdc8e05776d72abd66e43d09356af4382db893868e66e",
+  "title": "ROD-2-Hindi",
+  "url": "https://cbic-gst.gov.in/pdf/ROD-2-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD-2-Hindi. 2 of 2 page(s) carry searchable text (3,874 characters)."
+}

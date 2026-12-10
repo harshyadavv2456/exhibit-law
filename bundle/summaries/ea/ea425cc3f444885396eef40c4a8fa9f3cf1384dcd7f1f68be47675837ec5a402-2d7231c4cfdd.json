@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1436,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-pressrelease-agreement-between-india-and-brunei-17-3-20-f5440ae3-ea425cc3f444.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 17th March, 2020 PRESS RELEASE Agreement between India and Brunei for Exchange of Information notified The Agreement between the Government of the Republic of India and the Government of Brunei Darussalam for the exchange of information and assistance in collection with respect of taxes (hereinaf",
+ "provenance": {
+  "bytes": 5223,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-pressrelease-agreement-between-india-and-brunei-17-3-20-f5440ae3",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease_Agreement_between_India_and_Brunei_17_3_20.pdf/a336e1b9-0662-86ce-25d8-5174be90eb3e",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-pressrelease-agreement-between-india-and-brunei-17-3-20-f5440ae3-ea425cc3f444.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ea425cc3f444885396eef40c4a8fa9f3cf1384dcd7f1f68be47675837ec5a402",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=comprehensive agreement)",
+  "title": "PressRelease_Agreement_between_India_and_Brunei_17_3_20.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease_Agreement_between_India_and_Brunei_17_3_20.pdf/a336e1b9-0662-86ce-25d8-5174be90eb3e"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): PressRelease_Agreement_between_India_and_Brunei_17_3_20.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,436 characters). Historical reference copy: not the law in force after its consolidation date."
+}

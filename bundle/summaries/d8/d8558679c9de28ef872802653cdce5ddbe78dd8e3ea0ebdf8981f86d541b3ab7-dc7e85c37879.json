@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8926,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-07-30",
+  "kind": "Notification",
+  "note": "issued 2021-07-30",
+  "number": "30/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-30-central-tax-english-2021-70808e59-d8558679c9de.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 30/2021 – Central Tax New Delhi, the 30th July, 2021 G.S.R……(E).- In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), th",
+ "provenance": {
+  "bytes": 240079,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-30-central-tax-english-2021-70808e59",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-30-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-30-central-tax-english-2021-70808e59-d8558679c9de.pdf",
+  "publication_date": "2021-07-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d8558679c9de28ef872802653cdce5ddbe78dd8e3ea0ebdf8981f86d541b3ab7",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "30/2021-Central Tax dated 30.07.2021 View (235 KB) View (316 KB) Seeks to amend Rule 80 of the CGST Rules, 2017 and notify Form GSTR 9 and 9C for FY 2020-21. Rule 80 provides for exemption from GSTR-9C to taxpayers having AATO upto Rs. 5 crores.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-30-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 30/2021-Central Tax dated 30.07.2021 View (235 KB) View (316 KB) Seeks to amend Rule 80 of the CGST Rules, 2017 and notify Form GSTR 9 and 9C for FY 2020-21. Rule 80 provides for exemption from GSTR-9C to taxpayers having AATO upto Rs. 5 crores.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-07-30. 5 of 5 page(s) carry searchable text (8,926 characters). Registered as Notification 30/2021-Central Tax dated 2021-07-30; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

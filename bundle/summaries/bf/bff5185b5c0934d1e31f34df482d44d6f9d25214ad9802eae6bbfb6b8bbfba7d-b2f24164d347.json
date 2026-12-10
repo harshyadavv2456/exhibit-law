@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4925,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-19092025-266259-bff5185b5c09.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6233 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्ि विभाग) शुवि-पत्र नई दिल् ली, 19 जसतम्बर, 2025 सा.का.जन. 692(अ).––भारत सरकार, वित्त मंत्रालय (राजस्ि विभाग) की अविसूचना संख्‍ या 15/2025- एकीक ृ त कर (दर)",
+ "provenance": {
+  "bytes": 764147,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-19092025-266259",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/266259.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-19092025-266259-bff5185b5c09.pdf",
+  "publication_date": "19-Sep-2025",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "bff5185b5c0934d1e31f34df482d44d6f9d25214ad9802eae6bbfb6b8bbfba7d",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigenda to Notifications dated 17.09.2025 pertaining to GST rates and exemptions on Services",
+  "url": "https://egazette.gov.in/WriteReadData/2025/266259.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Corrigenda to Notifications dated 17.09.2025 pertaining to GST rates and exemptions on Services. Issued by Ministry of Finance / GST authorities, Government of India. Published 19-Sep-2025. 3 of 3 page(s) carry searchable text (4,925 characters). Historical reference copy: not the law in force after its consolidation date."
+}

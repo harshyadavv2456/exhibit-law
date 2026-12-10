@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2022/cbic-17-2022-ct-eng-4566e1f2-bd42e41778de.pdf",
+   "target_date": "2022-02-24",
+   "target_number": "01/2022-Central Tax",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1475,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-08-01",
+  "kind": "Notification",
+  "note": "issued 2022-08-01",
+  "number": "17/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-17-2022-ct-eng-4566e1f2-bd42e41778de.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PA RT II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 17/2022 – Central Tax New Delhi, the 1st August, 2022 G.S.R.....(E).– In exercise of the powers conferred by sub -rule (4) of rule 48 of the Central Goods and Services Tax Rules, 2",
+ "provenance": {
+  "bytes": 204150,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-17-2022-ct-eng-4566e1f2",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/17-2022-ct-eng.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-17-2022-ct-eng-4566e1f2-bd42e41778de.pdf",
+  "publication_date": "2022-08-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "bd42e41778deb697eae2d539506d51f425692cd983d1fbe4edd1a3d48cf2ef71",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "17/2022- Central Tax, dated 01.08.2022 View (200 KB) View (176 KB) Seeks to implement e-invoicing for the taxpayers having aggregate turnover exceeding Rs. 10 Cr from 01st October, 2022.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/17-2022-ct-eng.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 17/2022- Central Tax, dated 01.08.2022 View (200 KB) View (176 KB) Seeks to implement e-invoicing for the taxpayers having aggregate turnover exceeding Rs. 10 Cr from 01st October, 2022.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-08-01. 1 of 1 page(s) carry searchable text (1,475 characters). Registered as Notification 17/2022- Central Tax dated 2022-08-01; status: issued_instrument. It amends 01/2022-Central Tax of 2022-02-24. Historical reference copy: not the law in force after its consolidation date."
+}

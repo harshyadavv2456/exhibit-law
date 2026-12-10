@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2856,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-22102026-277343-f68c0ff62f60.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8091 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 22 अक् तूबर, 2026 सं. 33/2026-सीमािुल्क सा.का.जन. 907(अ).— सीमा िुल् क अजधजनयम, 1962 (1962 का 52) की धारा 25 की उप -धारा (1)",
+ "provenance": {
+  "bytes": 400265,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-cg-dl-e-22102026-277343",
+  "document_type": "Customs notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277343.pdf",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-22102026-277343-f68c0ff62f60.pdf",
+  "publication_date": "2026-10-22",
+  "sha256": "f68c0ff62f60b54a402587ff839056af8745b50cf2f6b7d5acabd195dc76ee2f",
+  "title": "Notification No. 33/2026-Customs, G.S.R. 907(E) (gazette CG-DL-E-22102026-277343) — amendment to Notification No. 30/2026-Customs dated 21 Aug 2026 under section 25(1) of the Customs Act, 1962",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277343.pdf"
+ },
+ "schema": 1,
+ "summary": "Customs notification: Notification No. 33/2026-Customs, G.S.R. 907(E) (gazette CG-DL-E-22102026-277343) — amendment to Notification No. 30/2026-Customs dated 21 Aug 2026 under section 25(1) of the Customs Act, 1962. Published 2026-10-22. 2 of 2 page(s) carry searchable text (2,856 characters)."
+}

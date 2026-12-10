@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1668,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/circular-11-2025-modification-circular-9-2022-45a854508983.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No.370142/32/2025-TPL Government of India Ministry of Finance Department of Revenue Circular No. II of 2025 Central Board of Direct Taxes (TPL Division) Nf Dated: 02, September, 2025 Sub:- Modification to Circular No. 9 of 2022 (F. No.370142/2/2022-TPL) dated 09.05.2022 of CBDT-reg. Reference is invited to Circular No. 9 of 2022 (F.No.370142/2/2022-TPL) dated 09.05.2022 of Central Board of Direc",
+ "provenance": {
+  "bytes": 288282,
+  "collection_permission": "public_official_document",
+  "document_id": "circular-11-2025-modification-circular-9-2022",
+  "document_type": "Circular",
+  "effective_date": "2025-04-01",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-11-2025.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Circular modifying dates in Circular No. 9 of 2022 pursuant to Finance Act 2025 amendment extending investment date under s.10(23FE) to 31.03.2030.",
+  "path": "documents/official/income-tax/2025/circular-11-2025-modification-circular-9-2022-45a854508983.pdf",
+  "publication_date": "2025-09-02",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "45a854508983ed56b3cffddb0248775f4c486c1b520feee67a7f8132c56c2fc1",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 11/2025 — Modification to Circular No. 9 of 2022 regarding section 10(23FE)",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-11-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 11/2025 — Modification to Circular No. 9 of 2022 regarding section 10(23FE). Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2025-09-02, effective 2025-04-01. 1 of 1 page(s) carry searchable text (1,668 characters)."
+}

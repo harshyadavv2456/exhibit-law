@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4155,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-131-faqs-444ff181-05134e2b37e7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 131 (Earlier Form No. 16A) Page 1 of 3 Form No. 131– Frequently Asked Questions (FAQ) Certificate u/s 395(4)(a) of the Income-tax Act, 2025 for Tax Deducted at Source Name of form as per I.T. Rules, 1962 16A Name of form as per I.T. Rules, 2026 131 Corresponding section of I.T. Act, 1961 203 Corresponding section of I.T. Act, 2025 395(4)(a) Corresponding Rule of I.T. Rules, 1962 31 Corres",
+ "provenance": {
+  "bytes": 232052,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-131-faqs-444ff181",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-131-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-131-faqs-444ff181-05134e2b37e7.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "05134e2b37e7257bb11b896534998d6976067b08cce0080073b45012b6188942",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "131 16A. Certificate under section 395(4) for tax deducted at source other than on salary paid to an employee under section 392 or pension or interest income of specified senior citizen under section 393(1) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-131-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 131 16A. Certificate under section 395(4) for tax deducted at source other than on salary paid to an employee under section 392 or pension or interest income of specified senior citizen under section 393(1) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,155 characters). Historical reference copy: not the law in force after its consolidation date."
+}

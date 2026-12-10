@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2021/cgst-circular-148-04-2021-3dad051c19b1.pdf",
+   "target_date": "2020-12-22",
+   "target_number": "92/2020- Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-92-central-tax-english-2020-a33b4e49-5afbf348c81a.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 745,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-12-22",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "92/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-92-central-tax-english-2020-a33b4e49-5afbf348c81a.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary,Part II,Section 3, Sub-section (ii)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No 92/2020-Central Tax New Delhi, the 22nd December, 2020 S.O. ...... (E).— In exercise of the powers conferred by sub-section (2) of section 1 of the Finance Act, 2020 (12 of 2020) (her",
+ "provenance": {
+  "bytes": 196476,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-92-central-tax-english-2020-a33b4e49",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-92-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-92-central-tax-english-2020-a33b4e49-5afbf348c81a.pdf",
+  "publication_date": "2020-12-22",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "5afbf348c81a0a5fc70f81cf37ddf14396af300a9c312fd0191ab383b3a3d4e5",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "92/2020-Central Tax dated 22.12.2020 View (192 KB) View (445 KB) Seeks to bring into force Sections 119,120,121,122,123,124,126,127 and 131 of Finance Act, 2020(12 of 2020).",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-92-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 92/2020-Central Tax dated 22.12.2020 View (192 KB) View (445 KB) Seeks to bring into force Sections 119,120,121,122,123,124,126,127 and 131 of Finance Act, 2020(12 of 2020).. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-12-22. 1 of 1 page(s) carry searchable text (745 characters). Registered as Notification 92/2020-Central Tax dated 2020-12-22; status: amended_by_later_instrument. Later instruments: cgst-circular-148-04-2021-3dad051c19b1.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

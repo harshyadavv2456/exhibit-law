@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14691,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2023/cbdt-notification-89-2023-form-15cd-5da50eb7070d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6586 GI/2023 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 16 अक् तूबर, 2023 सा.का.जन. 740(अ).— क े न्द्रीय प्रत्यक्ष कर बोडड, आय-कर अजधजनयम, 1961 (196",
+ "provenance": {
+  "bytes": 1445557,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-89-2023-form-15cd",
+  "document_type": "notification-rules",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-01/Notification.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "e-Filing portal copy of Gazette 249470. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1445557 bytes, SHA-256 5da50eb7070d89ba0522a56fc23a16e002defa3c80172595693e9bd12a819014; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2023/cbdt-notification-89-2023-form-15cd-5da50eb7070d.pdf",
+  "publication_date": "2023-10-16",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "5da50eb7070d89ba0522a56fc23a16e002defa3c80172595693e9bd12a819014",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 89/2023, G.S.R. 740(E) (Gazette CG-DL-E-16102023-249470) — Form 15CD (s.195(6))",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-01/Notification.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-rules: CBDT Notification No. 89/2023, G.S.R. 740(E) (Gazette CG-DL-E-16102023-249470) — Form 15CD (s.195(6)). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2023-10-16. 6 of 6 page(s) carry searchable text (14,691 characters)."
+}

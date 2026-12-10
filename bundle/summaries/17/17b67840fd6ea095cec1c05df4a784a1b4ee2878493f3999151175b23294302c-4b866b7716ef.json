@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6443,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-02-06",
+  "kind": "Circular",
+  "note": "issued 2019-02-06",
+  "number": "102/21/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-102-21-2019-17b67840fd6e.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 102/21/2019-GST Page 1 of 3 F. No. CBEC- 20/16/04/2018 – GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 28th June, 2019 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Direc",
+ "provenance": {
+  "bytes": 554700,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-102-21-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-102.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-102-21-2019-17b67840fd6e.pdf",
+  "publication_date": "2019-02-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "17b67840fd6ea095cec1c05df4a784a1b4ee2878493f3999151175b23294302c",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 102/21/2019-GST dated 2019-02-06 — Clarification regarding applicability of GST on additional / penal interest-reg",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-102.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 102/21/2019-GST dated 2019-02-06 — Clarification regarding applicability of GST on additional / penal interest-reg. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-02-06. 3 of 3 page(s) carry searchable text (6,443 characters). Registered as Circular 102/21/2019-GST dated 2019-02-06; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

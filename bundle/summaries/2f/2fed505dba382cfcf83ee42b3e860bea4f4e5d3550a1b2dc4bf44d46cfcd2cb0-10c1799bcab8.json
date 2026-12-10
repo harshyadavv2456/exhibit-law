@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1356,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-01",
+  "kind": "Notification",
+  "note": "issued 2021-06-01",
+  "number": "17/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-17-central-tax-hindi-2021-e631b2cc-2fed505dba38.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग II, खंड 3, उपखंड (i) प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं 17 /2021 - क े न्द्रीय कर नई वदल्ली, तारीख 1 जून, 0201 सा.का. नन... (अ) – आयुक्त, क े न्द्रीय माल और सेवा कर अनधननयम, 2017 (2017 का 12) की धारा 168 के साथ पनित धारा 37 की उप-धारा (1) के द ू सरे परंतुक द्वारा प्रदत्त शक्तक्तय ं के प्रय ग ",
+ "provenance": {
+  "bytes": 502804,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-17-central-tax-hindi-2021-e631b2cc",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-17-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-17-central-tax-hindi-2021-e631b2cc-2fed505dba38.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "2fed505dba382cfcf83ee42b3e860bea4f4e5d3550a1b2dc4bf44d46cfcd2cb0",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "17/2021-Central Tax dated 01.06.2021 View (297 KB) View (429 KB) Seeks to extend the due date for FORM GSTR-1 for May, 2021 by 15 days.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-17-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 17/2021-Central Tax dated 01.06.2021 View (297 KB) View (429 KB) Seeks to extend the due date for FORM GSTR-1 for May, 2021 by 15 days.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-01. 1 of 1 page(s) carry searchable text (1,356 characters). Registered as Notification 17/2021-Central Tax dated 2021-06-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

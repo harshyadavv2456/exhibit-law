@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1944,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-30",
+  "kind": "Notification",
+  "note": "issued 2017-06-30",
+  "number": "10/2017-Union Territory Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-10-utgst-english-281981f3-26571d59049f.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Official Gazette of India, Extraordinary, Part II, Section 3, Subsection (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 10/2017 – Union Territory Tax New Delhi, the 30th June, 2017 9 Ashadha, Saka 1939 G.S.R.….(E).- In pursuance of section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017), read with sub -sections ",
+ "provenance": {
+  "bytes": 246562,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-10-utgst-english-281981f3",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut/notfctn-10-UTGST-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-10-utgst-english-281981f3-26571d59049f.pdf",
+  "publication_date": "2017-06-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "26571d59049f50479c1976b2d17f9d0ce9ad70c766e9ef312f75b7bb5f883de5",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax.html",
+  "title": "10/2017-Union Territory Tax,dt. 30-06-2017 View (241 KB) देखें (473 KB) Notifies Fixing of rate of interest per annum",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ut/notfctn-10-UTGST-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 10/2017-Union Territory Tax,dt. 30-06-2017 View (241 KB) देखें (473 KB) Notifies Fixing of rate of interest per annum. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-30. 1 of 2 page(s) carry searchable text (1,944 characters). Registered as Notification 10/2017-Union Territory Tax dated 2017-06-30; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

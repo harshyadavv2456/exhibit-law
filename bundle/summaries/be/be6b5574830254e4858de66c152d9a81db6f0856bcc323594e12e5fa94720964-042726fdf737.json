@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4423,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-06-24",
+  "kind": "Circular",
+  "note": "issued 2025-06-24",
+  "number": "250/07/2025-GST",
+  "path": "documents/official/gst/circulars/2025/cgst-circular-250-07-2025-be6b55748302.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 3 Circular No. 250/07/2025-GST F. No. CBIC-20010/22/2025-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing North Block, New Delhi Dated: 24th June, 2025 To, The Principal Chief Commissioners/ Chief Commissioners (All) The Principal Director General/ Director General (All) Madam/Sir, Subject: Reviewing authority, ",
+ "provenance": {
+  "bytes": 718544,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-250-07-2025",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2025-07/circular-no-250-2025_1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2025/cgst-circular-250-07-2025-be6b55748302.pdf",
+  "publication_date": "2025-06-24",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "be6b5574830254e4858de66c152d9a81db6f0856bcc323594e12e5fa94720964",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 250/07/2025-GST dated 2025-06-24 — Reviewing authority, Revisional Authority and Appellate Authority in respect of orders passed by Common Adjudicating Authority (CAA) for show cause notices issued by DGGI",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2025-07/circular-no-250-2025_1.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 250/07/2025-GST dated 2025-06-24 — Reviewing authority, Revisional Authority and Appellate Authority in respect of orders passed by Common Adjudicating Authority (CAA) for show cause notices issued by DGGI. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2025-06-24. 3 of 3 page(s) carry searchable text (4,423 characters). Registered as Circular 250/07/2025-GST dated 2025-06-24; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

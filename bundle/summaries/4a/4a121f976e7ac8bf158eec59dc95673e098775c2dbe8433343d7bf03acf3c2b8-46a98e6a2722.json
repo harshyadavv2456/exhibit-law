@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8394,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-06-26",
+  "kind": "Circular",
+  "note": "issued 2024-06-26",
+  "number": "220/14/2024-GST",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-220-14-2024-4a121f976e7a.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No 220/14/2024-GST F. No. CBIC-20001/4/2024-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing North Block, New Delhi Dated the 26th June, 2024 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors General (",
+ "provenance": {
+  "bytes": 144751,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-220-14-2024",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-220-14-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-220-14-2024-4a121f976e7a.pdf",
+  "publication_date": "2024-06-26",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "4a121f976e7ac8bf158eec59dc95673e098775c2dbe8433343d7bf03acf3c2b8",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 220/14/2024-GST dated 2024-06-26 — Clarification on place of supply applicable for custodial services provided by banks to Foreign Portfolio Investors",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-220-14-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 220/14/2024-GST dated 2024-06-26 — Clarification on place of supply applicable for custodial services provided by banks to Foreign Portfolio Investors. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2024-06-26. 6 of 6 page(s) carry searchable text (8,394 characters). Registered as Circular 220/14/2024-GST dated 2024-06-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

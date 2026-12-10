@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5251,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-29-faqs-a6981100-8df2b6ed5236.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 29 – Frequently Asked Questions (FAQs) Certificate regarding achievement and maintenance of prescribed level of production in case of amalgamation Name of form as per I.T. Rules, 1962 Form 62 Name of form as per I.T. Rules, 2026 Form 29 Corresponding section of I.T. Act, 1961 72A(2)(iii) Corresponding section of I.T. Act, 2025 116(4)(b)(iii) Corresponding Rule of I.T. Rules, 1962 9C Correspon",
+ "provenance": {
+  "bytes": 410911,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-29-faqs-a6981100",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-29-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-29-faqs-a6981100-8df2b6ed5236.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "8df2b6ed52362fde4e27f549eb3e9855bcdf4067b46017d09e083697eeca9465",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "29 62 Certificate from the principal officer of the amalgamated company and duly verified by an accountant regarding achievement of the prescribed level of production and continuance of such level of production in subsequent years click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-29-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 29 62 Certificate from the principal officer of the amalgamated company and duly verified by an accountant regarding achievement of the prescribed level of production and continuance of such level of production in subsequent years click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (5,251 characters). Historical reference copy: not the law in force after its consolidation date."
+}

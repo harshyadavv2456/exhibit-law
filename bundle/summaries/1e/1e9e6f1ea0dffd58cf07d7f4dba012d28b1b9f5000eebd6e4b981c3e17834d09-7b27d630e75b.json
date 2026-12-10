@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1465,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-10-26",
+  "kind": "Circular",
+  "note": "issued 2024-10-26",
+  "number": "13/2024",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-13-2024-itr-due-date-ay-2024-25-1e9e6f1ea0df.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 225/205/2024/ITA-II Government of India Ministry ·of Finance Department of Revenue Central Board of Direct Taxes ***** Circular No.13 /2024 New Delhi, dated 26th October, 2024 Subject: -Extension of due date for furnishing return of income for the Assessment Year 2024-25-reg. The Central Board of Direct Taxes (CBDT), in exercise of its powers under section 119 of the Income-tax. Act,1961 ('",
+ "provenance": {
+  "bytes": 480154,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-13-2024-itr-due-date-ay-2024-25",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-10/circular-13-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 480154 bytes, SHA-256 1e9e6f1ea0dffd58cf07d7f4dba012d28b1b9f5000eebd6e4b981c3e17834d09; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-13-2024-itr-due-date-ay-2024-25-1e9e6f1ea0df.pdf",
+  "publication_date": "2024-10-26",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "1e9e6f1ea0dffd58cf07d7f4dba012d28b1b9f5000eebd6e4b981c3e17834d09",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 13/2024 dated 26.10.2024 — extension of ITR due date AY 2024-25",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-10/circular-13-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 13/2024 dated 26.10.2024 — extension of ITR due date AY 2024-25. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2024-10-26. 1 of 1 page(s) carry searchable text (1,465 characters). Registered as Circular 13/2024 dated 2024-10-26; status: issued_instrument."
+}

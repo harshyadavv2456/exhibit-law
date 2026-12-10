@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2134,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-85-2026-cost-inflation-index-fy-2026-27-28545773aa35.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5403 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 15 िुलाई, 2026 (आय-कर) का.आ. 3889(अ).— क ें द्रीय सरकार, आय-कर अजधजनयम, 2025 (2025 का 30) क",
+ "provenance": {
+  "bytes": 589538,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-85-2026-cost-inflation-index-fy-2026-27",
+  "document_type": "notification",
+  "effective_date": "2026-04-01",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274522.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "CII under s.72(8)(a), Income-tax Act 2025. Downloaded from the official eGazette on 2026-12-06T21:00:42Z; verified %PDF- header, 589538 bytes, SHA-256 28545773aa35bc0201656a3a6dab057b0784434b7204e03b7e1e8b22e448c4b7; text read: S.O. 3889(E), Table row 2026-27 384, applies to tax year 2026-27 and later.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-85-2026-cost-inflation-index-fy-2026-27-28545773aa35.pdf",
+  "publication_date": "2026-07-15",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "28545773aa35bc0201656a3a6dab057b0784434b7204e03b7e1e8b22e448c4b7",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "CBDT Notification No. 85/2026 (S.O. 3889(E), 15 July 2026) — Cost Inflation Index for tax year 2026-27 (Income-tax Act, 2025 s.72(8)(a))",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274522.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 85/2026 (S.O. 3889(E), 15 July 2026) — Cost Inflation Index for tax year 2026-27 (Income-tax Act, 2025 s.72(8)(a)). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2026-07-15, effective 2026-04-01. 2 of 2 page(s) carry searchable text (2,134 characters)."
+}

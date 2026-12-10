@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1617,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-3-2019-f2b43456-25b1a0c697a3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "SECTION 56 OF THE INCOME-TAX ACT, 1961 - INCOME FROM OTHER SOURCES - CHARGEABLE AS - APPLICABILITY OF SECTION 56(2)(viia) OR SIMILAR PROVISIONS UNDER SECTION 56(2) FOR ISSUE OF SHARES BY A COMPANY CIRCULAR NO. 3/2019 [F.NO. 173/616/2018-ITA.I], DATED 21-1-2019 As mentioned in Circular No. 02/2019 , a comprehensive review of the subject matter relating to interpretation of the term \"receives\" as us",
+ "provenance": {
+  "bytes": 49532,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-3-2019-f2b43456",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR_3_2019.pdf/b6d6cb8e-158d-89b4-32b7-33cf19a16d9b",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-3-2019-f2b43456-25b1a0c697a3.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "25b1a0c697a3d59c939af89cb45140d72c42c9c9790f420d36748dc9d1a975bd",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR_3_2019.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR_3_2019.pdf/b6d6cb8e-158d-89b4-32b7-33cf19a16d9b"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CIRCULAR_3_2019.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,617 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4134,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-19062025-263980-92f6c3c40398.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4007 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxG IDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 19 िून, 2025 का.आ. 2739(अ).— आयकर अजधजनयम, 1961 (1961 का 43) की धारा 10 क े खंड (46) द्वा",
+ "provenance": {
+  "bytes": 1140571,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-19062025-263980",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/263980.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-19062025-263980-92f6c3c40398.pdf",
+  "publication_date": "19-Jun-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "92f6c3c403983d215ce4419e522a513b5ea0e574d76d6d00386585c163e483e8",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 10(46) of the Income Tax Act, 1961 in the case of Kerala Toddy Workers Welfare Fund Board",
+  "url": "https://egazette.gov.in/WriteReadData/2025/263980.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 10(46) of the Income Tax Act, 1961 in the case of Kerala Toddy Workers Welfare Fund Board. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 19-Jun-2025. 3 of 3 page(s) carry searchable text (4,134 characters). Historical reference copy: not the law in force after its consolidation date."
+}

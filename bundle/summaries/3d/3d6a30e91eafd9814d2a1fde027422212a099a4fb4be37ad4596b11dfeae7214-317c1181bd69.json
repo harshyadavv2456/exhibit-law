@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 41178,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 16,
+  "pages_with_text": 16,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2021/itr4-validation-rules-ay2021-22-v1-0-3d6a30e91eaf.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project ITR 4 – Validation Rules for AY 2021-22 Version 1.0 23rd March 2021 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 333820,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr4-validation-rules-ay2021-22-v1.0",
+  "document_type": "form-validation-rules",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2021-07/CBDT_e-Filing_ITR%204_Validation%20Rules_V%201.0.pdf",
+  "path": "documents/official/income-tax/2021/itr4-validation-rules-ay2021-22-v1-0-3d6a30e91eaf.pdf",
+  "publication_date": "2021-03-23",
+  "sha256": "3d6a30e91eafd9814d2a1fde027422212a099a4fb4be37ad4596b11dfeae7214",
+  "title": "ITR-4 Validation Rules for AY 2021-22 V1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2021-07/CBDT_e-Filing_ITR%204_Validation%20Rules_V%201.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Form-validation-rules: ITR-4 Validation Rules for AY 2021-22 V1.0. Published 2021-03-23. 16 of 16 page(s) carry searchable text (41,178 characters)."
+}

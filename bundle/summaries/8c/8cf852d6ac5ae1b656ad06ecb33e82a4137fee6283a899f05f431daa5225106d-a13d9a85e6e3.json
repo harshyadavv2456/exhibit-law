@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2468,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-181-4bde0967-8cf852d6ac5a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Form 181 – Audit report to be filed in the case of electoral trusts as per the Income Tax Act,2025(the Act) Purpose: Form 181 is an audit report required to be furnished digitally/electronically in the case of an electoral trust as defined in Schedule-VIII [Table Sl.No.2] whose income in the form of voluntary contribution received is not required to be included in the total income of s",
+ "provenance": {
+  "bytes": 493679,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-181-4bde0967",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-181",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-181-4bde0967-8cf852d6ac5a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "8cf852d6ac5ae1b656ad06ecb33e82a4137fee6283a899f05f431daa5225106d",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "181 10BC Audit report under rule 289(12) in the case of the electoral trust click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-181"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 181 10BC Audit report under rule 289(12) in the case of the electoral trust click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,468 characters). Historical reference copy: not the law in force after its consolidation date."
+}

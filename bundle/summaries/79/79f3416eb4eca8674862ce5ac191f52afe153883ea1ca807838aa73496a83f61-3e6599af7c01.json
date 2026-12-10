@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4368,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2020/cbic-adv-iv-6-becc4af2-79f3416eb4ec.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 OFFICE OF THE ADDITIONAL DIRECTOR GENERAL (SYSTEMS), WZU, NEW CUSTOM HOUSE, MUMBAI- 400 001. Phone: 022-220825273, Fax: [PHONE-1], email: systems.wzumumbai@gov.in F. No. IV(6)/02/2020 Date: 21.09.2020 Advisory No- 04/2020 Subject: - Disaster Recovery Drill for ECCS application from 25.09.2020 to 27.09.2020 1. It is hereby informed that Directorate General of Systems, Central Board of Indirect Ta",
+ "provenance": {
+  "bytes": 157947,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-adv-iv-6-becc4af2",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2020/Adv-IV(6).pdf",
+  "path": "documents/official/official-law/2020/cbic-adv-iv-6-becc4af2-79f3416eb4ec.pdf",
+  "publication_date": "2020-09-21",
+  "sha256": "79f3416eb4eca8674862ce5ac191f52afe153883ea1ca807838aa73496a83f61",
+  "title": "Advisory No. 04/2020 — Disaster Recovery Drill for ECCS",
+  "url": "https://courier.cbic.gov.in/advisory/2020/Adv-IV(6).pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: Advisory No. 04/2020 — Disaster Recovery Drill for ECCS. Published 2020-09-21. 2 of 2 page(s) carry searchable text (4,368 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1643,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-02-13",
+  "kind": "Circular",
+  "note": "issued 2025-02-13",
+  "number": "2/2025",
+  "path": "documents/official/circulars/income-tax/2025/cbdt-circular-2-2025-form-56f-due-date-e0841e22174a.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No. 300173/1112025-ITA-I Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (IT A-I Division) Circular No. 2. 12025 .p\\ Dated the 13 February, 2025 Sub: Extension of due date for filing of Form No. 56F under the Income-tax Act, 1961- reg. On consideration of difficulties reported by the taxpayers and other stakeholders in timely filing of report of accoun",
+ "provenance": {
+  "bytes": 183934,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-2-2025-form-56f-due-date",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-02/circular-no-2-2025%20%281%29.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 183934 bytes, SHA-256 e0841e22174a608ff7b4c83d52daaed6074c594ec810f4cd7aa3e975dceb38be; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2025/cbdt-circular-2-2025-form-56f-due-date-e0841e22174a.pdf",
+  "publication_date": "2025-02-13",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "e0841e22174a608ff7b4c83d52daaed6074c594ec810f4cd7aa3e975dceb38be",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 2/2025 dated 13.02.2025 — extension of due date for Form 56F",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-02/circular-no-2-2025%20%281%29.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 2/2025 dated 13.02.2025 — extension of due date for Form 56F. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2025-02-13. 1 of 1 page(s) carry searchable text (1,643 characters). Registered as Circular 2/2025 dated 2025-02-13; status: issued_instrument."
+}

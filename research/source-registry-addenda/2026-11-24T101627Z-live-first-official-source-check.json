@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-24T10:16:27Z",
+  "previous_successful_discovery_check_utc": "2026-11-24T00:16:00Z",
+  "discovery_window": {
+    "start_utc": "2026-11-24T00:16:00Z",
+    "end_utc": "2026-11-24T10:16:27Z"
+  },
+  "priority": "new_official_releases_first; historical_backfill_secondary",
+  "new_in_window_records": [
+    {
+      "document_id": "egazette-cg-dl-e-24112026-278152-scope-review",
+      "gazette_id": "CG-DL-E-24112026-278152",
+      "title": "Ministry of Finance — Tariff Value Notification",
+      "document_type": "Official Gazette listing candidate; exact instrument identity pending",
+      "publication_date": "2026-11-24",
+      "issue_date": "",
+      "official_listing_url": "https://egazette.gov.in/",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_listing_verified_pdf_url_unresolved",
+      "legal_classification": "unclassified_pending_official_instrument_text",
+      "archive_status": "metadata_only_not_archived",
+      "binary_verified": false,
+      "first_page_identity_verified": false,
+      "effective_date": "",
+      "notes": "Official recent-extraordinary-Gazettes listing shows Ministry of Finance, subject “Tariff Value Notification”, publish date 24-Nov-2026 and Gazette ID CG-DL-E-24112026-278152. The direct PDF URL, notification number, issuing department, statutory authority, operative text, effective date and PDF binary were not verified. Do not infer tax/customs classification from the index title."
+    },
+    {
+      "document_id": "egazette-cg-dl-e-24112026-278150-scope-review",
+      "gazette_id": "CG-DL-E-24112026-278150",
+      "title": "Ministry of Finance — Notification under section 536(2)(a) and (b) ...",
+      "document_type": "Official Gazette listing candidate; exact instrument identity pending",
+      "publication_date": "2026-11-24",
+      "issue_date": "",
+      "official_listing_url": "https://egazette.gov.in/",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_listing_verified_pdf_url_unresolved",
+      "legal_classification": "unclassified_pending_official_instrument_text",
+      "archive_status": "metadata_only_not_archived",
+      "binary_verified": false,
+      "first_page_identity_verified": false,
+      "effective_date": "",
+      "notes": "Official recent-extraordinary-Gazettes listing shows a Ministry of Finance entry whose visible title begins “Notification under section 536(2)(a) and (b) ...”, publish date 24-Nov-2026 and Gazette ID CG-DL-E-24112026-278150. The visible title references the Income-tax Act, 2025, but the exact beneficiary, notification number, issuing department, operative text, effective date and PDF binary were not verified. Keep unclassified; do not infer legal effect from the title."
+    }
+  ],
+  "excluded_official_listing_records": [
+    {
+      "gazette_id": "CG-DL-E-24112026-278149",
+      "title": "Notification for allowing imports of alkaloid ...",
+      "reason": "Official listing identifies an NDPS Rules drug-control subject, not a tax-law instrument; excluded from the tax-law queue."
+    },
+    {
+      "gazette_id": "CG-DL-E-24112026-278154",
+      "title": "Auction for Sale (re-issue) of Government securities",
+      "reason": "Government securities auction notice, not a tax-law instrument; excluded from the tax-law queue."
+    },
+    {
+      "lead": "Gazette ID 278148 / Regional Air Connectivity Fund Trust Schedule III notification",
+      "reason": "Surfaced only in a third-party index during this check; no corresponding official eGazette listing or exact alternate official source was verified. Not accepted or queued."
+    }
+  ],
+  "carry_forward_alternate_official_urls": [
+    {
+      "document_id": "egazette-cg-dl-e-20112026-278096-cbdt-notification-149-2026",
+      "gazette_id": "CG-DL-E-20112026-278096",
+      "instrument": "CBDT Notification No. 149/2026, S.O. 6323(E)",
+      "publication_date": "2026-11-20",
+      "effective_date": "deemed applicable for AY 2024-25 to AY 2026-27, relevant to FY 2023-24 to FY 2025-26",
+      "official_pdf_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-149-2026-pdf",
+      "official_source": "Income Tax Department / CBDT, Government of India",
+      "source_status": "official_pdf_text_parsed; raw binary %PDF- signature, final URL, actual bytes and SHA-256 not verified",
+      "queue_status": "already recorded as an existing Gazette 278096 candidate in prior repository evidence; do not requeue",
+      "notes": "Official PDF text identifies Telangana Building & Other Construction Workers Welfare Board and the retrospective application period. This is a carry-forward alternate official host, not a new publication in the current window."
+    }
+  ],
+  "other_official_source_observations": [
+    {
+      "source": "eGazette Recent Extraordinary Gazettes",
+      "url": "https://egazette.gov.in/",
+      "observation": "Official listing search results expose 24-Nov-2026 Ministry of Finance rows 278152 (Tariff Value Notification), 278150 (section 536(2)(a) and (b) title), 278149 (NDPS alkaloid-import notification), and 278154 (Government securities auction). Only 278150 and 278152 are staged as tax-law scope-review candidates; 278149 and 278154 are excluded.",
+      "direct_pdf_status": "Direct official PDF opens for 278150 and 278152 were inaccessible through the current web reader; no direct URL or raw binary verified.",
+      "runner_status": "No runner-side probe in this run; previous repository reports document egazette.gov.in SSL: CERTIFICATE_VERIFY_FAILED on GitHub Actions. TLS remains enabled."
+    },
+    {
+      "source": "Income Tax Department e-Filing Latest News",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "observation": "Latest dated statutory cards remain Notification 141/2026 (dated 04-Nov, listed 06-Nov) and Notification 139/2026 (dated 30-Oct, listed 03-Nov); no newer e-Filing card surfaced."
+    },
+    {
+      "source": "Income Tax Department / CBDT notifications",
+      "url": "https://www.incometaxindia.gov.in/notifications",
+      "observation": "The notifications index shell responded. Official PDF page for Notification 149/2026 also responded and parsed, providing an alternate official host for already-queued Gazette 278096."
+    },
+    {
+      "source": "CBIC Tax Information Portal",
+      "url": "https://taxinformation.cbic.gov.in/",
+      "observation": "Searchable official pages for older Customs tariff notifications responded (including 09/2026-Customs (N.T.) and 42/2026-Customs (N.T.)); no exact official page for the new 278152 candidate / claimed 96/2026-Customs (N.T.) was found. Direct portal root had timed out in the previous check.",
+      "runner_status": "No runner-side test."
+    },
+    {
+      "source": "GST Council",
+      "url": "https://gstcouncil.gov.in/press-release",
+      "observation": "Latest visible substantive press-release remains the 57th Meeting recommendations dated 08-Oct-2026; recommendations are nonbinding until implemented by operative legal instruments."
+    },
+    {
+      "source": "Supreme Court of India — Latest Orders",
+      "url": "https://www.sci.gov.in/latest-orders/",
+      "observation": "Official page responded and currently shows 23-Nov-2026 uploads at the top; no 24-Nov tax-related order listing was visible. The two tax-related listings from the previous checkpoint remain viewer/listing metadata only, with no verified order body or direct PDF binary. Other 23-Nov tax/customs/GST listings have upload times before the previous checkpoint and are not counted as new."
+    },
+    {
+      "source": "ITAT",
+      "url": "https://itat.gov.in/judicial/notice_board",
+      "observation": "Direct page returned HTTP 502 through the web reader; no current signed decision body verified."
+    },
+    {
+      "source": "GSTAT",
+      "url": "https://gstat.gov.in/",
+      "observation": "Current page was inaccessible through the web reader; prior official homepage evidence reports E-Journal judgments through 31-Aug-2026."
+    }
+  ],
+  "repository_state_at_check_start": {
+    "main_sha": "f79ba4a40dae127a558fb70059e81aff181a8d91",
+    "queue": {
+      "blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+      "bytes": 3988111,
+      "last_parsed_unique_ids": 1038,
+      "last_parsed_checkpoint_utc": "2026-11-23T11:39:52Z",
+      "current_content_fetch": "empty for UTF-8 and base64 fetches; line-range fetch also empty"
+    },
+    "manifest": {
+      "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+      "bytes": 5310878,
+      "last_parsed_records": 2716,
+      "last_parsed_unique_ids": 2714,
+      "last_parsed_duplicate_ids": 2,
+      "last_parsed_downloaded": 2715,
+      "last_parsed_pending": 1,
+      "last_parsed_declared_total_bytes": 1820669294,
+      "current_content_fetch": "empty for UTF-8 and base64 fetches; no fresh manifest parse"
+    },
+    "discovery_index": {
+      "path": "research/discovery/egazette-mof-cbdt-gst-2024-01_2026-10.json",
+      "old_blob_sha": "03f3b3186202e26a9489c2cfe98ad18345477caa",
+      "new_blob_sha": "4d1432fca2724db5d39837c7f5d15febe0fc9a9f",
+      "staging_commit_sha": "7a80f58703fcff67cee846123f6db4e8d408b759",
+      "new_unclassified_candidates_staged": 2
+    }
+  },
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "workflow_blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "cron": "21 * * * * UTC",
+    "ordering": "strict-TLS eGazette discovery, official portal discovery, Supreme Court order discovery, Gazette queue expansion, archive reconciliation, priority LFS checks, then PDF ingestion",
+    "last_verified_run": {
+      "run_number": 1009,
+      "run_id": 45239944821,
+      "attempt": 3,
+      "job_id": 138113467731,
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [],
+      "log_retrieval": "404 BlobNotFound"
+    },
+    "current_run_listing": "not available through the connected Actions API; no newer run URL or status claimed",
+    "collector_attempts": "not measurable for the last verified run because no step ran",
+    "document_failures": "not measurable because no collector step ran"
+  },
+  "media_delta": {
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "queue_ids_added_confirmed": 0,
+    "manifest_records_added": 0
+  },
+  "queue_staging": {
+    "discovery_index_rows_added": 2,
+    "queue_import_status": "staged in the official discovery index; queue_gazette_backfill.py will import idempotently on the next successful workflow run; queue insertion not yet confirmed",
+    "queue_size": "last parsed claim remains 1,038 unique IDs; current large JSON not parsed"
+  },
+  "source_reachability": {
+    "web_reader_responded": [
+      "egazette.gov.in listing search results",
+      "www.incometax.gov.in",
+      "www.incometaxindia.gov.in",
+      "www.sci.gov.in",
+      "taxinformation.cbic.gov.in search result pages",
+      "gstcouncil.gov.in"
+    ],
+    "web_reader_failed": [
+      "egazette.gov.in direct PDFs 278150 and 278152",
+      "itat.gov.in (502)",
+      "gstat.gov.in (inaccessible)"
+    ],
+    "runner_working_hosts": [],
+    "runner_failed_hosts": [],
+    "note": "No GitHub Actions runner steps executed; web-reader reachability is not runner reachability."
+  },
+  "protected_items": {
+    "notification_121_2026": "remains marked downloaded in unchanged manifest; not requeued or re-downloaded",
+    "notification_3_2026": "remains marked downloaded in unchanged manifest; not requeued or re-downloaded"
+  },
+  "historical_coverage": {
+    "status": "incomplete",
+    "catalogue_families_reconciled": 0,
+    "highest_value_gaps": [
+      "Original Income-tax Act 1961 and amendment/commencement history",
+      "Original Income-tax Rules 1962 S.O. 969(E) and amendment/corrigendum chain",
+      "Finance Acts/Bills/memoranda by year, especially 2009-2014 and complete original Finance Act 2010",
+      "Income-tax Act 2025 and Income-tax Rules 2026 commencement/transition history",
+      "CGST/IGST/UTGST/Compensation Acts and post-2017 CBIC/state GST instruments",
+      "DTAA/TIEA/MoU treaty texts and protocol/entry-into-force versions",
+      "Substantive signed SC/HC/ITAT/CESTAT/GSTAT judgments and orders",
+      "Annual forms, instructions, FAQs, schemas and validation rules",
+      "Unmatched LFS pointer paths, duplicate manifest IDs and unindexed PDFs"
+    ]
+  },
+  "safeguards": {
+    "no_third_party_media_used": true,
+    "third_party_only_278148_lead_not_accepted": true,
+    "tls_verification_disabled": false,
+    "no_pdf_binary_uploaded": true,
+    "no_lfs_media_written_through_contents_api": true,
+    "queue_or_manifest_modified": false,
+    "no_empty_commit_created": true,
+    "coverage_not_claimed_complete": true
+  },
+  "report_path": "research/reports/2026/11/24/20261124T101627Z-live-first-new-gazette-candidates-and-alternate-official-source.md",
+  "discovery_index_commit_sha": "7a80f58703fcff67cee846123f6db4e8d408b759"
+}

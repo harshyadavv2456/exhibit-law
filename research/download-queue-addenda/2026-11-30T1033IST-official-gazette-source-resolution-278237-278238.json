@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "shard_id": "2026-11-30T1033IST-official-gazette-source-resolution-278237-278238",
+  "created_at_utc": "2026-11-30T05:03:00Z",
+  "created_by": "NeuroTrom live-first official tax-law discovery",
+  "merge_on_main": false,
+  "canonical_queue_updated": false,
+  "purpose": "Official-source resolution and identity reconciliation for already-staged candidate leads. Metadata only; no PDF binary/LFS archive is claimed. Do not merge into canonical queue until full live queue and manifest are parsed and document_id membership is reconciled.",
+  "source_checkpoint": {
+    "main_sha": "40c9d303b9b545c74dfc2cf1cd0c287b933b9cc1",
+    "queue_blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "queue_size_bytes": 3988111,
+    "manifest_blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "manifest_size_bytes": 5310878,
+    "queue_content_readable": false,
+    "manifest_content_readable": false,
+    "queue_records_last_reconciled": 1038,
+    "manifest_records_last_reconciled": 2716,
+    "membership": "unknown; canonical files returned empty content"
+  },
+  "new_publications_since_previous_hourly_checkpoint": 0,
+  "newly_resolved_official_publication_candidates": 3,
+  "resolved_candidates": [
+    {
+      "document_id": "income-tax-notification-155-2026-ninth-amendment-rules-form-180a",
+      "authority": "CBDT, Department of Revenue, Ministry of Finance, Government of India",
+      "document_type": "Income-tax (Ninth Amendment) Rules, 2026",
+      "notification_number": "155/2026",
+      "gazette_number": "G.S.R. 1011(E)",
+      "gazette_id": "CG-DL-E-27112026-278237",
+      "publication_date": "2026-11-27",
+      "effective_date": "2026-11-27 (publication date; rule 1(2))",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278237.pdf",
+      "official_source_page": "https://egazette.gov.in/",
+      "official_pdf_text_identity_verified": true,
+      "first_page_identity_evidence": "Gazette masthead and ID CG-DL-E-27112026-278237; Ministry of Finance/Department of Revenue/CBDT; dated 27-Nov-2026; G.S.R. 1011(E); lines 9-39 of official parsed PDF.",
+      "operative_content": "Inserts Income-tax Rules, 2026 rule 288A and Form 180A requiring the New Development Bank to furnish information for Schedule VII Table 49 exemption; electronically with digital signature and CA/authorized-signatory verification. DGIT(Systems) to set data structure and filing procedure.",
+      "prior_candidate_status": "Notification 155/2026 was previously staged in the 30-Nov 05:39 discovery shard; this is source resolution, not a new queue item.",
+      "binary_downloaded_by_collector": false,
+      "pdf_signature_verified_locally": false,
+      "local_first_page_parse": false,
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "archive_status": "pending_local_binary_signature_identity_hash_lfs_and_rights_check",
+      "source_resolution": "official Gazette PDF text successfully parsed by web research; no runner-side request or binary hash"
+    },
+    {
+      "document_id": "cbic-notification-97-2026-customs-nt-2026-11-26",
+      "authority": "CBIC, Department of Revenue, Ministry of Finance, Government of India",
+      "document_type": "Customs (N.T.) notification amending tariff values",
+      "notification_number": "97/2026-Customs (N.T.)",
+      "so_number": "6393(E)",
+      "gazette_id": "CG-DL-E-27112026-278190",
+      "notification_date": "2026-11-26",
+      "publication_date": "2026-11-27",
+      "effective_date": "2026-11-27",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278190.pdf",
+      "official_source_page": "https://egazette.gov.in/",
+      "official_pdf_text_identity_verified": true,
+      "first_page_identity_evidence": "Gazette ID CG-DL-E-27112026-278190; Ministry of Finance/Department of Revenue/CBIC; dated 26-Nov-2026; Notification 97/2026-Customs (N.T.); S.O. 6393(E).",
+      "operative_content": "Substitutes Tables 1-3 in Notification 36/2001-Customs (N.T.) with tariff values for palm oils, soybean oil, brass scrap, gold, silver and areca nut; expressly effective 27-Nov-2026.",
+      "prior_candidate_status": "Already staged as secondary-source lead in 29-Nov 22:05 shard; official source locator and identity now resolved. Do not create duplicate document_id.",
+      "binary_downloaded_by_collector": false,
+      "pdf_signature_verified_locally": false,
+      "local_first_page_parse": false,
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "archive_status": "pending_local_binary_signature_identity_hash_lfs_and_rights_check",
+      "source_resolution": "official Gazette PDF text parsed; no runner-side request or binary hash"
+    },
+    {
+      "document_id": "cbic-notification-98-2026-customs-nt-2026-11-27",
+      "authority": "CBIC, Department of Revenue, Ministry of Finance, Government of India",
+      "document_type": "Customs (N.T.) notification appointing common adjudicating authority",
+      "notification_number": "98/2026-Customs (N.T.)",
+      "so_number": "6428(E)",
+      "gazette_id": "CG-DL-E-27112026-278238",
+      "notification_date": "2026-11-27",
+      "publication_date": "2026-11-27",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278238.pdf",
+      "official_source_page": "https://egazette.gov.in/",
+      "official_pdf_text_identity_verified": true,
+      "first_page_identity_evidence": "Gazette ID CG-DL-E-27112026-278238; Ministry of Finance/Department of Revenue/CBIC; dated 27-Nov-2026; Notification 98/2026-Customs (N.T.); S.O. 6428(E).",
+      "operative_content": "Appoints Bengaluru Airport & Air Cargo Commissionerate Principal Commissioner/Commissioner as common adjudicating authority for specified show-cause notices concerning Actia Automotive India Pvt. Ltd.; case-specific administrative instrument, lower ingestion priority than general rules/circulars.",
+      "prior_candidate_status": "Already staged as secondary-source lead in 29-Nov 22:05 shard; official source locator and identity now resolved. Do not create duplicate document_id.",
+      "binary_downloaded_by_collector": false,
+      "pdf_signature_verified_locally": false,
+      "local_first_page_parse": false,
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "archive_status": "pending_local_binary_signature_identity_hash_lfs_and_rights_check",
+      "source_resolution": "official Gazette PDF text parsed; no runner-side request or binary hash"
+    }
+  ],
+  "source_checks": [
+    {
+      "host": "egazette.gov.in",
+      "status": "official PDF text accessible to web research for Gazette 278237, 278190 and 278238; runner-side TLS not tested this run; known GitHub Actions CERTIFICATE_VERIFY_FAILED remains unresolved; TLS not disabled"
+    },
+    {
+      "host": "incometaxindia.gov.in",
+      "status": "official notification/news pages searchable; runner-side availability not tested"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "status": "official portal accessible to web research; latest visible update 28-Oct-2026, no new post-check publication confirmed"
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "status": "official press-release listing accessible; 57th-meeting release 08-Oct-2026 and FAQ; nonbinding recommendations/FAQs pending statutory implementation"
+    },
+    {
+      "host": "sci.gov.in",
+      "status": "official homepage/listing accessible; Indore Treasure Market City GST judgment dated 28-Nov-2026 remains previously staged metadata-only candidate, no official signed binary validated"
+    },
+    {
+      "host": "itat.gov.in",
+      "status": "official notice board accessible; latest visible material mainly cause/pronouncement lists, not a verified substantive judgment"
+    }
+  ],
+  "run_summary": {
+    "newly_published_since_previous_hourly_check": 0,
+    "newly_discovered_distinct_candidates": 0,
+    "existing_candidates_official_source_resolved": 3,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "new_manifest_records_confirmed": 0,
+    "canonical_queue_modified": false,
+    "historical_catalogue_families_reconciled": 0
+  },
+  "unresolved": {
+    "queue_and_manifest_large_bodies": "Authorized GitHub fetch_file returned empty content (0 chars) although blob SHAs and byte sizes are known; cannot parse duplicate membership, current counts or actual declared totals.",
+    "runner_execution": "Latest scheduled collector job failed before runner assignment; no steps or runner-side source probe evidenced.",
+    "highest_value_backfill": "Income-tax Act 1961/Rules 1962 amendment chain; Finance Acts/Bills and memoranda by year; 2025 Act/2026 Rules forms and validation versions; GST Acts and post-2017 CBIC instrument chain; treaties/protocols; substantive signed tax judgments; manifest-to-LFS payload reconciliation."
+  }
+}

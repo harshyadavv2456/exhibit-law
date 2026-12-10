@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 30779,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 44,
+  "pages_with_text": 44,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "1 GST – An Update (As on 1st June, 2019)",
+ "provenance": {
+  "bytes": 1890878,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-00c451fa8af44c79",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/01062019-GST-An-Update.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/343ef29b711b/00c451fa8af44c79_Detailed_PPT_as_on_01.06.2019.pdf",
+  "sha256": "00c451fa8af44c79e4463e1e3ba4f58e3cf28bfee95801a0276bfb6883c56773",
+  "title": "Detailed PPT as on 01.06.2019",
+  "url": "https://cbic-gst.gov.in/pdf/01062019-GST-An-Update.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Detailed PPT as on 01.06.2019. 44 of 44 page(s) carry searchable text (30,779 characters)."
+}

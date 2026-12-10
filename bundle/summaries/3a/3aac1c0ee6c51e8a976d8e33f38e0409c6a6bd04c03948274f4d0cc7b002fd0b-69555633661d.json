@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 32874,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/finance-act-2023-gstcouncil-3aac1c0ee6c5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MINISTRY OF LA W AND JUSTICE (Legislative Department) New Delhi, the 31st March, 2023 / Chaitra 10, 1945 (Saka) The following Act of Parliament received the assent of the President on the 31st March, 2023 and is hereby published for general information:— THE FINANCE ACT, 2023 No. 8 OF 2023 [31st March, 2023.] An Act to give effect to the financial proposals of the Central Government for the financ",
+ "provenance": {
+  "bytes": 58326,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2023-gstcouncil",
+  "document_type": "Act",
+  "effective_date": "2023-04-01",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_of_2023.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Enacted Finance Act, 2023. Verified %PDF-, 58,326 bytes, SHA-256 3aac1c0ee6c51e8a976d8e33f38e0409c6a6bd04c03948274f4d0cc7b002fd0b. Pair with commencement. Not a Bill.",
+  "path": "documents/official/income-tax/2023/finance-act-2023-gstcouncil-3aac1c0ee6c5.pdf",
+  "publication_date": "2023-03-31",
+  "publisher": "Ministry of Law and Justice / GST Council, Government of India",
+  "sha256": "3aac1c0ee6c51e8a976d8e33f38e0409c6a6bd04c03948274f4d0cc7b002fd0b",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "The Finance Act, 2023 (No. 8 of 2023) — official hosted enacted text",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_of_2023.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: The Finance Act, 2023 (No. 8 of 2023) — official hosted enacted text. Issued by Ministry of Law and Justice / GST Council, Government of India. Published 2023-03-31, effective 2023-04-01. 10 of 10 page(s) carry searchable text (32,874 characters)."
+}

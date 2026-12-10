@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4972,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-30052025-263482-0e9b41d4b6f7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3561 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) िुजिपत्र नई दिल्ली, 30 मई, 2025 आयकर सा.का.जन. 356(अ).— भारत सरकार, जित्त मंत्रालय, रािस्ट्ि जिभाग (क े न्द्द्रीय",
+ "provenance": {
+  "bytes": 2214098,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-30052025-263482",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/263482.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-30052025-263482-0e9b41d4b6f7.pdf",
+  "publication_date": "30-May-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "0e9b41d4b6f719cc1db249c126a2e7a127c3698a2dd1ddae510656296d5869af",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigendum for the Notification bearing G.S.R No.290(E) dated 06.05.2025",
+  "url": "https://egazette.gov.in/WriteReadData/2025/263482.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Corrigendum for the Notification bearing G.S.R No.290(E) dated 06.05.2025. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 30-May-2025. 3 of 3 page(s) carry searchable text (4,972 characters). Historical reference copy: not the law in force after its consolidation date."
+}

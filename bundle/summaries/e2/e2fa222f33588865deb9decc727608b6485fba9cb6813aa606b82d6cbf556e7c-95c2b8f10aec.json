@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2264,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2020/cbic-gst-refunds-clarification-212020-dc4382e8-e2fa222f3358.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Instruction No. 2/1/2020-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 9th April, 2020 To All Principal Chief Commissioners/ Chief Commissioners of Central Tax & GST All Principal Chief Commissioners/ Chief Commissioners of Customs Madam/Sir, Sub: Implementation of decision to expedite pending",
+ "provenance": {
+  "bytes": 88282,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-gst-refunds-clarification-212020-dc4382e8",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/GST-Refunds-Clarification-212020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-gst-refunds-clarification-212020-dc4382e8-e2fa222f3358.pdf",
+  "publication_date": "2020-01-02",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e2fa222f33588865deb9decc727608b6485fba9cb6813aa606b82d6cbf556e7c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "2/1/2020-GST View (87 KB) 09-04-2020 Implementation of decision to expedite pending refund claims - reg.",
+  "url": "https://cbic-gst.gov.in/pdf/GST-Refunds-Clarification-212020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 2/1/2020-GST View (87 KB) 09-04-2020 Implementation of decision to expedite pending refund claims - reg.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-01-02. 1 of 1 page(s) carry searchable text (2,264 characters). Historical reference copy: not the law in force after its consolidation date."
+}

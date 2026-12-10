@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10790,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-3-2018-cf15f38e-2463f22404e8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F No 279/Misc. 142/2007-ITJ (Pt) Government of Indi a Ministry of Finance Department of Revenue Central Board Direct Taxes Circular No. 3/2018 New Delhi the 11 th July , 2018 Subject: Revision of monetary limits for filing of appeals by the Department before Income Tax Appellate Tribunal, High Courts and SLPs/appeals before Supreme Court-measures for reducing litigation-Reg. Reference is invited t",
+ "provenance": {
+  "bytes": 768805,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-3-2018-cf15f38e",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_3_2018.pdf/225985d8-29be-f80c-39b0-c0bfb45dbca9",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-3-2018-cf15f38e-2463f22404e8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "2463f22404e81d7f94b3adbc236f5dbefe437fd89edd2ac2a21ad41d8961847d",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_3_2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_3_2018.pdf/225985d8-29be-f80c-39b0-c0bfb45dbca9"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_3_2018.pdf. Issued by Income Tax Department / CBDT, Government of India. 6 of 6 page(s) carry searchable text (10,790 characters). Historical reference copy: not the law in force after its consolidation date."
+}

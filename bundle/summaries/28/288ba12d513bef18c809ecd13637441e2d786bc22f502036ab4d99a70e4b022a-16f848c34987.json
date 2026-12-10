@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6761,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-comprehensive-note-on-form-76-2d5ac88e-288ba12d513b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note on Form 76 – Income Distributed by Business Trust Name of form as per I.T. Rules, 1962 Form 64A Name of form as per I.T. Rules, 2026 Form 76 Corresponding section of I.T. Act, 1961 115UA Corresponding section of I.T. Act, 2025 223 Corresponding Rule of I.T. Rules, 1962 12CA Corresponding Rule of I.T. Rules, 2026 145 Purpose Form 76 is an annual statement filed by Business Trusts (Rea",
+ "provenance": {
+  "bytes": 203281,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-comprehensive-note-on-form-76-2d5ac88e",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/comprehensive-note-on-form-76",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-comprehensive-note-on-form-76-2d5ac88e-288ba12d513b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "288ba12d513bef18c809ecd13637441e2d786bc22f502036ab4d99a70e4b022a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "76 64A Statement of income paid or credited by business trust to be furnished under section 223 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/comprehensive-note-on-form-76"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 76 64A Statement of income paid or credited by business trust to be furnished under section 223 click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (6,761 characters). Historical reference copy: not the law in force after its consolidation date."
+}

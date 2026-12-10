@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 177968,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 73,
+  "pages_with_text": 73,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/forms/income-tax/validation-rules/2026/efiling-cbdt-e-filing-itr-3-validation-rules-v1-0-ay-26-27-60334e821eef.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_ITR 3_Validation Rules for AY 20 26-27 V 1.0 1 Central Board of Direct Taxes, e-Filing Project ITR 3 – Validation Rules for AY 20 26-27 Version 1.0 18th June 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 1112874,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-cbdt-e-filing-itr-3-validation-rules-v1-0-ay-26-27",
+  "document_type": "form-validation-rules",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-06/CBDT_e-filing_ITR-3_Validation%20Rules_V1.0_AY%2026-27.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official e-filing technical documentation for return/form preparation (AY 2026-27 unless stated). Not law; governs portal validation/schema.",
+  "path": "documents/official/forms/income-tax/validation-rules/2026/efiling-cbdt-e-filing-itr-3-validation-rules-v1-0-ay-26-27-60334e821eef.pdf",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department e-Filing portal (incometax.gov.in), CBDT",
+  "sha256": "60334e821eef769b1af2826b7e8ca2f1aeb76b302886473ed5fec6a0b7cc9d5d",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+  "title": "CBDT e-Filing validation rules: CBDT_e-filing_ITR-3_Validation_Rules_V1.0_AY_26-27.pdf",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-06/CBDT_e-filing_ITR-3_Validation%20Rules_V1.0_AY%2026-27.pdf"
+ },
+ "schema": 1,
+ "summary": "Form-validation-rules: CBDT e-Filing validation rules: CBDT_e-filing_ITR-3_Validation_Rules_V1.0_AY_26-27.pdf. Issued by Income Tax Department e-Filing portal (incometax.gov.in), CBDT. Published 2026. 73 of 73 page(s) carry searchable text (177,968 characters)."
+}

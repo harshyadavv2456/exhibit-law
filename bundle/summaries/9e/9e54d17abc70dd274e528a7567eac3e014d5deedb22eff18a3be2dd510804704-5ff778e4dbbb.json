@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9191,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-44-ab8be4e1-9e54d17abc70.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Guidance Note with respect to Form No. 44 and Form No. 45: Foreign Tax Credit Form No. 44 (Statement of income from a country or specified territory outside India and Foreign Tax Credit) 1. Purpose: Subject to satisfaction of conditions of Rule 76 of the Income-tax Rules, 2026, to claim foreign tax credit under Rule 76(1) or to intimate the Income Tax Department under Rule 76(14) about carry bac",
+ "provenance": {
+  "bytes": 417023,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-44-ab8be4e1",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-44",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-44-ab8be4e1-9e54d17abc70.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "9e54d17abc70dd274e528a7567eac3e014d5deedb22eff18a3be2dd510804704",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "44 67 Statement of income from a country or region outside India and Foreign Tax Credit click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-44"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 44 67 Statement of income from a country or region outside India and Foreign Tax Credit click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (9,191 characters). Historical reference copy: not the law in force after its consolidation date."
+}

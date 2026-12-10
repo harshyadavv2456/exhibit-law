@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 141764,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 36,
+  "pages_with_text": 36,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2019/memorandum-explaining-finance-bill-2019-2019-20-b298ef44cc1e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "The provisions of Finance (No. 2) Bill, 2019 relating to direct taxes seek to amend the Income-tax Act, 1961 (hereafter referred to as ‘the Act’), to continue to provide momentum to the buoyancy in direct taxes through deepening and widening of the tax base, promoting less cash economy, reducing the corporate tax rate for small enterprises, strengthening anti-abuse measures providing tax incentive",
+ "provenance": {
+  "bytes": 189226,
+  "collection_permission": "public_official_document",
+  "document_id": "memorandum-explaining-finance-bill-2019-2019-20",
+  "document_type": "Memorandum explaining Finance Bill provisions",
+  "final_url": "https://www.indiabudget.gov.in/budget2019-20/doc/memo.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory memorandum for the Bill as introduced; not law. Provisions may have changed at enactment.",
+  "path": "documents/official/income-tax/2019/memorandum-explaining-finance-bill-2019-2019-20-b298ef44cc1e.pdf",
+  "publication_date": "2019",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "b298ef44cc1e9d99c00b4385a689683bad73470d813a2ca6f4e4fe38e9e9365d",
+  "title": "Memorandum explaining the provisions in the Finance",
+  "url": "https://www.indiabudget.gov.in/budget2019-20/doc/memo.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions: Memorandum explaining the provisions in the Finance. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2019. 36 of 36 page(s) carry searchable text (141,764 characters)."
+}

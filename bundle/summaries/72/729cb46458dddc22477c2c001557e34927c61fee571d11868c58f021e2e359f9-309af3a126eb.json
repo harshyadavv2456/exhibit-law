@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8560,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-73-2026-s10-46-mddA-729cb46458dd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4977 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 2 िुलाई, 2026 का.आ. 3596(अ).— िहााँ दक , आयकर अजधजनयम , 1961 (1961 का 43) की धारा 10 (46) म",
+ "provenance": {
+  "bytes": 1261927,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-73-2026-s10-46-mddA",
+  "document_type": "notification",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/Notification%20No.%2073_0.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Entity-specific exemption notification. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1261927 bytes, SHA-256 729cb46458dddc22477c2c001557e34927c61fee571d11868c58f021e2e359f9; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-73-2026-s10-46-mddA-729cb46458dd.pdf",
+  "publication_date": "2026-07-02",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "729cb46458dddc22477c2c001557e34927c61fee571d11868c58f021e2e359f9",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 73/2026 (Gazette CG-DL-E-02072026-274013) — s.10(46) exemption, Mussoorie Dehradun Development Authority",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/Notification%20No.%2073_0.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 73/2026 (Gazette CG-DL-E-02072026-274013) — s.10(46) exemption, Mussoorie Dehradun Development Authority. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-07-02. 4 of 4 page(s) carry searchable text (8,560 characters)."
+}

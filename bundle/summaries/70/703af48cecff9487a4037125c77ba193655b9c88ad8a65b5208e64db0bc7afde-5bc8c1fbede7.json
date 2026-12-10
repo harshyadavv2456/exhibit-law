@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4519,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-06",
+  "kind": "Circular",
+  "note": "issued 2017-11-06",
+  "number": "15/15/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-15-15-2017-703af48cecff.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.15 /15/2017 - GST F.No. 349/164/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, Dated the 6th November, 2017 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/Sir, S",
+ "provenance": {
+  "bytes": 286098,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-15-15-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-15-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-15-15-2017-703af48cecff.pdf",
+  "publication_date": "2017-11-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "703af48cecff9487a4037125c77ba193655b9c88ad8a65b5208e64db0bc7afde",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 15/15/2017-GST dated 2017-11-06 — Due date for generation of FORM GSTR-2A and FORM GSTR-1A in accordance with the extension of due date for filing FORM GSTR-1 and FORM GSTR-2 respectively.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-15-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 15/15/2017-GST dated 2017-11-06 — Due date for generation of FORM GSTR-2A and FORM GSTR-1A in accordance with the extension of due date for filing FORM GSTR-1 and FORM GSTR-2 respectively.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-11-06. 2 of 2 page(s) carry searchable text (4,519 characters). Registered as Circular 15/15/2017-GST dated 2017-11-06; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

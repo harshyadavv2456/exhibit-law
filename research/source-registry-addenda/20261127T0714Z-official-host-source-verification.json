@@ -1,0 +1,32 @@
+{
+  "checked_at_ist": "2026-11-27T12:44:00+05:30",
+  "checked_at_utc": "2026-11-27T07:14:00Z",
+  "scope": "Official publication source availability; not a runner-side TLS probe",
+  "official_hosts": {
+    "egazette.gov.in": {
+      "status": "web reader returned official extracted PDF text",
+      "verified_documents": [
+        "278168.pdf",
+        "278172.pdf",
+        "278173.pdf"
+      ],
+      "runner_status": "not probed this run",
+      "tls_note": "GitHub Actions historical CERTIFICATE_VERIFY_FAILED issue remains untested on current attempt"
+    },
+    "taxinformation.cbic.gov.in": {
+      "status": "official search result exposed portal listing; opening portal timed out",
+      "runner_status": "not probed this run"
+    },
+    "incometaxindia.gov.in": {
+      "status": "official notifications page responded but dynamic records were not exposed",
+      "runner_status": "not probed this run"
+    }
+  },
+  "unverified_candidates": [
+    "CBIC Notification 97/2026-Customs (N.T.), 26-Nov-2026",
+    "CBIC Circular 49/2026-Customs, 25-Nov-2026",
+    "CBIC Circular 50/2026-Customs, 25-Nov-2026"
+  ],
+  "archival_status": "No raw PDF binary, byte count, SHA-256, or LFS payload added in this run",
+  "note": "Web extraction of official PDF text is evidence for identity/text, not a verified binary archival event."
+}

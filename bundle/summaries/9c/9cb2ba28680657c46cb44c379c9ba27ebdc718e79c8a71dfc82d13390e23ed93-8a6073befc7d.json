@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14490,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 11,
+  "pages_with_text": 11,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं0. 106/25/2019-जीएसटी पृष्‍ठ‍11‍का 1 सीबीईसी-20/16/04/2018-जीएसटी भाित सिकाि वित् त मंत्रालय िाजस् ि विभाग केन्‍द रीय अप्रत् यक्ष कि एिं सीमा शुल् क बोर्ड जीएसटी नीतत स् कंध **** नई दिल् ली, दिनांक 29 जून, 2019 सेवा‍में, प्रधान‍मुख्‍य‍आयुक्‍त / मुख्‍य‍आयुक्‍त / प्रधान‍आयुक्‍त / आयुक्‍त,‍क े न्‍द‍ रीय‍कर (सभी) प्रधान‍मुख्य‍आयुक्त‍/‍मुख्य‍आयुक्त‍/‍प्रधान‍आयुक्त‍/‍सीमा‍शुल्क‍आयुक्त‍(सभी) प्",
+ "provenance": {
+  "bytes": 192577,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9cb2ba28680657c4",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-106-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/2e303d928307/9cb2ba28680657c4_189_KB.pdf",
+  "sha256": "9cb2ba28680657c46cb44c379c9ba27ebdc718e79c8a71dfc82d13390e23ed93",
+  "title": "देखें (189 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-106-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (189 KB). 11 of 11 page(s) carry searchable text (14,490 characters)."
+}

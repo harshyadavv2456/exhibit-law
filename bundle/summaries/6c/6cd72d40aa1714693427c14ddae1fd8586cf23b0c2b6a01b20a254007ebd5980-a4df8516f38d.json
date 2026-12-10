@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-71-central-tax-english-2018-d25449c2-d9f97cc4e96b.pdf",
+   "target_date": "2018-11-29",
+   "target_number": "64/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-64-central-tax-english-2018-69b13a3d-6cd72d40aa17.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1683,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-11-29",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "64/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-64-central-tax-english-2018-69b13a3d-6cd72d40aa17.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 64/2018 – Central Tax New Delhi, the 29th November, 2018 G.S.R.....(E).– In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 20",
+ "provenance": {
+  "bytes": 74928,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-64-central-tax-english-2018-69b13a3d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-64-central-tax-english-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-64-central-tax-english-2018-69b13a3d-6cd72d40aa17.pdf",
+  "publication_date": "2018-11-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "6cd72d40aa1714693427c14ddae1fd8586cf23b0c2b6a01b20a254007ebd5980",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "64/2018-Central Tax ,dt. 29-11-2018 View (74 KB) देखें (99 KB) Seeks to extend the due date for filing of FORM GSTR - 1 for taxpayers having aggregate turnover up to Rs 1.5 crores for the quarter from July, 2018 to September, 2018 for taxpayers in Srikakulam district of Andhra Pradesh.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-64-central-tax-english-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 64/2018-Central Tax ,dt. 29-11-2018 View (74 KB) देखें (99 KB) Seeks to extend the due date for filing of FORM GSTR - 1 for taxpayers having aggregate turnover up to Rs 1.5 crores for the quarter from July, 2018 to September, 2018 for taxpayers in Srikakulam district of Andhra Pradesh.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-11-29. 1 of 1 page(s) carry searchable text (1,683 characters). Registered as Notification 64/2018-Central Tax dated 2018-11-29; status: amended_by_later_instrument. Later instruments: cbic-notfctn-71-central-tax-english-2018-d25449c2-d9f97cc4e96b.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

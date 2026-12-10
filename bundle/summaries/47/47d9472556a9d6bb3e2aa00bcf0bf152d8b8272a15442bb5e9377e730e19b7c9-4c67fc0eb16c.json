@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4026,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-151-39fc5ff9-47d9472556a9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 151 – Guidance Note Notice of demand under section 289 of the Act for payment of advance tax under section 407(2) or 407(5) of the Act Name of form as per I.T. Rules, 1962 Form 28 Name of form as per I.T. Rules, 2026 151 Corresponding section of I.T. Act, 1961 156/210 Corresponding section of I.T. Act, 2025 289/407 Corresponding Rule of I.T. Rules, 1962 38 Corresponding Rule of I.T. Rules, 20",
+ "provenance": {
+  "bytes": 278187,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-151-39fc5ff9",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-151",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-151-39fc5ff9-47d9472556a9.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "47d9472556a9d6bb3e2aa00bcf0bf152d8b8272a15442bb5e9377e730e19b7c9",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "151 28 Notice of demand under section 289 of the Act for payment of advance tax under section 407(2) or 407(5) of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-151"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 151 28 Notice of demand under section 289 of the Act for payment of advance tax under section 407(2) or 407(5) of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,026 characters). Historical reference copy: not the law in force after its consolidation date."
+}

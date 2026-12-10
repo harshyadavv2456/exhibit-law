@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8713,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-10-13",
+  "kind": "Notification",
+  "note": "issued 2026-10-13",
+  "number": "CBDT notification S.O. 5611(E)",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-so-5611e-2026-india-mauritius-protocol-0501ae60287f.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7877 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 13 अक् तूबर, 2026 (आयकर) का.आ. 5611(अ).— िबदक, आय पर करों और पूंिीगत लाभों और पारस्ट्पररक व्यापार और जनिेि को प्रोत्साहन ि",
+ "provenance": {
+  "bytes": 554833,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-so-5611e-2026-india-mauritius-protocol",
+  "document_type": "notification-dtaa",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277118.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Notification under s.90 giving effect to a Protocol amending the India–Mauritius DTAA. Notification number not printed in extracted text; S.O. number used. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 554833 bytes, SHA-256 0501ae60287f3525d1debb28ebc3bb26290ae9656b9c4351f334800c8a9fc523; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-so-5611e-2026-india-mauritius-protocol-0501ae60287f.pdf",
+  "publication_date": "2026-10-13",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "0501ae60287f3525d1debb28ebc3bb26290ae9656b9c4351f334800c8a9fc523",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "CBDT notification S.O. 5611(E) dated 13.10.2026 — Protocol amending India–Mauritius DTAA (Gazette CG-DL-E-13102026-277118)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277118.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-dtaa: CBDT notification S.O. 5611(E) dated 13.10.2026 — Protocol amending India–Mauritius DTAA (Gazette CG-DL-E-13102026-277118). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2026-10-13. 4 of 4 page(s) carry searchable text (8,713 characters). Registered as Notification CBDT notification S.O. 5611(E) dated 2026-10-13; status: issued_instrument."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2875,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-91-faqs-4b63af4f-0554ad0eaa61.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 091- Frequently Asked Questions Form for Refusal to supply information under section 258(2)(a) of the Income tax Act, 2025 Name of form as per I.T. Rules, 1962 Form 49 Name of form as per I.T. Rules, 2026 FN 091 Corresponding section of I.T. Act, 1961 138(1)(b) Corresponding section of I.T. Act, 2025 258(2)(a) Corresponding Rule of I.T. Rules, 1962 113 Corresponding Rule of I.T. Rules, 2026 R",
+ "provenance": {
+  "bytes": 275528,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-91-faqs-4b63af4f",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-91-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-91-faqs-4b63af4f-0554ad0eaa61.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0554ad0eaa614c57cc2955f5162bebc08ec2e3c994ca185c27bcdc0a812a20a6",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "91 49 Refusal to supply information under section 258(2)(a) of the Act. click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-91-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 91 49 Refusal to supply information under section 258(2)(a) of the Act. click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,875 characters). Historical reference copy: not the law in force after its consolidation date."
+}

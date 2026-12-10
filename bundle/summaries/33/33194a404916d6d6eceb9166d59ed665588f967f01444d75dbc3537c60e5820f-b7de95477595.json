@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 352153,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 226,
+  "pages_with_text": 226,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2021/engineering-analysis-v-cit-2021-03-02-33194a404916.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NOS. 8733-8734 OF 2018 ENGINEERING ANALYSIS CENTRE OF EXCELLENCE PRIVATE LIMITED …APPELLANT Versus THE COMMISSIONER OF INCOME …RESPONDENTS TAX & ANR. WITH CIVIL APPEAL NOS. 8735-8736 OF 2018 CIVIL APPEAL NOS. 8737-8941 OF 2018 CIVIL APPEAL NOS. 8942-8947 OF 2018 CIVIL APPEAL NOS. 8950-8953 OF 2018 CIVIL APPEAL NOS",
+ "provenance": {
+  "bytes": 1095801,
+  "collection_permission": "public_official_document",
+  "document_id": "engineering-analysis-v-cit-2021-03-02",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2011/38137/38137_2011_33_1501_26629_Judgement_02-Mar-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Supreme Court judgment as uploaded by the Court (official copy). Check later larger-bench rulings, reviews and statutory amendments before relying on it.",
+  "path": "documents/official/case-law/2021/engineering-analysis-v-cit-2021-03-02-33194a404916.pdf",
+  "publication_date": "2021-03-02",
+  "publisher": "Supreme Court of India",
+  "sha256": "33194a404916d6d6eceb9166d59ed665588f967f01444d75dbc3537c60e5820f",
+  "source_page_url": "https://www.sci.gov.in/judgements-judgement-date/",
+  "title": "Engineering Analysis Centre of Excellence Pvt. Ltd. v. Commissioner of Income Tax — Supreme Court judgment (software payments not royalty; s.195 TDS)",
+  "url": "https://api.sci.gov.in/supremecourt/2011/38137/38137_2011_33_1501_26629_Judgement_02-Mar-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Engineering Analysis Centre of Excellence Pvt. Ltd. v. Commissioner of Income Tax — Supreme Court judgment (software payments not royalty; s.195 TDS). Issued by Supreme Court of India. Published 2021-03-02. 226 of 226 page(s) carry searchable text (352,153 characters). Historical reference copy: not the law in force after its consolidation date."
+}

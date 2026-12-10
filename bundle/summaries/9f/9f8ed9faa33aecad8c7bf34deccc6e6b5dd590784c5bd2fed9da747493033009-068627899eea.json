@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2264,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (ii)] Government of India Ministry of Finance (Department of Revenue) Order No. 1/2018-Central Tax New Delhi, the 11th December, 2018 S.O.(E).––WHEREAS, sub-section (1) of section 44 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereafter in this Order referred to as the said Act) provides that",
+ "provenance": {
+  "bytes": 64299,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9f8ed9faa33aecad",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD_1 of 2018_CT_English.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/6c52d3bad528/9f8ed9faa33aecad_ROD_1_of_2018_CT_English.pdf",
+  "sha256": "9f8ed9faa33aecad8c7bf34deccc6e6b5dd590784c5bd2fed9da747493033009",
+  "title": "ROD_1 of 2018_CT_English",
+  "url": "https://cbic-gst.gov.in/pdf/ROD_1 of 2018_CT_English.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD_1 of 2018_CT_English. 1 of 1 page(s) carry searchable text (2,264 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7094,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-22-faqs-d4f99375-c7bf69d0de46.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM 22 — Frequently Asked Questions (FAQs) Application for approval of Skill Development Project under Section 47(1)(b) of the Income-tax Act, 2025 Name of Form as per I.T. Rules, 1962 3CQ Name of Form as per I.T. Rules, 2026 22 Corresponding section of I.T. Act, 1961 35CCD Corresponding section of I.T. Act, 2025 47(1)(b) Corresponding Rule of I.T. Rules, 1962 6AB Corresponding Rule of I.T. Rules",
+ "provenance": {
+  "bytes": 320294,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-22-faqs-d4f99375",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-22-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-22-faqs-d4f99375-c7bf69d0de46.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "c7bf69d0de467431c3b2c79e63c54ebee57fdfa6dc1af36f472c56c188203502",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "22 3CQ Application for approval of skill development project under section 47(1)(b) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-22-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 22 3CQ Application for approval of skill development project under section 47(1)(b) click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,094 characters). Historical reference copy: not the law in force after its consolidation date."
+}

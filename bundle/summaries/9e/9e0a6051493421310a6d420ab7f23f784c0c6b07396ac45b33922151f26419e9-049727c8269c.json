@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8332,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/egazette-cg-dl-e-29052026-272935-9e0a60514934.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3823 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्व विभाग) (क ें द्रीय अप्रत्यक्ष कर एिं सीमा शुल्क बोर्ड) अविसूचना नई दिल्ली, 29 मई, 2026 सं. 49/2026-सीमा शुल्क (गै.टै.) का.आ. 2708(अ).— सीमा शुल्क अधिधि",
+ "provenance": {
+  "bytes": 1255096,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-29052026-272935",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/272935.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2026/egazette-cg-dl-e-29052026-272935-9e0a60514934.pdf",
+  "publication_date": "29-May-2026",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "9e0a6051493421310a6d420ab7f23f784c0c6b07396ac45b33922151f26419e9",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Tariff value notification",
+  "url": "https://egazette.gov.in/WriteReadData/2026/272935.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Tariff value notification. Issued by Ministry of Finance / GST authorities, Government of India. Published 29-May-2026. 5 of 5 page(s) carry searchable text (8,332 characters). Historical reference copy: not the law in force after its consolidation date."
+}

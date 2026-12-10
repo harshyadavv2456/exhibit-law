@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 15388,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-12-22",
+  "kind": "Notification",
+  "note": "issued 2020-12-22",
+  "number": "94/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-94-central-tax-english-2020-2f8db451-b87ca1c5a8ab.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 94 /2020 – Central Tax New Delhi, the 22nd December, 2020 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 201",
+ "provenance": {
+  "bytes": 209534,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-94-central-tax-english-2020-2f8db451",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-94-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-94-central-tax-english-2020-2f8db451-b87ca1c5a8ab.pdf",
+  "publication_date": "2020-12-22",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b87ca1c5a8ab2fd01a495b273afcd5aea06566eacdbf14a59ff62d5e6ef8af50",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "94/2020-Central Tax dated 22.12.2020 View (205 KB) Corrigenda (71 KB) View (348 KB) शुद्धिपत्र (132 KB) Seeks to make the Fourteenth amendment (2020) to the CGST Rules.2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-94-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 94/2020-Central Tax dated 22.12.2020 View (205 KB) Corrigenda (71 KB) View (348 KB) शुद्धिपत्र (132 KB) Seeks to make the Fourteenth amendment (2020) to the CGST Rules.2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-12-22. 7 of 7 page(s) carry searchable text (15,388 characters). Registered as Notification 94/2020-Central Tax dated 2020-12-22; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

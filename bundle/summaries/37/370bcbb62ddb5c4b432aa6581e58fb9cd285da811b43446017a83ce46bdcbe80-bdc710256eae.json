@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4498,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-09-30",
+  "kind": "Notification",
+  "note": "issued 2024-09-30",
+  "number": "DGIT(Systems) Notification No. 4 of 2024",
+  "path": "documents/official/notifications/income-tax/2024/dgit-systems-notification-4-2024-dtvsv-form-1-procedure-370bcbb62ddb.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "DGIT(S)/e-Filing Notification/Form 1/DTVSVS/2024 Government of India Ministry of Finance Central Board of Direct Tax Directorate of Income Tax (Systems), Bengaluru Notification No. 4 of 2024 Bengaluru, the 30th September 2024 Subject- Procedure for making declaration and furnishing undertaking in Form-1 under Rule 4 of The Direct Tax Vivad Se Vishwas Rules, 2024. In exercise of the powers conferre",
+ "provenance": {
+  "bytes": 177156,
+  "collection_permission": "public_official_document",
+  "document_id": "dgit-systems-notification-4-2024-dtvsv-form-1-procedure",
+  "document_type": "notification-procedure",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-10/VSVS%20Procedure%20Notification%20-%2030%20sep%202024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Procedural notification under Rule 8 DTVSV Rules 2024. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 177156 bytes, SHA-256 370bcbb62ddb5c4b432aa6581e58fb9cd285da811b43446017a83ce46bdcbe80; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2024/dgit-systems-notification-4-2024-dtvsv-form-1-procedure-370bcbb62ddb.pdf",
+  "publication_date": "2024-09-30",
+  "publisher": "Directorate of Income Tax (Systems), CBDT",
+  "sha256": "370bcbb62ddb5c4b432aa6581e58fb9cd285da811b43446017a83ce46bdcbe80",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "DGIT(Systems) Notification No. 4 of 2024 dated 30.09.2024 — procedure for DTVSV Form-1 declaration and undertaking",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-10/VSVS%20Procedure%20Notification%20-%2030%20sep%202024.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-procedure: DGIT(Systems) Notification No. 4 of 2024 dated 30.09.2024 — procedure for DTVSV Form-1 declaration and undertaking. Issued by Directorate of Income Tax (Systems), CBDT. Published 2024-09-30. 2 of 2 page(s) carry searchable text (4,498 characters). Registered as Notification DGIT(Systems) Notification No. 4 of 2024 dated 2024-09-30; status: issued_instrument."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 466610,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 235,
+  "pages_with_text": 235,
+  "section_index": {
+   "code": "CGST",
+   "expected": 174,
+   "found": 173,
+   "headed": 163,
+   "ok": 1,
+   "path": "documents/official/gst/2022/cgst-act-as-amended-2022-01-01-04f1a718758a.pdf",
+   "title": "Central Goods and Services Tax Act, 2017"
+  }
+ },
+ "identity": {
+  "consolidation_date": "2022-01-01",
+  "family": "central goods and services tax act, 2017",
+  "issue_date": null,
+  "kind": null,
+  "note": "newest consolidation in the archive; later amendments may exist",
+  "number": null,
+  "path": "documents/official/gst/2022/cgst-act-as-amended-2022-01-01-04f1a718758a.pdf",
+  "status": "latest_archived_consolidation",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "AS ON 01.01.2022 THE CENTRAL GOODS AND SERVICES TAX ACT, 2017 (12 OF 2017) AS AMENDED BY THE:-  THE CENTRAL GOODS AND SERVICES TAX (EXTENSION TO JAMMU AND KASHMIR) ACT, 2017 (NO. 26 OF 2017);  THE FINANCE ACT, 2018 (NO. 13 OF 2018);  THE CENTRAL GOODS AND SERVICES TAX (AMENDMENT) ACT, 2018 (NO. 31 OF 2018);  THE FINANCE (NO. 2) ACT, 2019 (NO. 23 OF 2019);  THE FINANCE ACT, 2020 (NO. 12 OF 202",
+ "provenance": {
+  "bytes": 2000938,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-act-as-amended-2022-01-01",
+  "document_type": "Historical consolidated Act reference",
+  "final_url": "https://cbic-gst.gov.in/pdf/CGST-Act-2017-amended-01012022.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Historic convenience consolidation. The official PDF says it has no legal binding force. Must not be treated as current consolidated law; current Gazette amendments after this date must be separately collected.",
+  "path": "documents/official/gst/2022/cgst-act-as-amended-2022-01-01-04f1a718758a.pdf",
+  "publication_date": "2022-01-01",
+  "publisher": "CBIC, Government of India",
+  "sha256": "04f1a718758ad47178cc62f5ec3507284e0f285f9ad18dd4f56537d78fde73c3",
+  "source_page_url": "https://cbic-gst.gov.in/gst-acts.html",
+  "title": "Central Goods and Services Tax Act, 2017 — reference consolidation as on 1 January 2022",
+  "url": "https://cbic-gst.gov.in/pdf/CGST-Act-2017-amended-01012022.pdf"
+ },
+ "schema": 1,
+ "summary": "Historical consolidated Act reference: Central Goods and Services Tax Act, 2017 — reference consolidation as on 1 January 2022. Issued by CBIC, Government of India. Published 2022-01-01. 235 of 235 page(s) carry searchable text (466,610 characters). Section index: 173 of 174 expected provisions parsed (CGST). Historical reference copy: not the law in force after its consolidation date."
+}

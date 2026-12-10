@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2018/cbic-notification-10-2018-ct-bb040c3f-f00730a31c45.pdf",
+   "target_date": "2017-10-13",
+   "target_number": "39/2017-Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-39-2017-ct-6a9651ec-e33b93c62828.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1436,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-01-23",
+  "kind": "Notification",
+  "note": "issued 2018-01-23",
+  "number": "10/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notification-10-2018-ct-bb040c3f-f00730a31c45.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 10/2018 – Central Tax New Delhi, the 23rd January, 2018 G.S.R....(E).- In exercise of the powers conferred by sub-section (1) of section 6 of the Central Goods and Services Tax Act, 2017 (12 ",
+ "provenance": {
+  "bytes": 181659,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-10-2018-ct-bb040c3f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-10-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notification-10-2018-ct-bb040c3f-f00730a31c45.pdf",
+  "publication_date": "2018-01-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "f00730a31c458a9c24a9271af73f0a473948e7a8d8a55b2c052e283b3273b897",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "10/2018-Central Tax ,dt. 23-01-2018 View (150 KB) देखें (532 KB) Amending notification No. 39/2017-Central Tax dated 13.10.2017 for cross-empowerment of State tax officers for processing and grant of refund",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-10-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 10/2018-Central Tax ,dt. 23-01-2018 View (150 KB) देखें (532 KB) Amending notification No. 39/2017-Central Tax dated 13.10.2017 for cross-empowerment of State tax officers for processing and grant of refund. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-01-23. 1 of 1 page(s) carry searchable text (1,436 characters). Registered as Notification 10/2018-Central Tax dated 2018-01-23; status: issued_instrument. It supersedes 39/2017-Central Tax of 2017-10-13. Historical reference copy: not the law in force after its consolidation date."
+}

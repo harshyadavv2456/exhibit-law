@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7711,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 72/46/2018-जीएसटी 1 सीबीईसी 20/16/04/2017-जीएसटी भाित सिकाि िाजस्व ववभाग केंद्रीय अप्रत्यक्ष कि एवं सीमा शुल्क बोर्ड जीएसटी पॉलिसी ववंग *** नई दिल्िी, दिनांक 26 अक्टूबि, 2018 सेवा में, प्रधान मुख्य आयुक्त/ मुख्य आयुक्त/प्रधान आयुक्त/आयुक्त, क ें द्रीय कि (सभी)/ प्रधान महाननिेशक/ महाननिेशक (सभी) महोिया/महोिय, विषय:- दिाओ के समयािाधि समाप्ति के उपराांि उन्हें िापस करने के सांबांि में अपन",
+ "provenance": {
+  "bytes": 138052,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-31c053cda5fe10da",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-72-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c37f72dd1cdc/31c053cda5fe10da_135_KB.pdf",
+  "sha256": "31c053cda5fe10da824b449a30611164eadbf135d874666dfcd0e71a188865af",
+  "title": "देखें (135 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-72-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (135 KB). 5 of 5 page(s) carry searchable text (7,711 characters)."
+}

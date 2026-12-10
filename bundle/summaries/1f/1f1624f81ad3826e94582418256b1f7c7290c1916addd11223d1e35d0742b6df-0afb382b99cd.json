@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1007,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2023/cbic-advisory-11-13112023-22b15cd2-1f1624f81ad3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "OFFICE OF THE ADDITIONAL DIRECTOR GENERAL (SYSTEMS) [ADDRESS-1] Phone Number: [PHONE-1], Fax: [PHONE-2]. Email: systems.w/umumbai @.gov.in F. No. IV (4)/7/2020/SYSW | Date: 19.10.2023 ADVISORY NO. 11 /SYS/WZU/2023 Sub: Allowing of Advanced Assessment for Courier Shipping Bills (CSBs)-reg. It is to inform that, in order to further reduce dwell time of Courier Export in ECCS and to enhance trade fac",
+ "provenance": {
+  "bytes": 231655,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-11-13112023-22b15cd2",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2023/Advisory-11-13112023.pdf",
+  "path": "documents/official/official-law/2023/cbic-advisory-11-13112023-22b15cd2-1f1624f81ad3.pdf",
+  "publication_date": "2023-10-19",
+  "sha256": "1f1624f81ad3826e94582418256b1f7c7290c1916addd11223d1e35d0742b6df",
+  "title": "27 11/Sys/WZU/2023 19.10.2023 2023 Allowing of Advances Assessment for Courier Shipping Bills (CSBs) - reg. View",
+  "url": "https://courier.cbic.gov.in/advisory/2023/Advisory-11-13112023.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 27 11/Sys/WZU/2023 19.10.2023 2023 Allowing of Advances Assessment for Courier Shipping Bills (CSBs) - reg. View. Published 2023-10-19. 1 of 1 page(s) carry searchable text (1,007 characters)."
+}

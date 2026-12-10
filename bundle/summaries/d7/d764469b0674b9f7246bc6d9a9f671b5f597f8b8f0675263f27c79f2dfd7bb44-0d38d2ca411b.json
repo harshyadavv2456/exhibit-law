@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-53-central-tax-english-2018-dcbc5c8c-e78abba45669.pdf",
+   "target_date": "2018-09-13",
+   "target_number": "49/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-49-central-tax-english-new-1655785e-d764469b0674.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 23630,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 14,
+  "pages_with_text": 14,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-09-13",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "49/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-49-central-tax-english-new-1655785e-d764469b0674.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 49/2018 – Central Tax New Delhi, the 13th September, 2018 G.S.R……(E).- In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017",
+ "provenance": {
+  "bytes": 417802,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-49-central-tax-english-new-1655785e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-49-central-tax-english-new.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-49-central-tax-english-new-1655785e-d764469b0674.pdf",
+  "publication_date": "2018-09-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d764469b0674b9f7246bc6d9a9f671b5f597f8b8f0675263f27c79f2dfd7bb44",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "49/2018-Central Tax ,dt. 13-09-2018 View (409 KB) देखें (873 KB) Notification amending the CGST Rules, 2017 (Tenth Amendment Rules, 2018)",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-49-central-tax-english-new.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 49/2018-Central Tax ,dt. 13-09-2018 View (409 KB) देखें (873 KB) Notification amending the CGST Rules, 2017 (Tenth Amendment Rules, 2018). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-09-13. 14 of 14 page(s) carry searchable text (23,630 characters). Registered as Notification 49/2018-Central Tax dated 2018-09-13; status: amended_by_later_instrument. Later instruments: cbic-notfctn-53-central-tax-english-2018-dcbc5c8c-e78abba45669.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

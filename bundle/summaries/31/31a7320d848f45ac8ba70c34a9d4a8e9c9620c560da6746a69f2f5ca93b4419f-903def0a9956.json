@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6050,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2024/cbic-advsry-01-bulkupload-19jan2024-ddc7fd7b-31a7320d848f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1/8 काया[लय, अपर महाǓनदेशक )Ĥणालȣ ( , पिæचमी ¢ेğ इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन सीमाशुãक भवन, बैलाड[ एèटेट, मुंबई-400001 [ADDRESS-1] दूरभाष - [PHONE-1], फैÈस - 022-220825148 Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in Date: 19.01.2024 Advisory No. 01/SYS/WZU/2024 Subject: Data validations in CBE and CSB forms in bulk upload func",
+ "provenance": {
+  "bytes": 653740,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advsry-01-bulkupload-19jan2024-ddc7fd7b",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2024/advsry-01-bulkupload-19jan2024.pdf",
+  "path": "documents/official/official-law/2024/cbic-advsry-01-bulkupload-19jan2024-ddc7fd7b-31a7320d848f.pdf",
+  "publication_date": "2024-01-19",
+  "sha256": "31a7320d848f45ac8ba70c34a9d4a8e9c9620c560da6746a69f2f5ca93b4419f",
+  "title": "25 Advisory No. 01/SYS/WZU/2024 19.01.2024 2024 Data validations in CBE and CSB forms in bulk upload functionality View",
+  "url": "https://courier.cbic.gov.in/advisory/2024/advsry-01-bulkupload-19jan2024.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 25 Advisory No. 01/SYS/WZU/2024 19.01.2024 2024 Data validations in CBE and CSB forms in bulk upload functionality View. Published 2024-01-19. 8 of 8 page(s) carry searchable text (6,050 characters)."
+}

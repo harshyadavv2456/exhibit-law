@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 606,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-09-28",
+  "kind": "Notification",
+  "note": "issued 2022-09-28",
+  "number": "18/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-18-2022-hindi-d4707f14-4388135cd231.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग 2, खंड 3, उऩखंड (ii) में प्रकाशनाथथ] भारत सरकार वित् त मंत्राऱय (राजस् ि विभाग) केन्‍द रीय अप्रत् यक्ष कर और सीमा शुल् क ोरडथ अधधसूचना 18/2022 केन्‍द रीय कर नई ददल् ऱी, 28 ससतम्ोर, 2022 का.आ. .......(अ) केन्‍द रीय ररकार, वित् त अिनिययम 2022 (2022 का 6) की नारा 1 की उपनारा (2) के खंड (ख) द्िारा प्रदत् त क्‍त तयक का प्रय ग करते ए , 1 अतटूबर, 2022 क उर तारीख के रूप में ",
+ "provenance": {
+  "bytes": 164487,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-18-2022-hindi-d4707f14",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-18-2022-hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-18-2022-hindi-d4707f14-4388135cd231.pdf",
+  "publication_date": "2022-09-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "4388135cd2316d64e3d1379aaa09a0e0ebf884dea047148d784c2740a680dfff",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "18/2022- Central Tax dated 28.09.2022 View (192 KB) View (161 KB) Seeks to notify 01.10.2022 as the date on which provisions of sections 100 to 114, except clause (c) of section 110 and section 111 of Finance Act, 2022 shall come into force.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-18-2022-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 18/2022- Central Tax dated 28.09.2022 View (192 KB) View (161 KB) Seeks to notify 01.10.2022 as the date on which provisions of sections 100 to 114, except clause (c) of section 110 and section 111 of Finance Act, 2022 shall come into force.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-09-28. 1 of 1 page(s) carry searchable text (606 characters). Registered as Notification 18/2022- Central Tax dated 2022-09-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

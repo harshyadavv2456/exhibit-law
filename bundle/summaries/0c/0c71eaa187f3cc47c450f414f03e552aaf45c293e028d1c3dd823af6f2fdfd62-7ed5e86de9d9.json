@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6979,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-09-24",
+  "kind": "Notification",
+  "note": "issued 2021-09-24",
+  "number": "35/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-35-central-tax-english-2021-a8f2f49a-0c71eaa187f3.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub- section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 35/2021 – Central Tax New Delhi, the 24th September, 2021 G.S.R…(E).- In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017",
+ "provenance": {
+  "bytes": 150221,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-35-central-tax-english-2021-a8f2f49a",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-35-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-35-central-tax-english-2021-a8f2f49a-0c71eaa187f3.pdf",
+  "publication_date": "2021-09-24",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "0c71eaa187f3cc47c450f414f03e552aaf45c293e028d1c3dd823af6f2fdfd62",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "35/2021-Central Tax dated 24.09.2021 View (147 KB) View (183 KB) Seeks to make amendments (Eighth Amendment, 2021) to the CGST Rules, 2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-35-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 35/2021-Central Tax dated 24.09.2021 View (147 KB) View (183 KB) Seeks to make amendments (Eighth Amendment, 2021) to the CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-09-24. 4 of 4 page(s) carry searchable text (6,979 characters). Registered as Notification 35/2021-Central Tax dated 2021-09-24; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

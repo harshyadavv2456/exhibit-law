@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2012,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-185-af1d15c3-b9ba2a51fa05.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 185 Format for Accounts under a Recognised Provident Fund (RPF) 1. Purpose of Rule 294 and Form 185 Rule 294 requires that the accounts of a recognised provident fund (RPF) be prepared at intervals not exceeding twelve months. An individual account must be maintained for each subscriber, and such account must contain the par Ɵculars prescribed in Form 185. Form 185 is used for maintaining det",
+ "provenance": {
+  "bytes": 500784,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-185-af1d15c3",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-185",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-185-af1d15c3-b9ba2a51fa05.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b9ba2a51fa056786df19e1a889f410e427baea375feba487318113fc9795e546",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "185 41 Form for maintaining accounts of subscribers to a recognised provident fund click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-185"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 185 41 Form for maintaining accounts of subscribers to a recognised provident fund click here click here. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (2,012 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3201,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-08-09",
+  "kind": "Circular",
+  "note": "issued 2018-08-09",
+  "number": "53/27/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-53-27-2018-764038b90d0a.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.53/27/2018-GST F.No.354/255/2018-TRU (Part-2) Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi Dated, 9th August, 2018 To Principal Chief Commissioners/Principal Directors General, Chief Commissioners/Directors General, Principal Commissioners/Commissioners, All under CBIC. Madam/Sir, Subject: Clarification regarding applica",
+ "provenance": {
+  "bytes": 253299,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-53-27-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.53.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-53-27-2018-764038b90d0a.pdf",
+  "publication_date": "2018-08-09",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "764038b90d0acd37a2ed8f12297914eae530637127f7118d6000d29feb5660c7",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 53/27/2018-GST dated 2018-08-09 — Circular No. 53/27/2018-GST dated 09.08.2018 i.r.o. clarification regarding applicability of GST on petroleum gases retained for the manufacture of petrochemical and chemical products",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.53.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 53/27/2018-GST dated 2018-08-09 — Circular No. 53/27/2018-GST dated 09.08.2018 i.r.o. clarification regarding applicability of GST on petroleum gases retained for the manufacture of petrochemical and chemical products. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-08-09. 2 of 2 page(s) carry searchable text (3,201 characters). Registered as Circular 53/27/2018-GST dated 2018-08-09; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

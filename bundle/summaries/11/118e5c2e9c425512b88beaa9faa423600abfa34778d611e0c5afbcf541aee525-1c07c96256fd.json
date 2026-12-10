@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3636,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-19112025-267830-118e5c2e9c42.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7756 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 19 निम् बर, 2025 (आय-कर) का.आ. 5294(अ).— क ेन्द्रीय सरकार, पूंिी अजभलाभ खाता स्ट्कीम क े प",
+ "provenance": {
+  "bytes": 1401832,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-19112025-267830",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/267830.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-19112025-267830-118e5c2e9c42.pdf",
+  "publication_date": "19-Nov-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "118e5c2e9c425512b88beaa9faa423600abfa34778d611e0c5afbcf541aee525",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification of Banks to maintain accounts under CGAS, 1988",
+  "url": "https://egazette.gov.in/WriteReadData/2025/267830.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification of Banks to maintain accounts under CGAS, 1988. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 19-Nov-2025. 3 of 3 page(s) carry searchable text (3,636 characters). Historical reference copy: not the law in force after its consolidation date."
+}

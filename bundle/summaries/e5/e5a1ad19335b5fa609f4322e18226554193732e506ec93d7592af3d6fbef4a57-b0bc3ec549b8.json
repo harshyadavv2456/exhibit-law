@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8016,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/cbic-circularno-42-cgst-e9d74d15-e5a1ad19335b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 3 Circular No. 42/16/2018-GST CBEC-20/16/03/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 13th April, 2018 To The Principal Chief Commissioners/Chief Commissi oners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director s General/ Directors General ",
+ "provenance": {
+  "bytes": 280802,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circularno-42-cgst-e9d74d15",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/circularno-42-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-circularno-42-cgst-e9d74d15-e5a1ad19335b.pdf",
+  "publication_date": "2018",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e5a1ad19335b5fa609f4322e18226554193732e506ec93d7592af3d6fbef4a57",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "42/16/2018-GST View (275 KB) 13-04-2018 clarifying the procedure for recovery of arrears under the existing law and reversal of inadmissible input tax credit.",
+  "url": "https://cbic-gst.gov.in/pdf/circularno-42-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 42/16/2018-GST View (275 KB) 13-04-2018 clarifying the procedure for recovery of arrears under the existing law and reversal of inadmissible input tax credit.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018. 3 of 3 page(s) carry searchable text (8,016 characters). Historical reference copy: not the law in force after its consolidation date."
+}

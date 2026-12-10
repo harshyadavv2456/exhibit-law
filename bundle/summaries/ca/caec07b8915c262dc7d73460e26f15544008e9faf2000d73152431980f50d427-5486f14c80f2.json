@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11720,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 4 Circular No. 7/7/2017-GST F. No. 349/164/2017/-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, Dated the 01st September, 2017 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/ Director Generals (All) Subjec",
+ "provenance": {
+  "bytes": 302972,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-caec07b8915c262d",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_7_7_2017.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/7afad9192466/caec07b8915c262d_Circular_7_7_2017.pdf",
+  "sha256": "caec07b8915c262dc7d73460e26f15544008e9faf2000d73152431980f50d427",
+  "title": "Circular_7_7_2017",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_7_7_2017.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_7_7_2017. 4 of 4 page(s) carry searchable text (11,720 characters)."
+}

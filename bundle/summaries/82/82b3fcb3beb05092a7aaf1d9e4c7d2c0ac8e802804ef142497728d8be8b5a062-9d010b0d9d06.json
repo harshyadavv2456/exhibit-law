@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2784,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-25-faqs-b1a7f971-82b3fcb3beb0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 25 – Frequently Asked Questions (FAQs) Form of Daily Case Register under Rule 46 read with Section 62 of the Income-tax Act, 2025. Name of Form as per I.T.Rules, 1962 Form 3C Name of Form as per I.T.Rules, 2026 Form No. 25 Corresponding Section of I.T.Act, 1961 44AA Corresponding section of I.T.Act, 2025 62 Corresponding Rule of I.T.Rules, 1962 Rule 6F Corresponding Rules of I.T.Rules, 20",
+ "provenance": {
+  "bytes": 68707,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-25-faqs-b1a7f971",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-25-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-25-faqs-b1a7f971-82b3fcb3beb0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "82b3fcb3beb05092a7aaf1d9e4c7d2c0ac8e802804ef142497728d8be8b5a062",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "25 3C Form of daily case register click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-25-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 25 3C Form of daily case register click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (2,784 characters). Historical reference copy: not the law in force after its consolidation date."
+}

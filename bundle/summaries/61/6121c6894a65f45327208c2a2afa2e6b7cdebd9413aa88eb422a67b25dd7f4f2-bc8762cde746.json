@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1856,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-decisions-taken-gst-16th-meeting-11-06-2017-d0b38e36-6121c6894a65.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Decisions in regard to Services taken by the GST Council in the 16th meeting held on 11th of June 2017 1. In the list of service tax exemptions to be continued in GST as approved by the GST Council, after S.No. 83, the following shall be inserted – Sl. No. Proposal/ request 84. Pure services (excluding works contract service or other composite supplies involving supply of any goods) provided to ",
+ "provenance": {
+  "bytes": 255034,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-decisions-taken-gst-16th-meeting-11-06-2017-d0b38e36",
+  "document_type": "explanatory summary (CBIC; 16th GST Council meeting decisions)",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/decisions_taken_gst_16th_meeting_11.06.2017.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-decisions-taken-gst-16th-meeting-11-06-2017-d0b38e36-6121c6894a65.pdf",
+  "publication_date": "2017-06-11",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "6121c6894a65f45327208c2a2afa2e6b7cdebd9413aa88eb422a67b25dd7f4f2",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "16वीं बैठक में जीएसटी समिति द्वारा लिया गया निर्णय",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/decisions_taken_gst_16th_meeting_11.06.2017.pdf"
+ },
+ "schema": 1,
+ "summary": "Explanatory summary (CBIC; 16th GST Council meeting decisions): 16वीं बैठक में जीएसटी समिति द्वारा लिया गया निर्णय. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-11. 1 of 1 page(s) carry searchable text (1,856 characters). Historical reference copy: not the law in force after its consolidation date."
+}

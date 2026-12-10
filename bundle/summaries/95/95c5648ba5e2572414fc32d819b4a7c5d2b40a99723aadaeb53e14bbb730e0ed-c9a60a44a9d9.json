@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5002,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र संख्या/ 78/52/2018-जीएसटी Page 1 0f 4 F.No.20/ 16/04/2018-जीएसटी भारत सरकार वित्त मंत्रालय, राजस्ि विभाग कें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड (जीएसटी पॉललसी विंग) **** नई दिल्ली दिनांक 31 दिसम्बर, 2018 सेवा में प्रधान मुख्य आयुक्त / मुख्य आयुक्त प्रधान आयुक्त/केन्द्रीय कि आयुक्त (सभी) प्रधान महाननदेशक/महाननदेशक (सभी) महोदय/महोदया, विषय: जीएसटी के अंतगडत सेिाओं के ननयाडत पर स्पष्टीकर",
+ "provenance": {
+  "bytes": 140056,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-95c5648ba5e25724",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-78-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/ea368f1f1e5f/95c5648ba5e25724_137_KB.pdf",
+  "sha256": "95c5648ba5e2572414fc32d819b4a7c5d2b40a99723aadaeb53e14bbb730e0ed",
+  "title": "देखें (137 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-78-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (137 KB). 4 of 4 page(s) carry searchable text (5,002 characters)."
+}

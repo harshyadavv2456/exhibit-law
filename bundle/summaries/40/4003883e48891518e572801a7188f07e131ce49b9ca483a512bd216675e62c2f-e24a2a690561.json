@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-68-central-tax-english-2019-0e43ce26-7d50fb1a2815.pdf",
+   "target_date": "2019-11-14",
+   "target_number": "56/2019 - Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-56-central-tax-english-2019-592a1063-4003883e4889.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 26487,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 15,
+  "pages_with_text": 15,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-11-14",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "56/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-56-central-tax-english-2019-592a1063-4003883e4889.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 56/2019 – Central Tax New Delhi, the 14th November, 2019 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017",
+ "provenance": {
+  "bytes": 482110,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-56-central-tax-english-2019-592a1063",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-56-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-56-central-tax-english-2019-592a1063-4003883e4889.pdf",
+  "publication_date": "2019-11-14",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "4003883e48891518e572801a7188f07e131ce49b9ca483a512bd216675e62c2f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "56/2019-Central Tax ,dt. 14-11-2019 View (471 KB) View (951 KB) Seeks to carry out Seventh amendment (2019) in the CGST Rules, 2017. [Primarily related to Simplification of the Annual Return / Reconciliation Statement]",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-56-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 56/2019-Central Tax ,dt. 14-11-2019 View (471 KB) View (951 KB) Seeks to carry out Seventh amendment (2019) in the CGST Rules, 2017. [Primarily related to Simplification of the Annual Return / Reconciliation Statement]. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-11-14. 15 of 15 page(s) carry searchable text (26,487 characters). Registered as Notification 56/2019-Central Tax dated 2019-11-14; status: amended_by_later_instrument. Later instruments: cbic-notfctn-68-central-tax-english-2019-0e43ce26-7d50fb1a2815.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

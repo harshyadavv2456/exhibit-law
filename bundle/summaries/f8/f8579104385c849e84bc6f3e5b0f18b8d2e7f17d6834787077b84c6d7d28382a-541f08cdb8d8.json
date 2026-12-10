@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2800,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-advisory-no-06-4f28657c-f8579104385c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "काया लय काया लय , अपर अपर महािनदेशक महािनदेशक ( णाली णाली ) , पि मी पि मी े े इकाई इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन नवीन सीमाशु क सीमाशु क भवन भवन , बैलाड बैलाड ए!टेट ए!टेट , मुंबई मुंबई 400001 - [ADDRESS-1] दूरभाष दूरभाष [PHONE-1] - , फै 'स फै 'स 022-220825148 - Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in Advisory No. 06/SYS/WZU/",
+ "provenance": {
+  "bytes": 243280,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-06-4f28657c",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Advisory%20No.%2006.pdf",
+  "path": "documents/official/official-law/2026/cbic-advisory-no-06-4f28657c-f8579104385c.pdf",
+  "publication_date": "2026-06-12",
+  "sha256": "f8579104385c849e84bc6f3e5b0f18b8d2e7f17d6834787077b84c6d7d28382a",
+  "title": "6 06/SYS/WZU/2026 12.06.2026 2026 Reconciliation of ECCS/CEM particulars by Authorized Couriers and mandatory use of Handheld Devices for Arrival Scan by Custodians. View",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Advisory No. 06.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 6 06/SYS/WZU/2026 12.06.2026 2026 Reconciliation of ECCS/CEM particulars by Authorized Couriers and mandatory use of Handheld Devices for Arrival Scan by Custodians. View. Published 2026-06-12. 2 of 2 page(s) carry searchable text (2,800 characters)."
+}

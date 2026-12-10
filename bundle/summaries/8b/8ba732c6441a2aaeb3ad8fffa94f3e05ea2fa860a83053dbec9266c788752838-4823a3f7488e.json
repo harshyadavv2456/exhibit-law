@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3857,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/cbic-rod-gst-appellate-tribunal-eng-d46a4a2a-8ba732c6441a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "Page 1 of 2 [To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (ii)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Order No. 09 /2019-Central Tax New Delhi, the 03rd December, 2019 S.O.(E).––WHEREAS, sub-section (1) of section 112 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereaf",
+ "provenance": {
+  "bytes": 119535,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-rod-gst-appellate-tribunal-eng-d46a4a2a",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/RoD-GST-Appellate-Tribunal-ENG.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-rod-gst-appellate-tribunal-eng-d46a4a2a-8ba732c6441a.pdf",
+  "publication_date": "2019-12-03",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "8ba732c6441a2aaeb3ad8fffa94f3e05ea2fa860a83053dbec9266c788752838",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Order No. 9/2019 - Central Tax View (117 KB) View (456 KB) 03-12-2019 Issuance of Removal of Difficulties Order so as to extend the last date for filing of appeals before the GST Appellate Tribunal against orders of Appellate Authority on account of non-constitution of benches of the Appellate Tribunal",
+  "url": "https://cbic-gst.gov.in/pdf/RoD-GST-Appellate-Tribunal-ENG.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Order No. 9/2019 - Central Tax View (117 KB) View (456 KB) 03-12-2019 Issuance of Removal of Difficulties Order so as to extend the last date for filing of appeals before the GST Appellate Tribunal against orders of Appellate Authority on account of non-constitution of benches of the Appellate Tribunal. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-12-03. 2 of 2 page(s) carry searchable text (3,857 characters). Historical reference copy: not the law in force after its consolidation date."
+}

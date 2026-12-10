@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1690,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-03-23",
+  "kind": "Notification",
+  "note": "issued 2018-03-23",
+  "number": "16/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-ntfn-16-2018-d14daecb-1a1e45955159.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Excise and Customs Notification No. 16 /2018 – Central Tax New Delhi, the 23 rd March, 2018 G.S.R……(E). - In exercise of the powers conferred by section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereaf",
+ "provenance": {
+  "bytes": 336661,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-ntfn-16-2018-d14daecb",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-16-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-ntfn-16-2018-d14daecb-1a1e45955159.pdf",
+  "publication_date": "2018-03-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "1a1e459551597fdd35bb4e030c88f38fdecaad0b6ebb8fb1b65f4fc58daeeb8e",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "16/2018-Central Tax ,dt. 23-03-2018 View (329 KB) देखें (518 KB) Seeks to prescribe the due dates for filing FORM GSTR-3B for the months of April to June, 2018.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-16-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 16/2018-Central Tax ,dt. 23-03-2018 View (329 KB) देखें (518 KB) Seeks to prescribe the due dates for filing FORM GSTR-3B for the months of April to June, 2018.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-03-23. 1 of 1 page(s) carry searchable text (1,690 characters). Registered as Notification 16/2018-Central Tax dated 2018-03-23; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

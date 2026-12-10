@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 433464,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 232,
+  "pages_with_text": 229,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/finance-bill-2026-as-introduced-5c98701714c4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 3 OF 2026 THE FINANCE BILL, 2026 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 1782371,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-bill-2026-as-introduced",
+  "document_type": "Bill",
+  "final_url": "https://www.indiabudget.gov.in/doc/Finance_Bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "BILL as introduced. Not enacted law.",
+  "path": "documents/official/income-tax/2026/finance-bill-2026-as-introduced-5c98701714c4.pdf",
+  "publication_date": "2026",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "5c98701714c4c473bcd097e376124a4c075881836fe92a5fc4615613c09edabf",
+  "title": "Finance Bill, 2026 (Bill No. 3 of 2026) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/doc/Finance_Bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill: Finance Bill, 2026 (Bill No. 3 of 2026) as introduced in Lok Sabha. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2026. 229 of 232 page(s) carry searchable text (433,464 characters)."
+}

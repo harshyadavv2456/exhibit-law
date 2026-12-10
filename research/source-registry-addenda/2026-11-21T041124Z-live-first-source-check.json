@@ -1,0 +1,141 @@
+{
+  "check_time_utc": "2026-11-21T04:11:24Z",
+  "previous_check_utc": "2026-11-21T03:25:23Z",
+  "main_sha": "d2b945ea87fd84be54f4e670f1ef269048a6f688",
+  "tree_sha": "4dc250ab4ce92240ac405c0ce3112f333fe65ec8",
+  "new_official_publications_verified": 0,
+  "new_queue_candidates": 0,
+  "new_verified_pdf_binaries": 0,
+  "actual_lfs_payload_bytes_added": 0,
+  "collector_attempts": 0,
+  "document_retrieval_or_validation_failures": 0,
+  "source_checks": [
+    {
+      "publisher": "Income Tax e-Filing",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "status": "responded",
+      "finding": "Latest dated statutory entries remain Notification 141/2026 (instrument date 04-Nov, posted 06-Nov) and Notification 139/2026 (30-Oct, posted 03-Nov)."
+    },
+    {
+      "publisher": "CBIC Tax Information Portal",
+      "url": "https://taxinformation.cbic.gov.in/",
+      "status": "search-result-responded_direct-open-timeout",
+      "finding": "Search result still surfaced 28-Oct-2026 notification entries; direct homepage and candidate PDF paths could not be fetched."
+    },
+    {
+      "publisher": "CBIC homepage",
+      "url": "https://www.cbic.gov.in/",
+      "status": "responded",
+      "finding": "What's New includes draft Warehousing Operations Regulations, 2026 consultation and older notices; no new dated instrument verified."
+    },
+    {
+      "publisher": "GST Council",
+      "url": "https://gstcouncil.gov.in/press-release",
+      "status": "responded",
+      "finding": "Latest listed press release is 08-Oct-2026 recommendations of the 57th meeting; nonbinding until implemented."
+    },
+    {
+      "publisher": "GST Council Office Memorandum",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2026-11/document_8_0.pdf",
+      "status": "official_text_view_responded_already_queued",
+      "finding": "F.No.1414/Re-constitutionofofficerscommittees/GSTCS/2026, document date 03-Nov-2026; prior-permission hold; not new in this interval."
+    },
+    {
+      "publisher": "Department of Publication eGazette",
+      "url": "https://egazette.gov.in/",
+      "status": "timeout",
+      "finding": "Homepage and direct PDFs for Gazette IDs 278085 and 278098 inaccessible; candidates remain unverified."
+    },
+    {
+      "publisher": "Supreme Court of India",
+      "url": "https://www.sci.gov.in/latest-orders/",
+      "status": "responded_no_records",
+      "finding": "Latest Orders page returned 'No records found'; no tax order body verified."
+    },
+    {
+      "publisher": "ITAT",
+      "url": "https://itat.gov.in/",
+      "status": "search_result_listing_only",
+      "finding": "20-Nov pronouncement list and future cause lists surfaced; no signed individual order body verified."
+    },
+    {
+      "publisher": "Income Tax Department sitemap",
+      "url": "https://www.incometaxindia.gov.in/en/sitemap",
+      "status": "responded",
+      "finding": "Act 1961/2025, Rules 1962/2026, Finance Acts and Finance Bills catalogue families are exposed; original/as-enacted binary not resolved."
+    },
+    {
+      "publisher": "CBIC candidate alternate URLs",
+      "url": "https://taxinformation.cbic.gov.in/view-pdf/1010834/ENG/Notifications; https://taxinformation.cbic.gov.in/view-pdf/1003360/ENG/Circulars",
+      "status": "inaccessible",
+      "finding": "Third-party-derived leads opened directly on official CBIC host but could not be fetched; not queued or classified."
+    }
+  ],
+  "runner_host_tests": [],
+  "workflow": {
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44861729677",
+    "run_number": 994,
+    "attempt": 2,
+    "job_id": 136726947792,
+    "status": "completed",
+    "conclusion": "failure",
+    "steps": 0,
+    "log_error": "404 BlobNotFound",
+    "interpretation": "failed before runner allocation; no collector step ran"
+  },
+  "queue": {
+    "blob_sha": "a49133babaed99e7837a475bb12c6c19bb29dd9c",
+    "blob_bytes": 4496392,
+    "content_available": false,
+    "last_parsed": {
+      "unique": 1018,
+      "direct_pdf_urls": 373,
+      "candidate_urls": 103,
+      "candidate_only": 98,
+      "no_pdf_url": 547,
+      "updated_at_utc": "2026-11-20T14:52:35Z"
+    }
+  },
+  "manifest": {
+    "blob_sha": "66e9d68372efdd89abf30183679bfa7c59648fb8",
+    "blob_bytes": 5309966,
+    "content_available": false,
+    "last_parsed": {
+      "records": 2716,
+      "unique_ids": 2714,
+      "duplicate_ids": 2,
+      "downloaded": 2715,
+      "pending_identity_verification": 1,
+      "declared_bytes_total": 1820669294,
+      "downloaded_status_bytes": 1819847426,
+      "pending_bytes": 821868,
+      "updated_at_utc": "2026-11-20T14:53:26Z"
+    }
+  },
+  "protected_records": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "lfs_oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "pointer_size": 421278,
+      "manifest_status": "downloaded_in_last_parsed_snapshot",
+      "requeued": false,
+      "payload_rehashed": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2f54d09",
+      "lfs_oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "pointer_size": 929515,
+      "manifest_status": "downloaded_in_last_parsed_snapshot",
+      "requeued": false,
+      "payload_rehashed": false
+    }
+  ],
+  "historical_catalogue_findings": [
+    "Official Income Tax Department sitemap exposes Act 1961/2025, Rules 1962/2026, Finance Acts and Finance Bills catalogue families.",
+    "Official section-level Income-tax Act 1961 pages show historical year-specific versions (including 1980 and 1994) and a 2024-amended text; original/as-enacted text and full amendment chain remain unresolved.",
+    "The 1962-versus-2026 Rules comparison utility is a navigation aid, not a substitute for original rules and amendment instruments."
+  ],
+  "coverage_complete": false
+}

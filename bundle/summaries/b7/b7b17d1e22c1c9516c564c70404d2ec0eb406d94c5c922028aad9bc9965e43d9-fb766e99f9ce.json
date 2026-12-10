@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-91-central-tax-english-2020-9cfd94ba-b7b17d1e22c1.pdf",
+   "target_date": "2020-09-01",
+   "target_number": "65/2020 – Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-65-central-tax-english-2020-e1142ead-9a271b757334.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2006,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-12-14",
+  "kind": "Notification",
+  "note": "issued 2020-12-14",
+  "number": "91/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-91-central-tax-english-2020-9cfd94ba-b7b17d1e22c1.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 91/2020 – Central Tax New Delhi, the 14th December, 2020 G.S.R.....(E).– In exercise of the powers conferred by section 168A of the Central Goods and Services Tax Act, 2017 (12 of ",
+ "provenance": {
+  "bytes": 347800,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-91-central-tax-english-2020-9cfd94ba",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-91-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-91-central-tax-english-2020-9cfd94ba-b7b17d1e22c1.pdf",
+  "publication_date": "2020-12-14",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b7b17d1e22c1c9516c564c70404d2ec0eb406d94c5c922028aad9bc9965e43d9",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "91/2020-Central Tax dated 14.12.2020 View (340 KB) View (1057 KB) Seeks to extend the due dates for compliances and actions in respect of anti-profiteering measures under GST till 31.03.2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-91-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 91/2020-Central Tax dated 14.12.2020 View (340 KB) View (1057 KB) Seeks to extend the due dates for compliances and actions in respect of anti-profiteering measures under GST till 31.03.2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-12-14. 1 of 1 page(s) carry searchable text (2,006 characters). Registered as Notification 91/2020-Central Tax dated 2020-12-14; status: issued_instrument. It amends 65/2020 – Central Tax of 2020-09-01. Historical reference copy: not the law in force after its consolidation date."
+}

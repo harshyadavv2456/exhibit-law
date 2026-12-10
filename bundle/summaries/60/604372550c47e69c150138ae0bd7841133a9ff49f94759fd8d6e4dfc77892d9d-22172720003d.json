@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11940,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/egazette-cg-dl-e-01052026-272190-604372550c47.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3067 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 30 अप्रैल, 2026 सं. 01/2026- एकीक ृ त कर (िर) सा.का.जन. 327(अ).— एकीक ृ त माल और सेिा कर अजधजनयम, 2017 (2017 का 13) की धारा ",
+ "provenance": {
+  "bytes": 721064,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-01052026-272190",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/272190.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2026/egazette-cg-dl-e-01052026-272190-604372550c47.pdf",
+  "publication_date": "01-May-2026",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "604372550c47e69c150138ae0bd7841133a9ff49f94759fd8d6e4dfc77892d9d",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "GST notification to align with changes in First Schedule",
+  "url": "https://egazette.gov.in/WriteReadData/2026/272190.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: GST notification to align with changes in First Schedule. Issued by Ministry of Finance / GST authorities, Government of India. Published 01-May-2026. 6 of 6 page(s) carry searchable text (11,940 characters). Historical reference copy: not the law in force after its consolidation date."
+}

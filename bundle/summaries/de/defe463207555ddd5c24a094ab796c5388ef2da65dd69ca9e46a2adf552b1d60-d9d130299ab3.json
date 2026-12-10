@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3226,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular15-2016-0e659927-defe46320755.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 15/2016 F.No.279/Mise/140/2015/ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 19'' May, 2016 Subject: Additional Depreciation u/s 32(1)(iia) of the Income Tax Act, 1961 -reg. An assessee, engaged in the business of manufacture or production of an article or thing, is eligible to claim additional depreciation under clause (iia",
+ "provenance": {
+  "bytes": 2273684,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular15-2016-0e659927",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular15_2016.pdf/0d44cf70-bfa2-dc41-8212-d77493861b61",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular15-2016-0e659927-defe46320755.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "defe463207555ddd5c24a094ab796c5388ef2da65dd69ca9e46a2adf552b1d60",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular15_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular15_2016.pdf/0d44cf70-bfa2-dc41-8212-d77493861b61"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular15_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,226 characters). Historical reference copy: not the law in force after its consolidation date."
+}

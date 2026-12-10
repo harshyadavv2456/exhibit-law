@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1942,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-third-protocol-amending-india-singapore-dtaa-comes-force-23-3-2017-e3fc8df9-207b502caa93.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 23rd March, 2017. Press Release Third Protocol Amending India-Singapore DTAA Comes into Force The Third Protocol amending India -Singapore Double Taxation Avoidance Agreement (DTAA) which was signed on 30th December, 2016 has entered into force on 27th February 2017. The same has been notified in",
+ "provenance": {
+  "bytes": 219127,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-third-protocol-amending-india-singapore-dtaa-comes-force-23-3-2017-e3fc8df9",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Third-Protocol-Amending-India-Singapore-DTAA-Comes-Force-23-3-2017.pdf/a9747c6b-3531-2aa7-1259-e4df151345e0",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-third-protocol-amending-india-singapore-dtaa-comes-force-23-3-2017-e3fc8df9-207b502caa93.pdf",
+  "publication_date": "2017-03-23",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "207b502caa9328ea6ca2bc7b6d86c68cd8c0b24c79f8aad0cf9bea986cf5a259",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Third-Protocol-Amending-India-Singapore-DTAA-Comes-Force-23-3-2017.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Third-Protocol-Amending-India-Singapore-DTAA-Comes-Force-23-3-2017.pdf/a9747c6b-3531-2aa7-1259-e4df151345e0"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: Third-Protocol-Amending-India-Singapore-DTAA-Comes-Force-23-3-2017.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2017-03-23. 1 of 1 page(s) carry searchable text (1,942 characters). Historical reference copy: not the law in force after its consolidation date."
+}

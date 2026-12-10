@@ -1,0 +1,69 @@
+{
+  "checked_at_ist": "2026-11-27T04:08:02+05:30",
+  "source_check_type": "official-source discovery; not runner-side transport or media validation",
+  "newly_text_identity_checked": [
+    {
+      "gazette_id": "CG-DL-E-25112026-278168",
+      "instrument": "Income-tax (Removal of Difficulties) Order, 2026",
+      "notification": "153/2026",
+      "so": "S.O. 6385(E)",
+      "publication_date": "2026-11-25",
+      "effective_date": "2026-11-25 (date of publication)",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278168.pdf",
+      "source_status": "Official PDF text extracted and identity checked by web reader; raw binary, PDF signature, independent first-page parse, final redirect, size, SHA-256 and LFS object not validated.",
+      "archival_status": "pending media verification"
+    }
+  ],
+  "official_gazette_listing_candidates": [
+    {
+      "gazette_id": "CG-DL-E-25112026-278173",
+      "publication_date": "2026-11-25",
+      "official_listing": "https://egazette.gov.in/",
+      "title_as_listed": "Ministry of Finance — Notification no 08 by 2026 dated 25 November",
+      "secondary_metadata_lead": "CGST (Second Amendment) Rules, 2026",
+      "classification": "pending official PDF identity"
+    },
+    {
+      "gazette_id": "CG-DL-E-25112026-278172",
+      "publication_date": "2026-11-25",
+      "official_listing": "https://egazette.gov.in/",
+      "title_as_listed": "Ministry of Finance — Corrigenda to notification 5 2026 dated 26 October",
+      "classification": "pending exact contents"
+    },
+    {
+      "gazette_id": "CG-DL-E-18112026-278035",
+      "publication_date": "2026-11-18",
+      "official_listing": "https://egazette.gov.in/",
+      "title_as_listed": "CBIC corrigenda to CGST Amendment rules 2026 dated 26 October",
+      "classification": "pending binary; official direct PDF retrieval timed out"
+    }
+  ],
+  "status": {
+    "new_pdf_archived": 0,
+    "actual_lfs_bytes_added": 0,
+    "queue_items_added": 0,
+    "manifest_records_added": 0,
+    "historical_catalogue_families_reconciled": 0,
+    "workflow_run_observed": false,
+    "runner_host_probes": 0
+  },
+  "live_blob_sha_at_read": {
+    "research/download-queue.json": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "research/download-manifest.json": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "research/source-registry.json": "7b164880eb5a55d87ef77d8dd49fad4a789867f4"
+  },
+  "last_parsed_checkpoint_only": {
+    "timestamp": "2026-11-25T12:11:52Z",
+    "queue_unique_ids": 1038,
+    "manifest_records": 2716,
+    "manifest_unique_document_ids": 2714,
+    "manifest_duplicate_records": 2,
+    "manifest_downloaded_status": 2715,
+    "manifest_pending": 1,
+    "note": "Prior checkpoint values; not refreshed from current large JSON, and not actual LFS payload verification."
+  },
+  "references": {
+    "run_report": "research/reports/2026/11/27/20261127T0408Z-live-first-new-official-tax-law-discovery.md",
+    "latest_checkpoint": "research/LATEST.md"
+  }
+}

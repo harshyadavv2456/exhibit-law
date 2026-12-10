@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12228,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 38,
+  "pages_with_text": 37,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "File No: DGSYS/APP/CZU/RGMO/1/2025-ACES/GST O/o-ADG-DGS-ZU-CHENNAI-Part(1) Dated: as e-signed ADVISORY NO. 07/2026 – HSNS Declaration Filing Procedure Sub: HSNS Cess - HSNS Declaration (Addition, Change and Disposal of machines) Filing Procedure in the CBIC Taxpayer’s portal – Regarding. ***** Attention is invited to The Health Security se National Security Cess (HSNS Cess) Act, 2025 notified on 1",
+ "provenance": {
+  "bytes": 4771260,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-10388b59325c4233",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/AdvisoryNo. 07_2026HSNSAMENDMENT DECLARATION.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/931d783c7d9a/10388b59325c4233_Please_Click_here_for_Advisory.pdf",
+  "sha256": "10388b59325c423328eb694a7ac115ae87f3b8406727667878c107f466607bcc",
+  "title": "Please Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/AdvisoryNo. 07_2026HSNSAMENDMENT DECLARATION.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Please Click here for Advisory.. 37 of 38 page(s) carry searchable text (12,228 characters)."
+}

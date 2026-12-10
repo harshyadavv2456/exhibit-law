@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 18116,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-99-pb-2025-2026-02-03-df3f6b4049df.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GSTAT Single Bench Court No. 3 NAPA/99/PB/2025 DG ANTI PROFITEERING, DIRECTOR GENERAL OF ANTI- PROFITEERING, DGAP .............Appellant Versus C.G. FOODS .............Respondent Counsel for Appellant Counsel for Respondent Hon’ble Sh. Anil Kumar Gupta, Member (Technical) Form GST APL-04A [See rules 113(1) & 115] Summary of the order and demand after issue of order by the GST Appellate Tribunal wh",
+ "provenance": {
+  "bytes": 264034,
+  "category": "case-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.naa.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstat-naa-final-order-napa-99-pb-2025-2026-02-03",
+  "document_type": "Substantive GSTAT final order — anti-profiteering jurisdiction",
+  "final_url": "https://www.naa.gov.in/docs/1770190453C.G%20Foods%20Final%20Order%2003.02.2026.pdf",
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-99-pb-2025-2026-02-03-df3f6b4049df.pdf",
+  "publication_date": "2026-02-04",
+  "sha256": "df3f6b4049df398d9334fab021b113b2ef0d277d98f6cf9cbed9e4d4557734bf",
+  "title": "GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/99/PB/2025 for C.G. Foods, dated 2026-02-03 (official order-body PDF unresolved)",
+  "url": "https://www.naa.gov.in/docs/1770190453C.G%20Foods%20Final%20Order%2003.02.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Substantive GSTAT final order — anti-profiteering jurisdiction: GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/99/PB/2025 for C.G. Foods, dated 2026-02-03 (official order-body PDF unresolved). Published 2026-02-04. 8 of 8 page(s) carry searchable text (18,116 characters)."
+}

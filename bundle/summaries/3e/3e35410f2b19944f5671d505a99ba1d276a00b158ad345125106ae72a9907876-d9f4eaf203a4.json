@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2209,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2005/incometax-notification-so125-2005-874aebdf-3e35410f2b19.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2 THE GAZETTE OF INDIA: EXTRAORDINARY MINISTRY OF FINANCE (Department of Revenue) (FOREIGN TAX DMSION) NOTIFICA:rION New Delhi, the 2nd February, 2005 (INCOME~ [PARTll-&lc. J(n)] S.O. 125(E).-Whereas the Convention between the Government of the Republic of India and Republic of Philippines for the avoidance of double taxation and the prevention of fiscal evasion with respect to taxes on income tha",
+ "provenance": {
+  "bytes": 30586,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-notification-so125-2005-874aebdf",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification-so125-2005.pdf/af223b9d-9533-2e50-5220-ff66ccf8db5a",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2005/incometax-notification-so125-2005-874aebdf-3e35410f2b19.pdf",
+  "publication_date": "2005",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3e35410f2b19944f5671d505a99ba1d276a00b158ad345125106ae72a9907876",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "notification-so125-2005.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification-so125-2005.pdf/af223b9d-9533-2e50-5220-ff66ccf8db5a"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: notification-so125-2005.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2005. 1 of 1 page(s) carry searchable text (2,209 characters). Historical reference copy: not the law in force after its consolidation date."
+}

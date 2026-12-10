@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1801,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-press-release-signing-of-bilateral-advance-pricing-agreements-with-united-k-1d73-afb878123629.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes PRESS RELEASE New Delhi, 1st February, 2016 Sub: Signing of bilateral Advance Pricing Agreements (APAs) with United Kingdom The Central Board of Direct Taxes (CBDT) has entered into two bilateral Advance Pricing Agreements (APAs) with United Kingdom on 29 th January, 2016. With this signing, CBDT has conclu",
+ "provenance": {
+  "bytes": 97650,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-signing-of-bilateral-advance-pricing-agreements-with-united-k-1d73ee27",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Signing-of-bilateral-Advance-Pricing-Agreements-with-United-Kingdom-01-02-2016.pdf/62b5146d-6b55-26c4-6286-1054c370b587",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-press-release-signing-of-bilateral-advance-pricing-agreements-with-united-k-1d73-afb878123629.pdf",
+  "publication_date": "2016-02-01",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "afb878123629b97dbd42c4f9b15fe2562bceca51aed0503af7034216a334ecc9",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Press-Release-Signing-of-bilateral-Advance-Pricing-Agreements-with-United-Kingdom-01-02-2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Signing-of-bilateral-Advance-Pricing-Agreements-with-United-Kingdom-01-02-2016.pdf/62b5146d-6b55-26c4-6286-1054c370b587"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-Release-Signing-of-bilateral-Advance-Pricing-Agreements-with-United-Kingdom-01-02-2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016-02-01. 1 of 1 page(s) carry searchable text (1,801 characters). Historical reference copy: not the law in force after its consolidation date."
+}

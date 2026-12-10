@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3196,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-140-faqs-58b89b68-735c5fce1b94.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 140 (Earlier Form No. 26Q) Page 1 of 2 Form No. 140 – Frequently Asked Questions Quarterly statement of Deduction of Tax under section 397(3)(b) of the Income-tax Act, 2025 in respect of payments made other than salary to resident deductee Name of form as per I.T. Rules, 1962 26Q Name of form as per I.T. Rules, 2026 140 Corresponding section of I.T. Act, 1961 200(3) Corresponding section ",
+ "provenance": {
+  "bytes": 532207,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-140-faqs-58b89b68",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-140-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-140-faqs-58b89b68-735c5fce1b94.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "735c5fce1b94cd6d9d66eaed3499b3c5fabda2a8ce91c1d6d103d6d94fd8e746",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "140 26Q. Quarterly statement of deduction of tax under section 397(3)(b) in respect of payments made other than salary for the quarter ended…………………………(June/September/December/March) ………………. (Tax Year)] click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-140-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 140 26Q. Quarterly statement of deduction of tax under section 397(3)(b) in respect of payments made other than salary for the quarter ended…………………………(June/September/December/March) ………………. (Tax Year)] click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,196 characters). Historical reference copy: not the law in force after its consolidation date."
+}

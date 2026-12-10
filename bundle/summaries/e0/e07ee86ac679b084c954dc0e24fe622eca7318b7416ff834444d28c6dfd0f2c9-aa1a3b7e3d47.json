@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 22877,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Tweet FAQs The tweets received by askGST_GoI handle were scrutinized and developed into a short FAQ of 100 tweets. It should be noted that the tweets received or the replies quoted are only for educational and guidance purposes and do not hold any legal validity. S. No. Questions / Tweets Received Replies Registration 1. Does aggregate turnover include value of inward supplies received on which RC",
+ "provenance": {
+  "bytes": 403873,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-e07ee86ac679b084",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/faq-manual/faqs-cbec-twitter-handle.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/5f8887696940/e07ee86ac679b084_document.pdf",
+  "sha256": "e07ee86ac679b084c954dc0e24fe622eca7318b7416ff834444d28c6dfd0f2c9",
+  "title": "ट्विटर पर पूछे गए प्रश्नों के उत्तर",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/faq-manual/faqs-cbec-twitter-handle.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ट्विटर पर पूछे गए प्रश्नों के उत्तर. 9 of 9 page(s) carry searchable text (22,877 characters)."
+}

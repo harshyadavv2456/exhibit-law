@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2828,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-02122024-259090-fd22287b9731.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7793 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अधिसूचना नई दिल् ली, 2 दिसम् बर, 4202 का.आ. 5187(अ).—आयकर जनयमािाली, 1962 के जनयम 5ग और 5ङ के साथ पठित आयकर अजध",
+ "provenance": {
+  "bytes": 490591,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-02122024-259090",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/259090.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-02122024-259090-fd22287b9731.pdf",
+  "publication_date": "02-Dec-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "fd22287b97310affbbd85a83cf805c5f6d8a1aa0ae6f5c72ef96cc6b5cbd1f87",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 35(1)(ii) of the Income Tax Act, 1961 in the case of International Institute of Information Technology, Hyderabad",
+  "url": "https://egazette.gov.in/WriteReadData/2024/259090.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 35(1)(ii) of the Income Tax Act, 1961 in the case of International Institute of Information Technology, Hyderabad. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 02-Dec-2024. 2 of 2 page(s) carry searchable text (2,828 characters). Historical reference copy: not the law in force after its consolidation date."
+}

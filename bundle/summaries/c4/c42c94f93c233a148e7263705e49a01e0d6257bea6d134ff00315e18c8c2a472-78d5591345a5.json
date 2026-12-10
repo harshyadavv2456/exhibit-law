@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2127,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-11-19",
+  "kind": "Notification",
+  "note": "issued 2024-11-19",
+  "number": "DGIT(Systems) Notification No. 06/2024",
+  "path": "documents/official/notifications/income-tax/2024/dgit-systems-notification-6-2024-electronic-forms-c42c94f93c23.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 30/DGIT(S)BLR/e-Filing Notification/Forms/2024 Government of India Ministry of Finance Central Board of Direct Tax Directorate of Income Tax (Systems) Notification No.06/2024 Dated: 19-11-2024 **** Specifying Forms prescribed in Appendix-II of the Income Tax Rules 1962, to be furnished electronically under sub-rule (1) and sub-rule (2) of Rule 131 of the Income­ tax Rules, 1962, In exercise",
+ "provenance": {
+  "bytes": 643859,
+  "collection_permission": "public_official_document",
+  "document_id": "dgit-systems-notification-6-2024-electronic-forms",
+  "document_type": "notification-procedure",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-11/notification-6-2024-19-11-24.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Procedural notification by DGIT(Systems), not a CBDT Gazette notification. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 643859 bytes, SHA-256 c42c94f93c233a148e7263705e49a01e0d6257bea6d134ff00315e18c8c2a472; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2024/dgit-systems-notification-6-2024-electronic-forms-c42c94f93c23.pdf",
+  "publication_date": "2024-11-19",
+  "publisher": "Directorate of Income Tax (Systems), CBDT",
+  "sha256": "c42c94f93c233a148e7263705e49a01e0d6257bea6d134ff00315e18c8c2a472",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "DGIT(Systems) Notification No. 06/2024 dated 19.11.2024 — forms in Appendix II to be furnished electronically (Forms 42, 43 etc.)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-11/notification-6-2024-19-11-24.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-procedure: DGIT(Systems) Notification No. 06/2024 dated 19.11.2024 — forms in Appendix II to be furnished electronically (Forms 42, 43 etc.). Issued by Directorate of Income Tax (Systems), CBDT. Published 2024-11-19. 2 of 2 page(s) carry searchable text (2,127 characters). Registered as Notification DGIT(Systems) Notification No. 06/2024 dated 2024-11-19; status: issued_instrument."
+}

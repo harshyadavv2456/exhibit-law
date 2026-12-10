@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 22877,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-faqs-cbec-twitter-handle-88673d4a-e07ee86ac679.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Tweet FAQs The tweets received by askGST_GoI handle were scrutinized and developed into a short FAQ of 100 tweets. It should be noted that the tweets received or the replies quoted are only for educational and guidance purposes and do not hold any legal validity. S. No. Questions / Tweets Received Replies Registration 1. Does aggregate turnover include value of inward supplies received on which RC",
+ "provenance": {
+  "bytes": 403873,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-faqs-cbec-twitter-handle-88673d4a",
+  "document_type": "guidance (CBIC FAQ)",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/faq-manual/faqs-cbec-twitter-handle.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2026/cbic-faqs-cbec-twitter-handle-88673d4a-e07ee86ac679.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e07ee86ac679b084c954dc0e24fe622eca7318b7416ff834444d28c6dfd0f2c9",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "ट्विटर पर पूछे गए प्रश्नों के उत्तर",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/faq-manual/faqs-cbec-twitter-handle.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance (CBIC FAQ): ट्विटर पर पूछे गए प्रश्नों के उत्तर. Issued by Central Board of Indirect Taxes and Customs, Government of India. 9 of 9 page(s) carry searchable text (22,877 characters). Historical reference copy: not the law in force after its consolidation date."
+}

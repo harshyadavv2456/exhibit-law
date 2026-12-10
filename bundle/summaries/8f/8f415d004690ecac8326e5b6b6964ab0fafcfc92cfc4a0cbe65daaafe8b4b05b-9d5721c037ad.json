@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2622,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2021/gstcouncil-notification-20-2021-central-tax-8f415d004690.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 20/2021 – Central Tax New Delhi, the 1st June, 2021 G.S.R.....(E).— In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 309930,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-20-2021-central-tax",
+  "document_type": "notification",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-20-central-tax-english-2021.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/gstcouncil-notification-20-2021-central-tax-8f415d004690.pdf",
+  "publication_date": "2021",
+  "publisher": "GST Council (CBIC notification)",
+  "sha256": "8f415d004690ecac8326e5b6b6964ab0fafcfc92cfc4a0cbe65daaafe8b4b05b",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "Notification 20/2021-Central Tax: GSTR-1 late fee",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-20-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification 20/2021-Central Tax: GSTR-1 late fee. Issued by GST Council (CBIC notification). Published 2021. 2 of 2 page(s) carry searchable text (2,622 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 226884,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 140,
+  "pages_with_text": 140,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2021/vkc-footsteps-india-2021-09-13-5ebd149afb8e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "1 Reportable IN THE SUPREME COURT OF INDIA CIVIL APPELLATE/ORIGINAL JURISDICTION Civil Appeal No 4810 of 2021 Union of India & Ors. ....Appellants Versus VKC Footsteps India Pvt Ltd. .... Respondents With Civil Appeal No 4809 of 2021 With Civil Appeal No 4811 of 2021 With Civil Appeal No 4807 of 2021 With Civil Appeal No 4767 of 2021 With Civil Appeal No 4804 of 2021",
+ "provenance": {
+  "bytes": 774450,
+  "collection_permission": "public_official_document",
+  "document_id": "vkc-footsteps-india-2021-09-13",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2020/24110/24110_2020_33_1502_29954_Judgement_13-Sep-2021.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Supreme Court GST judgment on refund of accumulated ITC/inverted duty structure; preserve the holding and subsequent amendment history.",
+  "path": "documents/official/case-law/2021/vkc-footsteps-india-2021-09-13-5ebd149afb8e.pdf",
+  "publication_date": "2021-09-13",
+  "publisher": "Supreme Court of India",
+  "sha256": "5ebd149afb8e49ac060a73a65788dc930d1bf0c974aea63a39d8804f43493a64",
+  "source_page_url": "https://www.sci.gov.in/",
+  "title": "Union of India & Ors. v. VKC Footsteps India Pvt. Ltd.",
+  "url": "https://api.sci.gov.in/supremecourt/2020/24110/24110_2020_33_1502_29954_Judgement_13-Sep-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Union of India & Ors. v. VKC Footsteps India Pvt. Ltd.. Issued by Supreme Court of India. Published 2021-09-13. 140 of 140 page(s) carry searchable text (226,884 characters)."
+}

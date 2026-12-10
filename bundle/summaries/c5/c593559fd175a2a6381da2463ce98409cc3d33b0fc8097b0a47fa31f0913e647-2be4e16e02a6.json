@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5527,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 78/52/2018-GST Page 1 of 4 F. No. CBEC-20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, Dated the 31st December, 2018 To, The Principal Chief Commissioners/ Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All)/ The Principal Directors General/ Director",
+ "provenance": {
+  "bytes": 114848,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-c593559fd175a2a6",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_78-52-2018_Export_Services.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/bd85d3521174/c593559fd175a2a6_Circular_78-52-2018_Export_Services.pdf",
+  "sha256": "c593559fd175a2a6381da2463ce98409cc3d33b0fc8097b0a47fa31f0913e647",
+  "title": "Circular_78-52-2018_Export_Services",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_78-52-2018_Export_Services.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_78-52-2018_Export_Services. 4 of 4 page(s) carry searchable text (5,527 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 27431,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-08102024-257758-bdd1552a54c5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6497 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अधिसूचना नई दिल् ली, 8 अक् तूबर, 2024 संख् या 05/2024-क े न्‍द रीय कर (िर) सा.का.जन. 611(अ).—क े न्‍द रीय माल एिं सेिाकर अजधजनयम, 2017 (2017 का ",
+ "provenance": {
+  "bytes": 1846266,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-08102024-257758",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/257758.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-08102024-257758-bdd1552a54c5.pdf",
+  "publication_date": "08-Oct-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "bdd1552a54c5383affc834a9d6f69859a62b1b41a438a2364547d5fe974dfa3b",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Implementation of Decisions of 54th GST Council meeting",
+  "url": "https://egazette.gov.in/WriteReadData/2024/257758.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Implementation of Decisions of 54th GST Council meeting. Issued by Ministry of Finance / GST authorities, Government of India. Published 08-Oct-2024. 12 of 12 page(s) carry searchable text (27,431 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1547,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-2-2019-e4b63929-f0dbe236d57d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "SECTION 56 OF THE INCOME-TAX ACT, 1961 - INCOME FROM OTHER SOURCES - WITHDRAWAL OF CIRCULAR NO. 10/2018 DATED 31-12-2018 ON APPLICABILITY OF SECTION 56(2)(viia) OF THE INCOME-TAX ACT, 1961 FOR ISSUE OF SHARES BY A COMPANY IN WHICH PUBLIC ARE NOT SUBSTANTIALY INTERESTED CIRCULAR NO. 02/2019[F.NO. 173/616/2018-ITA-I], DATED 4-1-2019 Reference is invited to the Circular No. 10/2018 dated 31-12-2018 o",
+ "provenance": {
+  "bytes": 48822,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-2-2019-e4b63929",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR_2_2019.pdf/acf18538-470e-5e44-d6e3-64c8cc610978",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-2-2019-e4b63929-f0dbe236d57d.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f0dbe236d57d021309e57c6b18a980ad3aba316750b9974e156358b60cdd3d3c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR_2_2019.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR_2_2019.pdf/acf18538-470e-5e44-d6e3-64c8cc610978"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CIRCULAR_2_2019.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,547 characters). Historical reference copy: not the law in force after its consolidation date."
+}

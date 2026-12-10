@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8320,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-30102026-277530-tariff-value-candidate-83b4c7554efd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8292 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्व विभाग) (क ें द्रीय अप्रत्यक्ष कर एिं सीमा शुल्क बोर्ड) अविसूचना नई दिल्ली, 30 अक्‍ तूबर,‍2026 सं. 89/2026-सीमा शुल्क (गै.टै.) का.आ. 5914(अ).—‍सीमा शुल्",
+ "provenance": {
+  "bytes": 734252,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-cg-dl-e-30102026-277530-tariff-value-candidate",
+  "document_type": "Customs tariff-value notification (full-document identity verified within Gazette issue)",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277530.pdf",
+  "legal_status_note": "Official Gazette issue 277530 first-page identity verified; full PDF text matched Notification No. 89/2026-Customs (N.T.), S.O. 5914(E), and tariff-value content. Actual PDF: 734,252 bytes; SHA-256 83b4c7554efde3453725784cdffe5277833ada14cf7e98263e01fd89eb4615c7; LFS pointer OID and size match. No effective date is asserted here.",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-30102026-277530-tariff-value-candidate-83b4c7554efd.pdf",
+  "publication_date": "2026-10-30",
+  "sha256": "83b4c7554efde3453725784cdffe5277833ada14cf7e98263e01fd89eb4615c7",
+  "title": "Notification No. 89/2026-Customs (N.T.), S.O. 5914(E) — tariff-value notification (Official Gazette 277530)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277530.pdf"
+ },
+ "schema": 1,
+ "summary": "Customs tariff-value notification (full-document identity verified within Gazette issue): Notification No. 89/2026-Customs (N.T.), S.O. 5914(E) — tariff-value notification (Official Gazette 277530). Published 2026-10-30. 5 of 5 page(s) carry searchable text (8,320 characters)."
+}

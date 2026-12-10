@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1298,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-08-01",
+  "kind": "Notification",
+  "note": "issued 2022-08-01",
+  "number": "17/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-17-2022-ct-hindi-af5fb91a-0d3935e2edfc.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग II, खंड 3, उऩखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्राऱय (राजस्ि विभाग) केन्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अधधसूचना सं.- 17/2022-केन्द्रीय कर नई ददल्ऱी, तारीख 1 अगस्त, 2022 सा.का.नन.…… (अ).- क ें द्रीम भार एवं सेवा कय ननमभ, 2017 के ननमभ 48 के उऩ -ननमभ (4) के तहत प्रदत्त शक्ततमों का प्रमोग कयते हुए, सयकाय, ऩरयषद् की ससपारयशों ऩय , बायत सयकाय, ववत्त भंत्र",
+ "provenance": {
+  "bytes": 179902,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-17-2022-ct-hindi-af5fb91a",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/17-2022-ct-hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-17-2022-ct-hindi-af5fb91a-0d3935e2edfc.pdf",
+  "publication_date": "2022-08-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "0d3935e2edfcf64e2c7ec410229a8637ab49544bb158083819b85e73e938d32a",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "17/2022- Central Tax, dated 01.08.2022 View (200 KB) View (176 KB) Seeks to implement e-invoicing for the taxpayers having aggregate turnover exceeding Rs. 10 Cr from 01st October, 2022.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/17-2022-ct-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 17/2022- Central Tax, dated 01.08.2022 View (200 KB) View (176 KB) Seeks to implement e-invoicing for the taxpayers having aggregate turnover exceeding Rs. 10 Cr from 01st October, 2022.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-08-01. 1 of 1 page(s) carry searchable text (1,298 characters). Registered as Notification 17/2022- Central Tax dated 2022-08-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

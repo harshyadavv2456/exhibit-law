@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3505,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/egazette-live-cg-dl-e-01112026-277574-candidate-f846b21a4f58.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8335 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय अप्रत्यक्ष कर एिं सीमा िुल्क बोडड) अजधसूचना नई दिल्ली, 1 निम् बर, 2026 [सं. 90/2026-सीमा िुल्क (गै.टे.)] सा.का.जन. 965(अ).— सीमा शुल",
+ "provenance": {
+  "bytes": 658880,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-live-cg-dl-e-01112026-277574-candidate",
+  "document_type": "Official Gazette catalogue candidate; likely Customs-regulations amendment, exact instrument and operative text pending official PDF",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277574.pdf",
+  "path": "documents/official/official-law/2026/egazette-live-cg-dl-e-01112026-277574-candidate-f846b21a4f58.pdf",
+  "publication_date": "2026-11-01",
+  "sha256": "f846b21a4f580779c1de39251349f63bba19564164b803df6762b25d2af07e46",
+  "title": "Gazette 277574 — Ministry of Finance listing: Sea Cargo Manifest and Transshipment (full title and instrument identity pending official PDF)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277574.pdf"
+ },
+ "schema": 1,
+ "summary": "Official Gazette catalogue candidate; likely Customs-regulations amendment, exact instrument and operative text pending official PDF: Gazette 277574 — Ministry of Finance listing: Sea Cargo Manifest and Transshipment (full title and instrument identity pending official PDF). Published 2026-11-01. 2 of 2 page(s) carry searchable text (3,505 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2201,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-hncircular-12-2016-f883dac6-21b0085ac911.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "आयकर अधिनियम, 1961 की िारा 36(1)(vii) सहपठित िारा 36(2) के अंतर्गत अशोध्य ऋण की कटौती के दावे की स्वीकायगता पररपत्र संख्या 12/2016 [F .NO.279/MISC./140/2015-ITJ], ठदिांक 30-5-2016 क ें द्रीय प्रत्यक्ष कर बोर्ड को करदाता के खातों में वसूली न ककए जा सकने वाले के रूप में बट्टे खाते में र्ाले गए खराब ऋणों की स्वीकायडता के मुद्दे पर अपील दायर करने/मुकदमा चलाने के संबंध में प्रस्ताव प्राप्त हुए हैं। यह ",
+ "provenance": {
+  "bytes": 93323,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular-12-2016-f883dac6",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular-12-2016.pdf/31215b4f-4a09-a50b-852c-c80c1fbe9f2c",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-hncircular-12-2016-f883dac6-21b0085ac911.pdf",
+  "publication_date": "2016",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "21b0085ac911dd9da0ebff90d67fdaeecb3eb6d4c58c91b8b0be8377da46e8ac",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HnCircular-12-2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular-12-2016.pdf/31215b4f-4a09-a50b-852c-c80c1fbe9f2c"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: HnCircular-12-2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016. 2 of 2 page(s) carry searchable text (2,201 characters). Historical reference copy: not the law in force after its consolidation date."
+}

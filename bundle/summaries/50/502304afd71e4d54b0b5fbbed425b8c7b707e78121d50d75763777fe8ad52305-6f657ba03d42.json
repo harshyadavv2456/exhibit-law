@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 34102,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 18,
+  "pages_with_text": 18,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-07-30",
+  "kind": "Notification",
+  "note": "issued 2020-07-30",
+  "number": "60/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-60-central-tax-english-2020-90555c9a-502304afd71e.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 60/2020 – Central Tax New Delhi, the 30th July, 2020 G.S.R…(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), th",
+ "provenance": {
+  "bytes": 451046,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-60-central-tax-english-2020-90555c9a",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-60-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-60-central-tax-english-2020-90555c9a-502304afd71e.pdf",
+  "publication_date": "2020-07-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "502304afd71e4d54b0b5fbbed425b8c7b707e78121d50d75763777fe8ad52305",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "60/2020-Central Tax, dated. 30.07.2020 View (441 KB) View (489 KB) Seeks to make Ninth amendment (2020) to CGST Rules",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-60-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 60/2020-Central Tax, dated. 30.07.2020 View (441 KB) View (489 KB) Seeks to make Ninth amendment (2020) to CGST Rules. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-07-30. 18 of 18 page(s) carry searchable text (34,102 characters). Registered as Notification 60/2020-Central Tax dated 2020-07-30; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

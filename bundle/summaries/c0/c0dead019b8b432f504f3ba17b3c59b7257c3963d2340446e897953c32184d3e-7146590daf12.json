@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 75352,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 59,
+  "pages_with_text": 59,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2023/pcit-v-abhisar-buildwell-2023-04-24-c0dead019b8b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 6580 OF 2021 Principal Commissioner of Income Tax, Central-3 …Appellant Versus Abhisar Buildwell P. Ltd. …Respondent Connected Appeals filed by the Revenue CIVIL APPEAL NO. 4264 OF 2018 CIVIL APPEAL NO. 2648 OF 2020 CIVIL APPEAL NO. 6585 OF 2021 CIVIL APPEAL NO.3044 OF 2023 (@ S.L.P.(CIVIL) NO. 8453 OF 2023 @ DI",
+ "provenance": {
+  "bytes": 220609,
+  "collection_permission": "public_official_document",
+  "document_id": "pcit-v-abhisar-buildwell-2023-04-24",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2020/19437/19437_2020_4_1501_43795_Judgement_24-Apr-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Supreme Court judgment as uploaded by the Court (official copy). Check later larger-bench rulings, reviews and statutory amendments before relying on it.",
+  "path": "documents/official/case-law/2023/pcit-v-abhisar-buildwell-2023-04-24-c0dead019b8b.pdf",
+  "publication_date": "2023-04-24",
+  "publisher": "Supreme Court of India",
+  "sha256": "c0dead019b8b432f504f3ba17b3c59b7257c3963d2340446e897953c32184d3e",
+  "source_page_url": "https://www.sci.gov.in/judgements-judgement-date/",
+  "title": "Principal Commissioner of Income Tax, Central-3 v. Abhisar Buildwell P. Ltd. — Supreme Court judgment (s.153A, incriminating material)",
+  "url": "https://api.sci.gov.in/supremecourt/2020/19437/19437_2020_4_1501_43795_Judgement_24-Apr-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Principal Commissioner of Income Tax, Central-3 v. Abhisar Buildwell P. Ltd. — Supreme Court judgment (s.153A, incriminating material). Issued by Supreme Court of India. Published 2023-04-24. 59 of 59 page(s) carry searchable text (75,352 characters). Historical reference copy: not the law in force after its consolidation date."
+}

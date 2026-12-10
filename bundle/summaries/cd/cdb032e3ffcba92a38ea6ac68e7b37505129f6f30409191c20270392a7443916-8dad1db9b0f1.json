@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3218,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-39-2016-ff57fd90-cdb032e3ffcb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 39/2016 F.No.279/Misc./140/2015/ITJ Government of India Ministry of Finance Central Board of Direct Taxes ****** New Delhi, Dated 29th November, 2016 Subject: Transport, Power and Interest subsidies received by an Industrial Undertaking- Eligibility for deduction under sections 80-IB, 80-IC etc., of the Income-tax Act, 1961- Reg. ****** The issue whether revenue receipts such as trans",
+ "provenance": {
+  "bytes": 602281,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-39-2016-ff57fd90",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_39_2016.pdf/fb1341a6-5eec-1f2e-d01c-d159754e5b6c",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-39-2016-ff57fd90-cdb032e3ffcb.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "cdb032e3ffcba92a38ea6ac68e7b37505129f6f30409191c20270392a7443916",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_39_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_39_2016.pdf/fb1341a6-5eec-1f2e-d01c-d159754e5b6c"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_39_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,218 characters). Historical reference copy: not the law in force after its consolidation date."
+}

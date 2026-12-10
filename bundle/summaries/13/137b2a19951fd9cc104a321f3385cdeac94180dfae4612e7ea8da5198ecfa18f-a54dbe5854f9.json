@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-38-central-tax-english-2020-e1360670-decf00ba7670.pdf",
+   "target_date": "2020-04-03",
+   "target_number": "30/2020 - Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-30-central-tax-english-2020-5fa769d0-137b2a19951f.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2471,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-04-03",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "30/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-30-central-tax-english-2020-5fa769d0-137b2a19951f.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 30/2020 – Central Tax New Delhi, the 3rd April, 2020 G.S.R…(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), t",
+ "provenance": {
+  "bytes": 210599,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-30-central-tax-english-2020-5fa769d0",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-30-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-30-central-tax-english-2020-5fa769d0-137b2a19951f.pdf",
+  "publication_date": "2020-04-03",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "137b2a19951fd9cc104a321f3385cdeac94180dfae4612e7ea8da5198ecfa18f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "30/2020-Central Tax, dt. 03-04-2020 View (205 KB) View (414 KB) Seeks to amend CGST Rules (Fourth Amendment) in order to allow opting Composition Scheme for FY 2020-21 till 30.06.2020 and to allow cumulative application of condition in rule 36(4).",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-30-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 30/2020-Central Tax, dt. 03-04-2020 View (205 KB) View (414 KB) Seeks to amend CGST Rules (Fourth Amendment) in order to allow opting Composition Scheme for FY 2020-21 till 30.06.2020 and to allow cumulative application of condition in rule 36(4).. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-04-03. 2 of 2 page(s) carry searchable text (2,471 characters). Registered as Notification 30/2020-Central Tax dated 2020-04-03; status: amended_by_later_instrument. Later instruments: cbic-notfctn-38-central-tax-english-2020-e1360670-decf00ba7670.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10124,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-03012024-251123-9eba6ca570a5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "99 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट् ि जिभाग) अजधसूचना नई दिल्ली, 3 िनिरी, 2024 संख् या 01/2024-क े न्‍द रीय कर (िर) सा.का.जन. 10(अ).—क े न्‍द रीय माल एिं सेिाकर अजधजनयम, 2017 (2017 का 12), क",
+ "provenance": {
+  "bytes": 1414478,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-03012024-251123",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/251123.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-03012024-251123-9eba6ca570a5.pdf",
+  "publication_date": "03-Jan-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "9eba6ca570a5c0c47fcf4347ce1e330b190800fb169c2c55f61b82a48f9ac66a",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "In exercise of the powers conferred by sub section (1) of section 9 and sub section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central Government, on the recommendations of the Council",
+  "url": "https://egazette.gov.in/WriteReadData/2024/251123.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: In exercise of the powers conferred by sub section (1) of section 9 and sub section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central Government, on the recommendations of the Council. Issued by Ministry of Finance / GST authorities, Government of India. Published 03-Jan-2024. 4 of 4 page(s) carry searchable text (10,124 characters). Historical reference copy: not the law in force after its consolidation date."
+}

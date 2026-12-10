@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 190463,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 70,
+  "pages_with_text": 70,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-1-2019-26a4baa1-aeca8455189b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "भारत सरकार िवत्त मंऽालय (राजःव िवभाग) कें िीय ूत्यक्ष कर बोडर् िवत्त वषर् 2018-19 के दौरान िवत्त वषर् 2018-19 के दौरान आयकर अिधिनयम, 1961 की धारा 192 के अंतगर्त वेतन से ॐोत पर कर की कटौती आयकर कटौती पिरपऽ सं. 01/2019 नरइ् िदल्ली, 1 जनवरी, 2019 सूची पैरा नं. पृष्ठ नं. 1. सामान्य 1 2. िवत्त अिधिनयम, 2018 के अनुसार आयकर की दरें 1 2.1 कर की दरें 1 2.2 आयकर का अिधभार 2 2.3.1 ःवाःथ्य और िशक्षा उपकर 3 3.",
+ "provenance": {
+  "bytes": 1049006,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-1-2019-26a4baa1",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/Circular_1_2019.pdf/17d17a22-2464-88e2-e930-74d8b71c9ceb",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-1-2019-26a4baa1-aeca8455189b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "aeca8455189b1e1af278f11f3156eace78ef50b09cc9ae76df5c35844f6b45a5",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_1_2019.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/Circular_1_2019.pdf/17d17a22-2464-88e2-e930-74d8b71c9ceb"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_1_2019.pdf. Issued by Income Tax Department / CBDT, Government of India. 70 of 70 page(s) carry searchable text (190,463 characters). Historical reference copy: not the law in force after its consolidation date."
+}

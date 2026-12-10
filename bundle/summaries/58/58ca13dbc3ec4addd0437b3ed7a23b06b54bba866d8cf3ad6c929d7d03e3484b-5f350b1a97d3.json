@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3916,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2025/cbic-eccs-dr-drill-advisory-dated-01-july-2025-fab090e8-58ca13dbc3ec.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Date: 30.06.2025 Advisory No. 09/SYS/WZU/2025 Subject: Disaster Recovery Drill for ECCS application from 20.07.2025 to 22.07.2025 It is hereby informed that Directorate General of Systems would be conducting a Disaster Recovery (DR) Drill for Express Cargo Clearance System (ECCS) application from 11pm of 20th July,2025 to 10 am of 22nd July,2025 . During this period, the ECCS application will be a",
+ "provenance": {
+  "bytes": 294876,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-eccs-dr-drill-advisory-dated-01-july-2025-fab090e8",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2025/eccs_dr_drill_advisory_dated_01_july_2025.pdf",
+  "path": "documents/official/official-law/2025/cbic-eccs-dr-drill-advisory-dated-01-july-2025-fab090e8-58ca13dbc3ec.pdf",
+  "publication_date": "2025-06-30",
+  "sha256": "58ca13dbc3ec4addd0437b3ed7a23b06b54bba866d8cf3ad6c929d7d03e3484b",
+  "title": "15 09/SYS/WZU/2025 30.06.2025 2025 Disaster Recovery Drill for ECCS application from 20.07.2025 to 22.07.2025 View",
+  "url": "https://courier.cbic.gov.in/advisory/2025/eccs_dr_drill_advisory_dated_01_july_2025.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 15 09/SYS/WZU/2025 30.06.2025 2025 Disaster Recovery Drill for ECCS application from 20.07.2025 to 22.07.2025 View. Published 2025-06-30. 2 of 2 page(s) carry searchable text (3,916 characters)."
+}

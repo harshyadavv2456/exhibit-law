@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "discovery_id": "hourly-live-first-official-release-sweep-20261122T193554Z",
+  "checked_at_utc": "2026-11-22T19:35:54Z",
+  "checked_at_ist": "2026-11-23 01:05:54 IST",
+  "previous_successful_discovery_checkpoint_utc": "2026-11-22T18:42:45Z",
+  "repository": {
+    "main_sha_at_start": "02c614ffdbb10d470ba2757928498797f9d8b660",
+    "tree_sha_at_start": "02c614ffdbb10d470ba2757928498797f9d8b660",
+    "tree_entries": 4470,
+    "blob_shas_at_start": {
+      "queue": "880b90f12d6b012efac0a3b7ab075131d27ee766",
+      "manifest": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+      "source_registry": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+      "latest": "c9d3428585b91d843d02d55f49c84d77fcd86a86",
+      "coverage": "1c799ec9d5d2b56a588181c34fd1dd54fc5e72b3",
+      "backfill_plan": "7ea0f53c02a7e35095417b0a42e06701eec43518",
+      "workflow": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+    }
+  },
+  "publication_discovery": {
+    "new_primary_verified_tax_law_instruments": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_queue_ids_added_by_this_run": 0,
+    "new_queue_ids_removed_by_this_run": 0,
+    "new_candidates_enriched_by_this_run": 0,
+    "queue_delta_since_previous_checkpoint": {
+      "old_queue_blob_sha": "55bbfe9a57a72e90191f09f8208aa02da95f9ea4",
+      "old_queue_updated_at_utc": "2026-11-22T16:50:09Z",
+      "current_queue_blob_sha": "880b90f12d6b012efac0a3b7ab075131d27ee766",
+      "current_queue_updated_at_utc": "2026-11-22T19:08:45Z",
+      "added_ids": 0,
+      "removed_ids": 0,
+      "changed_records": 1,
+      "changed_ids": [
+        "egazette-live-cgdle19112026278058-tariff-value-candidate"
+      ],
+      "change": "existing Gazette 278058 metadata was enriched to identify CBIC Notification 94/2026-Customs (N.T.), S.O. 6293(E), and its official PDF URL"
+    },
+    "existing_queue_commit_since_previous_checkpoint": {
+      "commit_sha": "02c614ffdbb10d470ba2757928498797f9d8b660",
+      "message": "Enrich Gazette 278058 with verified CBIC notification identity",
+      "author": "Harsh Yadav",
+      "committed_at_utc": "2026-11-22T19:27:28Z",
+      "changed_files": [
+        "research/download-queue.json"
+      ]
+    },
+    "already_queued_supreme_court_order_listings_2026_11_20": 9,
+    "already_queued_supreme_court_order_ids": [
+      "sc-order-diary-58919-2026-2026-11-20",
+      "sc-order-diary-62513-2026-2026-11-20",
+      "sc-order-diary-63242-2026-2026-11-20",
+      "sc-order-diary-65713-2026-2026-11-20",
+      "sc-order-diary-42815-2015-2026-11-20",
+      "sc-order-diary-62229-2026-2026-11-20",
+      "sc-order-diary-32159-2026-2026-11-20",
+      "sc-order-diary-60217-2026-2026-11-20",
+      "sc-order-diary-25788-2022-2026-11-20"
+    ]
+  },
+  "official_source_observations": {
+    "method": "official-source web search and web-reader inspection only; no GitHub Actions runner was allocated and no runner-side DNS/TLS/HTTP probe occurred",
+    "hosts": {
+      "www.incometax.gov.in": {
+        "status": "web_accessible",
+        "evidence_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+        "finding": "Latest dated statutory items surfaced are Notification 141/2026 (dated 04-Nov, listed 06-Nov, effective 01-Apr-2026) and Notification 139/2026 (dated 30-Oct, listed 03-Nov). FADS 2026 and the integrated payment module are visible as undated portal guidance/feature notices; existing FADS FAQ/manual candidates are already queued. No new dated statutory item was found."
+      },
+      "gstcouncil.gov.in": {
+        "status": "web_accessible",
+        "evidence_url": "https://gstcouncil.gov.in/press-release",
+        "finding": "Latest press release is the 57th GST Council recommendations dated 08-Oct-2026. Recommendations remain nonbinding until implemented through operative instruments."
+      },
+      "taxinformation.cbic.gov.in": {
+        "status": "search_surface_visible_direct_open_timeout",
+        "evidence_url": "https://taxinformation.cbic.gov.in/",
+        "finding": "Official search/index surface was visible, but direct portal opening timed out. No newer dated CBIC item than the 28-Oct-2026 batch was verified."
+      },
+      "egazette.gov.in": {
+        "status": "direct_open_502_prior_runner_tls_failure_unresolved",
+        "evidence_url": "https://egazette.gov.in/",
+        "finding": "Direct web-reader opening returned 502. Prior GitHub Actions SSL: CERTIFICATE_VERIFY_FAILED remains unresolved. No TLS bypass; no new 22/23-Nov tax instrument verified."
+      },
+      "www.sci.gov.in": {
+        "status": "latest_orders_listing_visible_direct_viewer_unresolved",
+        "evidence_url": "https://www.sci.gov.in/latest-orders/",
+        "finding": "Latest visible order date is 20-Nov-2026, uploaded 21-Nov. Nine tax/customs-related order-listing candidates for that date are already in the queue; direct view-pdf routes returned a generic JavaScript shell, not signed order bodies."
+      },
+      "delhihighcourt.nic.in": {
+        "status": "listing_and_pdf_text_accessible",
+        "evidence_url": "https://delhihighcourt.nic.in/web/announcements",
+        "pdf_url": "https://delhihighcourt.nic.in/files/2026-11/announcements/j_23112026.pdf",
+        "finding": "23-Nov-2026 pronouncement schedule PDF was accessible (11 pages). Its listed matters showed no tax-law judgment; it is a pronouncement schedule, not a judgment body."
+      },
+      "itat.gov.in": {
+        "status": "official_search_listing_visible",
+        "evidence_url": "https://itat.gov.in/page/whatsnew",
+        "finding": "21-Nov WebEx details and 20-Nov pronouncement/cause-list material are visible. No new signed individual order body was verified; administrative/pronouncement lists were not treated as decisions."
+      },
+      "cestat.gov.in": {
+        "status": "notice_index_visible_final_order_search_captcha_gated",
+        "evidence_url": "https://cis.cestat.gov.in/noticestatus",
+        "finding": "20-Nov procedural adjournment/notice material surfaced. It is not a substantive tax judgment; final-order search remains CAPTCHA-gated and was not bypassed."
+      },
+      "gstat.gov.in": {
+        "status": "official_site_visible_judgment_journal_stale",
+        "evidence_url": "https://gstat.gov.in/",
+        "finding": "Official E-Journal announcement still reports judgments through 31-Aug-2026; no newer signed GSTAT judgment body was verified."
+      },
+      "mea.gov.in": {
+        "status": "no_new_treaty_surface",
+        "evidence_url": "https://www.mea.gov.in/treaty.htm",
+        "finding": "No new DTAA/TIEA/MoU tax treaty or protocol publication surfaced in this check."
+      },
+      "www.incometaxindia.gov.in": {
+        "status": "403_forbidden_existing_candidate_held",
+        "evidence_url": "https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf",
+        "finding": "Existing Supplementary FAQs for the Foreign Assets of Small Taxpayers Disclosure Scheme are queued, but the official legacy host returned 403. Publication date and raw PDF identity remain unverified; do not retry outside source cooldown."
+      }
+    },
+    "runner_tested_hosts": [],
+    "runner_worked_hosts": [],
+    "runner_failed_hosts": [],
+    "explicit_note": "Web-reader reachability is not evidence of GitHub Actions runner reachability."
+  },
+  "historical_backfill": {
+    "new_historical_candidates_added": 0,
+    "source_lead": {
+      "title": "Income-tax Rules, 1962 — original notification S.O. 969(E), dated 26-Mar-1962",
+      "official_cross_reference_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/Notification31_2016.pdf/c681a186-0feb-5c3a-237e-20a087b05e2a?t=1765418843920&version=1.0",
+      "finding": "Official Income Tax Department Notification 31/2016 dated 05-May-2016 cites S.O. 969(E), 26-Mar-1962 as the principal Income-tax Rules. This confirms the identifier/date, but does not supply the original 1962 binary. Original text and complete amendment chain remain unresolved."
+    },
+    "priority_gaps": [
+      "Original/as-enacted Income-tax Act, 1961 and complete amendment/commencement history",
+      "Original Income-tax Rules, 1962 (S.O. 969(E)) and complete amendment/corrigendum chain",
+      "Finance Acts, Finance Bills and memoranda by year, particularly 2009-2014",
+      "Income-tax Act, 2025 and Income-tax Rules, 2026 transition/version history",
+      "CGST/IGST/UTGST/Compensation Acts and post-2017 CBIC rules, notifications, circulars and orders",
+      "DTAA/TIEA/MoU treaty and protocol versions with entry-into-force/effective dates",
+      "Substantive signed SC/HC/ITAT/CESTAT/GSTAT decisions; do not substitute cause lists or pronouncement schedules",
+      "Annual forms, instructions, schemas, validation rules and historical version dates",
+      "Unmatched LFS pointers and legacy PDF paths without verified manifest identity"
+    ]
+  },
+  "live_repository_state": {
+    "queue": {
+      "blob_sha": "880b90f12d6b012efac0a3b7ab075131d27ee766",
+      "updated_at_utc": "2026-11-22T19:08:45Z",
+      "records": 1037,
+      "unique_ids": 1037,
+      "duplicates": 0,
+      "utf8_bytes": 3975991
+    },
+    "manifest": {
+      "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+      "updated_at_utc": "2026-11-21T09:35:15Z",
+      "records": 2716,
+      "unique_ids": 2714,
+      "duplicate_ids": [
+        "tree-5a319ea84870e380",
+        "tree-62e34ef5e8c82fcd"
+      ],
+      "downloaded": 2715,
+      "pending": 1,
+      "pending_ids": [
+        "egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate"
+      ],
+      "declared_bytes": 1820669294,
+      "utf8_bytes": 5310878
+    },
+    "pdf_tree": {
+      "entries": 4470,
+      "pdf_paths": 2726,
+      "lfs_pointer_sized_pdf_paths": 2459,
+      "ordinary_git_pdf_blobs": 267
+    }
+  },
+  "media": {
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_bytes_added": 0,
+    "collector_attempts": 0,
+    "collector_document_failures": 0,
+    "note": "No Actions collector step ran; manifest-declared bytes and LFS pointer sizes are not new payload bytes."
+  },
+  "protected_pointer_checks": {
+    "Notification 121/2026": {
+      "path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf",
+      "pointer_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "pointer_size": 421278,
+      "manifest_status": "downloaded",
+      "manifest_sha256_matches": true,
+      "manifest_bytes_match": true,
+      "raw_lfs_payload_rehashed": false
+    },
+    "Notification 3/2026": {
+      "path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf",
+      "pointer_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "pointer_size": 929515,
+      "manifest_status": "downloaded",
+      "manifest_sha256_matches": true,
+      "manifest_bytes_match": true,
+      "raw_lfs_payload_rehashed": false
+    }
+  },
+  "actions": {
+    "latest_run": {
+      "number": 1005,
+      "id": 45055914272,
+      "event": "workflow_dispatch",
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/45055914272",
+      "job_id": 137312698748,
+      "steps": 0,
+      "job_log_retrieval": "404 BlobNotFound",
+      "exact_infrastructure_cause": "not exposed; job failed before any workflow step"
+    },
+    "latest_scheduled_run": {
+      "number": 1004,
+      "id": 45038291084,
+      "event": "schedule",
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/45038291084",
+      "job_id": 137287884322,
+      "steps": 0
+    },
+    "workflow_yaml_cron_utc": "21 * * * *",
+    "workflow_enabled_state_api": "not independently verified"
+  },
+  "automation": {
+    "enabled": true,
+    "frequency": "hourly",
+    "end_date": null,
+    "paused": false,
+    "cancelled": false,
+    "current_run_scheduled_for_utc": "2026-11-22T19:08:00Z",
+    "current_run_started_at_utc": "2026-11-22T19:35:53.260535Z",
+    "current_run_recorded_status": "in_progress"
+  },
+  "safety": {
+    "tls_verification_kept_enabled": true,
+    "no_alternate_write_route_used": true,
+    "no_pdf_binaries_uploaded": true,
+    "queue_and_manifest_not_modified_by_this_run": true,
+    "no_third_party_mirror_used": true
+  },
+  "addendum_path": "research/source-registry-addenda/2026-11-22T193554Z-live-first-source-check.json",
+  "report_path": "research/reports/2026/11/22/20261122T193554Z-live-first-official-source-sweep.md"
+}

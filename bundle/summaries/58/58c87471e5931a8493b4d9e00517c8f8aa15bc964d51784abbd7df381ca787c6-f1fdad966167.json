@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13570,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2022/cbic-procedure-sanction-post-audit-review-refund-claims-fce4091f-58c87471e593.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Instruction No. 03/2022-GST F. No. CBEC-20/16/35/2019-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes & Customs GST Policy Wing ***** New Delhi dated the 14th June, 2022 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors General (AII)",
+ "provenance": {
+  "bytes": 2371992,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-procedure-sanction-post-audit-review-refund-claims-fce4091f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/procedure-sanction-post-audit-review-refund-claims.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-procedure-sanction-post-audit-review-refund-claims-fce4091f-58c87471e593.pdf",
+  "publication_date": "2022-06-14",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "58c87471e5931a8493b4d9e00517c8f8aa15bc964d51784abbd7df381ca787c6",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "03/2022-GST View (2317 KB) 14-06-2022 Procedure relating to sanction, post-audit and review of refund claims - reg.",
+  "url": "https://cbic-gst.gov.in/pdf/procedure-sanction-post-audit-review-refund-claims.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 03/2022-GST View (2317 KB) 14-06-2022 Procedure relating to sanction, post-audit and review of refund claims - reg.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-06-14. 6 of 6 page(s) carry searchable text (13,570 characters). Historical reference copy: not the law in force after its consolidation date."
+}

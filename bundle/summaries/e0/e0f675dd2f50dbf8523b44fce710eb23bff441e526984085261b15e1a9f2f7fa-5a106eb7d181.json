@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2885,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-circularno-18-cgst-f87d41d9-e0f675dd2f50.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 18/18 /2017-GST F. No. 354/320/2017-TRU-Pt.1 Government of India Ministry of Finance Department of Revenue Tax research Unit **** | North Block, New Delhi 16\"* November 2017 To, | Chief Commissioners/Chief Commissioners/ Principal The Commissioners/ Commissioner of Central Tax (All) / Principal The Principal Director Generals/ Director Generals (AII) Madam/Sir, Subject: Clarification ",
+ "provenance": {
+  "bytes": 558758,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circularno-18-cgst-f87d41d9",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/circularno-18-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-circularno-18-cgst-f87d41d9-e0f675dd2f50.pdf",
+  "publication_date": "2017",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e0f675dd2f50dbf8523b44fce710eb23bff441e526984085261b15e1a9f2f7fa",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "18/18/2017-GST View (564 KB) देखें (598 KB) 16-11-2017 Refund of unutilized input tax credit of GST paid on inputs in respect of exporters of fabrics.",
+  "url": "https://cbic-gst.gov.in/pdf/circularno-18-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 18/18/2017-GST View (564 KB) देखें (598 KB) 16-11-2017 Refund of unutilized input tax credit of GST paid on inputs in respect of exporters of fabrics.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017. 2 of 2 page(s) carry searchable text (2,885 characters). Historical reference copy: not the law in force after its consolidation date."
+}

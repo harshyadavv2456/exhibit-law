@@ -1,0 +1,404 @@
+{
+  "generated_at_utc": "2026-11-08T01:05:47Z",
+  "main_sha_at_start": "da5f4f6c1c0d881e3da66b49bea336c593ded87f",
+  "tree_sha_at_start": "085341d1fa9a3045dde8550556a48e5594859079",
+  "official_release_sweep": {
+    "new_binding_tax_instruments": 0,
+    "new_binding_customs_or_gst_duty_notifications": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "dgtr_final_findings_reconciled": [
+      {
+        "document_id": "dgtr-english-ncv-ff-rubber-gloves-221c3fcc",
+        "case_number": "AD (OI)-38/2025",
+        "file_number": "6/43/2025-DGTR",
+        "publication_date": "2026-11-06",
+        "document_date": "2026-11",
+        "case_page": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-imports-medical-examination-rubber-gloves-malaysia",
+        "legal_status": "DGTR final finding/recommendation; not itself a duty notification",
+        "permission_status": "permission_required"
+      },
+      {
+        "document_id": "dgtr-final-findings-ufs-ncv-d979b978",
+        "case_number": "AD (SSR)-05/2026",
+        "file_number": "7/09/2026-DGTR",
+        "publication_date": "2026-11-06",
+        "document_date": "2026-11",
+        "case_page": "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-untreated-fumed-silica-china-pr",
+        "legal_status": "DGTR final finding/recommendation; not itself a duty notification",
+        "permission_status": "permission_required"
+      }
+    ],
+    "queue_ids_added": 0
+  },
+  "pentaerythritol_reconciliation": {
+    "retained_document_id": "dgtr-pentaerythritol-questionnaire-extension-ad-oi-062-2026-2026-11-06",
+    "removed_duplicate_document_id": "dgtr-extension-20of-20timeline-20pentaerythritol-20-281-29-14706f99",
+    "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Extension%20of%20Timeline_%20Pentaerythritol%20%281%29.pdf",
+    "final_url_observed": "https://dgtr.gov.in/sites/default/files/2026-11/Extension%20of%20Timeline_%20Pentaerythritol%20(1).pdf",
+    "case_page": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-pentaerythritol-originating-or-0",
+    "case_id": "AD/OI/062/2026",
+    "file_number": "6/61/2026-DGTR",
+    "document_date": "2026-11-06",
+    "response_deadline": "2026-11-25",
+    "raw_binary_downloaded": false,
+    "permission_status": "permission_required",
+    "media_archived": false
+  },
+  "naa_page8_historical_backfill": {
+    "catalogue_url": "https://www.naa.gov.in/news.php?cat=2&page=8&pagesize=30",
+    "catalogue_last_updated": "2026-11-04",
+    "catalogue_entries": 30,
+    "already_present_ids": [
+      "gstat-naa-final-order-naa-08-2022-dreamhome-infrastructures-pvt-ltd",
+      "gstat-naa-final-order-naa-07-2022-sr-lifesciences"
+    ],
+    "new_records_added": [
+      {
+        "document_id": "gstat-naa-final-order-naa-06-2022-piccadilly-square-movie-complex",
+        "order_number": "06/2022",
+        "title": "NAA Order No. 06/2022 — M/s Piccadilly Square Movie Complex",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=565",
+        "publication_date": "2022-05-12",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-05-2022-gls-infraprojects-pvt-ltd",
+        "order_number": "05/2022",
+        "title": "NAA Order No. 05/2022 — M/s GLS Infraprojects Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=568",
+        "publication_date": "2022-05-13",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-04-2022-anutone-acoustics-limited",
+        "order_number": "04/2022",
+        "title": "NAA Order No. 04/2022 — M/s Anutone Acoustics Limited",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=561",
+        "publication_date": "2022-05-12",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-03-2022-sri-rana-electronics-home-appliances",
+        "order_number": "03/2022",
+        "title": "NAA Order No. 03/2022 — M/s Sri Rana Electronics and Home Appliances",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=560",
+        "publication_date": "2022-05-10",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-02-2022-darshan-joshi-lodha-developers",
+        "order_number": "02/2022",
+        "title": "NAA Order No. 02/2022 — M/s Darshan Joshi v M/s Lodha Developers Ltd. Pvt Ltd.",
+        "detail_page_url": "",
+        "publication_date": null,
+        "source_resolution_status": "official_catalogue_entry_linked_pdf_http_404",
+        "candidate_pdf_url": "https://www.naa.gov.in/fpdf/Lodha%20Final%20Order.pdf"
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-01-2022-alton-india-pvt-ltd",
+        "order_number": "01/2022",
+        "title": "NAA Order No. 01/2022 — M/s Alton India Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=556",
+        "publication_date": "2022-04-06",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-01-2021-dough-makers-india-pvt-ltd",
+        "order_number": "01/2021",
+        "title": "NAA Order No. 01/2021 — M/s Dough Makers India Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=546",
+        "publication_date": "2021-03-16",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-99-2020-subwest-restaurant-pvt-ltd",
+        "order_number": "99/2020",
+        "title": "NAA Order No. 99/2020 — M/s Subwest Restaurant Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=544",
+        "publication_date": "2021-01-19",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-98-2020-caroa-properties-pvt-ltd",
+        "order_number": "98/2020",
+        "title": "NAA Order No. 98/2020 — M/s Caroa Properties Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=539",
+        "publication_date": "2021-01-11",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-97-2020-theco-india-pvt-ltd",
+        "order_number": "97/2020",
+        "title": "NAA Order No. 97/2020 — M/s Theco India Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=538",
+        "publication_date": "2021-01-11",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-96-2020-lodha-developers-pvt-ltd",
+        "order_number": "96/2020",
+        "title": "NAA Order No. 96/2020 — M/s Lodha Developers Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=537",
+        "publication_date": "2021-01-11",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-95-2020-inox-leisure-pvt-ltd",
+        "order_number": "95/2020",
+        "title": "NAA Order No. 95/2020 — M/s Inox Leisure Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=535",
+        "publication_date": "2021-01-11",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-94-2020-excel-rasayan-pvt-ltd",
+        "order_number": "94/2020",
+        "title": "NAA Order No. 94/2020 — M/s Excel Rasayan Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=522",
+        "publication_date": "2021-01-04",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-93-2020-raj-and-company-pvt-ltd",
+        "order_number": "93/2020",
+        "title": "NAA Order No. 93/2020 — M/s Raj & Company Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=520",
+        "publication_date": "2021-01-04",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-92-2020-dev-snacks-pvt-ltd",
+        "order_number": "92/2020",
+        "title": "NAA Order No. 92/2020 — M/s Dev Snacks Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=529",
+        "publication_date": "2021-01-05",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-91-2020-cloudtail-india-pvt-ltd",
+        "order_number": "91/2020",
+        "title": "NAA Order No. 91/2020 — M/s Cloudtail India Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=528",
+        "publication_date": "2021-01-05",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-90-2020-win-win-appliances-reg-pvt-ltd",
+        "order_number": "90/2020",
+        "title": "NAA Order No. 90/2020 — M/s Win Win Appliances-reg. Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=518",
+        "publication_date": "2021-01-04",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-89-2020-lifestyle-international-pvt-ltd",
+        "order_number": "89/2020",
+        "title": "NAA Order No. 89/2020 — M/s Lifestyle International Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=527",
+        "publication_date": "2021-01-05",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-88-2020-sharma-trading-company-pvt-ltd",
+        "order_number": "88/2020",
+        "title": "NAA Order No. 88/2020 — M/s Sharma Trading Company Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=526",
+        "publication_date": "2020-01-05",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-87-2020-aster-infrahome-pvt-ltd",
+        "order_number": "87/2020",
+        "title": "NAA Order No. 87/2020 — M/s Aster Infrahome Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=525",
+        "publication_date": "2020-01-05",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-86-2020-caroa-properties-llp-pvt-ltd",
+        "order_number": "86/2020",
+        "title": "NAA Order No. 86/2020 — M/s Caroa Properties LLP Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=502",
+        "publication_date": "2020-12-24",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-85-2020-elan-pvt-ltd",
+        "order_number": "85/2020",
+        "title": "NAA Order No. 85/2020 — M/s Elan Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=499",
+        "publication_date": "2020-12-23",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-84-2020-navkar-associates-reg-pvt-ltd",
+        "order_number": "84/2020",
+        "title": "NAA Order No. 84/2020 — M/s Navkar Associates-reg Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=497",
+        "publication_date": "2020-12-21",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-83-2020-fusion-buildtech-reg-pvt-ltd",
+        "order_number": "83/2020",
+        "title": "NAA Order No. 83/2020 — M/s Fusion Buildtech-reg Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=495",
+        "publication_date": "2020-12-21",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-82-2020-hungry-eyes-pvt-ltd",
+        "order_number": "82/2020",
+        "title": "NAA Order No. 82/2020 — M/s Hungry Eyes Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=490",
+        "publication_date": "2020-12-21",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-corrigendum-naa-81-2020-suncity",
+        "order_number": "81/2020 (corrigendum)",
+        "title": "Corrigendum to NAA Order No. 81/2020 — M/s Suncity Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=491",
+        "publication_date": "2020-12-21",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-81-2020-suncity-pvt-ltd",
+        "order_number": "81/2020",
+        "title": "NAA Order No. 81/2020 — M/s Suncity Pvt Ltd",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=505",
+        "publication_date": "2020-12-29",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      },
+      {
+        "document_id": "gstat-naa-final-order-naa-80-2020-singature-builders-millenia-37d-pvt-ltd",
+        "order_number": "80/2020",
+        "title": "NAA Order No. 80/2020 — M/s Singature Builders Millenia 37D Pvt Ltd (as printed)",
+        "detail_page_url": "https://www.naa.gov.in/news_detail.php?newsid=488",
+        "publication_date": "2020-12-18",
+        "source_resolution_status": "official_detail_page_metadata_only_no_pdf_body_resolved",
+        "candidate_pdf_url": null
+      }
+    ],
+    "detail_pages_with_verified_posted_dates": 27,
+    "linked_pdf_http_404": 1,
+    "pdf_binary_downloaded": 0,
+    "lfs_bytes_added": 0,
+    "copyright_policy_url": "https://www.naa.gov.in/page.php?id=copyright-policy",
+    "third_party_copyright_review_required": true
+  },
+  "queue_after_reconciliation": {
+    "count": 717,
+    "unique_ids": 717,
+    "duplicate_ids": 0,
+    "direct_pdf_urls": 319,
+    "candidate_only_pdf_urls": 47,
+    "neither_pdf_url": 351,
+    "semantic_duplicate_rows_removed": 1,
+    "naa_final_order_candidates": 216
+  },
+  "manifest_live_state": {
+    "records": 2708,
+    "status_counts": {
+      "downloaded": 2707,
+      "pending_identity_verification": 1
+    },
+    "declared_bytes": 1816515074,
+    "updated_at_utc": "2026-11-07T14:16:57Z",
+    "changed": false,
+    "protected_lfs_pointer_checks": [
+      {
+        "document": "Notification 121/2026",
+        "oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+        "bytes": 421278,
+        "path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf"
+      },
+      {
+        "document": "DGIT(Systems) Notification 3 of 2026",
+        "oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+        "bytes": 929515,
+        "path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf"
+      },
+      {
+        "document": "Notification 141/2026",
+        "oid": "384fa9068d15d5b67abf933f3e6b3b715a8cef7a5af8ca6a8a635fbd38a77061",
+        "bytes": 323675,
+        "path": "documents/official/income-tax/2026/incometax-notification-no-141-2026-50653d77-384fa9068d15.pdf"
+      }
+    ]
+  },
+  "actions": {
+    "run_number": 859,
+    "run_id": 42430419728,
+    "attempt": 2,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42430419728",
+    "conclusion": "failure",
+    "job_steps": 0,
+    "logs_available": false,
+    "runner_allocated": false,
+    "collector_attempts": 0,
+    "collector_failures": 0
+  },
+  "automation": {
+    "enabled": true,
+    "frequency": "hourly",
+    "end_date": null,
+    "changed": false
+  },
+  "source_hosts": {
+    "web_responded": [
+      "incometax.gov.in",
+      "cbic-gst.gov.in",
+      "gstcouncil.gov.in",
+      "dgtr.gov.in",
+      "setu.dgtr.gov.in",
+      "sci.gov.in",
+      "naa.gov.in"
+    ],
+    "web_failed_or_limited": [
+      {
+        "host": "taxinformation.cbic.gov.in",
+        "blocker": "HTTP 502/timeout"
+      },
+      {
+        "host": "itat.gov.in",
+        "blocker": "direct portal timeout"
+      },
+      {
+        "host": "egazette.gov.in",
+        "blocker": "direct homepage timeout"
+      },
+      {
+        "host": "naa.gov.in",
+        "blocker": "NAA 02/2022 linked PDF returned HTTP 404"
+      }
+    ],
+    "runner_observations": "No fresh runner connectivity test; Actions failed before steps. Last recorded eGazette runner error remains SSL: CERTIFICATE_VERIFY_FAILED; TLS verification was not disabled."
+  }
+}

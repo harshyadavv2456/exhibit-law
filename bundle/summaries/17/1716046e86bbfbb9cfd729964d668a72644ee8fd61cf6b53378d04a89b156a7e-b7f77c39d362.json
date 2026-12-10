@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9771,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faqs-handicraft-1716046e86bb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Directorate General of Taxpayer Services CENTRAL BOARD OF EXCISE & CUSTOMS www.cbec.gov.in SECTORAL SERIES Handicrafts GST @CBEC_India @askGST_GoI cbecindia Follow us on:",
+ "provenance": {
+  "bytes": 1592970,
+  "collection_permission": "public_official_document",
+  "document_id": "faqs-handicraft",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs-handicraft.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faqs-handicraft-1716046e86bb.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "1716046e86bbfbb9cfd729964d668a72644ee8fd61cf6b53378d04a89b156a7e",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on Sectoral series Handicrafts",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs-handicraft.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on Sectoral series Handicrafts. Issued by GST Council Secretariat / CBIC. 6 of 6 page(s) carry searchable text (9,771 characters). Historical reference copy: not the law in force after its consolidation date."
+}

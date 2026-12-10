@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11970,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-notification-30-2023-central-tax-e759499d791b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB - SECTION (ii)] Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs NOTIFICATION NO. 30/2023–CENTRALTAX New Delhi, dated the 31st July,2023 S.O.(E).—In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act,2017 (12 of 2017) (here",
+ "provenance": {
+  "bytes": 527825,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-30-2023-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-30-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-notification-30-2023-central-tax-e759499d791b.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "e759499d791b4278fc1eb120386f83b1326d9008cc74ab89904a5dc6d01928c6",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 30/2023-Central Tax — Seeks to notify special procedure to be followed by a registered person engaged in manufacturing of certain goods.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-30-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 30/2023-Central Tax — Seeks to notify special procedure to be followed by a registered person engaged in manufacturing of certain goods.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 12 of 12 page(s) carry searchable text (11,970 characters). Historical reference copy: not the law in force after its consolidation date."
+}

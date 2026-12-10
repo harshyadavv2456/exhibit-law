@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2709,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-50-faqs-cc7aaa09-de52bc57cd5c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 50 – Frequently Asked Questions Form of application under section 168 of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 Form 50 Name of form as per I.T. Rules, 2026 50 Corresponding section of I.T. Act, 1961 92CC Corresponding section of I.T. Act, 2025 168 Corresponding Rule of I.T. Rules, 1962 10H Corresponding Rule of I.T. Rules, 2026 105 What is Form 50 ? Ans: Form 50 is an ",
+ "provenance": {
+  "bytes": 108921,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-50-faqs-cc7aaa09",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-50-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-50-faqs-cc7aaa09-de52bc57cd5c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "de52bc57cd5c8f1fd98c24ce85457d2115b155e34f584ea946157189bb80f312",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "50 3CEC Application for a pre-filing consultation click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-50-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 50 3CEC Application for a pre-filing consultation click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,709 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1135,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "दृष्टिकोण “प्रगामी कर नीति, कु शल और प्रभावी प्रशासन और बेहिर स्‍ वैष्छिक अनुपालन के माध्‍ यम से देश के तनमााण की प्रक्रिया में भागीदार बनना” हमारा लक्ष्‍ य • प्रगतिशील कर नीतियों को िैयार करना अनुपालन को आसान बनाना • तनट‍ पक्षिा के साथ कर कानूनों को लागू करना • गुणवत्‍िापूणा सेवाएँ प्रदान करना • कौशल को तनरंिर उन्‍ नि करना िथा पेशेवर और प्रेरक कायाबल िैयार करना हमारे मूल्य हमारे दृष्टिकोण को साका",
+ "provenance": {
+  "bytes": 117335,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-aa3b8d66c8acb000",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2022-11/Vision-Mission-Document-Hindi.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/aa3b8d66c8acb0002c7ee7dde9ec41c6da98fee113acf581bac2e53c4ebcffe0.pdf",
+  "sha256": "aa3b8d66c8acb0002c7ee7dde9ec41c6da98fee113acf581bac2e53c4ebcffe0",
+  "title": "दृष्टिकोण “प्रगामी कर नीति, कुशल और प्रभावी प्रशासन और बेहिर स्‍ वष्ै छिक अनुपालन के माध्‍यम से दे श के तनमााण की प्रक्र",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2022-11/Vision-Mission-Document-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: दृष्टिकोण “प्रगामी कर नीति, कुशल और प्रभावी प्रशासन और बेहिर स्‍ वष्ै छिक अनुपालन के माध्‍यम से दे श के तनमााण की प्रक्र. 1 of 1 page(s) carry searchable text (1,135 characters)."
+}

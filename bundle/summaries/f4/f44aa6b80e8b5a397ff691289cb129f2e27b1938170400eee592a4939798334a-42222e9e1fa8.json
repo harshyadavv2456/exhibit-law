@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4324,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-187-faqs-7bece70d-f44aa6b80e8b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FAQs on Form 187 Appeals relating to provident fund , Superannuation Fund and gratuity fund matters FAQ 1: What is Form 187 ? Form 187 is a prescribed form for filing appeals under the Income -tax Act, 2025 in matters relating to provident fund , Superannuation Fund and gratuity fund , including appeals against orders passed by the prescribed income -tax authority affecting recognition, approval, ",
+ "provenance": {
+  "bytes": 378913,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-187-faqs-7bece70d",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-187-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-187-faqs-7bece70d-f44aa6b80e8b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f44aa6b80e8b5a397ff691289cb129f2e27b1938170400eee592a4939798334a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "187 42, 43, 44 Appeal against refusal to recognize or withdrawal of recognition from a provident fund/refusal to approve or withdrawal of approval from a superannuation fund or from a gratuity fund click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-187-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 187 42, 43, 44 Appeal against refusal to recognize or withdrawal of recognition from a provident fund/refusal to approve or withdrawal of approval from a superannuation fund or from a gratuity fund click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,324 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10400,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "1 yogesh tiwaritcs/CBECCircular No. 65/39/2018-DOR F.No.S.31011/11/2018-ST-I-DoR Government of India Ministry of Finance Department of Revenue *** New Delhi, Dated the 14th September, 2018 To, 1. Secretaries of the Central Ministries as pe list enclosed. 2. Chief Secretaries of all States/UTs with legislature/ UTs without Legislature. 3. All Finance Secretaries/ CCTs of the States/ UTs with Legisl",
+ "provenance": {
+  "bytes": 268970,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-a059fbb77854a61d",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_No_65.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/20ec684966d2/a059fbb77854a61d_Circular_No_65.pdf",
+  "sha256": "a059fbb77854a61d015f01ccc437a59054f19ced81234a340410ec609025c4b6",
+  "title": "Circular_No_65",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_No_65.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_No_65. 7 of 7 page(s) carry searchable text (10,400 characters)."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2017/cgst-circular-14-14-2017-33b74497dd94.pdf",
+   "target_date": "2017-10-18",
+   "target_number": "47/2017- Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-47-2017-ct-96f0f181-c29e20633414.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7281,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-06",
+  "kind": "Circular",
+  "note": "issued 2017-11-06",
+  "number": "14/14/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-14-14-2017-33b74497dd94.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 14/14 /2017 - GST F. No. 349/21/2016 GST (Policy Wing) Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, dated the 6th November, 2017 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (Al",
+ "provenance": {
+  "bytes": 354899,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-14-14-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-14-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-14-14-2017-33b74497dd94.pdf",
+  "publication_date": "2017-11-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "33b74497dd9485ccccc977804125da0ba67fbbd12b41c2b8803b44f6e96d4509",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 14/14/2017-GST dated 2017-11-06 — Procedure regarding procurement of supplies of goods from DTA by (EOU)/(EHTP Unit /STP Unit/BTP Unit.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-14-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 14/14/2017-GST dated 2017-11-06 — Procedure regarding procurement of supplies of goods from DTA by (EOU)/(EHTP Unit /STP Unit/BTP Unit.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-11-06. 4 of 4 page(s) carry searchable text (7,281 characters). Registered as Circular 14/14/2017-GST dated 2017-11-06; status: issued_instrument. It amends 47/2017- Central Tax of 2017-10-18. Historical reference copy: not the law in force after its consolidation date."
+}

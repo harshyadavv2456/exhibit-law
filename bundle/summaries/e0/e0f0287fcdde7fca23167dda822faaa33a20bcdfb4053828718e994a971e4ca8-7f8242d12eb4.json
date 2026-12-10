@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1755,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-press-release-signing-advance-pricing-agreements-27-11-2015-ddb20748-e0f0287fcdde.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes PRESS RELEASE New Delhi, 27th November, 2015 Subject : Signing Advance Pricing Agreements (APAs) - regarding It has been the endevour of the Government to foster an environment of co-operation in matters of taxation through predictability of laws and reduced litigation. In a major push towards providing cer",
+ "provenance": {
+  "bytes": 64563,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-signing-advance-pricing-agreements-27-11-2015-ddb20748",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-release-Signing-Advance-Pricing-Agreements-27-11-2015.pdf/35ffdbc1-baf8-cbb9-7efa-004618030e28",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-press-release-signing-advance-pricing-agreements-27-11-2015-ddb20748-e0f0287fcdde.pdf",
+  "publication_date": "2015-11-27",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e0f0287fcdde7fca23167dda822faaa33a20bcdfb4053828718e994a971e4ca8",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Press-release-Signing-Advance-Pricing-Agreements-27-11-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-release-Signing-Advance-Pricing-Agreements-27-11-2015.pdf/35ffdbc1-baf8-cbb9-7efa-004618030e28"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-release-Signing-Advance-Pricing-Agreements-27-11-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015-11-27. 1 of 1 page(s) carry searchable text (1,755 characters). Historical reference copy: not the law in force after its consolidation date."
+}

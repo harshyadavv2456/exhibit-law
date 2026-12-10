@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 745,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-09-21",
+  "kind": "Notification",
+  "note": "issued 2020-09-21",
+  "number": "68/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-68-central-tax-english-2020-corr-03aa9c3e-da3339d35ec3.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Corrigendum New Delhi, the 22nd September, 2020 G.S.R...(E).:- In the notification of the Government of India, in the Ministry of Financ e, Department of Revenue, No. 68/2020-Central Tax, dated the 2",
+ "provenance": {
+  "bytes": 278065,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-68-central-tax-english-2020-corr-03aa9c3e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-68-central-tax-english-2020-corr-new.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-68-central-tax-english-2020-corr-03aa9c3e-da3339d35ec3.pdf",
+  "publication_date": "2020-09-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "da3339d35ec33c318aafd91302f31a0596d4b10a40e0fa0493f7a26ec6bc02e2",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "68/2020-Central Tax dated 21.09.2020 View (337 KB) Corrigendum (272 KB) View (365 KB) Seeks to grant waiver / reduction in late fee for not furnishing FORM GSTR-10, subject to the condition that the returns are filled between 22.09.2020 to 31.12.2020.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-68-central-tax-english-2020-corr-new.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 68/2020-Central Tax dated 21.09.2020 View (337 KB) Corrigendum (272 KB) View (365 KB) Seeks to grant waiver / reduction in late fee for not furnishing FORM GSTR-10, subject to the condition that the returns are filled between 22.09.2020 to 31.12.2020.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-09-21. 1 of 1 page(s) carry searchable text (745 characters). Registered as Notification 68/2020-Central Tax dated 2020-09-21; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

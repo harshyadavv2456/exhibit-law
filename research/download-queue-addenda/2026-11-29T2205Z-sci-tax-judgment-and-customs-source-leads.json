@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "shard_id": "2026-11-29T2205Z-sci-tax-judgment-and-customs-source-leads",
+  "created_at_utc": "2026-11-29T22:05:00Z",
+  "created_by": "NeuroTrom live-first tax-law discovery",
+  "merge_on_main": false,
+  "canonical_queue_updated": false,
+  "purpose": "Metadata-only live-release discovery. Canonical queue/manifest bodies remain unavailable through the authorized connector, so this shard is not claimed to be merged into the canonical queue. No PDF binary or LFS media is archived by this shard.",
+  "source_checkpoint": {
+    "queue_blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "manifest_blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "queue_records_last_reconciled": 1038,
+    "manifest_records_last_reconciled": 2716,
+    "note": "Queue and manifest SHA values were re-fetched from main; their large JSON bodies returned empty content, so duplicate membership and complete counts cannot be freshly reconciled."
+  },
+  "source_check": {
+    "checked_at_utc": "2026-11-29T22:05:00Z",
+    "official_sources": [
+      "https://www.sci.gov.in/",
+      "https://www.sci.gov.in/view-pdf/?diary_no=556622024&from=latest_judgements_order&order_date=2026-11-28&type=j",
+      "https://egazette.gov.in/",
+      "https://egazette.gov.in/WriteReadData/2026/278173.pdf"
+    ],
+    "official_listing_verified": true,
+    "binary_pdf_downloaded": false,
+    "pdf_signature_verified": false,
+    "raw_binary_first_page_parsed": false,
+    "actual_byte_count": null,
+    "sha256": null,
+    "lfs_oid": null,
+    "runner_source_probe": false
+  },
+  "new_documents": [
+    {
+      "document_id": "sci-judgment-2026-insc-1292-cgst-indore-v-indore-treasure-market-city-2026-11-28",
+      "authority": "Supreme Court of India",
+      "category": "case-law",
+      "document_class": "substantive-tax-judgment",
+      "title": "CGST and Central Excise Commissioner, Indore v. Indore Treasure Market City Pvt. Ltd.",
+      "case_number": "Civil Appeal No. 14942/2026; arising from SLP (C) No. 576/2025; Diary No. 55662/2024",
+      "neutral_citation": "2026 INSC 1292",
+      "publication_date": "2026-11-28",
+      "decision_date": "2026-11-28",
+      "official_source_verified": true,
+      "official_listing_verified": true,
+      "source_page_url": "https://www.sci.gov.in/",
+      "official_document_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=556622024&from=latest_judgements_order&order_date=2026-11-28&type=j",
+      "source_url": "https://www.sci.gov.in/view-pdf/?diary_no=556622024&from=latest_judgements_order&order_date=2026-11-28&type=j",
+      "legal_subjects": [
+        "Central Excise Act, 1944 sections 11B, 11BB and 35",
+        "Finance Act, 1994 section 69",
+        "CENVAT credit refund interest"
+      ],
+      "identity_note": "The Supreme Court's official latest-judgments listing names the case, appeal number and upload date. The official view-pdf page is keyed to diary number 55662/2024 and order date 2026-11-28. The neutral citation 2026 INSC 1292 was cross-checked against indexed judgment text; official binary retrieval remains pending.",
+      "binary_pdf_verified": false,
+      "actual_pdf_binary_downloaded": false,
+      "first_page_identity_verified": false,
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "priority": "new-release-high",
+      "new_release_triage": true,
+      "archive_status": "pending_official_binary_retrieval_and_raw_validation",
+      "download_status": "pending"
+    }
+  ],
+  "source_leads_pending_official_resolution": [
+    {
+      "lead_id": "cbic-notification-97-2026-customs-nt-2026-11-26",
+      "title": "Notification No. 97/2026-Customs (N.T.) — tariff values",
+      "date": "2026-11-26",
+      "effective_date_reported": "2026-11-27",
+      "official_source_locator": null,
+      "status": "secondary text lead only; official CBIC/eGazette source URL and binary must be located before verified candidate classification"
+    },
+    {
+      "lead_id": "cbic-notification-98-2026-customs-nt-2026-11-27",
+      "title": "Notification No. 98/2026-Customs (N.T.) — common adjudicating authority",
+      "date": "2026-11-27",
+      "official_source_locator": null,
+      "status": "secondary listing lead only; official CBIC/eGazette source URL and binary must be located before verified candidate classification"
+    }
+  ],
+  "previously_staged_not_counted_as_new": [
+    {
+      "gazette_id": "CG-DL-E-25112026-278172",
+      "title": "Corrigendum to Notification No. 05/2026-Central Tax",
+      "publication_date": "2026-11-25",
+      "note": "Already surfaced in the 29-Nov repository report; not counted again."
+    },
+    {
+      "gazette_id": "CG-DL-E-25112026-278173",
+      "title": "Notification No. 08/2026-Central Tax — CGST (Second Amendment) Rules, 2026",
+      "publication_date": "2026-11-25",
+      "effective_date": "2026-12-01",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278173.pdf",
+      "note": "Already surfaced in the 29-Nov repository report; not counted again. Official Gazette PDF text identifies the rule amendment and commencement date."
+    }
+  ]
+}

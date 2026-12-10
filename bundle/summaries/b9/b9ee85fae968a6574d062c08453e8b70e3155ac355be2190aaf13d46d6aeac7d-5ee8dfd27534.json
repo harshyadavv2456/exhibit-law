@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8285,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-48-8c3c068a-b9ee85fae968.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance note on Form No. 48: Form No. 48 is a report from an accountant to be furnished under Section 172 of the Income-tax Act, 2025 by the person entered into international transactions and/or specified domestic transactions with associated enterprises. Frequency & Due Dates: Form No. 48 is filed annually on or before the date one month before the due date for furnishing the return of income un",
+ "provenance": {
+  "bytes": 339666,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-48-8c3c068a",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-48",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-48-8c3c068a-b9ee85fae968.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b9ee85fae968a6574d062c08453e8b70e3155ac355be2190aaf13d46d6aeac7d",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "48 3CEB Report from an accountant to be furnished under section 172 relating to international transaction(s) and/or specified domestic transaction(s) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-48"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 48 3CEB Report from an accountant to be furnished under section 172 relating to international transaction(s) and/or specified domestic transaction(s) click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (8,285 characters). Historical reference copy: not the law in force after its consolidation date."
+}

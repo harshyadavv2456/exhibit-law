@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 31954,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Chapter - RETURNS 1. Form and manner of furnishing details of outward supplies (1) Every registered person (other than a person referred to in section 14 of the Integrated Goods and Services Tax Act, 2017) required to furnish the details of outward supplies of goods or services or both under section 37, shall furnish such details in FORM GSTR-1 electronically through the Common Portal, either di",
+ "provenance": {
+  "bytes": 170173,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-3be95a3de08b937e",
+  "document_type": "rules (draft)",
+  "final_url": "https://cbic-gst.gov.in/pdf/03062017-return-rules.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/41763cba9953/3be95a3de08b937e_Return_Rules.pdf",
+  "sha256": "3be95a3de08b937e65ed3eb7b4053d179acb7ae8196492ba95f53595ef3c3880",
+  "title": "Return Rules",
+  "url": "https://cbic-gst.gov.in/pdf/03062017-return-rules.pdf"
+ },
+ "schema": 1,
+ "summary": "Rules (draft): Return Rules. 13 of 13 page(s) carry searchable text (31,954 characters)."
+}

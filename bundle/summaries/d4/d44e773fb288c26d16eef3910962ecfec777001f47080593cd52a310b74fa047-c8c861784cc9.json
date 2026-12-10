@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 270,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Trade/Industry: (i) Reduction in multiplicity of taxes (ii) Mitigation of cascading/double taxation (iii) More efficient neutralization of taxes especially for exports (iv) Development of common national market (v) Simpler tax regime-fewer rates and exemptions",
+ "provenance": {
+  "bytes": 308002,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-d44e773fb288c26d",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/trade.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/53e14903c49b/d44e773fb288c26d_document.pdf",
+  "sha256": "d44e773fb288c26d16eef3910962ecfec777001f47080593cd52a310b74fa047",
+  "title": "व्यापार/उद्योग",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/trade.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: व्यापार/उद्योग. 1 of 1 page(s) carry searchable text (270 characters)."
+}

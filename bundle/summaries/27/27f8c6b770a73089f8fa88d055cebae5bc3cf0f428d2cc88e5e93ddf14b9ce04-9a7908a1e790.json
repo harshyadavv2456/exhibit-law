@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1465,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-05-26",
+  "kind": "Notification",
+  "note": "issued 2022-05-26",
+  "number": "07/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-07-2022-hindi-e7cd7a1f-27f8c6b770a7.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग II, खंड 3, उऩखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्राऱय (राजस्ि विभाग) क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अधधसूचना संख्या 07/2022 – क ें द्रीय कर नई ददल्ऱी, तारीख 26 मई, 2022 सा.का.नि….(अ).– क ें द्रीय माऱ और सेवा कर अधिनियम, 2017 (2017 का 12) की िारा 128 द्वारा प्रद्त शक्तियों का प्रयोग करिे हुए, क ें द्रीय सरकार, पररषद की ससफाररशों पर , भारि के राजप",
+ "provenance": {
+  "bytes": 351206,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-07-2022-hindi-e7cd7a1f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-07-2022-Hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-07-2022-hindi-e7cd7a1f-27f8c6b770a7.pdf",
+  "publication_date": "2022-05-26",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "27f8c6b770a73089f8fa88d055cebae5bc3cf0f428d2cc88e5e93ddf14b9ce04",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "07/2022- Central Tax, dated 26.05.2022 View (203 KB) View (343 KB) Seeks to waive off late fee under section 47 for the period from 01.05.2022 till 30.06.2022 for delay in filing FORM GSTR-4 for FY 2021-22",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-07-2022-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 07/2022- Central Tax, dated 26.05.2022 View (203 KB) View (343 KB) Seeks to waive off late fee under section 47 for the period from 01.05.2022 till 30.06.2022 for delay in filing FORM GSTR-4 for FY 2021-22. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-05-26. 1 of 1 page(s) carry searchable text (1,465 characters). Registered as Notification 07/2022- Central Tax dated 2022-05-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,30 @@
+name: Tests and leak guard
+
+# Every push and pull request: the collector and builder tests, the leak guard over the whole tree, and the live bundle's signature.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet pypdf certifi cryptography
+      - name: Tests
+        run: python -m unittest discover -s tests
+      - name: Leak guard
+        run: python scripts/leak_guard.py
+      - name: The live bundle verifies against the public key
+        run: |
+          if [ -f bundle/latest.json ]; then python -m lawkit.build validate; else echo "No bundle yet."; fi

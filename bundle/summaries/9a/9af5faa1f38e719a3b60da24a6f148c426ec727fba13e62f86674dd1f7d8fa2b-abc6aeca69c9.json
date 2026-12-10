@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1357,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/cbic-circular-04-01-19-it-21280825-9af5faa1f38e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 04/01/2019-GST F. No. CBEC-20/16/04/2018 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 1st February, 2019 To, The Principal Chief Commissioners / The Principal Directors General / Chief Commissioners / Directors General (All) / Principal Commissioners / Commissioners of Central ",
+ "provenance": {
+  "bytes": 347026,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circular-04-01-19-it-21280825",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_04-01-19_IT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-circular-04-01-19-it-21280825-9af5faa1f38e.pdf",
+  "publication_date": "2019-01-04",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9af5faa1f38e719a3b60da24a6f148c426ec727fba13e62f86674dd1f7d8fa2b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "04/01/2019-GST View (475 KB) 01-02-2019 seeks to make amendments in the earlier issued circulars in wake of amendments in the CGST Act, 2017 (which shall come into force w.e.f. 01.02.2019)",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_04-01-19_IT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 04/01/2019-GST View (475 KB) 01-02-2019 seeks to make amendments in the earlier issued circulars in wake of amendments in the CGST Act, 2017 (which shall come into force w.e.f. 01.02.2019). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-01-04. 1 of 1 page(s) carry searchable text (1,357 characters). Historical reference copy: not the law in force after its consolidation date."
+}

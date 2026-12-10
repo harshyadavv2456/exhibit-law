@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 22880,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/tweet-fa-a1ea74064cf2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Tweet FAQs The tweets received by askGST_GoI handle were scrutinized and developed into a short FAQ of 100 tweets. S. No. Questions / Tweets Received Replies Registration 1. Does aggregate turnover include value of inward supplies received on which RCM is payable? Refer Section 2(6) of CGST Act. Aggregate turnover does not include value of inward supplies on which tax is payable on reverse charge ",
+ "provenance": {
+  "bytes": 324911,
+  "collection_permission": "public_official_document",
+  "document_id": "tweet-fa",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/tweet-fa.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/tweet-fa-a1ea74064cf2.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "a1ea74064cf2ecf2de0bb34f4ee449722181118bdaceb081164e6172c506d9df",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST Tweet FAQs (CBIC Twitter FAQs compilation)",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/tweet-fa.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST Tweet FAQs (CBIC Twitter FAQs compilation). Issued by GST Council Secretariat / CBIC. 9 of 9 page(s) carry searchable text (22,880 characters). Historical reference copy: not the law in force after its consolidation date."
+}

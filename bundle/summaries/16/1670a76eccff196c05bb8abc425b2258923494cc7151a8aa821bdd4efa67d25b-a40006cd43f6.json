@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11385,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-27012025-260520-1670a76eccff.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "649 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अधिसूचना नई दिल्ली, 27 िनिरी, 2025 सं. 10/2025 आय-कर सा.का.जन. 76(अ).— क ें द्रीय प्रत्यक्ष कर बोडड आय-कर अजधजनयम,",
+ "provenance": {
+  "bytes": 1832499,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-27012025-260520",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/260520.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-27012025-260520-1670a76eccff.pdf",
+  "publication_date": "27-Jan-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "1670a76eccff196c05bb8abc425b2258923494cc7151a8aa821bdd4efa67d25b",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Income tax 2nd amendment, 2025 Tax incentives to IFSC",
+  "url": "https://egazette.gov.in/WriteReadData/2025/260520.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Income tax 2nd amendment, 2025 Tax incentives to IFSC. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 27-Jan-2025. 5 of 5 page(s) carry searchable text (11,385 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2020/cgst-circular-138-08-2020-92a6723d05fb.pdf",
+   "target_date": "2020-05-05",
+   "target_number": "39/2020 - Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-39-central-tax-english-2020-2c4f7404-936787bd5017.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8404,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-05-06",
+  "kind": "Circular",
+  "note": "issued 2020-05-06",
+  "number": "138/08/2020-GST",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-138-08-2020-92a6723d05fb.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 138/08/2020-GST Page 1 of 4 CBEC-20/06/04-2020 -GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, dated the 06th May, 2020 To The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (Al",
+ "provenance": {
+  "bytes": 128170,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-138-08-2020",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_138_8_2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-138-08-2020-92a6723d05fb.pdf",
+  "publication_date": "2020-05-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "92a6723d05fbedf0b2ab236641e7924da68f4c29787117a626d2f081bda87164",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 138/08/2020-GST dated 2020-05-06 — Seeks to clarify 'issues in respect of challenges faced by the registered persons in implementation of provisions of GST Laws'.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_138_8_2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 138/08/2020-GST dated 2020-05-06 — Seeks to clarify 'issues in respect of challenges faced by the registered persons in implementation of provisions of GST Laws'.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2020-05-06. 4 of 4 page(s) carry searchable text (8,404 characters). Registered as Circular 138/08/2020-GST dated 2020-05-06; status: issued_instrument. It amends 39/2020 - Central Tax of 2020-05-05. Historical reference copy: not the law in force after its consolidation date."
+}

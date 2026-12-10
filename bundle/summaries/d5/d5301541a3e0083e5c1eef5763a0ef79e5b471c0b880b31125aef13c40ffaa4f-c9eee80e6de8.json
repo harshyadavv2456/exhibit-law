@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 175118,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 69,
+  "pages_with_text": 69,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-03-30",
+  "kind": "Notification",
+  "note": "issued 2026-03-30",
+  "number": "49/2026, G.S.R. 230(E)",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-49-2026-itr-6-ay-2026-27-d5301541a3e0.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "96 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] ठटप्पण : आयकर जनयम, 1962, भारत क े रािपत्र, असाधारण, भाग 2, खंड 3, उपखंड (ii) अजधसूचना संख्या का0आ0 969(अ), तारीख 26 माचड, 1962 द्वारा प्रकाजित दकए गए थे और उनका अंजतम संिोधन अजधसूचना संख्या सा0काजन0 229(अ), तारीख 30 माचड, 2026 द्वारा दकया गया । MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New D",
+ "provenance": {
+  "bytes": 1469341,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-49-2026-itr-6-ay-2026-27",
+  "document_type": "notification-forms",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.49_2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1469341 bytes, SHA-256 d5301541a3e0083e5c1eef5763a0ef79e5b471c0b880b31125aef13c40ffaa4f; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-49-2026-itr-6-ay-2026-27-d5301541a3e0.pdf",
+  "publication_date": "2026-03-30",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "d5301541a3e0083e5c1eef5763a0ef79e5b471c0b880b31125aef13c40ffaa4f",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 49/2026, G.S.R. 230(E) dated 30.03.2026 — ITR-6 for AY 2026-27",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.49_2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-forms: CBDT Notification No. 49/2026, G.S.R. 230(E) dated 30.03.2026 — ITR-6 for AY 2026-27. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-03-30. 69 of 69 page(s) carry searchable text (175,118 characters). Registered as Notification 49/2026, G.S.R. 230(E) dated 2026-03-30; status: issued_instrument."
+}

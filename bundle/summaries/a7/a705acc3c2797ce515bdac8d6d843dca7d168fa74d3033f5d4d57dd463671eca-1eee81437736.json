@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3661,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-06-07",
+  "kind": "Notification",
+  "note": "issued 2022-06-07",
+  "number": "08/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-notfn-08-2022-hindi-32edf89d-a705acc3c279.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) केन्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड अधिसूचना सं .- 08/2022 - केन्द्रीय कर नई दिल्ली, तारीख 7 जून, 2022 सा.का.नि.………(अ) - सरकार, केन्द्रीय माल और सेवा कर अधिनियम, 2017 (2017 का 12 ) की िारा 148 के साथ पठित िारा 50 की उपिारा )1 ( द्वारा प्रदत्त शक्ततयों का प्रयोग करते हुए, पररषद की ससफाररशों पर, िीचे दी गई सारणी के स्तंभ )2 ( में उल्सलखित रक्िस्ट्रीकृ",
+ "provenance": {
+  "bytes": 123481,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfn-08-2022-hindi-32edf89d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/Notfn-08-2022-hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-notfn-08-2022-hindi-32edf89d-a705acc3c279.pdf",
+  "publication_date": "2022-06-07",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "a705acc3c2797ce515bdac8d6d843dca7d168fa74d3033f5d4d57dd463671eca",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "08/2022- Central Tax, dated 07.06.2022 View (93 KB) View (121 KB) Seeks to provide waiver of interest for specified electronic commerce operators for specified tax periods",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/Notfn-08-2022-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 08/2022- Central Tax, dated 07.06.2022 View (93 KB) View (121 KB) Seeks to provide waiver of interest for specified electronic commerce operators for specified tax periods. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-06-07. 4 of 4 page(s) carry searchable text (3,661 characters). Registered as Notification 08/2022- Central Tax dated 2022-06-07; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

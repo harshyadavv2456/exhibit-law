@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-18T08:40:00Z",
+  "previous_recorded_checkpoint_utc": "2026-11-18T01:40:02Z",
+  "purpose": "live-first official tax-law source check and Supreme Court judgment PDF endpoint resolution",
+  "repository_state": {
+    "repository": "harshyadavv2456/NeuroTrom-legal",
+    "main_sha_at_discovery_start": "a81f12633eb1d4b1745bd88c0994a3456b0d2386",
+    "tree_sha_at_discovery_start": "87ce584c1bda5b483ce59a34aa779f037490a0c2",
+    "queue_blob_sha": "051a0daa8bea65d9c273aa6edcd323cb88ceb109",
+    "manifest_blob_sha": "6fbe4447cad638495646edbc45a3b1964473dd5d",
+    "source_registry_blob_sha": "10a9aa230f263ec9f541e63e35e8ee1f5fe11469",
+    "coverage_blob_sha": "1255249f2069f1371e99e882344f0880e539925e",
+    "backfill_plan_blob_sha": "200140f83f192e11898644c6af7287ecfa528f56",
+    "latest_blob_sha": "1a5923e00a079e7bbcc6d1fd8a741e7188cac9ec",
+    "ingestion_workflow_blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+  },
+  "official_release_discovery": {
+    "new_dated_binding_instruments": 0,
+    "new_dated_nonbinding_gst_council_publications": 0,
+    "new_dated_guidance_or_form_versions": 0,
+    "undated_portal_leads": [
+      {
+        "source_url": "https://www.incometax.gov.in/iec/foportal/",
+        "item": "FADS 2026 rollout and Form 3 availability notice",
+        "publication_date": null,
+        "direct_document_url": null,
+        "status": "undated_portal_guidance_lead_not_queued_as_pdf"
+      },
+      {
+        "source_url": "https://www.incometax.gov.in/iec/foportal/",
+        "item": "Integrated payment module announcement for Income-tax Acts 1961 and 2025",
+        "publication_date": null,
+        "direct_document_url": null,
+        "status": "operational_portal_announcement_not_legal_publication"
+      }
+    ],
+    "latest_dated_income_tax_items_visible": [
+      {
+        "identifier": "Notification No. 141/2026",
+        "instrument_date": "2026-11-04",
+        "portal_display_date": "2026-11-06",
+        "effective_date": "2026-04-01",
+        "status": "existing_publication_not_new_this_check"
+      },
+      {
+        "identifier": "Notification No. 139/2026",
+        "instrument_date": "2026-10-30",
+        "portal_display_date": "2026-11-03",
+        "status": "existing_publication_not_new_this_check"
+      }
+    ]
+  },
+  "newly_resolved_official_judgment_body": {
+    "publication_date": "2026-11-16",
+    "homepage_upload_time_ist": "2026-11-16T18:29:09+05:30",
+    "case_title": "M/s. Sterling and Wilson Pvt. Ltd. v. Union of India and others",
+    "case_number": "C.A. No. 14228/2026",
+    "diary_number": "43631/2025",
+    "neutral_citation": "2026 INSC 1222",
+    "judgment_date": "2026-11-16",
+    "official_homepage_url": "https://www.sci.gov.in/",
+    "official_latest_orders_url": "https://www.sci.gov.in/latest-orders/",
+    "official_viewer_url": "https://www.sci.gov.in/view-pdf/?diary_no=436312025&from=latest_judgements_order&order_date=2026-11-16&type=j",
+    "candidate_pdf_url": "https://api.sci.gov.in/supremecourt/2025/43631/43631_2025_7_1501_75985_Judgement_16-Nov-2026.pdf",
+    "pdf_pages_observed_by_web_reader": 28,
+    "first_page_text_identity_observed": true,
+    "first_page_binary_identity_verified": false,
+    "pdf_signature_verified": false,
+    "raw_binary_downloaded": false,
+    "final_url": null,
+    "actual_byte_count": null,
+    "sha256": null,
+    "pdf_url": "",
+    "archive_status": "not_archived",
+    "classification_basis": "official judgment body text, not case title alone",
+    "substantive_tax_issue": "GST on supply and installation of solar power generating systems under EPC contracts for 2017-07-01 through 2018-12-31",
+    "holding_summary": [
+      "The 70:30 deemed goods/services ratio introduced by Notification No. 24/2018-Central Tax (Rate) operated prospectively from 2019-01-01.",
+      "Circular No. 163/19/2021-GST gave assessees an option to use the 70:30 ratio for specified pre-2019 supplies; it did not mandate the ratio for all taxpayers.",
+      "Section 74 extended limitation/fraud premise was unsustainable on the facts.",
+      "Detachable solar PV systems were not immovable property/works contracts merely because they were fixed to foundations for stability.",
+      "Appeal allowed; the impugned CGST orders dated 2025-01-17 and 2025-01-24 were set aside."
+    ],
+    "reproduction_policy_url": "https://www.sci.gov.in/website-policies/",
+    "reproduction_policy_status": "prominent_source_acknowledgement_required; third_party_copyright_material_excluded",
+    "item_level_third_party_review": "pending",
+    "archive_permission_gate": "closed_until_raw_binary_validation_and_item_level_third_party_review"
+  },
+  "source_checks": [
+    {
+      "host": "www.incometax.gov.in",
+      "status": "web_reader_responded",
+      "detail": "Latest News showed 141/2026 (06-Nov) and 139/2026 (03-Nov); homepage exposed undated FADS Form 3 and integrated-payment announcements."
+    },
+    {
+      "host": "www.gstcouncil.gov.in",
+      "status": "web_reader_responded",
+      "detail": "No newer release than the previously recorded 57th-meeting recommendations dated 08-Oct was surfaced."
+    },
+    {
+      "host": "www.sci.gov.in",
+      "status": "web_reader_responded",
+      "detail": "Homepage and Latest Orders page responded; Sterling judgment listing and upload timestamp visible."
+    },
+    {
+      "host": "api.sci.gov.in",
+      "status": "web_reader_pdf_text_parsed",
+      "detail": "Official 28-page PDF text preview parsed; raw binary not downloaded or validated."
+    },
+    {
+      "host": "www.cbic.gov.in",
+      "status": "web_reader_timeout",
+      "detail": "No new instrument could be verified."
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "status": "web_reader_unavailable",
+      "detail": "Direct portal retrieval failed; no runner-side test."
+    },
+    {
+      "host": "egazette.gov.in",
+      "status": "web_reader_timeout",
+      "detail": "Known prior GitHub Actions TLS certificate-verification failure remains unresolved; no runner was available in this turn."
+    },
+    {
+      "host": "itat.gov.in",
+      "status": "search_results_cause_lists_only",
+      "detail": "19-Nov cause lists surfaced; no substantive decision body verified."
+    },
+    {
+      "host": "cestat.gov.in",
+      "status": "captcha_gated",
+      "detail": "Final-order search remains CAPTCHA-gated; no bypass."
+    },
+    {
+      "host": "gstat.gov.in",
+      "status": "web_reader_timeout",
+      "detail": "No current substantive order retrieved."
+    },
+    {
+      "host": "www.incometaxindia.gov.in",
+      "status": "cooldown_respected",
+      "detail": "Manifest records HTTP 403 cooldown until 2026-11-18T18:27:04Z; no retry."
+    },
+    {
+      "host": "www.indiacode.nic.in",
+      "status": "web_reader_pdf_text_parsed",
+      "detail": "Existing Act 43/1961 PDF candidate parsed; first page identifies Act 43/1961 and 13-Sep-1961, section 1(3) gives 01-Apr-1962 commencement. Body includes later amendments through at least Act 7/2019 and Department verification caveat. Raw binary download failed; not original as-enacted text."
+    },
+    {
+      "host": "upload.indiacode.nic.in",
+      "status": "raw_binary_download_failed_in_execution_environment",
+      "detail": "Official alternate URL already recorded in the existing candidate; no runner-side attempt this turn."
+    }
+  ],
+  "queue_snapshot": {
+    "records": 978,
+    "unique_ids": 978,
+    "direct_pdf_urls": 367,
+    "candidate_pdf_urls": 100,
+    "candidate_only_pdf_urls": 95,
+    "neither_direct_nor_candidate_url": 516,
+    "blob_sha": "051a0daa8bea65d9c273aa6edcd323cb88ceb109",
+    "updated_by_latest_queue_commit_utc": "2026-11-18T08:29:47Z",
+    "new_judgment_candidate_queued": false,
+    "reason_not_queued": "Actions job failed before discovery step; full queue was not reconstructed or replaced."
+  },
+  "manifest_snapshot": {
+    "records": 2715,
+    "unique_ids": 2713,
+    "downloaded": 2714,
+    "pending": 1,
+    "declared_bytes": 1820048742,
+    "blob_sha": "6fbe4447cad638495646edbc45a3b1964473dd5d",
+    "last_persisted_summary_utc": "2026-11-18T05:41:21Z",
+    "last_persisted_summary": {
+      "queued_entries": 978,
+      "attempted_entries": 0,
+      "remaining_queue_entries": 978,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "permission_skips": 857
+    },
+    "document_records_changed_since_last_pointer_manifest_match": false,
+    "individual_record_direct_read": false,
+    "direct_read_blocker": "The 5.3MB manifest is minified; the available line-range fetch returned an empty content range.",
+    "latest_commit_diff_assessment": "The two latest manifest commits changed only run-summary/cooldown metadata; no document-record changes were observed."
+  },
+  "lfs_inventory": {
+    "pdf_paths": 2725,
+    "lfs_pointer_texts": 2458,
+    "ordinary_git_pdfs": 267,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "pointer_text_bytes_are_payload": false,
+    "unmatched_pointer_paths": 21,
+    "archive_wide_payload_rehash_complete": false
+  },
+  "protected_pointer_checks": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "pointer_path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf",
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size": 421278,
+      "requeued": false,
+      "re_downloaded": false,
+      "manifest_blob_sha": "6fbe4447cad638495646edbc45a3b1964473dd5d",
+      "manifest_direct_entry_read": false,
+      "manifest_evidence": "previously verified manifest match; latest manifest commits changed summary/cooldown only",
+      "fresh_binary_rehash": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "pointer_path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf",
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size": 929515,
+      "requeued": false,
+      "re_downloaded": false,
+      "manifest_blob_sha": "6fbe4447cad638495646edbc45a3b1964473dd5d",
+      "manifest_direct_entry_read": false,
+      "manifest_evidence": "previously verified manifest match; latest manifest commits changed summary/cooldown only",
+      "fresh_binary_rehash": false
+    }
+  ],
+  "actions": {
+    "scheduled_run_974": {
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44237650609",
+      "attempt": 2,
+      "conclusion": "failure",
+      "steps": 0
+    },
+    "ingestion_run_975": {
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44268865464",
+      "attempts_failed": 2,
+      "conclusion": "failure",
+      "steps_per_attempt": 0,
+      "log_error": "404 BlobNotFound"
+    },
+    "validation_run_182": {
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44268865465",
+      "attempts_failed": 2,
+      "conclusion": "failure",
+      "steps_per_attempt": 0,
+      "log_error": "404 BlobNotFound"
+    },
+    "collector_attempts": 0,
+    "failed_push_triggered_job_executions": 4,
+    "runner_side_source_tests": 0,
+    "workflow_schedule": "21 * * * *",
+    "workflow_enabled": true
+  },
+  "historical_backfill": {
+    "records_in_current_bill_tranche": 22,
+    "candidates_processed_this_turn": 0,
+    "highest_value_gaps": [
+      "Original/as-enacted Income-tax Act 1961 and amendment/commencement/repeal/savings chain",
+      "Income-tax Act 2025 commencement and amendment/version history",
+      "Enacted Finance Acts and original Gazette binaries, especially 2011-2014",
+      "Income-tax Rules 1962/2026 and annual forms, instructions, schemas and validation rules",
+      "Post-2017 CGST/IGST/UTGST/Compensation Acts, Rules and CBIC instruments",
+      "DTAA/TIEA/MoU texts and protocols",
+      "Substantive signed SC/HC/ITAT/CESTAT/GSTAT judgments/orders",
+      "21 unmatched pointer paths and archive-wide LFS payload re-hash"
+    ],
+    "coverage_complete": false,
+    "existing_candidate_rechecked": "indiacode-income-tax-act-1961-official-text-version-status-pending",
+    "new_historical_candidate_ids_added": 0,
+    "new_historical_pdf_binaries": 0,
+    "raw_binary_validation_status": "not_completed"
+  },
+  "historical_source_checks": {
+    "checked_at_utc": "2026-11-18T08:50:00Z",
+    "act_43_1961": {
+      "official_indiacode_record": "https://www.indiacode.nic.in/handle/123456789/1362/simple-search?etal=0&filter_field_1=department&filter_field_2=actyear&filter_field_3=actyear&filter_field_4=ministry&filter_type_1=equals&filter_type_2=equals&filter_type_3=equals&filter_type_4=equals&filter_value_1=Revenue&filter_value_2=%5B1900+TO+1999%5D&filter_value_3=%5B1960+TO+1969%5D&filter_value_4=Finance&filtername=title&filterquery=Income-tax+Act%2C+1961&filtertype=equals&order=desc&query=consumer+protection&rpp=10&sort_by=score",
+      "official_pdf_url": "https://www.indiacode.nic.in/bitstream/123456789/2435/1/a1961-43.pdf",
+      "official_upload_alternate_url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00039_196143_1524045010860&filename=a1961-43.pdf&type=actfile",
+      "existing_consolidated_candidate_id": "indiacode-income-tax-act-1961-official-text-version-status-pending",
+      "separate_original_candidate_id": "indiacode-income-tax-act-1961-original-as-enacted-gazette-text-pending",
+      "act_number": "43 of 1961",
+      "enactment_date": "1961-09-13",
+      "commencement_date": "1962-04-01",
+      "repeal_effective_date": "2026-04-01",
+      "web_reader_pdf_text_parsed": true,
+      "parsed_text_lines": 9633,
+      "first_page_identity_observed": true,
+      "first_page_identity_verified_from_raw_binary": false,
+      "department_verification_note_present": true,
+      "later_amendment_footnotes_observed_through": "Act 7 of 2019 (effective 2020-04-01)",
+      "finance_act_2020_or_2021_reference_found": false,
+      "exact_consolidation_cutoff": "unknown",
+      "original_as_enacted": false,
+      "raw_binary_download_attempts": [
+        {
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/2435/1/a1961-43.pdf",
+          "result": "failed_in_execution_environment"
+        },
+        {
+          "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00039_196143_1524045010860&filename=a1961-43.pdf&type=actfile",
+          "result": "failed_in_execution_environment"
+        }
+      ],
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_object_verified": false,
+      "duplicate_candidate_added": false,
+      "status": "existing_consolidated_candidate_body_identified_raw_binary_pending"
+    },
+    "official_department_historical_sections": {
+      "host": "www.incometaxindia.gov.in",
+      "examples": [
+        {
+          "url": "https://www.incometaxindia.gov.in/w/section-5-54",
+          "year": 1963,
+          "section": 5
+        },
+        {
+          "url": "https://www.incometaxindia.gov.in/w/section-4-46",
+          "year": 1969,
+          "section": 4
+        },
+        {
+          "url": "https://www.incometaxindia.gov.in/w/section-1-28",
+          "year": 1978,
+          "section": 1
+        },
+        {
+          "url": "https://www.incometaxindia.gov.in/w/section-1-43",
+          "year": 1979,
+          "section": 1
+        },
+        {
+          "url": "https://www.incometaxindia.gov.in/w/section-1-37",
+          "year": 1980,
+          "section": 1
+        },
+        {
+          "url": "https://www.incometaxindia.gov.in/w/section-1-17",
+          "year": 1994,
+          "section": 1
+        },
+        {
+          "url": "https://www.incometaxindia.gov.in/hi/w/section-1-22",
+          "year": 1997,
+          "section": 1
+        },
+        {
+          "url": "https://www.incometaxindia.gov.in/hi/w/section-1-64",
+          "year": 2024,
+          "section": 1
+        }
+      ],
+      "content_scope": "section-level historical text, not complete as-enacted Act PDF",
+      "rights_status": "Taxmann copyright notice observed on 1994 page; no copying/archival without item-level permission",
+      "runner_cooldown_until_utc": "2026-11-18T18:27:04Z",
+      "runner_retry_made": false
+    },
+    "separate_finance_bill_1961": {
+      "url": "https://www.incometaxindia.gov.in/w/finance-bill-131",
+      "bill_identifier": "Finance Bill, 1961; Bill No. 10 of 1961",
+      "format": "HTML",
+      "portal_upload_date": "2025-11-29",
+      "legal_publication_date": null,
+      "distinction": "This is not the Income-Tax Bill, 1961 that became Act 43 of 1961.",
+      "archived": false
+    },
+    "income_tax_bill_1961": {
+      "official_parliament_sources": [
+        "https://cms.rajyasabha.nic.in/UploadedFiles/ElectronicPublications/Journey_1952.pdf",
+        "https://cms.rajyasabha.nic.in/UploadedFiles/ElectronicPublications/Chambe.pdf"
+      ],
+      "bill_existence_confirmed": true,
+      "money_bill_status_confirmed": true,
+      "rajya_sabha_recommended_amendments": [
+        "clause 13",
+        "clause 88",
+        "clause 288"
+      ],
+      "bill_number": null,
+      "primary_bill_text_or_pdf_found": false
+    },
+    "contextual_budget_speech": {
+      "url": "https://www.indiabudget.gov.in/doc/bspeech/bs196061.pdf",
+      "classification": "official budget speech / contextual material, not a Bill or Act",
+      "archived": false
+    },
+    "result": {
+      "new_historical_pdf_binaries": 0,
+      "new_lfs_bytes": 0,
+      "queue_changed": false,
+      "manifest_changed": false,
+      "highest_value_blocker": "original as-enacted Act 43/1961 and primary Income-Tax Bill 1961 text remain unresolved"
+    }
+  }
+}

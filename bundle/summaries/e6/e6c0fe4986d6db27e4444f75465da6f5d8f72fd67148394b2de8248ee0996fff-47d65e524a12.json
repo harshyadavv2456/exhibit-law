@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4244,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-8-2025-dtvsv-removal-of-difficulty-e6c0fe4986d6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "504 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) आदेि नई ददल्ली, 20 िनिरी, 2025 का.आ. 348(अ).—प्रत्यक्ष कर जििाद से जिश्वास स्ट्कीम , 2024, जित्त (सं.2) अजधजनयम,",
+ "provenance": {
+  "bytes": 2859809,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-8-2025-dtvsv-removal-of-difficulty",
+  "document_type": "notification",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-01/Notification%20No.08_2025.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "e-Filing portal copy of Gazette 260349. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 2859809 bytes, SHA-256 e6c0fe4986d6db27e4444f75465da6f5d8f72fd67148394b2de8248ee0996fff; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-8-2025-dtvsv-removal-of-difficulty-e6c0fe4986d6.pdf",
+  "publication_date": "2025-01-20",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "e6c0fe4986d6db27e4444f75465da6f5d8f72fd67148394b2de8248ee0996fff",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 8/2025 (Gazette CG-DL-E-20012025-260349) — DTVSV 2024 order for removal of difficulty (appeals pending as on 22.07.2024)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-01/Notification%20No.08_2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 8/2025 (Gazette CG-DL-E-20012025-260349) — DTVSV 2024 order for removal of difficulty (appeals pending as on 22.07.2024). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2025-01-20. 2 of 2 page(s) carry searchable text (4,244 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1671,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "issued 2017-10-13",
+  "number": "40/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-40-2017-ct-9e71cfa0-255624a72307.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 40 /2017 – Central Tax New Delhi, the 13 th October, 2017 G.S.R….(E). - In exercise of the powers conferred by section 148 of the Central G oods and Serv ices Tax Act, 2017 (12 of 2017) (he",
+ "provenance": {
+  "bytes": 69087,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-40-2017-ct-9e71cfa0",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/40_2017_CT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-40-2017-ct-9e71cfa0-255624a72307.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "255624a72307631e5622db35c40ccf83770abade616a81aca2b2779ada7f3fb5",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "40/2017-Central Tax,dt. 13-10-2017 View (68 KB) देखें (87 KB) Seeks to make payment of tax on issuance of invoice by registered persons having aggregate turnover less than Rs 1.5 crores",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/40_2017_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 40/2017-Central Tax,dt. 13-10-2017 View (68 KB) देखें (87 KB) Seeks to make payment of tax on issuance of invoice by registered persons having aggregate turnover less than Rs 1.5 crores. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 1 of 1 page(s) carry searchable text (1,671 characters). Registered as Notification 40/2017-Central Tax dated 2017-10-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

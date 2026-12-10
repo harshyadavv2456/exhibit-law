@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 540398,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 453,
+  "pages_with_text": 444,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/rules/gst/2021/cgst-rules-2017-part-b-forms-consolidated-2021-06-01-6b1ba9b32fe1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Goods and Services Tax (CGST) Rules, 2017 Part – B (FORMS) Notified vide Notification No. 3 /2017 -Central Tax (Dated 19 th June 2017) and further as amended by Notification No. 7/2017-Central Tax (Dated 27th June 2017), Notification No. 10/2017-Central Tax (Dated 28th June 2017), Notification No. 15/2017-Central Tax (Dated 1 st July 2017), Notification No. 17/2017 -Central Tax (Dated 27 t",
+ "provenance": {
+  "bytes": 5542040,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-rules-2017-part-b-forms-consolidated-2021-06-01",
+  "document_type": "rules-consolidation",
+  "final_url": "https://cbic-gst.gov.in/pdf/01062021-CGST-Rules-2017-Part-B-Forms.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official CBIC consolidated forms compilation as amended up to 01.06.2021. NOT the latest; later form amendments via subsequent Central Tax notifications. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 5542040 bytes, SHA-256 6b1ba9b32fe156dc23e8a598df2be410064fd434e61ad7a139a121ccdfb20bba; committed via Git LFS.",
+  "path": "documents/official/rules/gst/2021/cgst-rules-2017-part-b-forms-consolidated-2021-06-01-6b1ba9b32fe1.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "CBIC (cbic-gst.gov.in)",
+  "sha256": "6b1ba9b32fe156dc23e8a598df2be410064fd434e61ad7a139a121ccdfb20bba",
+  "source_page_url": "https://www.gstcouncil.gov.in/CGST-Rules",
+  "title": "CGST Rules, 2017 — Part B (Forms), CBIC consolidated text as amended up to 01.06.2021",
+  "url": "https://cbic-gst.gov.in/pdf/01062021-CGST-Rules-2017-Part-B-Forms.pdf"
+ },
+ "schema": 1,
+ "summary": "Rules-consolidation: CGST Rules, 2017 — Part B (Forms), CBIC consolidated text as amended up to 01.06.2021. Issued by CBIC (cbic-gst.gov.in). Published 2021-06-01. 444 of 453 page(s) carry searchable text (540,398 characters)."
+}

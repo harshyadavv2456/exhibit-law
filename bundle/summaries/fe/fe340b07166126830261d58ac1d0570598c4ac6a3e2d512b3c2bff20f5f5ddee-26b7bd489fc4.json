@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 386772,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 199,
+  "pages_with_text": 197,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2022/memorandum-explaining-finance-bill-2022-2022-23-fe340b071661.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "ºÉiªÉàÉä´É VÉªÉiÉä MEMORANDUM EXPLAINING THE PROVISIONS IN THE FINANCE BILL, 2022 (Clauses referred to are clauses in the Bill) GOVERNMENT OF INDIA",
+ "provenance": {
+  "bytes": 4801050,
+  "collection_permission": "public_official_document",
+  "document_id": "memorandum-explaining-finance-bill-2022-2022-23",
+  "document_type": "Memorandum explaining Finance Bill provisions",
+  "final_url": "https://www.indiabudget.gov.in/budget2022-23/doc/memo.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory memorandum for the Bill as introduced; not law. Provisions may have changed at enactment.",
+  "path": "documents/official/income-tax/2022/memorandum-explaining-finance-bill-2022-2022-23-fe340b071661.pdf",
+  "publication_date": "2022",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "fe340b07166126830261d58ac1d0570598c4ac6a3e2d512b3c2bff20f5f5ddee",
+  "title": "Memorandum explaining the provisions in the Finance Bill, 2022",
+  "url": "https://www.indiabudget.gov.in/budget2022-23/doc/memo.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions: Memorandum explaining the provisions in the Finance Bill, 2022. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2022. 197 of 199 page(s) carry searchable text (386,772 characters)."
+}

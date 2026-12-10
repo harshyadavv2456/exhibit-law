@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4659,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2021/gstcouncil-notification-19-2021-central-tax-af7db76e2786.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 19/2021 – Central Tax New Delhi, the 1st June, 2021 G.S.R.....(E).— In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 319850,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-19-2021-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-19-central-tax-english-2021.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/gstcouncil-notification-19-2021-central-tax-af7db76e2786.pdf",
+  "publication_date": "2021",
+  "publisher": "CBIC / GST Council Secretariat",
+  "sha256": "af7db76e2786bba46527c54a704b4328d21f20d2fb6b312997ed8385472261a7",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "Notification No. 19/2021-Central Tax — late fee for GSTR-3B (reduced fee and caps)",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-19-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 19/2021-Central Tax — late fee for GSTR-3B (reduced fee and caps). Issued by CBIC / GST Council Secretariat. Published 2021. 3 of 3 page(s) carry searchable text (4,659 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8310,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-notification2-2016-7bf84b0a-354dee27eda8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4 THE GAZETTE OF INDIA : EXTRAORDINARY [P ART II—SEC . 3(ii)] िज स क े स ाटg7।ु3 य मटg7ुईओिज स क े स ाटg7।ु3 य मटg7ुईओिज स क े स ाटg7।ु3 य मटg7ुईओिज स क े स ाटg7।ु3 य मटg7ुईओ , , , , इ सक े िलए ि व िधवत इg3ै3ैप से इg3उ3औा िधक ृ त अध ोह इg3उै1ताइg6औ3औइg3ुउ3 रय इg3ैऔ8 ने इस इg3उ3औोत ोक ोल प र हइg3उै1 ताइg6औ3और क र इg3ुउ8दए हइg3ै8औ । इg3ु1उ मइg3उै1 क मइg3ै86 3 जून , 2015 तार ीख क ो िहइg3उउ8 द ी , ब े",
+ "provenance": {
+  "bytes": 127259,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-notification2-2016-7bf84b0a",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification2_2016.pdf/efce52bc-d3e7-6379-563a-5abcdb369548",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-notification2-2016-7bf84b0a-354dee27eda8.pdf",
+  "publication_date": "2016",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "354dee27eda85af2ff392d8d39b17507ed3d610dde7a093756f91c0b3be97b53",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "notification2_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification2_2016.pdf/efce52bc-d3e7-6379-563a-5abcdb369548"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: notification2_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016. 3 of 3 page(s) carry searchable text (8,310 characters). Historical reference copy: not the law in force after its consolidation date."
+}

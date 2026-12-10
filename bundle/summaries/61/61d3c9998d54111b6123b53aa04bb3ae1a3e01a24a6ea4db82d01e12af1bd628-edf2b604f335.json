@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1598,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-03-31",
+  "kind": "Notification",
+  "note": "issued 2022-03-31",
+  "number": "03/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-03-2022-ct-hin-ab78e3ab-61d3c9998d54.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "(भारत के राजपत्र, असाधारण, भाग ।।, खंड 3, उप-खंड (i) में प्रकाशनार्थ) भारत सरकार वित्‍त मंत्रालय (राजस्‍ि विभाग) अवधसूचना संख्‍या 03/2022-क े न्‍द्रीय कर नई वदल्‍ली, वदनांक 31 माचथ, 2022 सा.का.वन. ..... (अ)- क े न्‍द्रीय माल एिं सेिाकर अवधवनयम, 2017 (2017 का 12), की धारा 23 की उप धारा (2) के तहत प्रदत्‍त शक्तिय ं का प्रय ग करते हुए, क े न्‍द्र सरकार, पररषद की वसफाररश ं के आधार पर, एतदद्वारा, भारत ",
+ "provenance": {
+  "bytes": 514943,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-03-2022-ct-hin-ab78e3ab",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/03-2022-CT-Hin.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-03-2022-ct-hin-ab78e3ab-61d3c9998d54.pdf",
+  "publication_date": "2022-03-31",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "61d3c9998d54111b6123b53aa04bb3ae1a3e01a24a6ea4db82d01e12af1bd628",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "03/2022- Central Tax dated 31.03.2022 View (120 KB) View (503 KB) Seeks to amend notification no. 10/2019-Central Tax to implement special composition scheme for Brick Kilns, as recommended by 45 GSTC",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/03-2022-CT-Hin.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 03/2022- Central Tax dated 31.03.2022 View (120 KB) View (503 KB) Seeks to amend notification no. 10/2019-Central Tax to implement special composition scheme for Brick Kilns, as recommended by 45 GSTC. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-03-31. 1 of 1 page(s) carry searchable text (1,598 characters). Registered as Notification 03/2022- Central Tax dated 2022-03-31; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

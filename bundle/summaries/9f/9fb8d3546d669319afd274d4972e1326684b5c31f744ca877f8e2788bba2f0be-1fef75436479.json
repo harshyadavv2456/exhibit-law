@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3160,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-circular-onaccepting-payment-under-ids-2016-f884e784-9fb8d3546d66.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "No.RB/CIR/OTC-IDS/1404A November 25, 2016 The Chief Executives of All Member Banks Dear Sir/Madam, Income Declaration Scheme 2016 – Grievance regarding non -acceptance by banks of payments under IDS, 2016 through ITNS-286 We have received a communication dated November 23, 2016 from RBI on the captioned subject along with the Office Memorandum F.No.142/8/2016 -TPL (Part) dated November 10, 2016 by",
+ "provenance": {
+  "bytes": 1184055,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-onaccepting-payment-under-ids-2016-f884e784",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-onaccepting-payment-under-IDS-2016.pdf/582b1fe3-38db-1099-f5c3-b6e0d7d4de44",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-circular-onaccepting-payment-under-ids-2016-f884e784-9fb8d3546d66.pdf",
+  "publication_date": "2016",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "9fb8d3546d669319afd274d4972e1326684b5c31f744ca877f8e2788bba2f0be",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular-onaccepting-payment-under-IDS-2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-onaccepting-payment-under-IDS-2016.pdf/582b1fe3-38db-1099-f5c3-b6e0d7d4de44"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular-onaccepting-payment-under-IDS-2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016. 2 of 4 page(s) carry searchable text (3,160 characters). Historical reference copy: not the law in force after its consolidation date."
+}

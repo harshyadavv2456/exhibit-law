@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1487,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-19",
+  "kind": "Notification",
+  "note": "issued 2017-06-19",
+  "number": "02/2017-Integrated Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-2-integrated-tax-english-36ad6a4d-7f44a341a8ad.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE DEPARTMENT OF REVENUE CENTRAL BOARD OF EXCISE AND CUSTOMS Notification No. 2/2017 – Integrated Tax New Delhi, the 19th June, 2017 29 Jyaistha, 1939 Saka G.S.R . (E). - In exercise of the powers conferred by sub-section (2) of section 14 of the Integrated Goods and S",
+ "provenance": {
+  "bytes": 347977,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-2-integrated-tax-english-36ad6a4d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/notifications/notfctn-2-integrated-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-2-integrated-tax-english-36ad6a4d-7f44a341a8ad.pdf",
+  "publication_date": "2017-06-19",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "7f44a341a8add0e55a5291cfa8d1fac03e5522911a3d45fda0a89a44665f927e",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-notifications.html",
+  "title": "02/2017-Integrated Tax,dt. 19-06-2017 View (340 KB) देखें (776 KB) Seeks to empower the Principal Commissioner of Central Tax, Bengaluru West to grant registration in case of online information and database access or retrieval services provided or agreed to be provided by a person located in non-taxable territory and received by a non-taxable online recipient.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/notifications/notfctn-2-integrated-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 02/2017-Integrated Tax,dt. 19-06-2017 View (340 KB) देखें (776 KB) Seeks to empower the Principal Commissioner of Central Tax, Bengaluru West to grant registration in case of online information and database access or retrieval services provided or agreed to be provided by a person located in non-taxable territory and received by a non-taxable online recipient.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-19. 1 of 1 page(s) carry searchable text (1,487 characters). Registered as Notification 02/2017-Integrated Tax dated 2017-06-19; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

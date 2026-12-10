@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 209787,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 86,
+  "pages_with_text": 86,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-no-4-2020-029a450d-e5312db00c5f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF DIRECT TAXES DEDUCTION OF TAX AT SOURCE- INCOME-TAX DEDUCTION FROM SALARIES UNDER SECTION 192 OF THE INCOME-TAX ACT, 1961 DURING THE FINANCIAL YEAR 2019-20 CIRCULAR NO 4/2020 NEW DELHI, the 16 January, 2020",
+ "provenance": {
+  "bytes": 1226210,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-4-2020-029a450d",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_No_4_2020.pdf/a7ffa383-8bc2-e55a-1167-8eac421e618c",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-no-4-2020-029a450d-e5312db00c5f.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e5312db00c5f50ecba178960add77744a5d0e14ee9f6ddf589f32329a59c443a",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_No_4_2020.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_No_4_2020.pdf/a7ffa383-8bc2-e55a-1167-8eac421e618c"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_No_4_2020.pdf. Issued by Income Tax Department / CBDT, Government of India. 86 of 86 page(s) carry searchable text (209,787 characters). Historical reference copy: not the law in force after its consolidation date."
+}

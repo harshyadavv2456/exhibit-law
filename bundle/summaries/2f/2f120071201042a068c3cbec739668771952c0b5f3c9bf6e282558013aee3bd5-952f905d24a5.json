@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1812,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग2, खंड3, उऩखंड (ii) मेंप्रकाशनाथथ] भारत सरकार वित्त मंत्राऱय (राजस्ि विभाग) केन्‍द रीय अप्रय यक्ष कर रर सममाशल्‍ क ोरडथ आदेश सं. 7/2019-क ें रीय कर नई दद्‍ऱी, 26 अगस् त, 2019 का.आ........(अ).– केन्द्रीम भार औय सेवा कय अधधननमभ, 2017 (2017 का 12) (जजसे इस आदेश भें इसके ऩश्चात् उक्त अधधननमभ कहा गमा है) की धाया 44 की उऩधाया (1) भें मह उऩफॊधधत है कक इनऩुट सेवा ववतयक, धाया ",
+ "provenance": {
+  "bytes": 752817,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-2f120071201042a0",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Order-No-7-2019-Central-Tax-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/bea5d5ed46c8/2f120071201042a0_Order-No-7-2019-Central-Tax-Hindi.pdf",
+  "sha256": "2f120071201042a068c3cbec739668771952c0b5f3c9bf6e282558013aee3bd5",
+  "title": "Order-No-7-2019-Central-Tax-Hindi",
+  "url": "https://cbic-gst.gov.in/pdf/Order-No-7-2019-Central-Tax-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: Order-No-7-2019-Central-Tax-Hindi. 1 of 1 page(s) carry searchable text (1,812 characters)."
+}

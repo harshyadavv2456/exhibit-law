@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7787,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-07-17",
+  "kind": "Notification",
+  "note": "issued 2026-07-17",
+  "number": "CBDT Office Memorandum",
+  "path": "documents/official/circulars/income-tax/2026/cbdt-om-2026-07-17-crs-fatca-info-in-ais-2ce274f156a9.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No. 414(B)21/2023-T(Inv.VI)/64 Governnment of India 4. Ministry of Finance Department of Revenue Central Board of Direct Taxes 5. Room No. 218, Jeevan Tara Building [ADDRESS-1] Sub: Hosting of note - regarding availability of Foreign Assets Information (CRS/FATCA) in Annual Information Statement (AIS) on the Income-tax e-Filing portal- Reg. To: dcit.osd.inv6.cbdt@incometax.gov.in the 17th July, ",
+ "provenance": {
+  "bytes": 2212651,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-om-2026-07-17-crs-fatca-info-in-ais",
+  "document_type": "office-memorandum",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/OM_17.07.2026_Hosting%20of%20Note%20on%20CRS%20in%20AIS.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Administrative OM with explanatory note; not law. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 2212651 bytes, SHA-256 2ce274f156a99309e2b3523e1488fc83483814b3d331b63c4268e6f84e24547b; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2026/cbdt-om-2026-07-17-crs-fatca-info-in-ais-2ce274f156a9.pdf",
+  "publication_date": "2026-07-17",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "2ce274f156a99309e2b3523e1488fc83483814b3d331b63c4268e6f84e24547b",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Office Memorandum dated 17.07.2026 — hosting of note on Foreign Assets Information (CRS/FATCA) in AIS",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/OM_17.07.2026_Hosting%20of%20Note%20on%20CRS%20in%20AIS.pdf"
+ },
+ "schema": 1,
+ "summary": "Office-memorandum: CBDT Office Memorandum dated 17.07.2026 — hosting of note on Foreign Assets Information (CRS/FATCA) in AIS. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-07-17. 9 of 9 page(s) carry searchable text (7,787 characters). Registered as Notification CBDT Office Memorandum dated 2026-07-17; status: issued_instrument."
+}

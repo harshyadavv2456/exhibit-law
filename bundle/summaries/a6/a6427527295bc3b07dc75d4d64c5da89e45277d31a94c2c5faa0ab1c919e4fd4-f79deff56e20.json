@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1524,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-09-25",
+  "kind": "Circular",
+  "note": "issued 2025-09-25",
+  "number": "14/2025",
+  "path": "documents/official/income-tax/2025/cbdt-circular-14-2025-audit-report-specified-date-ay-2025-26-a6427527295b.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.14/2025 F. No. 225/131/2025/ITA-II Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ***** New Delhi, dated 25' September 2025 Subject: - Extension of timelines for filing of various reports of audit for Financial Year 2024-25 (relevant to Assessment Year 2025-26) by auditable assessees- reg. The Central Board of Direct Taxes (CBDT), in exercis",
+ "provenance": {
+  "bytes": 572468,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-14-2025-audit-report-specified-date-ay-2025-26",
+  "document_type": "Circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-No-14-2025.pdf/3d8bdda2-bf2f-6a18-29e8-561e003468f2?t=1764390382453",
+  "is_historical_reference": false,
+  "legal_status_note": "Official CBDT circular (s.119). Direct PDF URL confirmed in search-engine capture on 2026-10-15T22Z (box gets HTTP 403 from incometaxindia.gov.in); bytes to be validated by the workflow (%PDF-, SHA-256). Replaces earlier guessed URL that returned 404.",
+  "path": "documents/official/income-tax/2025/cbdt-circular-14-2025-audit-report-specified-date-ay-2025-26-a6427527295b.pdf",
+  "publication_date": "2025-09-25",
+  "publisher": "Ministry of Finance / CBDT (incometaxindia.gov.in)",
+  "sha256": "a6427527295bc3b07dc75d4d64c5da89e45277d31a94c2c5faa0ab1c919e4fd4",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 14/2025 dated 25.09.2025 — extension of specified date for audit reports FY 2024-25 (AY 2025-26)",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-No-14-2025.pdf/3d8bdda2-bf2f-6a18-29e8-561e003468f2?t=1764390382453"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 14/2025 dated 25.09.2025 — extension of specified date for audit reports FY 2024-25 (AY 2025-26). Issued by Ministry of Finance / CBDT (incometaxindia.gov.in). Published 2025-09-25. 1 of 1 page(s) carry searchable text (1,524 characters). Registered as Circular 14/2025 dated 2025-09-25; status: issued_instrument."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7961,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-126-9c78d356-bcadc16b7378.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Form No. 126 - Application by a non-resident for receipt of certain sums without deduction of tax Name of form as per I.T. Rules, 1962 Form 15C/ Form 15D Name of form as per I.T. Rules, 2026 Form No. 126 Corresponding section of I.T. Act, 1961 195 Corresponding section of I.T. Act, 2025 393, 395 Corresponding Rule of I.T. Rules, 1962 29B Corresponding Rule of I.T. Rules, 2026 209 1. Purpose of F",
+ "provenance": {
+  "bytes": 247827,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-126-9c78d356",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-126",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-126-9c78d356-bcadc16b7378.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "bcadc16b73780c8fa8f0df3eb64c4ffb433d203cbb823d51ba377c52da021928",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "126 15C, 15D Application by a person specified in rule 209 for a certificate under section 395(1), for receipt of certain sums without deduction of tax click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-126"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 126 15C, 15D Application by a person specified in rule 209 for a certificate under section 395(1), for receipt of certain sums without deduction of tax click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,961 characters). Historical reference copy: not the law in force after its consolidation date."
+}

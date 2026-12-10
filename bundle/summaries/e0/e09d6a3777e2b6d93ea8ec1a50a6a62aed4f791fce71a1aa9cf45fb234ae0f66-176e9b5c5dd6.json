@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6775,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2024/cbic-corrigendum-to-advisory-no-01syswzu2024-dt-12-08-2024-6f5a693e-e09d6a3777e2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1/8 Date: 12.08.2024 Corrigendum to Advisory No. 01/SYS/WZU/2024 Subject: Data validations in CBE and CSB forms in bulk upload functionality Please refer to the Advisory No. 01/SYS/WZU/2024 dated 19.01.2024 regarding implementation of data validations for state/state codes and country/country codes in ECCS bulk upload. 2. Certain issues were raised regarding the Annexure B – list of countries by t",
+ "provenance": {
+  "bytes": 626604,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-corrigendum-to-advisory-no-01syswzu2024-dt-12-08-2024-6f5a693e",
+  "document_type": "CBIC Customs corrigendum",
+  "final_url": "https://courier.cbic.gov.in/advisory/2024/Corrigendum%20to%20Advisory%20No.%2001SYSWZU2024%20dt.12.08.2024.pdf",
+  "path": "documents/official/official-law/2024/cbic-corrigendum-to-advisory-no-01syswzu2024-dt-12-08-2024-6f5a693e-e09d6a3777e2.pdf",
+  "publication_date": "2024-08-12",
+  "sha256": "e09d6a3777e2b6d93ea8ec1a50a6a62aed4f791fce71a1aa9cf45fb234ae0f66",
+  "title": "21 Corrigendum to Advisory No. 01/SYS/WZU/2024 12.08.2024 2024 Data validations in CBE and CSB forms in bulk upload functionality View",
+  "url": "https://courier.cbic.gov.in/advisory/2024/Corrigendum to Advisory No. 01SYSWZU2024 dt.12.08.2024.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs corrigendum: 21 Corrigendum to Advisory No. 01/SYS/WZU/2024 12.08.2024 2024 Data validations in CBE and CSB forms in bulk upload functionality View. Published 2024-08-12. 8 of 8 page(s) carry searchable text (6,775 characters)."
+}

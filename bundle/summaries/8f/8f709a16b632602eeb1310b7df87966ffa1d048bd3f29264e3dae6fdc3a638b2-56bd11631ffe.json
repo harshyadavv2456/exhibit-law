@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4307,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 71/45/2018-GST F. No. 349/94/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 26th October, 2018 To, The Principal Chief Commissioners/ Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All)/ The Principal Directors General/ Directors General (All) Madam/Sir,",
+ "provenance": {
+  "bytes": 424912,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-8f709a16b632602e",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-71-45-Misc-Issues-CTP-ISD-Circular.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/938af6fc61be/8f709a16b632602e_Circular-71-45-Misc-Issues-CTP-ISD-Circular.pdf",
+  "sha256": "8f709a16b632602eeb1310b7df87966ffa1d048bd3f29264e3dae6fdc3a638b2",
+  "title": "Circular-71-45-Misc-Issues-CTP-ISD-Circular",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-71-45-Misc-Issues-CTP-ISD-Circular.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-71-45-Misc-Issues-CTP-ISD-Circular. 3 of 3 page(s) carry searchable text (4,307 characters)."
+}

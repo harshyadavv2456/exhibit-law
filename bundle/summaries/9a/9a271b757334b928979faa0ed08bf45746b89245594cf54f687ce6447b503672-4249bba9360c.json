@@ -1,0 +1,59 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-66-central-tax-english-2020-4d901cf3-ecc0e6a82fff.pdf",
+   "target_date": "2020-09-01",
+   "target_number": "65/2020 – Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-65-central-tax-english-2020-e1142ead-9a271b757334.pdf"
+  },
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-91-central-tax-english-2020-9cfd94ba-b7b17d1e22c1.pdf",
+   "target_date": "2020-09-01",
+   "target_number": "65/2020 – Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-65-central-tax-english-2020-e1142ead-9a271b757334.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2126,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-09-01",
+  "kind": "Notification",
+  "note": "amended or superseded by 2 later instrument(s) in the archive",
+  "number": "65/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-65-central-tax-english-2020-e1142ead-9a271b757334.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 65/2020 – Central Tax New Delhi, the 01st September, 2020 G.S.R.....(E).– In exercise of the powers conferred by section 168A of the Central Goods and Services Tax Act, 2017 (12 of",
+ "provenance": {
+  "bytes": 129654,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-65-central-tax-english-2020-e1142ead",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-65-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-65-central-tax-english-2020-e1142ead-9a271b757334.pdf",
+  "publication_date": "2020-09-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9a271b757334b928979faa0ed08bf45746b89245594cf54f687ce6447b503672",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "65/2020-Central Tax dated 01.09.2020 View (205 KB) View (171 KB) Seeks to amend notification no. 35/2020-Central Tax dt. 03.04.2020 to extend due date of compliance under Section 171 which falls during the period from \"20.03.2020 to 29.11.2020\" till 30.11.2020",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-65-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 65/2020-Central Tax dated 01.09.2020 View (205 KB) View (171 KB) Seeks to amend notification no. 35/2020-Central Tax dt. 03.04.2020 to extend due date of compliance under Section 171 which falls during the period from \"20.03.2020 to 29.11.2020\" till 30.11.2020. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-09-01. 2 of 2 page(s) carry searchable text (2,126 characters). Registered as Notification 65/2020-Central Tax dated 2020-09-01; status: amended_by_later_instrument. Later instruments: cbic-notfctn-66-central-tax-english-2020-4d901cf3-ecc0e6a82fff.pdf amends it; cbic-notfctn-91-central-tax-english-2020-9cfd94ba-b7b17d1e22c1.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

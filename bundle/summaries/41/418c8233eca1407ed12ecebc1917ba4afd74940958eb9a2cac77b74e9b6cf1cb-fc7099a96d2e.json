@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1732,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-04-27",
+  "kind": "Notification",
+  "note": "issued 2021-04-27",
+  "number": "07/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-07-central-tax-hindi-2021-ba9ff0fb-418c8233eca1.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग 2, खंड 3, उऩखंड (i), में प्रकाशनाथथ] भारत सरकार वित्त मंत्राऱय (राजस्ि विभाग) कें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अधधसूचना संख्या - 07/2021-केन्द्द्रीय कर नई ददल्ऱी, तारीख 27 अप्रैऱ, 2021 सा.का.नि. ........ (अ) - सरकार, केन्द्रीय माऱ और सेवा कर अधिनियम , 2017 (2017 का 12) की िारा 164 द्वारा प्रदत्त शक्तियों का प्रयोग करिे हुए, पररषद की ससफाररशों पर, केन्द्रीय ",
+ "provenance": {
+  "bytes": 178749,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-07-central-tax-hindi-2021-ba9ff0fb",
+  "document_type": "GST notification/corrigendum — official Hindi version (CBIC)",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-07-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-07-central-tax-hindi-2021-ba9ff0fb-418c8233eca1.pdf",
+  "publication_date": "2021-04-27",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "418c8233eca1407ed12ecebc1917ba4afd74940958eb9a2cac77b74e9b6cf1cb",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "07/2021-Central Tax dated 27.04.2021 View (210 KB) View (170 KB) Seeks to make second amendment (2021) to CGST Rules.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-07-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification/corrigendum — official Hindi version (CBIC): 07/2021-Central Tax dated 27.04.2021 View (210 KB) View (170 KB) Seeks to make second amendment (2021) to CGST Rules.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-04-27. 1 of 1 page(s) carry searchable text (1,732 characters). Registered as Notification 07/2021-Central Tax dated 2021-04-27; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

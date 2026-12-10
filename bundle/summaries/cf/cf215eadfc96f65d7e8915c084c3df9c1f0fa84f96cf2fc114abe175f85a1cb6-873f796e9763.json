@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3084,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-pressrelease-consolidated-circular-ease-compliance-start-ups-2-9-19-c9ba05a2-cf215eadfc96.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 2nd September, 2019 PRESS RELEASE Consolidated Circular for ease of compliance of Start-ups In order to provide hassle -free tax environment to the Start -ups, a series of announcements have been made by the Hon’ble Finance Minister in her Budget Speech of 2019 and also on 23rd August, 2019. To g",
+ "provenance": {
+  "bytes": 70551,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-pressrelease-consolidated-circular-ease-compliance-start-ups-2-9-19-c9ba05a2",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease_Consolidated_Circular_ease_compliance_Start_ups_2_9_19.pdf/8e3a2b9d-fa3d-4ef9-a904-9f076c5db8b2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-pressrelease-consolidated-circular-ease-compliance-start-ups-2-9-19-c9ba05a2-cf215eadfc96.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "cf215eadfc96f65d7e8915c084c3df9c1f0fa84f96cf2fc114abe175f85a1cb6",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "PressRelease_Consolidated_Circular_ease_compliance_Start_ups_2_9_19.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease_Consolidated_Circular_ease_compliance_Start_ups_2_9_19.pdf/8e3a2b9d-fa3d-4ef9-a904-9f076c5db8b2"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): PressRelease_Consolidated_Circular_ease_compliance_Start_ups_2_9_19.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,084 characters). Historical reference copy: not the law in force after its consolidation date."
+}

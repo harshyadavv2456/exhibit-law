@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1452,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-revised-threshold-for-composition-scheme-11-06-2017-2f1814a3-d4f845070b2e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "REVISED THRESHOLD LIMIT FOR COMPOSITION LEVY [As per discussions in the 16th GST Council Meeting held on 11th June, 2017] -1- Sub section (1) of section 10 read with sub-section (2) of the same section of the Central Goods and Services Tax Act, 2017 [CGST Act] provides that a n eligible registered person, whose aggregate turnover in the preceding financial year did not exceed Rs.50 lakh, may opt t",
+ "provenance": {
+  "bytes": 146314,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-revised-threshold-for-composition-scheme-11-06-2017-2f1814a3",
+  "document_type": "explanatory summary (CBIC; 16th GST Council meeting)",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/revised_threshold_for_composition_scheme_11.06.2017.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-revised-threshold-for-composition-scheme-11-06-2017-2f1814a3-d4f845070b2e.pdf",
+  "publication_date": "2017-06-11",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d4f845070b2e70bde7481f1ef7b8380d5b6d30dd8790225e49790bf2f4448263",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "कंपोजिशन स्कीम की संशोधित सीमारेखा (11.06.2017)",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/revised_threshold_for_composition_scheme_11.06.2017.pdf"
+ },
+ "schema": 1,
+ "summary": "Explanatory summary (CBIC; 16th GST Council meeting): कंपोजिशन स्कीम की संशोधित सीमारेखा (11.06.2017). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-11. 1 of 1 page(s) carry searchable text (1,452 characters). Historical reference copy: not the law in force after its consolidation date."
+}

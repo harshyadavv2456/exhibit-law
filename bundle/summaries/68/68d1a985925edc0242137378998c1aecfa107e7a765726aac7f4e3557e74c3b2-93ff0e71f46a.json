@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 29833,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 19,
+  "pages_with_text": 19,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-48-faqs-38d9a534-68d1a985925e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 48 – Frequently Asked Questions Report from an accountant to be furnished under section 172 of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 Form 3CEB Name of form as per I.T. Rules, 2026 Form No 48 Corresponding section of I.T. Act, 1961 92E Corresponding section of I.T. Act, 2025 172 Corresponding Rule of I.T. Rules, 1962 10E Corresponding Rule of I.T. Rules, 2026 85 1: ",
+ "provenance": {
+  "bytes": 660759,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-48-faqs-38d9a534",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-48-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-48-faqs-38d9a534-68d1a985925e.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "68d1a985925edc0242137378998c1aecfa107e7a765726aac7f4e3557e74c3b2",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "48 3CEB Report from an accountant to be furnished under section 172 relating to international transaction(s) and/or specified domestic transaction(s) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-48-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 48 3CEB Report from an accountant to be furnished under section 172 relating to international transaction(s) and/or specified domestic transaction(s) click here click here. Issued by Income Tax Department / CBDT, Government of India. 19 of 19 page(s) carry searchable text (29,833 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 27322,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2013/indiabudget-finance-bill-2013-memorandum-indirect-taxes-part-2-83753aea6c25.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CUSTOMS Note: (a) \"Customs Duty\" means the customs duty levied under the Customs Act, 1962. (b) \"CVD\" means the Additional Duty of Customs levied under sub-section (1) of section 3 of the Customs Tariff Act, 1975. (c) \"SAD\" means the Special Additional Duty of Customs levied under sub-section (5) of section 3 of the Customs Tariff Act, 1975. (d) \"Export duty\" means duty of customs leviable on good",
+ "provenance": {
+  "bytes": 30798,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.indiabudget.gov.in (reviewed 2026-12-10)",
+  "document_id": "indiabudget-finance-bill-2013-memorandum-indirect-taxes-part-2",
+  "document_type": "Official explanatory memorandum component — Finance Bill 2013, Part 2 (indirect-tax proposals); not enacted law",
+  "final_url": "https://www.indiabudget.gov.in/budget2013-2014/ub2013-14/mem/mem2.pdf",
+  "path": "documents/official/income-tax/2013/indiabudget-finance-bill-2013-memorandum-indirect-taxes-part-2-83753aea6c25.pdf",
+  "publication_date": "2013-02-28",
+  "sha256": "83753aea6c25439ad5e5ef94651d55dad817b3d3f63f6edcfc8aaf99553b351d",
+  "title": "Memorandum Explaining the Provisions in the Finance Bill, 2013 — Part 2 (customs, excise and service-tax proposals)",
+  "url": "https://www.indiabudget.gov.in/budget2013-2014/ub2013-14/mem/mem2.pdf"
+ },
+ "schema": 1,
+ "summary": "Official explanatory memorandum component — Finance Bill 2013, Part 2 (indirect-tax proposals); not enacted law: Memorandum Explaining the Provisions in the Finance Bill, 2013 — Part 2 (customs, excise and service-tax proposals). Published 2013-02-28. 7 of 7 page(s) carry searchable text (27,322 characters)."
+}

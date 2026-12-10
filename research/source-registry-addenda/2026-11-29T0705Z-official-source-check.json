@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-11-29T07:05:00Z",
+  "main_sha_at_check": "842cc34971cbf263d613c8dec789ca9b4c416955",
+  "queue_blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+  "manifest_blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+  "note": "Source reachability here means official listing pages/text exposed through web research only. It does not prove GitHub Actions runner connectivity. The Actions job failed before allocating a runner.",
+  "sources": [
+    {
+      "host": "www.sci.gov.in",
+      "source": "https://www.sci.gov.in/latest-orders/",
+      "status": "official listing reachable",
+      "verified_observation": "Supreme Court latest orders lists CGST and Central Excise Commissioner, Indore v. Indore Treasure Market City Pvt. Ltd., CA 14942/2026, dated/uploaded 28-Nov-2026.",
+      "runner_probe": "not run; no runner allocated"
+    },
+    {
+      "host": "api.sci.gov.in / sci.gov.in",
+      "source": "official judgment retrieval endpoint",
+      "status": "direct judgment PDF locator unresolved",
+      "verified_observation": "Case listing is official; signed judgment PDF endpoint could not be resolved in this pass. Do not claim binary media.",
+      "runner_probe": "not run; no runner allocated"
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "source": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "status": "official latest-news listing reachable",
+      "verified_observation": "Latest visible dated statutory item: Notification 141/2026, dated 4-Nov and posted 6-Nov-2026; no later dated item surfaced in this listing check.",
+      "runner_probe": "not run; no runner allocated"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "source": "https://taxinformation.cbic.gov.in/",
+      "status": "official portal listing reachable",
+      "verified_observation": "Latest Updates entries visible as 28-Oct-2026; existing 25-Nov customs circular leads remain pending exact official document retrieval.",
+      "runner_probe": "not run; no runner allocated"
+    },
+    {
+      "host": "egazette.gov.in",
+      "source": "https://egazette.gov.in/",
+      "status": "official listing/index exposed through search; direct PDF binaries not retrieved",
+      "verified_observation": "Previously identified 27-Nov tax/customs Gazette candidates remain staged; contents of 28-Nov weekly Gazette issues still require review. Known runner TLS certificate failure remains unresolved.",
+      "runner_probe": "not run this attempt; prior workflow reports SSL: CERTIFICATE_VERIFY_FAILED. Do not disable verification"
+    },
+    {
+      "host": "gstat.gov.in",
+      "source": "https://gstat.gov.in/Whats-new and /whats-new/35",
+      "status": "listing indexed; detail page timeout",
+      "verified_observation": "Latest Updates table shows BharatKosh circular dated 28-Nov and bench-reconstitution listing dated 29-Nov; prior dates/attachments conflict, so no new instrument/version asserted.",
+      "runner_probe": "not run; no runner allocated"
+    },
+    {
+      "host": "itat.gov.in",
+      "source": "https://itat.gov.in/",
+      "status": "official site listing reachable through web research",
+      "verified_observation": "Pronouncement list and holiday/administrative notices surfaced; no newly verified substantive signed tax order binary in this pass.",
+      "runner_probe": "not run; no runner allocated"
+    }
+  ],
+  "workflow": {
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/46214713486",
+    "run_number": 1031,
+    "attempt": 6,
+    "job_id": 141262893286,
+    "conclusion": "failure before workflow steps",
+    "logs": "GitHub job-log endpoint returned Azure BlobNotFound 404",
+    "collector_attempts": 0,
+    "source_host_probes": 0,
+    "verified_pdf_count": 0,
+    "actual_lfs_bytes_added": 0
+  }
+}

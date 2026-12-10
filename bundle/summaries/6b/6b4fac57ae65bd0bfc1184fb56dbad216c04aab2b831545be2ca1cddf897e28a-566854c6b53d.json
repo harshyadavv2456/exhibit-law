@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6635,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-106-d186baae-6b4fac57ae65.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 4 Form No. 106 – Order for provisional registration or provisional approval or for rejection of application Purpose: Form No. 106 is an order passed by Commissioner of Income Tax (CPC) for granting of provisional registration or provisional approval or for rejection of application, after receipt of application in Form No. 104. Who Should File: NA Frequency & Due Dates: Time limit for fur",
+ "provenance": {
+  "bytes": 634798,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-106-d186baae",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-106",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-106-d186baae-6b4fac57ae65.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6b4fac57ae65bd0bfc1184fb56dbad216c04aab2b831545be2ca1cddf897e28a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "106 10AC Order for provisional registration under section 332 or provisional approval under section 354 Rejection of application click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-106"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 106 10AC Order for provisional registration under section 332 or provisional approval under section 354 Rejection of application click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (6,635 characters). Historical reference copy: not the law in force after its consolidation date."
+}

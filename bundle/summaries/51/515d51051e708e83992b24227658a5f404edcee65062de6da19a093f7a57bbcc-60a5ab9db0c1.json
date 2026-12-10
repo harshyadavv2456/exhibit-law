@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notification-1-2018-central-tax-english-eecc7720-e9df9323aab5.pdf",
+   "target_date": "2017-10-13",
+   "target_number": "46/2017-Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-46-2017-ct-88130f42-515d51051e70.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1130,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "46/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-46-2017-ct-88130f42-515d51051e70.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 46/2017- Central Tax New Delhi, the13th October, 2017 G.S.R. (E). - In exercise of the po wers conferred by sub -section (1) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017) the Central Government, on",
+ "provenance": {
+  "bytes": 159878,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-46-2017-ct-88130f42",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/46_2017_CT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-46-2017-ct-88130f42-515d51051e70.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "515d51051e708e83992b24227658a5f404edcee65062de6da19a093f7a57bbcc",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "46/2017-Central Tax ,dt. 13-10-2017 View (157 KB) देखें (244 KB) Seeks to amend notification No. 8/2017-Central Tax.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/46_2017_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 46/2017-Central Tax ,dt. 13-10-2017 View (157 KB) देखें (244 KB) Seeks to amend notification No. 8/2017-Central Tax.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 1 of 1 page(s) carry searchable text (1,130 characters). Registered as Notification 46/2017-Central Tax dated 2017-10-13; status: amended_by_later_instrument. Later instruments: cbic-notification-1-2018-central-tax-english-eecc7720-e9df9323aab5.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

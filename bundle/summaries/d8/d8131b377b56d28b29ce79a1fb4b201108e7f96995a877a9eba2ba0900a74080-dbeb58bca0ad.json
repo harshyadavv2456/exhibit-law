@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 33594,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 28,
+  "pages_with_text": 27,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2019/sc-2019-pcit-central-1-v-nra-iron-steel-d8131b377b56.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. OF 2019 (Arising out of SLP (Civil) No. 29855 of 2018) Principal Commissioner of Income Tax (Central) - 1 …Appellant Versus NRA Iron & Steel Pvt. Ltd. …Respondent J U D G M E N T INDU MALHOTRA, J. Leave granted. 1. The present appeal arises out of the Judgment and Order dated 26.02.2018 passed by a division be",
+ "provenance": {
+  "bytes": 327495,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2019-pcit-central-1-v-nra-iron-steel",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2018/38572/38572_2018_Judgement_05-Mar-2019.pdf",
+  "path": "documents/official/income-tax/2019/sc-2019-pcit-central-1-v-nra-iron-steel-d8131b377b56.pdf",
+  "publication_date": "2019-03-05",
+  "sha256": "d8131b377b56d28b29ce79a1fb4b201108e7f96995a877a9eba2ba0900a74080",
+  "title": "Principal Commissioner of Income Tax (Central)-1 v. NRA Iron & Steel Pvt. Ltd. (arising out of SLP (C) No. 29855 of 2018)",
+  "url": "https://api.sci.gov.in/supremecourt/2018/38572/38572_2018_Judgement_05-Mar-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Principal Commissioner of Income Tax (Central)-1 v. NRA Iron & Steel Pvt. Ltd. (arising out of SLP (C) No. 29855 of 2018). Published 2019-03-05. 27 of 28 page(s) carry searchable text (33,594 characters)."
+}

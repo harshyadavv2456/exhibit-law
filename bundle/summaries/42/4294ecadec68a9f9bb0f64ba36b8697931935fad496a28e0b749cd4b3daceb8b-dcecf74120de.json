@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 74528,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 34,
+  "pages_with_text": 34,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/itr-2-validation-rules-ay2023-24-v1-0-4294ecadec68.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_ITR 2_Validation Rules for AY 2023-24 Page 1 of 34 CBDT_e-Filing_ITR 2_Validation Rules_V1.0 Central Board of Direct Taxes, e-Filing Project ITR 2 – Validation Rules for AY 2023-24 Version 1.0 23rd May 2023 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1] Document Revision List Document Name: ITR 2 – Validation Rules for AY 2023-2",
+ "provenance": {
+  "bytes": 535565,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-2-validation-rules-ay2023-24-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-05/CBDT__e-Filing_ITR-2_Validation%20Rules_Version%201.0.pdf",
+  "path": "documents/official/income-tax/2023/itr-2-validation-rules-ay2023-24-v1-0-4294ecadec68.pdf",
+  "publication_date": "2023-05-23",
+  "sha256": "4294ecadec68a9f9bb0f64ba36b8697931935fad496a28e0b749cd4b3daceb8b",
+  "title": "ITR 2 – Validation Rules for AY 2023-24, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-05/CBDT__e-Filing_ITR-2_Validation%20Rules_Version%201.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 2 – Validation Rules for AY 2023-24, Version 1.0. Published 2023-05-23. 34 of 34 page(s) carry searchable text (74,528 characters)."
+}

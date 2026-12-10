@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2147,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-no-4-2003-hi-281-29-90689d3f-107de9f1ddf0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत सं. 4/2003 , दिनांक 14-5-2003 1. के ंद् उताि एवं सदमा शुल बोर्, िाजस दवभाग ने दिनांक 25 मार्, 2003 कद अदिसूरना संखा 25/2003-के ंद् उताि शुल (एनटद) औि दिनांक 10 अप्र, 2003 कद अदिसूरना संखा 35/2003-के ंद् उताि शुल (एनटद) के जरिए सेनव्ट के दरट दन्म, 2002 मे संशोिन दक्ा ह्। सेनव्ट के दरट दन्मों के नए दन्म 9क, मे अन बातों के साथ-साथ ्ह पाविान ह् दक ्ान् औि अपसंसं त कपडों का कोई दनमा्ता, उतािक, पथ",
+ "provenance": {
+  "bytes": 71358,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-4-2003-hi-281-29-90689d3f",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/circular_no_4_2003.hi+%281%29.pdf/d7085917-eaae-4064-937e-8aeab2e401bb",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-no-4-2003-hi-281-29-90689d3f-107de9f1ddf0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "107de9f1ddf0392f770d9d26d5138c301666af189c230f3da05cb5b57ec6ae11",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular_no_4_2003.hi (1).pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/circular_no_4_2003.hi+%281%29.pdf/d7085917-eaae-4064-937e-8aeab2e401bb"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular_no_4_2003.hi (1).pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (2,147 characters). Historical reference copy: not the law in force after its consolidation date."
+}

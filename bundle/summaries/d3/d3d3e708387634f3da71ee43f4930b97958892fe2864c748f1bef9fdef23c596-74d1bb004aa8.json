@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1339,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/incometax-india-hong-kong-sign-double-taxation-avoidance-agreement-press-release-20-3-5dfd-d3d3e7083876.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 19th March, 2018. PRESS RELEASE India and Hong Kong sign Double Taxation Avoidance Agreement(DTAA) On 19.03.2018, Government of India and the Hong Kong Special Administrative Region (HKSAR) of People’s Republic of China have signed an Agreement for the Avoidance of Double T axation and the Preven",
+ "provenance": {
+  "bytes": 89124,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-india-hong-kong-sign-double-taxation-avoidance-agreement-press-release-20-3-5dfdb62e",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/India-Hong-Kong-sign-Double-Taxation-Avoidance-Agreement-Press-Release-20-3-2018.pdf/f28dbdfa-9240-8d30-512a-c0805a827f0d",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2018/incometax-india-hong-kong-sign-double-taxation-avoidance-agreement-press-release-20-3-5dfd-d3d3e7083876.pdf",
+  "publication_date": "2018-03-20",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d3d3e708387634f3da71ee43f4930b97958892fe2864c748f1bef9fdef23c596",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "India-Hong-Kong-sign-Double-Taxation-Avoidance-Agreement-Press-Release-20-3-2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/India-Hong-Kong-sign-Double-Taxation-Avoidance-Agreement-Press-Release-20-3-2018.pdf/f28dbdfa-9240-8d30-512a-c0805a827f0d"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): India-Hong-Kong-sign-Double-Taxation-Avoidance-Agreement-Press-Release-20-3-2018.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2018-03-20. 1 of 1 page(s) carry searchable text (1,339 characters). Historical reference copy: not the law in force after its consolidation date."
+}

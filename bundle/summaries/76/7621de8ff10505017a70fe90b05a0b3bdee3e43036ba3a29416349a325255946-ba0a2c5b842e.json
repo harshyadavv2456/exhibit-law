@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4218,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/itr6-schema-change-ay2024-25-v1-3-7621de8ff105.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project AY 2024-25 - ITR 6 - Schema Change Document Version 1.3 10 September 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1] Page 1",
+ "provenance": {
+  "bytes": 235627,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr6-schema-change-ay2024-25-v1.3",
+  "document_type": "form-schema-documentation",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/ITR%206_Schema%20change%20document_AY2024-25_V1.3.pdf",
+  "path": "documents/official/income-tax/2026/itr6-schema-change-ay2024-25-v1-3-7621de8ff105.pdf",
+  "publication_date": "2026-09-10",
+  "sha256": "7621de8ff10505017a70fe90b05a0b3bdee3e43036ba3a29416349a325255946",
+  "title": "ITR-6 Schema Change Document AY 2024-25 V1.3",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/ITR%206_Schema%20change%20document_AY2024-25_V1.3.pdf"
+ },
+ "schema": 1,
+ "summary": "Form-schema-documentation: ITR-6 Schema Change Document AY 2024-25 V1.3. Published 2026-09-10. 6 of 6 page(s) carry searchable text (4,218 characters)."
+}

@@ -1,0 +1,53 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1681574,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 686,
+  "pages_with_text": 686,
+  "section_index": {
+   "code": "ITA2025",
+   "expected": 536,
+   "found": 534,
+   "headed": 452,
+   "ok": 1,
+   "path": "documents/official/income-tax/2026/income-tax-act-2025-as-amended-finance-act-2026-d54a0ed6a916.pdf",
+   "title": "Income-tax Act, 2025"
+  }
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-act-2025-as-amended-finance-act-2026-d54a0ed6a916.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "INCOME-TAX ACT, 2025 [30 OF 2025]* [AS AMENDED BY FINANCE ACT, 2026] An Act to consolidate and amend the law relating to income-tax BE it enacted by Parliament in the Seventy-sixth Year of the Republic of India as follows:— CHAPTER I PRELIMINARY Short title, extent and commencement. 1. (1) This Act may be called the Income-tax Act, 2025. (2) It extends to the whole of India. (3) Save as otherwise ",
+ "provenance": {
+  "bytes": 3299341,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-act-2025-as-amended-finance-act-2026",
+  "document_type": "Act",
+  "effective_date": "2026-04-01",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Income Tax Department-hosted consolidated text described as amended by Finance Act 2026. Verify later amendments and commencement provisions before treating it as fully current.",
+  "path": "documents/official/income-tax/2026/income-tax-act-2025-as-amended-finance-act-2026-d54a0ed6a916.pdf",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d54a0ed6a91673d1a4fbcef9b5e472c3efe441139fae38f85a5a0c5b2cfc998b",
+  "source_page_url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025",
+  "title": "Income-tax Act, 2025, as amended by Finance Act, 2026",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+ },
+ "schema": 1,
+ "summary": "Act: Income-tax Act, 2025, as amended by Finance Act, 2026. Issued by Income Tax Department / CBDT, Government of India. Published 2026, effective 2026-04-01. 686 of 686 page(s) carry searchable text (1,681,574 characters). Section index: 534 of 536 expected provisions parsed (ITA2025)."
+}

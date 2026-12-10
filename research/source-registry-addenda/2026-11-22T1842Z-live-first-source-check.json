@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "record_type": "source-registry-addendum",
+  "checked_at_utc": "2026-11-22T18:42:45Z",
+  "checkpoint_local": "2026-11-23 00:12:45 IST",
+  "workstream": "new official Indian tax-law discovery first; historical backfill secondary",
+  "previous_successful_source_checkpoint_utc": "2026-11-22T17:15:16Z",
+  "repository": {
+    "full_name": "harshyadavv2456/NeuroTrom-legal",
+    "branch": "main",
+    "head_commit": "af4e873cfdd2ca44ade55313806b8733fbe208c5",
+    "tree_sha": "49a401dbc63d1d39243ab7def7d5a80b2e3f43d9",
+    "tree_entries": 4468,
+    "pdf_paths": 2726,
+    "lfs_pointer_sized_pdf_paths": 2459,
+    "lfs_pointer_text_git_bytes": 322272,
+    "ordinary_git_pdf_blobs": 267,
+    "ordinary_git_pdf_git_bytes": 258143183,
+    "blob_shas": {
+      "research/download-queue.json": "55bbfe9a57a72e90191f09f8208aa02da95f9ea4",
+      "research/download-manifest.json": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+      "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+      "research/COVERAGE.md": "42cb3afcefa3d1a0b43dc4060371383ff74ef7a4",
+      "research/backfill-plan.md": "70799b9abc59587262f5a8d998b43d22ef8e0f26",
+      "research/LATEST.md": "b8f68381e91e4eca748945bc42e348c148c8d7f4",
+      ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+    },
+    "snapshot_note": "Recursive tree fetched from live main. Large queue, manifest and source-registry JSON files were fetched for blob SHA/size but the connected file reader returned blank content for those oversized JSON files."
+  },
+  "queue_snapshot": {
+    "blob_sha": "55bbfe9a57a72e90191f09f8208aa02da95f9ea4",
+    "blob_bytes": 3975939,
+    "records": 1037,
+    "unique_document_ids": 1037,
+    "duplicate_document_ids": 0,
+    "last_fully_parsed_snapshot_utc": "2026-11-22T16:50:09Z",
+    "full_content_retrieved_this_run": false,
+    "count_basis": "Last fully parsed queue snapshot; live blob SHA and size re-fetched and unchanged."
+  },
+  "manifest_snapshot": {
+    "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "blob_bytes": 5310878,
+    "records": 2716,
+    "unique_document_ids": 2714,
+    "duplicate_document_ids": 2,
+    "downloaded_status_records": 2715,
+    "pending_identity_verification_records": 1,
+    "declared_total_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "last_fully_parsed_snapshot_utc": "2026-11-22T16:50:09Z",
+    "full_content_retrieved_this_run": false,
+    "count_basis": "Last fully parsed manifest snapshot; live blob SHA and size re-fetched and unchanged. Declared bytes are manifest claims, not an archive-wide payload rehash."
+  },
+  "release_discovery": {
+    "window_start_utc": "2026-11-22T17:15:16Z",
+    "window_end_utc": "2026-11-22T18:42:45Z",
+    "new_official_tax_law_publications_verified": 0,
+    "new_queue_candidates_added": 0,
+    "existing_queue_candidates_enriched": 2,
+    "new_substantive_tax_judgment_bodies_verified": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "document_retrieval_or_validation_failures": 0,
+    "findings": [
+      {
+        "publisher": "CBDT / Income Tax Department e-Filing",
+        "official_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+        "result": "Official page responded. Latest dated statutory card remains Notification No. 141/2026 (instrument date 04-Nov-2026; posted 06-Nov-2026; stated effect 01-Apr-2026), preceded by Notification No. 139/2026 (instrument date 30-Oct-2026; posted 03-Nov-2026). The 27-Oct Seventh Amendment Rules item is described as proposed and was not treated as enacted Rules."
+      },
+      {
+        "publisher": "Department of Publication / eGazette",
+        "official_url": "https://egazette.gov.in/",
+        "result": "Homepage timed out. Official direct PDF text extraction succeeded for existing queued Gazette IDs 278058 and 278098; direct 278085 retrieval remained inaccessible. Gazette ID 278111 is dated 21-Nov-2026 and is a Ministry of Labour and Employment Social Security Code notification, not an in-scope tax-law instrument."
+      },
+      {
+        "publisher": "CBIC Tax Information Portal",
+        "official_url": "https://taxinformation.cbic.gov.in/",
+        "result": "Direct portal open returned HTTP 502/timeout. Candidate official PDF endpoints for the DIA Scheme circular and Customs notification were retried in web research and timed out. No runner-side host test was possible."
+      },
+      {
+        "publisher": "Supreme Court of India",
+        "official_url": "https://www.sci.gov.in/latest-orders/",
+        "result": "Official Latest Orders page responded. The latest visible tax/revenue-related listings remain those uploaded 21-Nov-2026 for orders dated 17–20-Nov. The 12 previously queued metadata candidates remain unchanged; individual signed order bodies/PDF binaries were not verified."
+      },
+      {
+        "publisher": "Delhi High Court",
+        "official_url": "https://www.delhihighcourt.nic.in/web/judgement/fetch-data",
+        "result": "Official latest-judgments page responded with latest judgment dates through 21-Nov-2026. No new tax case was identifiable in the most recent entries. An older CUSAA 132/2022 listing dated 06-Nov-2026 is outside this discovery window and was not promoted."
+      },
+      {
+        "publisher": "CESTAT",
+        "official_url": "https://cis.cestat.gov.in/noticestatus",
+        "result": "Official notice index responded. It lists a 20-Nov-2026 procedural notice adjourning all Division Bench matters listed for 23–27-Nov-2026. The attachment URL https://cestat.gov.in/openfile/2/10342 timed out. This is a procedural notice, not a substantive judgment, and was not prioritized over judgments."
+      },
+      {
+        "publisher": "ITAT",
+        "official_url": "https://itat.gov.in/page/whatsnew",
+        "result": "Search surface still showed 20-Nov pronouncement/cause lists and a 21-Nov WebEx notice; no signed individual tax-order body was verified. Direct notice-board retrieval timed out."
+      },
+      {
+        "publisher": "GSTAT",
+        "official_url": "https://gstat.gov.in/announcements",
+        "result": "Official homepage and announcements responded. The E-Journal announcement still reports judgments only through 31-Aug-2026; no newer judgment body was identified."
+      }
+    ]
+  },
+  "existing_official_candidates_enriched": [
+    {
+      "document_id": "gazette-cg-dl-e-19112026-278058",
+      "instrument": "CBIC Notification No. 94/2026-Customs (N.T.)",
+      "gazette_id": "CG-DL-E-19112026-278058",
+      "issue_date": "2026-11-19",
+      "statutory_reference": "S.O. 6293(E); section 14(2), Customs Act, 1962",
+      "parent_instrument": "Notification No. 36/2001-Customs (N.T.), dated 2001-08-03",
+      "operative_summary": "Substitutes Tables 1, 2 and 3 prescribing tariff values for specified edible oils, brass scrap, gold, silver and areca nuts.",
+      "effective_date": "2026-11-20",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "official_text_extraction": "verified through official eGazette PDF reader; first-page Gazette ID, Ministry/CBIC heading, notification number, S.O. number, date and operative text were parsed",
+      "raw_pdf_binary_downloaded": false,
+      "final_binary_redirect_verified": false,
+      "percent_pdf_signature_verified": false,
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_pointer": null,
+      "queue_status": "existing queued candidate; identity enriched only",
+      "archive_status": "not archived"
+    },
+    {
+      "document_id": "gazette-cg-dl-e-20112026-278098",
+      "instrument": "CBIC Notification No. 37/2026-Customs",
+      "gazette_id": "CG-DL-E-20112026-278098",
+      "issue_date": "2026-11-20",
+      "statutory_reference": "S.O. 6337(E); section 25(1), Customs Act, 1962",
+      "subject": "Customs and integrated-tax exemption for qualifying natural cut and polished diamonds imported under the Diamond Imprest Authorisation scheme, subject to conditions",
+      "effective_date": "2026-11-20",
+      "effective_date_basis": "Notification states commencement from date of publication in the Official Gazette; Gazette issue date is 20-Nov-2026",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278098.pdf",
+      "official_text_extraction": "verified through official eGazette PDF reader; first-page Gazette ID, Ministry/CBIC heading, notification number, S.O. number, date and operative text were parsed",
+      "raw_pdf_binary_downloaded": false,
+      "final_binary_redirect_verified": false,
+      "percent_pdf_signature_verified": false,
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_pointer": null,
+      "queue_status": "existing queued candidate; identity enriched only",
+      "archive_status": "not archived"
+    }
+  ],
+  "unverified_leads_kept_separate": [
+    {
+      "lead": "CBIC Notification No. 95/2026-Customs (N.T.)",
+      "claimed_gazette_id": "CG-DL-E-20112026-278085",
+      "claimed_issue_date": "2026-11-20",
+      "claimed_s_o_number": "S.O. 6328(E)",
+      "claimed_subject": "Amendment to Notification No. 63/1994-Customs (N.T.) concerning Dharchula/Chharchhum land customs route",
+      "secondary_discovery_url": "https://egazette.servantsofknowledge.in/details/in.gazette.central.e.2026-11-20.278085/",
+      "official_source_root": "https://egazette.gov.in/",
+      "official_pdf_status": "direct official PDF open inaccessible in this pass; exact identity not verified from official-host content",
+      "queue_status": "already represented as an unclassified identity-pending candidate from earlier official index discovery",
+      "treatment": "Keep pending; do not use the third-party mirror as archive media or as a substitute for official verification."
+    },
+    {
+      "lead": "CBIC Circular No. 48/2026-Customs",
+      "claimed_date": "2026-11-20",
+      "claimed_file_number": "450/73/2024-Cus IV",
+      "claimed_subject": "Implementation of the Diamond Imprest Authorisation scheme and procedures linked to Notification No. 37/2026-Customs",
+      "secondary_discovery_url": "https://www.customsmitra.com/notifications/95-2026-customs-n-t",
+      "candidate_official_cbic_url_from_prior_addendum": "https://taxinformation.cbic.gov.in/view-pdf/1003360/ENG/Circulars",
+      "candidate_official_cbic_url_status": "direct open timed out; no official PDF body or binary identity verified",
+      "queue_status": "not confirmed in queue; do not insert as verified until official source text/metadata is independently resolved",
+      "treatment": "Secondary lead only; not archived and not classified as an official verified circular."
+    }
+  ],
+  "protected_records": {
+    "notification_121_2026": {
+      "pointer_blob_sha": "cd61e18ad863141661ab7238099f61e42a061fd5",
+      "lfs_oid_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "pointer_size_bytes": 421278,
+      "requeued": false,
+      "payload_rehashed_this_run": false
+    },
+    "notification_3_of_2026": {
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2f54d09",
+      "lfs_oid_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "pointer_size_bytes": 929515,
+      "requeued": false,
+      "payload_rehashed_this_run": false
+    }
+  },
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "workflow_blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "cron": "21 * * * * UTC",
+    "order": "eGazette discovery; Income Tax/CBIC/GST Council/DGTR discovery; Supreme Court discovery; Gazette backfill; metadata reconciliation; priority LFS verification; PDF ingestion",
+    "latest_observed_run": {
+      "run_number": 1005,
+      "run_id": 45055914272,
+      "event": "workflow_dispatch",
+      "run_attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at_utc": "2026-11-22T18:35:07Z",
+      "updated_at_utc": "2026-11-22T18:41:06Z",
+      "job_id": 137312698748,
+      "job_steps": null,
+      "log_retrieval": "404 BlobNotFound",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/45055914272",
+      "interpretation": "Attempt 1 failed before steps. One authorized rerun of the failed job was accepted; attempt 2 also failed before steps. No collector execution is evidenced. The run event is workflow_dispatch, not schedule."
+    },
+    "latest_observed_scheduled_run": {
+      "run_number": 1004,
+      "run_id": 45038291084,
+      "run_attempt": 3,
+      "conclusion": "failure",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/45038291084",
+      "note": "Previously inspected scheduled run; no later scheduled event was present in the current first-page run list."
+    },
+    "schedule_state": "Hourly cron remains present in workflow YAML. A recent scheduled event after run 1004 was not verified; run 1005 was workflow_dispatch. Workflow enabled-state API flag is not exposed by the connected reader. The separate ChatGPT hourly automation remains active; no schedule setting was changed.",
+    "runner_source_tests": "none; no job step executed"
+  },
+  "historical_backfill": {
+    "status": "incomplete",
+    "subject_year_catalogue_reconciliation_complete": false,
+    "catalogues_reconciled_this_run": 0,
+    "highest_value_gaps": [
+      "Original/as-enacted Income-tax Act, 1961 and complete amendment/commencement/savings chain",
+      "Original Income-tax Rules, 1962, including S.O. 969(E), and subsequent amendments/corrigenda",
+      "Year-wise Finance Acts, Bills and memoranda, especially 2009-2014",
+      "Income-tax Act, 2025 as-enacted text, commencement/transition history and Income-tax Rules, 2026 versions",
+      "CGST/IGST/UTGST/Compensation Acts and post-2017 Rules, CBIC notifications, circulars, orders and corrigenda",
+      "DTAA/TIEA/MoU treaty texts, protocols and entry-into-force/effective-date history",
+      "Substantive signed Supreme Court, High Court, ITAT, CESTAT and GSTAT decisions",
+      "Annual forms, instructions, FAQs, schemas and validation rules",
+      "Unmatched LFS pointers, unmanifested legacy media and the pending Titanium Dioxide Gazette identity"
+    ]
+  },
+  "run_disposition": {
+    "new_official_publications_verified": 0,
+    "existing_candidate_identity_enrichments": 2,
+    "new_queue_candidates_added": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "collector_failures": 0,
+    "infrastructure_failed_workflow_attempts": 2,
+    "repository_queue_write": "not attempted; oversized queue content unavailable for safe idempotent parsing",
+    "repository_manifest_write": "not attempted; oversized manifest content unavailable for safe parsing",
+    "repository_media_writes": 0,
+    "note": "No empty commit, no LFS media write and no legal classification based solely on title/index were made."
+  }
+}

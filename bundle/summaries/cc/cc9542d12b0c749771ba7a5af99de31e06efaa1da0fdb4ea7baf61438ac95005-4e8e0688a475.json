@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6075,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 73/47/2018-जीएसटी 1 फा.सं. 20/16/04 / 2018- जीएसटी भारत सरकार वित्त मंत्रालय राजस्ि विभाग केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड जीएसटी पॉललसी विंग नई दिल्ली, दिनांक 5 निंबर, 2018 सेवा में, प्रधान मुख्य आयुक्त / मुख्य आयुक्त / प्रधान आयुक्त / आयुक्त कें द्रीय कि, (सभी) प्रधान महाननदेशक / महाननदेशक (सभी) महोदया/महोदय, विषय: र्ेल-क्रेडर्यर एजेंट के संिभड में सीजीएसटी अधिननयम, 2017 की",
+ "provenance": {
+  "bytes": 116761,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-cc9542d12b0c7497",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-73-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/03f0d14b41dc/cc9542d12b0c7497_115_KB.pdf",
+  "sha256": "cc9542d12b0c749771ba7a5af99de31e06efaa1da0fdb4ea7baf61438ac95005",
+  "title": "देखें (115 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-73-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (115 KB). 5 of 5 page(s) carry searchable text (6,075 characters)."
+}

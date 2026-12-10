@@ -1,0 +1,29 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6633,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance DGIT(S)/ ADG(S)-2/Notification/ 3 ~ 7' j Central Board of Direct Taxes Directorate oflncome Tax (Systems) Notification No. 3 of2026 New Delhi, /5~eptember , 2026 Procedure for registration of reporting person/entity and submission of Form No. 98 as per rule 160 of the Income-tax Rules, 2026. Rule 160 of the Income-tax Rules, 2026 (hereinafter, \"the Rules\") s",
+ "provenance": {
+  "bytes": 929515,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "official instrument by its own content (Gazette of India / CBDT / Finance Bill); source URL not recorded for this early upload (reviewed 2026-12-10)",
+  "document_id": "tree-309139f3b8b15451",
+  "document_type": "notification",
+  "path": "archive/colab-v2.2/02_raw/1b5914996084_Click_here.pdf",
+  "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+  "title": "DGIT(S)/ ADG(S)-2/Notification/ 3 ~ 7'j Government of India Ministry of Finance Central Board of Direct Taxes Directorat"
+ },
+ "schema": 1,
+ "summary": "Notification: DGIT(S)/ ADG(S)-2/Notification/ 3 ~ 7'j Government of India Ministry of Finance Central Board of Direct Taxes Directorat. 3 of 3 page(s) carry searchable text (6,633 characters)."
+}

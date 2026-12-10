@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1815,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग2, खंड3, उऩखंड (ii) भें प्रकाशनाथथ] बायत सयकाय वित्त भंत्रारम (याजस्ि विबाग) क े न्‍द रीम अप्रय मऺ कय रय समभाशल्‍ क फरडथ आदेश सं.6/2019-क ें रीम कय नई दद्‍रम, 28 जून, 2019 का.आ........(अ).– क े न्‍दरीम भार रय सेिा कय अधधधनमभ, 2017 (2017 का 12) (जजसे इस आदेश भें इसके ऩश्चात् उक्त अधधधनमभ कहा गमा है) की धाया 44 की उऩधाया (1) भें मह उऩफंधधत है दक इनऩलट सेिा वितयक , धाया ",
+ "provenance": {
+  "bytes": 423060,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f262dfbb3267b0b4",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Order-No-6-2019-Central-Tax-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d8d630488de8/f262dfbb3267b0b4_Order-No-6-2019-Central-Tax-Hindi.pdf",
+  "sha256": "f262dfbb3267b0b4c860bacafb324e9e9e321bfda234a81b955bed45c1c38271",
+  "title": "Order-No-6-2019-Central-Tax-Hindi",
+  "url": "https://cbic-gst.gov.in/pdf/Order-No-6-2019-Central-Tax-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: Order-No-6-2019-Central-Tax-Hindi. 1 of 1 page(s) carry searchable text (1,815 characters)."
+}

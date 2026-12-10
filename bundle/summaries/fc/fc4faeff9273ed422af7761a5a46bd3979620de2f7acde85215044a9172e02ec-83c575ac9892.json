@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2089,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub- section (ii)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Order No. 6/2019-Central Tax New Delhi, the 28th June, 2019 S.O.(E).––WHEREAS, sub -section (1) of section 44 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereafter in this Order ",
+ "provenance": {
+  "bytes": 115820,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-fc4faeff9273ed42",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Order-No-6-2019-Central-Tax.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/eeda5e601b47/fc4faeff9273ed42_Order-No-6-2019-Central-Tax.pdf",
+  "sha256": "fc4faeff9273ed422af7761a5a46bd3979620de2f7acde85215044a9172e02ec",
+  "title": "Order-No-6-2019-Central-Tax",
+  "url": "https://cbic-gst.gov.in/pdf/Order-No-6-2019-Central-Tax.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: Order-No-6-2019-Central-Tax. 1 of 1 page(s) carry searchable text (2,089 characters)."
+}

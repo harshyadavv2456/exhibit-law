@@ -1,0 +1,60 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-65-central-tax-english-2019-c650a31b-df8c77b00ad0.pdf",
+   "target_date": "2019-11-26",
+   "target_number": "59/2019 – Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-59-central-tax-english-2019-7884c12c-8a3de3f4a32f.pdf"
+  }
+ ],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-59-central-tax-english-2019-7884c12c-8a3de3f4a32f.pdf",
+   "target_date": "2019-11-14",
+   "target_number": "55/2019 – Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-55-central-tax-english-2019-c408ec5b-18bca65cd5bc.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2166,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-11-26",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "59/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-59-central-tax-english-2019-7884c12c-8a3de3f4a32f.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 59/2019 – Central Tax New Delhi, the 26th November, 2019 G.S.R.....(E).–In exercise of the powers conferred by sub-section (6) of section 39 read with section 168 of the Central Goo",
+ "provenance": {
+  "bytes": 207822,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-59-central-tax-english-2019-7884c12c",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-59-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-59-central-tax-english-2019-7884c12c-8a3de3f4a32f.pdf",
+  "publication_date": "2019-11-26",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "8a3de3f4a32f0803df8a3f2f0f47d19cc27bf2e6411181fd2906ac0d32512808",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "59/2019-Central Tax, dt. 26-11-2019 View (203 KB) View (509 KB) Seeks to extend the due date for furnishing of return in FORM GSTR-7 for registered persons in Jammu and Kashmir for the months of July, 2019 to October, 2019.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-59-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 59/2019-Central Tax, dt. 26-11-2019 View (203 KB) View (509 KB) Seeks to extend the due date for furnishing of return in FORM GSTR-7 for registered persons in Jammu and Kashmir for the months of July, 2019 to October, 2019.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-11-26. 1 of 1 page(s) carry searchable text (2,166 characters). Registered as Notification 59/2019-Central Tax dated 2019-11-26; status: amended_by_later_instrument. It amends 55/2019 – Central Tax of 2019-11-14. Later instruments: cbic-notfctn-65-central-tax-english-2019-c650a31b-df8c77b00ad0.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

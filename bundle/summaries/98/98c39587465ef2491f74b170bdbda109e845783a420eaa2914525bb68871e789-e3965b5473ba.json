@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 45479,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 34,
+  "pages_with_text": 34,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2022/uoi-v-ashish-agarwal-2022-05-04-98c39587465e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 3005/2022 Union of India & Ors. ..Appellant (S) Versus Ashish Agarwal ..Respondent (S) With Civil Appeal No. 3006/2022 With Civil Appeal No. 3009/2022 With Civil Appeal No. 3007/2022 With Civil Appeal No. 3008/2022 With Civil Appeal No. 3010/2022 With Civil Appeal No. 3013/2022 With 1",
+ "provenance": {
+  "bytes": 359665,
+  "collection_permission": "public_official_document",
+  "document_id": "uoi-v-ashish-agarwal-2022-05-04",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2021/32623/32623_2021_12_1502_35515_Judgement_04-May-2022.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Supreme Court judgment as uploaded by the Court (official copy). Check later larger-bench rulings, reviews and statutory amendments before relying on it.",
+  "path": "documents/official/case-law/2022/uoi-v-ashish-agarwal-2022-05-04-98c39587465e.pdf",
+  "publication_date": "2022-05-04",
+  "publisher": "Supreme Court of India",
+  "sha256": "98c39587465ef2491f74b170bdbda109e845783a420eaa2914525bb68871e789",
+  "source_page_url": "https://www.sci.gov.in/judgements-judgement-date/",
+  "title": "Union of India & Ors. v. Ashish Agarwal — Supreme Court judgment (reassessment notices after 01.04.2021 deemed s.148A), 2022 INSC 510",
+  "url": "https://api.sci.gov.in/supremecourt/2021/32623/32623_2021_12_1502_35515_Judgement_04-May-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Union of India & Ors. v. Ashish Agarwal — Supreme Court judgment (reassessment notices after 01.04.2021 deemed s.148A), 2022 INSC 510. Issued by Supreme Court of India. Published 2022-05-04. 34 of 34 page(s) carry searchable text (45,479 characters). Historical reference copy: not the law in force after its consolidation date."
+}

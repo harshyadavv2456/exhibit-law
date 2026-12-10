@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 545856,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 197,
+  "pages_with_text": 195,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-guidance-note-on-fatca-crs-en-f74c5b4b-5e93ba4f9971.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GUIDANCE NOTE ON FATCA and CRS GOVERNMENT OF INDIA MINISTRY OF FINANCE DEPARTMENT OF REVENUE CENTRAL BOARD OF DIRECT TAXES FOREIGN TAX & TAX RESEARCH DIVISION Updated as on 30th November 2016",
+ "provenance": {
+  "bytes": 3850499,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-guidance-note-on-fatca-crs-en-f74c5b4b",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/4166010/Guidance-note-on-fatca-crs-en.pdf/640394ee-3cdb-1b3a-5069-a09149fd3499",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-guidance-note-on-fatca-crs-en-f74c5b4b-5e93ba4f9971.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "5e93ba4f9971acb8bf08354b41774dc673e2066ac42fa9007a6dd8cdbd2588d7",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Guidance-note-on-fatca-crs-en",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/4166010/Guidance-note-on-fatca-crs-en.pdf/640394ee-3cdb-1b3a-5069-a09149fd3499"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): Guidance-note-on-fatca-crs-en. Issued by Income Tax Department / CBDT, Government of India. 195 of 197 page(s) carry searchable text (545,856 characters). Historical reference copy: not the law in force after its consolidation date."
+}

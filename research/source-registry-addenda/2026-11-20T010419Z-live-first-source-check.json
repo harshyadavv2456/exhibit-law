@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-20T01:04:19Z",
+  "discovery_window_start_utc": "2026-11-19T23:36:40Z",
+  "discovery_window_end_utc": "2026-11-20T01:04:19Z",
+  "main_sha_at_start": "39b106069522e5d40ea775d58974e5723524722b",
+  "main_tree_sha": "f5d76d3025ffc6d37acef05c6b057dde57b58d93",
+  "live_blob_shas": {
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "research/download-queue.json": "d0fe32559793b7cde75752f102705a79a7269a34",
+    "research/download-manifest.json": "7514a261c564016a93eb286f0a3d6be5cd2b01a5",
+    "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+    "research/COVERAGE.md": "52e3dde1836cd1123595608c4a6f8e0121756c9d",
+    "research/backfill-plan.md": "1b8cd7e8670d48332a269b75f1d1b3bcdc913900",
+    "research/LATEST.md": "e9b035de3d89b270c22050f759b4a8870a5b721e"
+  },
+  "delta": {
+    "new_official_releases_verified": 0,
+    "new_queue_candidates": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "document_level_failures": 0,
+    "historical_candidates_added": 0,
+    "historical_pdfs_added": 0
+  },
+  "source_observations": [
+    {
+      "host": "www.incometax.gov.in",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "channel": "web-reader",
+      "status": "reachable",
+      "detail": "Latest dated statutory entries visible: Notification 141/2026 (04-Nov, displayed 06-Nov) and Notification 139/2026 (30-Oct, displayed 03-Nov); no newer dated item."
+    },
+    {
+      "host": "cbic-gst.gov.in",
+      "url": "https://cbic-gst.gov.in/",
+      "channel": "web-reader",
+      "status": "reachable",
+      "detail": "Homepage reachable; visible What’s New content did not establish a newer broad GST instrument."
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "url": "https://taxinformation.cbic.gov.in/content-page/explore-notification",
+      "channel": "web-reader",
+      "status": "timeout",
+      "detail": "Notification search surface timed out."
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "url": "https://gstcouncil.gov.in/",
+      "channel": "web-reader",
+      "status": "reachable",
+      "detail": "57th GST Council recommendations and related FAQs remain latest substantive visible material; recommendations nonbinding until implemented."
+    },
+    {
+      "host": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/latest-orders/",
+      "channel": "web-reader",
+      "status": "reachable",
+      "detail": "Latest visible orders uploaded 19-Nov; no 20-Nov substantive tax order body identified."
+    },
+    {
+      "host": "itat.gov.in",
+      "url": "https://itat.gov.in/judicial/notice_board",
+      "channel": "web-reader",
+      "status": "reachable",
+      "detail": "19-Nov uploads include 20-Nov pronouncement/cause lists; no signed individual order body identified."
+    },
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/",
+      "channel": "web-reader",
+      "status": "timeout",
+      "detail": "Direct open timed out; prior Actions-side SSL certificate verification failure remains unresolved."
+    },
+    {
+      "host": "www.mea.gov.in",
+      "url": "https://www.mea.gov.in/indian-treaties.htm",
+      "channel": "web-reader",
+      "status": "inaccessible",
+      "detail": "Direct page open was not accessible; no new protocol surfaced in targeted search."
+    },
+    {
+      "host": "www.incometaxindia.gov.in",
+      "channel": "prior-runner-observation",
+      "status": "cooldown",
+      "detail": "Active HTTP 403 cooldown until 2026-11-20T19:43:12Z after 11 prior failures; not retried."
+    },
+    {
+      "host": "gstat.gov.in",
+      "channel": "prior-runner-observation",
+      "status": "tls-handshake-failure",
+      "detail": "Prior SSLV3_ALERT_HANDSHAKE_FAILURE; no bypass."
+    },
+    {
+      "host": "jawaharcustoms.gov.in",
+      "channel": "prior-runner-observation",
+      "status": "timeout",
+      "detail": "Prior timeout; no runner probe in this run."
+    },
+    {
+      "host": "www.dgtr.gov.in",
+      "channel": "prior-runner-observation",
+      "status": "timeout",
+      "detail": "Prior timeout; no runner probe in this run."
+    }
+  ],
+  "runner_probe_status": "not_run_runner_not_allocated",
+  "actions": {
+    "run_number": 982,
+    "run_id": 44626585143,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44626585143",
+    "conclusion": "failure",
+    "attempts": [
+      {
+        "attempt": 1,
+        "job_id": 135921917381,
+        "runner_id": 0,
+        "steps": 0,
+        "conclusion": "failure"
+      },
+      {
+        "attempt": 2,
+        "job_id": 135954230540,
+        "runner_id": 0,
+        "steps": 0,
+        "conclusion": "failure"
+      }
+    ]
+  },
+  "queue_snapshot": {
+    "records": 1015,
+    "unique_ids": 1015,
+    "duplicate_ids": 0,
+    "direct_pdf_urls": 370,
+    "candidate_pdf_urls": 103,
+    "candidate_only_pdf_urls": 98,
+    "no_direct_or_candidate_pdf_url": 547,
+    "updated_at_utc": "2026-11-19T23:36:40Z",
+    "blob_sha": "d0fe32559793b7cde75752f102705a79a7269a34"
+  },
+  "manifest_snapshot": {
+    "records": 2716,
+    "unique_document_ids": 2714,
+    "duplicate_ids": 2,
+    "downloaded": 2715,
+    "pending_identity_verification": 1,
+    "declared_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "updated_at_utc": "2026-11-19T23:37:11Z",
+    "blob_sha": "7514a261c564016a93eb286f0a3d6be5cd2b01a5"
+  },
+  "tree_lfs_snapshot": {
+    "pdf_paths": 2726,
+    "lfs_pointer_text_paths": 2459,
+    "lfs_pointer_text_bytes": 322272,
+    "ordinary_git_pdf_paths": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "manifest_declared_bytes_on_pointer_paths": 1557260311,
+    "unmatched_lfs_pointer_paths": 21,
+    "manifest_paths_missing_from_tree": 0,
+    "manifest_pdf_paths_missing_from_tree": 0,
+    "archive_wide_payload_rehash_performed": false
+  },
+  "protected_records": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "bytes": 421278,
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "manifest_status": "downloaded",
+      "pointer_matches_manifest": true,
+      "requeued": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "bytes": 929515,
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "manifest_status": "downloaded",
+      "pointer_matches_manifest": true,
+      "requeued": false
+    }
+  ],
+  "outstanding_recent_candidate": {
+    "document_id": "egazette-cg-dl-e-19112026-278064-cbdt-notification-148-2026-sakhalin-1",
+    "instrument": "CBDT Notification 148/2026, S.O. 6290(E)",
+    "publication_date": "2026-11-19",
+    "effective_date": "2023-04-01",
+    "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278064.pdf",
+    "raw_pdf_binary_verified": false,
+    "rights_review": "terms_review_pending",
+    "archived": false
+  },
+  "historical_coverage_complete": false
+}

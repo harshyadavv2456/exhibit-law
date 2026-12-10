@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2963,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-04-03",
+  "kind": "Notification",
+  "note": "issued 2020-04-03",
+  "number": "32/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-32-central-tax-english-2020-aeaf571e-0f8ac954ba23.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 32/2020 – Central Tax New Delhi, the 3rd April, 2020 G.S.R.....(E).— In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 217535,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-32-central-tax-english-2020-aeaf571e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-32-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-32-central-tax-english-2020-aeaf571e-0f8ac954ba23.pdf",
+  "publication_date": "2020-04-03",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "0f8ac954ba23d6895dd762ccdf9debfeda020828428970d16d44d503a9d2a807",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "32/2020-Central Tax, dt. 03-04-2020 View (212 KB) View (325 KB) Seeks to provide relief by conditional waiver of late fee for delay in furnishing returns in FORM GSTR-3B for tax periods of February, 2020 to April, 2020.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-32-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 32/2020-Central Tax, dt. 03-04-2020 View (212 KB) View (325 KB) Seeks to provide relief by conditional waiver of late fee for delay in furnishing returns in FORM GSTR-3B for tax periods of February, 2020 to April, 2020.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-04-03. 2 of 2 page(s) carry searchable text (2,963 characters). Registered as Notification 32/2020-Central Tax dated 2020-04-03; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

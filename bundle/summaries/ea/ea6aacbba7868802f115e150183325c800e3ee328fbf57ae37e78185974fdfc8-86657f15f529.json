@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9630,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faqs-gst-prepackaged-ea6aacbba786.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 190354/172/2022-TRU Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** Dated the 17th July, 2022, New Delhi Subject: FAQs on GST applicability on ‘pre-packaged and labelled’ goods- reg. The changes relating to GST rate, in pursuance of recommendations made by the GST Council in its 47 th meeting, are coming into effect from the 18 th of July, 2022. One s",
+ "provenance": {
+  "bytes": 351990,
+  "collection_permission": "public_official_document",
+  "document_id": "faqs-gst-prepackaged",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs_gst_prepackaged.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faqs-gst-prepackaged-ea6aacbba786.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "ea6aacbba7868802f115e150183325c800e3ee328fbf57ae37e78185974fdfc8",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on GST applicability on \"pre-packaged and labelled\" goods-reg",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs_gst_prepackaged.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on GST applicability on \"pre-packaged and labelled\" goods-reg. Issued by GST Council Secretariat / CBIC. 6 of 6 page(s) carry searchable text (9,630 characters). Historical reference copy: not the law in force after its consolidation date."
+}

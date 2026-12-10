@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2938,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/guides-faqs/income-tax/2024/efiling-taxpayer-charter-english-91c2490f6567.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "TAXPAYERS’ CHARTER THE INCOME TAX DEPARTMENT 1. provide fair, courteous, and reasonable treatment The Department shall provide prompt, courteous, and professional assistance in all dealings with the taxpayer. 2. treat taxpayer as honest The Department shall treat every taxpayer as honest unless there is a reason to believe otherwise. 3. provide mechanism for appeal and review The Department shall ",
+ "provenance": {
+  "bytes": 208103,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-taxpayer-charter-english",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/taxpayer-charter-english.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official e-filing technical documentation for return/form preparation (AY 2026-27 unless stated). Not law; governs portal validation/schema.",
+  "path": "documents/official/guides-faqs/income-tax/2024/efiling-taxpayer-charter-english-91c2490f6567.pdf",
+  "publication_date": "2024",
+  "publisher": "Income Tax Department e-Filing portal (incometax.gov.in), CBDT",
+  "sha256": "91c2490f65676f39db8b2ee4eb1b7a7b92f2ced59ea22f8c71421efbe6524544",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+  "title": "Taxpayers' Charter (English)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/taxpayer-charter-english.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Taxpayers' Charter (English). Issued by Income Tax Department e-Filing portal (incometax.gov.in), CBDT. Published 2024. 1 of 1 page(s) carry searchable text (2,938 characters)."
+}

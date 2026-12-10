@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5995,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2019/incometax-circular-21-19-9050305b-8db54605b1b3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 21 of 2019 F.No. 370142/1/2019-TPL (Pt.-1) Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (TPL Division) *** Dated: 27th August, 2019 Clarifications in respect of filling-up of the ITR forms for the Assessment Year 2019-20 The Income -tax Return (ITR) forms for the Assessment Year (A.Y.) 2019 -20 were notified vide notification bearing G.S.",
+ "provenance": {
+  "bytes": 268988,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-21-19-9050305b",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_21_19.pdf/39156385-e04f-08e3-60f1-e50b1a95fd85",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2019/incometax-circular-21-19-9050305b-8db54605b1b3.pdf",
+  "publication_date": "2019",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "8db54605b1b3c2398d1e89c0d4ac5c5b5300624129cac303a5452e5a430d6267",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_21_19.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_21_19.pdf/39156385-e04f-08e3-60f1-e50b1a95fd85"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_21_19.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2019. 3 of 3 page(s) carry searchable text (5,995 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1602,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-notification-01-2023-central-tax-66d294a895fd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB- SECTION (I)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No 01/2023-Central Tax New Delhi, dated the 4 th January, 2023 G.S.R (E).– In exercise of the powers conferred under section 3 read with section 5 of the Central Goods and Services Tax",
+ "provenance": {
+  "bytes": 261477,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-01-2023-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/01-2023-ct-eng.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-notification-01-2023-central-tax-66d294a895fd.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "66d294a895fd1625cfd1b3dcd4d9ecee38fc73308d6cc739c9cc455ebc399f46",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 01/2023-Central Tax — To assign powers of Superintendent of central tax to Additional Assistant Directors in DGGI, DGGST and DG Audit.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/01-2023-ct-eng.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 01/2023-Central Tax — To assign powers of Superintendent of central tax to Additional Assistant Directors in DGGI, DGGST and DG Audit.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 1 of 1 page(s) carry searchable text (1,602 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,29 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10059,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण् ड 3(i)] भारत का रािपत्र : असाधारण 7 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 22nd September, 2026 INCOME-TAX G.S.R. 830(E).— In exercise of the powers conferred by section 533 read with sections 395(4)(a) and 397(3)(a) and (b) of the Income -tax Act, 2025 (30 of 2025), the Central Board of Direct Taxes hereby makes the foll",
+ "provenance": {
+  "bytes": 421278,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "official instrument by its own content (Gazette of India / CBDT / Finance Bill); source URL not recorded for this early upload (reviewed 2026-12-10)",
+  "document_id": "tree-068796bd328586a8",
+  "document_type": "notification",
+  "path": "archive/colab-v2.2/02_raw/5269a1d464a6_Click_here.pdf",
+  "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+  "title": "[भाग II—खण्ड 3(i)] भारत का रािपत्र : असाधारण 7 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXE"
+ },
+ "schema": 1,
+ "summary": "Notification: [भाग II—खण्ड 3(i)] भारत का रािपत्र : असाधारण 7 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXE. 4 of 4 page(s) carry searchable text (10,059 characters)."
+}

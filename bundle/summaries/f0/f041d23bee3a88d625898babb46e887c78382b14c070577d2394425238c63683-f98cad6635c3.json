@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2970,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 74/48/2018-GST F. No. 20/16/04/2018- GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 5th November, 2018 The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors General (All) Madam/Sir, ",
+ "provenance": {
+  "bytes": 361137,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f041d23bee3a88d6",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-No-74-48-2018-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/acf7d1cc0378/f041d23bee3a88d6_Circular-No-74-48-2018-GST.pdf",
+  "sha256": "f041d23bee3a88d625898babb46e887c78382b14c070577d2394425238c63683",
+  "title": "Circular-No-74-48-2018-GST",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-No-74-48-2018-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-No-74-48-2018-GST. 2 of 2 page(s) carry searchable text (2,970 characters)."
+}

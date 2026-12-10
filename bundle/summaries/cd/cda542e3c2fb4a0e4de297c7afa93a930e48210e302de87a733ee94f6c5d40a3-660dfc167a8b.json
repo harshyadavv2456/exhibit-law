@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 57225,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 22,
+  "pages_with_text": 22,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-22062024-254866-cda542e3c2fb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "3698 GI/2024 (1) रजजस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय )राजस्ट्ि जिभाग( अजधसूचना नई ददल्ली, 21 जून, 2024 सा.का.जन. 340)अ(.—राष्ट्रपजत, संजिधान के अनुच्छेद 309 के परंतुक द्वारा प्रदत्त िजियों का प्रयोग करते हुए, माल औ",
+ "provenance": {
+  "bytes": 2480632,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-22062024-254866",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/254866.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-22062024-254866-cda542e3c2fb.pdf",
+  "publication_date": "22-Jun-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "cda542e3c2fb4a0e4de297c7afa93a930e48210e302de87a733ee94f6c5d40a3",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Goods and Services Tax Appellate Tribunal(Recruitment, Salary and other Terms and Conditions of Service of Group C Employees) Rules,2024.",
+  "url": "https://egazette.gov.in/WriteReadData/2024/254866.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Goods and Services Tax Appellate Tribunal(Recruitment, Salary and other Terms and Conditions of Service of Group C Employees) Rules,2024.. Issued by Ministry of Finance / GST authorities, Government of India. Published 22-Jun-2024. 22 of 22 page(s) carry searchable text (57,225 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7708,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-17-723f6b11-bc150c617136.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note on Form No. 17 Form No. 17 is an Income tax form used by an Indian company applying for approval u/s 45(3)(b)and by a research association, university, college or other institution applying for approval u/s 45(4)(b) of the Income Tax Act, 2025. Purpose of Form No. 17 The primary purpose of filing Form No. 17 is to: Apply for approval u/s 45(3)(b) of the Act by an Indian company and u",
+ "provenance": {
+  "bytes": 422069,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-17-723f6b11",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-17",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-17-723f6b11-bc150c617136.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "bc150c617136d122a6ea2f2158c6bd3ffd20362cfdde7b0bba605fe81c522971",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "17 3CF Application for approval of a company under section 45(3)(b) and of a research association, university, college or other institution under section 45(4)(b) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-17"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 17 3CF Application for approval of a company under section 45(3)(b) and of a research association, university, college or other institution under section 45(4)(b) click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,708 characters). Historical reference copy: not the law in force after its consolidation date."
+}

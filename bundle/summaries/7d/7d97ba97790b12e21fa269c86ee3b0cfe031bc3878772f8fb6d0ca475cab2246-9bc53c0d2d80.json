@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7472,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-2-783ce4a4-7d97ba97790b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note – Form 2 Application for Notification of a Zero-Coupon Bond under Rule 7 Purpose of Form 2: Form 2 is prescribed under Rule 7 of the Income-tax Rules and is used by:  Infrastructure capital companies  Infrastructure capital funds  Infrastructure debt funds  Public sector companies to apply for notification of a Zero-Coupon Bond (ZCB) under Section 2(112) of the Income-tax Act, 20",
+ "provenance": {
+  "bytes": 699439,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-2-783ce4a4",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-2-783ce4a4-7d97ba97790b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7d97ba97790b12e21fa269c86ee3b0cfe031bc3878772f8fb6d0ca475cab2246",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "2 5B Application for notification of a zero coupon bond under section 2(112) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-2"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 2 5B Application for notification of a zero coupon bond under section 2(112) click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (7,472 characters). Historical reference copy: not the law in force after its consolidation date."
+}

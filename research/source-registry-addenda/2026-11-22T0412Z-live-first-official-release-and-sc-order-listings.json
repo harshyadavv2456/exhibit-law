@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "record_type": "source-registry-addendum",
+  "checked_at_utc": "2026-11-22T04:12:00Z",
+  "checkpoint_local": "2026-11-22 09:42:00 IST",
+  "workstream": "new official Indian tax-law publication discovery first; historical backfill secondary",
+  "previous_official_source_checkpoint_utc": "2026-11-21T07:17:48Z",
+  "repository": {
+    "full_name": "harshyadavv2456/NeuroTrom-legal",
+    "branch": "main",
+    "head_commit": "0814081d38bc30fa142e0bc5a1aefffede6ae204",
+    "tree_sha": "d41c646293b23dc89fa267afafe50a579077b8f1",
+    "tree_entries": 4460,
+    "pdf_paths": 2726,
+    "lfs_pointer_sized_pdf_paths": 2459,
+    "ordinary_git_pdf_blobs": 267,
+    "blob_shas": {
+      "research/download-queue.json": "5182bb000bbb5fd08c61481227bd74959fdf5817",
+      "research/download-manifest.json": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+      "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+      "research/COVERAGE.md": "af5f521012874664117fd1ff964bc78b3d926df3",
+      "research/backfill-plan.md": "16b66e36075471d31d38f65fcccc1aaa1c98ab0d",
+      "research/LATEST.md": "ece4b4558cfd9c787a49d819e0a4d01f3aed7035",
+      ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+    },
+    "snapshot_stage": "post-checkpoint documentation and addendum reconciliation; queue and manifest blobs unchanged"
+  },
+  "queue_snapshot": {
+    "blob_sha": "5182bb000bbb5fd08c61481227bd74959fdf5817",
+    "blob_bytes": 4512039,
+    "records": 1022,
+    "unique_document_ids": 1022,
+    "duplicate_document_ids": 0,
+    "integrity_audit_utc": "2026-11-21T09:34:44Z",
+    "full_content_retrieved_this_run": false,
+    "note": "The authenticated connector returned no content for the 4.51 MB queue JSON. Counts are from the latest committed queue-integrity audit; no queue mutation is claimed."
+  },
+  "manifest_snapshot": {
+    "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "blob_bytes": 5310878,
+    "full_content_retrieved_this_run": false,
+    "last_fully_parsed_snapshot_utc": "2026-11-21T06:19:10Z",
+    "records": 2716,
+    "unique_document_ids": 2714,
+    "duplicate_document_ids": 2,
+    "downloaded_status_records": 2715,
+    "pending_identity_verification_records": 1,
+    "declared_total_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "current_last_run_summary": {
+      "time_utc": "2026-11-21T09:35:15Z",
+      "queued_entries": 1022,
+      "attempted_entries": 0,
+      "remaining_queue_entries": 1022,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "failures_this_run": 0
+    },
+    "count_basis": "The latest main commit changed the manifest timestamp/summary timestamp but did not change the documents array. Counts and byte totals remain manifest claims from the last parsed snapshot, not a fresh archive-wide payload rehash."
+  },
+  "release_discovery": {
+    "statutory_publications_verified": 0,
+    "cbdt_new_notifications_or_circulars_verified": 0,
+    "cbic_new_notifications_or_circulars_verified": 0,
+    "gst_council_new_press_releases_verified": 0,
+    "egazette_new_tax_instruments_verified": 0,
+    "supreme_court_tax_related_order_listings_identified": 8,
+    "additional_subject_review_leads": 3,
+    "new_queue_candidates_added_confirmed": 0,
+    "queue_insertion_status": "not confirmed; runner did not allocate and queue_supreme_court_tax_orders.py did not execute",
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "document_retrieval_or_validation_failures": 0,
+    "note": "Official court listing entries are metadata only. The individual SCI view-pdf pages returned HTML viewer shells; no direct PDF binary, final binary URL, %PDF- signature, parsed first page, actual byte count or SHA-256 was verified."
+  },
+  "confirmed_tax_related_sc_order_listings": [
+    {
+      "title": "COMMISSIONER OF CUSTOMS VS. SUBHASH IYAPPAN",
+      "diary_number": "58919/2026",
+      "order_date": "2026-11-20",
+      "portal_upload_ist": "2026-11-21 15:15:29",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=589192026&from=latest_judgements_order&order_date=2026-11-20&type=o",
+      "pdf_url": null,
+      "classification": "tax/customs relevance from official case title; substantive order text pending"
+    },
+    {
+      "title": "PRINCIPAL COMMISSIONER OF CUSTOMS (PORT) VS. M/S J.R.D. INDUSTRIES",
+      "diary_number": "62513/2026",
+      "order_date": "2026-11-20",
+      "portal_upload_ist": "2026-11-21 15:15:15",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=625132026&from=latest_judgements_order&order_date=2026-11-20&type=o",
+      "pdf_url": null,
+      "classification": "tax/customs relevance from official case title; substantive order text pending"
+    },
+    {
+      "title": "COMMISSIONER OF CUSTOMS PORT KOLKATA VS. M/S R.K. IMPEX AND CO INDIA",
+      "diary_number": "63242/2026",
+      "order_date": "2026-11-20",
+      "portal_upload_ist": "2026-11-21 15:15:01",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=632422026&from=latest_judgements_order&order_date=2026-11-20&type=o",
+      "pdf_url": null,
+      "classification": "tax/customs relevance from official case title; substantive order text pending"
+    },
+    {
+      "title": "COMMISSIONER OF CUSTOMS VS. M/S. HMD EXIM PVT LTD",
+      "diary_number": "65713/2026",
+      "order_date": "2026-11-20",
+      "portal_upload_ist": "2026-11-21 15:14:33",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=657132026&from=latest_judgements_order&order_date=2026-11-20&type=o",
+      "pdf_url": null,
+      "classification": "tax/customs relevance from official case title; substantive order text pending"
+    },
+    {
+      "title": "M/S. JAJODIA FINANCE LIMITED VS. PRINCIPAL COMMISSIONER OF INCOME TAX (CENTRAL)-2, KOLKATA",
+      "diary_number": "59503/2026",
+      "order_date": "2026-11-18",
+      "portal_upload_ist": "2026-11-21 15:03:04",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=595032026&from=latest_judgements_order&order_date=2026-11-18&type=o",
+      "pdf_url": null,
+      "classification": "income-tax relevance from official case title; substantive order text pending"
+    },
+    {
+      "title": "M/S. OM SIDDHAKALA ASSOCIATES VS. DEPUTY COMMISSIONER OF INCOME TAX, CPC",
+      "diary_number": "59688/2026",
+      "order_date": "2026-11-18",
+      "portal_upload_ist": "2026-11-21 15:02:59",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=596882026&from=latest_judgements_order&order_date=2026-11-18&type=o",
+      "pdf_url": null,
+      "classification": "income-tax relevance from official case title; substantive order text pending"
+    },
+    {
+      "title": "MANTOLA CO-OPERATIVE THRIFT AND CREDIT SOCIETY LTD VS. COMMISSIONER OF INCOME TAX 21",
+      "diary_number": "42815/2015",
+      "case_number": "C.A. No. 666/2016",
+      "order_date": "2026-11-20",
+      "portal_upload_ist": "2026-11-21 14:17:43",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=428152015&from=latest_judgements_order&order_date=2026-11-20&type=o",
+      "pdf_url": null,
+      "classification": "income-tax relevance from official case title; order-date distinction must be preserved"
+    },
+    {
+      "title": "CHIEF GENERAL MANAGER, B.S.N.L. VS. COLLECTOR OF CENTRAL EXCISE BHOPAL",
+      "diary_number": "39091/2026",
+      "order_date": "2026-11-17",
+      "portal_upload_ist": "2026-11-21 14:07:42",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=390912026&from=latest_judgements_order&order_date=2026-11-17&type=o",
+      "pdf_url": null,
+      "classification": "central-excise relevance from official case title; substantive order text pending"
+    }
+  ],
+  "subject_review_leads": [
+    {
+      "title": "APPROPRIATE AUTHORITY VS. SASMITA INVESTMENTS LTD.",
+      "diary_number": "59348/2025",
+      "case_number": "C.A. No. 14706/2025",
+      "order_date": "2026-11-19",
+      "portal_upload_ist": "2026-11-21 15:11:26",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=593482025&from=latest_judgements_order&order_date=2026-11-19&type=o",
+      "status": "possible Income-tax Act Chapter XX-C matter; official subject text not verified in this pass; do not promote to confirmed tax classification from title alone"
+    },
+    {
+      "title": "STATE OF KERALA VS. M/S. MJBR MARKETING AND FINANCIAL SERVICES PVT. LTD.",
+      "diary_number": "27182/2026",
+      "case_number": "SLP(C) No. 37821-37830/2026",
+      "order_date": "2026-11-20",
+      "portal_upload_ist": "2026-11-21 14:18:33",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=271822026&from=latest_judgements_order&order_date=2026-11-20&type=o",
+      "status": "possible GST/central-excise nexus; official subject text not verified in this pass"
+    },
+    {
+      "title": "M/S NEELKANTH ENTREPRENEURS PRIVATE LIMITED VS. STATE OF U.P.",
+      "diary_number": "60315/2026",
+      "case_number": "SLP(C) No. 34742/2026",
+      "order_date": "2026-11-20",
+      "portal_upload_ist": "2026-11-21 14:18:28",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=603152026&from=latest_judgements_order&order_date=2026-11-20&type=o",
+      "status": "possible GST nexus; official Supreme Court/High Court judgment text not verified in this pass"
+    }
+  ],
+  "source_host_checks": [
+    {
+      "host": "www.sci.gov.in",
+      "observed_from": "web reader",
+      "status": "official Latest Orders index responded; individual viewer routes returned HTML shells",
+      "runner_test": "not run; Actions job never allocated a runner"
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "observed_from": "web reader",
+      "status": "Latest News responded; latest dated statutory entries remain Notification 141/2026 (04-Nov instrument date; posted 06-Nov) and Notification 139/2026 (30-Oct; posted 03-Nov)",
+      "runner_test": "not run"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "observed_from": "web search plus direct open",
+      "status": "search index still surfaced 10/2026-Central Tax (Rate), dated 28-Oct; direct portal open returned HTTP 502",
+      "runner_test": "not run"
+    },
+    {
+      "host": "www.gstcouncil.gov.in",
+      "observed_from": "web reader/search",
+      "status": "press-release catalogue still shows 08-Oct-2026 57th meeting recommendations; nonbinding until implemented by operative instrument",
+      "runner_test": "not run"
+    },
+    {
+      "host": "itat.gov.in",
+      "observed_from": "web search",
+      "status": "Notice Board lists 20-Nov pronouncement lists and 21-Nov WebEx details; no signed individual tax order body verified",
+      "runner_test": "not run"
+    },
+    {
+      "host": "www.gstat.gov.in",
+      "observed_from": "web search",
+      "status": "GSTAT E-Journal announcement reports judgments through 31-Aug-2026; no newer judgment body identified",
+      "runner_test": "not run"
+    },
+    {
+      "host": "egazette.gov.in",
+      "observed_from": "web search",
+      "status": "no 21-22 Nov tax instrument verified; prior runner-side SSL: CERTIFICATE_VERIFY_FAILED remains unresolved",
+      "runner_test": "not run; keep candidates pending and TLS verification enabled"
+    }
+  ],
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "workflow_blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "cron": "21 * * * * UTC",
+    "latest_scheduled_run": {
+      "run_number": 998,
+      "run_id": 44961767377,
+      "attempt": 3,
+      "job_id": 137090200555,
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": 0,
+      "log_error": "404 BlobNotFound",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44961767377"
+    },
+    "interpretation": "Failed before runner allocation; no source probes, discovery scripts, collector attempts, downloads, PDF validations, commits or LFS writes occurred.",
+    "schedule_state": "Hourly cron remains present in workflow YAML. No later scheduled run appeared in the current Actions run list after run 998 as of this checkpoint; enabled state was not independently queryable through the available workflow-state API.",
+    "rerun_action": "One authorized failed-job rerun was accepted; attempt 3 failed before runner allocation with zero steps. No further reruns were issued."
+  },
+  "protected_records": {
+    "notification_121_2026": {
+      "manifest_status": "downloaded in last parsed snapshot",
+      "pointer_blob_sha": "cd61e18ad863141661ab7238099f61e42a061fd5",
+      "lfs_oid_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "pointer_size_bytes": 421278,
+      "requeued": false,
+      "payload_rehashed_this_run": false
+    },
+    "notification_3_2026": {
+      "manifest_status": "downloaded in last parsed snapshot",
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2f54d09",
+      "lfs_oid_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "pointer_size_bytes": 929515,
+      "requeued": false,
+      "payload_rehashed_this_run": false
+    }
+  },
+  "historical_backfill": {
+    "status": "incomplete",
+    "highest_value_gaps": [
+      "Original/as-enacted Income-tax Act 1961 and complete amendment/commencement/savings chain",
+      "Original Income-tax Rules 1962 and S.O. 969(E), with amending notifications/corrigenda",
+      "Income-tax Act 2025 commencement, transition, amendments and Income-tax Rules 2026 versions",
+      "Year-wise Finance Acts, Bills and memoranda, especially 2009-2014 and original Finance Act 2010",
+      "As-enacted CGST/IGST/UTGST/Compensation Acts and post-2017 amendments",
+      "CBIC Rules, notifications, circulars, orders and corrigenda",
+      "DTAA/TIEA/MoU texts and protocols with entry-into-force/effective-date history",
+      "Substantive signed SC/HC/ITAT/CESTAT/GSTAT decisions, not cause lists or pronouncement notices",
+      "21 unmatched LFS pointers, unmanifested Finance Act 2025 PDF pointer, pending Titanium Dioxide Gazette 277401 identity, and 278 unindexed archived documents"
+    ],
+    "subject_year_catalogue_reconciliation_complete": false
+  },
+  "run_disposition": {
+    "new_statutory_releases_verified": 0,
+    "new_tax_related_sc_order_listings": 8,
+    "subject_review_leads": 3,
+    "new_queue_candidates_added_confirmed": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "document_retrieval_or_validation_failures": 0,
+    "infrastructure_failures": 1,
+    "queue_write": "not executed; no runner",
+    "manifest_write": "not executed",
+    "media_writes": 0,
+    "note": "The existing queue_supreme_court_tax_orders.py step is configured after current statutory discovery and before ingestion. It should perform idempotent metadata queueing once a runner is available; this run did not execute it."
+  },
+  "existing_guidance_and_treaty_rechecks": [
+    {
+      "title": "Foreign Assets of Small Taxpayers Disclosure Scheme 2026 FAQ and user manuals",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/newdownloads/foreign%20assets%20of%20small%20taxpayers",
+      "publication_date": null,
+      "status": "existing HTML guidance already represented in prior queue/source-registry records; page has no fixed publication/revision date and no direct PDF attachment was exposed; not a new release"
+    },
+    {
+      "title": "FAST-DS Supplementary FAQs Q.51-Q.93",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf",
+      "document_date": "2026-11-20",
+      "publication_date": null,
+      "status": "existing metadata candidate; filename/title date is not a verified publication date; source remains terms_review_pending with permission_granted=false; no raw PDF binary archived"
+    },
+    {
+      "title": "Income Tax e-Filing integrated payment module announcement",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/",
+      "publication_date": null,
+      "status": "existing undated operational portal update already catalogued in prior reports; not a statutory instrument or new versioned guidance release in this interval"
+    },
+    {
+      "title": "GST Council 57th-meeting recommendations FAQ",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/2026-10/faqs_on_recommendations_made_in_57th_gst_council_meeting.pdf",
+      "meeting_date": "2026-10-08",
+      "publication_date": null,
+      "status": "existing queued guidance record; nonbinding explanatory material unless implemented by an operative instrument; reproduction permission remains pending; not a new release in this interval"
+    },
+    {
+      "title": "India-France DTAC Amending Protocol",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2231751&lang=1&reg=3",
+      "signed_date": "2026-02-23",
+      "publication_date": "2026-02-23",
+      "status": "official PIB announcement confirms signature; not new in this interval; entry into effect remains subject to completion of internal procedures in both countries"
+    }
+  ]
+}

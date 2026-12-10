@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1508,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-india-belgium-sign-protocol-amending-india-belgium-dtaa-protocol-9-3-2017-f8d163-565aae53cc77.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 9th March, 2017. Press Release India and Belgium sign Protocol amending the India-Belgium Double Taxation Avoidance Agreement and Protocol India and Belgium have signed a Protocol amending the existing Agreement and Protocol between the two countries for Avoidance of Double Taxation and the Preve",
+ "provenance": {
+  "bytes": 214947,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-india-belgium-sign-protocol-amending-india-belgium-dtaa-protocol-9-3-2017-f8d163c6",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/India-Belgium-sign-Protocol-amending-India-Belgium-DTAA-Protocol-9-3-2017.pdf/f3e1044e-d1a4-84c6-7844-c8c5b619811f",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-india-belgium-sign-protocol-amending-india-belgium-dtaa-protocol-9-3-2017-f8d163-565aae53cc77.pdf",
+  "publication_date": "2017-03-09",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "565aae53cc77b60d9d548a0c2c02058a251555c992a98332283a451eb57293c4",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "India-Belgium-sign-Protocol-amending-India-Belgium-DTAA-Protocol-9-3-2017.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/India-Belgium-sign-Protocol-amending-India-Belgium-DTAA-Protocol-9-3-2017.pdf/f3e1044e-d1a4-84c6-7844-c8c5b619811f"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: India-Belgium-sign-Protocol-amending-India-Belgium-DTAA-Protocol-9-3-2017.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2017-03-09. 1 of 1 page(s) carry searchable text (1,508 characters). Historical reference copy: not the law in force after its consolidation date."
+}

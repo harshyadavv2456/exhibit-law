@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 21116,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 11,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "1 फा. स. GST/INV/Instructions/2021-22 िवȅ मंũालय राजˢ िवभाग क ेȾीय अŮȑƗ कर एवं सीमा शुʋ बोडŊ GST-Investigation Wing 10वा माला, टावर-2, जीवन भारती िबİʒंग कनाट सकŊ स, नई िदʟी-110001. िदनाक 1st िसतɾर, 2022 INSTRUCTION No. 04/2022-23 [GST – Investigation] SUBJECT: GUIDELINES FOR LAUNCHING OF PROSECUTION UNDER THE CENTRAL GOODS & SERVICES TAX ACT, 2017 -reg. Prosecution is the institution or commenceme",
+ "provenance": {
+  "bytes": 1295576,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-91dbd1f81cc87228",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-04-2022-23.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/097ebbdd0068/91dbd1f81cc87228_Instruction-04-2022-23.pdf",
+  "sha256": "91dbd1f81cc872285f4eb1ef4d8b846012ba02f591d5461a94c2aa71b3673510",
+  "title": "Instruction-04-2022-23",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-04-2022-23.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instruction-04-2022-23. 8 of 11 page(s) carry searchable text (21,116 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 53528,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 39,
+  "pages_with_text": 39,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-advance-pricing-agreement-apa-report-581b5bc4-000e49215b21.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 39 Advance Pricing Agreement (APA) Programme of India Annual Report (2019-20, 2020-21, and 2021-22) Central Board of Direct Taxes August, 2023",
+ "provenance": {
+  "bytes": 3242808,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-advance-pricing-agreement-apa-report-581b5bc4",
+  "document_type": "guidance (international taxation)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/43010/Advance-Pricing-Agreement-APA-Report.pdf/5afe5274-cbe7-1d27-476b-90811a235a16",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-advance-pricing-agreement-apa-report-581b5bc4-000e49215b21.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "000e49215b214b8990375f2b876a1806e6e0158dd33fd58ad531593cee558203",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Advance-Pricing-Agreement-APA-Report",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/43010/Advance-Pricing-Agreement-APA-Report.pdf/5afe5274-cbe7-1d27-476b-90811a235a16"
+ },
+ "schema": 1,
+ "summary": "Guidance (international taxation): Advance-Pricing-Agreement-APA-Report. Issued by Income Tax Department / CBDT, Government of India. 39 of 39 page(s) carry searchable text (53,528 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4598,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-160-27022c51-1c91e8462f2b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 160 – Guidance note Application for refund of tax deducted and paid where no tax was deductible Name of form as per I.T. Rules, 1962 Form 29D Name of form as per I.T. Rules, 2026 160 Corresponding section of I.T. Act, 1961 239A Corresponding section of I.T. Act, 2025 434 Corresponding Rule of I.T. Rules, 1962 40G Corresponding Rule of I.T. Rules, 2026 229 Purpose Form No. 160 is prescribed fo",
+ "provenance": {
+  "bytes": 278752,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-160-27022c51",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-160",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-160-27022c51-1c91e8462f2b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "1c91e8462f2bd8cdced5ed578f4537292c013292e8fe2a6f61f5470978b785c2",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "160 29D Application by a person under section 434 for refund of tax deducted click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-160"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 160 29D Application by a person under section 434 for refund of tax deducted click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,598 characters). Historical reference copy: not the law in force after its consolidation date."
+}

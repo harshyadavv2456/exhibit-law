@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4754,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-no-irda-f-a-cir-fa56d311-90e0cbe5cc5a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "REGISTRATION AND SUBMISSION OF INFORMATION TO CBDT FOR COMPLIANCE WITH OBLIGATIONS UNDER FOREIGN ACCOUNT TAX COMPLIANCE ACT (FATCA)/COMMON REPORTING STANDARDS (CRS) CIRCULAR NO.IRDA/F&A/CIR/GLD/222/12/2015, DATED 21-12-2015 1. The Authority, vide circular dt. 31 -12-2014, had advised all insurers (excluding GIC) to get themselves registered with the United States Internal Revenue Service (US -IRS)",
+ "provenance": {
+  "bytes": 48452,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-irda-f-a-cir-fa56d311",
+  "document_type": "circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-NO-IRDA-F-A-CIR.pdf/753e0e31-96bf-a460-a334-5abd74065881",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-no-irda-f-a-cir-fa56d311-90e0cbe5cc5a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "90e0cbe5cc5acd180e5477b1beb6298370aee8bcb012286ce396f3b3891c7c69",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR-NO-IRDA-F-A-CIR",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-NO-IRDA-F-A-CIR.pdf/753e0e31-96bf-a460-a334-5abd74065881"
+ },
+ "schema": 1,
+ "summary": "Circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in): CIRCULAR-NO-IRDA-F-A-CIR. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (4,754 characters). Historical reference copy: not the law in force after its consolidation date."
+}

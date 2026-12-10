@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 112699,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 61,
+  "pages_with_text": 61,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/sc-2026-insc-46-jindal-equipment-leasing-v-cit-delhi-ii-cccfd2d7a4c7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2026 INSC 46 1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 152 OF 2026 [Arising out of S.L.P. (C) No. 2028 of 2021] M/S JINDAL EQUIPMENT LEASING CONSULTANCY SERVICES LTD ... APPELLANT(S) VERSUS COMMISSIONER OF INCOME TAX DELHI – II, NEW DELHI ... RESPONDENT(S) WITH CIVIL APPEAL NO. 153 OF 2026 [Arising out of S.L.P. (C) No. 2190 of 2021] M/S NALWA INVESTM",
+ "provenance": {
+  "bytes": 734251,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2026-insc-46-jindal-equipment-leasing-v-cit-delhi-ii",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2020/25974/25974_2020_13_1501_67326_Judgement_09-Jan-2026.pdf",
+  "path": "documents/official/income-tax/2026/sc-2026-insc-46-jindal-equipment-leasing-v-cit-delhi-ii-cccfd2d7a4c7.pdf",
+  "publication_date": "2026-01-09",
+  "sha256": "cccfd2d7a4c78e3cb82fda07fc81d83fce6ed32153ff15fa322539f7149c2b36",
+  "title": "M/s Jindal Equipment Leasing Consultancy Services Ltd v. Commissioner of Income Tax Delhi-II (2026 INSC 46), Civil Appeal No. 152 of 2026",
+  "url": "https://api.sci.gov.in/supremecourt/2020/25974/25974_2020_13_1501_67326_Judgement_09-Jan-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: M/s Jindal Equipment Leasing Consultancy Services Ltd v. Commissioner of Income Tax Delhi-II (2026 INSC 46), Civil Appeal No. 152 of 2026. Published 2026-01-09. 61 of 61 page(s) carry searchable text (112,699 characters)."
+}

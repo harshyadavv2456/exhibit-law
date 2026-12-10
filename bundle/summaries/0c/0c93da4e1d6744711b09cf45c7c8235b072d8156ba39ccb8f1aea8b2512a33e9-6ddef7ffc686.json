@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 83015,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 82,
+  "pages_with_text": 82,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2018/commr-customs-v-dilip-kumar-2018-07-30-0c93da4e1d67.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 3327 OF 2007 COMMISSIONER OF CUSTOMS (IMPORT), MUMBAI …APPELLANT(S) VERSUS M/S. DILIP KUMAR AND COMPANY & ORS. …RESPONDENT(S) J U D G M E N T N . V . R A M A N A , J . 1. This Constitution Bench is setup to examine the correctness of the ratio in Sun Export Corporation, Bombay v. Collector of Customs, Bombay, (1997) 6 SCC ",
+ "provenance": {
+  "bytes": 527012,
+  "collection_permission": "public_official_document",
+  "document_id": "commr-customs-v-dilip-kumar-2018-07-30",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2006/15679/15679_2006_Judgement_30-Jul-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Supreme Court judgment as uploaded by the Court (official copy). Check later larger-bench rulings, reviews and statutory amendments before relying on it.",
+  "path": "documents/official/case-law/2018/commr-customs-v-dilip-kumar-2018-07-30-0c93da4e1d67.pdf",
+  "publication_date": "2018-07-30",
+  "publisher": "Supreme Court of India",
+  "sha256": "0c93da4e1d6744711b09cf45c7c8235b072d8156ba39ccb8f1aea8b2512a33e9",
+  "source_page_url": "https://www.sci.gov.in/judgements-judgement-date/",
+  "title": "Commissioner of Customs (Import), Mumbai v. M/s Dilip Kumar & Co. — Supreme Court Constitution Bench judgment (strict interpretation of exemption notifications)",
+  "url": "https://api.sci.gov.in/supremecourt/2006/15679/15679_2006_Judgement_30-Jul-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Commissioner of Customs (Import), Mumbai v. M/s Dilip Kumar & Co. — Supreme Court Constitution Bench judgment (strict interpretation of exemption notifications). Issued by Supreme Court of India. Published 2018-07-30. 82 of 82 page(s) carry searchable text (83,015 characters). Historical reference copy: not the law in force after its consolidation date."
+}

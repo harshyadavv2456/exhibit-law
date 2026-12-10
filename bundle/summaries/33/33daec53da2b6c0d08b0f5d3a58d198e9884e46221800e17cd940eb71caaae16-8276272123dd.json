@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2017/cbic-notification31-igst-rate-bd1eb896-33daec53da2b.pdf",
+   "target_date": "2017-09-21",
+   "target_number": "25/2017 - Integrated Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notification25-igst-rate-3c56200d-846613cb3c08.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1657,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-09-29",
+  "kind": "Notification",
+  "note": "issued 2017-09-29",
+  "number": "31/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification31-igst-rate-bd1eb896-33daec53da2b.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 31/2017-Integrated Tax (Rate) New Delhi, the 29th September, 2017 G.S.R.....(E).- In exercise of the powers conferred by sub -section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017), the Cen",
+ "provenance": {
+  "bytes": 260279,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification31-igst-rate-bd1eb896",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification31-IGST-rate.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification31-igst-rate-bd1eb896-33daec53da2b.pdf",
+  "publication_date": "2017-09-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "33daec53da2b6c0d08b0f5d3a58d198e9884e46221800e17cd940eb71caaae16",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "31/2017-Integrated Tax (Rate) ,dt. 29-09-2017 View (255 KB) देखें (299 KB) Exempting supply of services associated with transit cargo to Nepal and Bhutan",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification31-IGST-rate.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 31/2017-Integrated Tax (Rate) ,dt. 29-09-2017 View (255 KB) देखें (299 KB) Exempting supply of services associated with transit cargo to Nepal and Bhutan. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-09-29. 1 of 1 page(s) carry searchable text (1,657 characters). Registered as Notification 31/2017-Integrated Tax (Rate) dated 2017-09-29; status: issued_instrument. It amends 25/2017 - Integrated Tax (Rate) of 2017-09-21. Historical reference copy: not the law in force after its consolidation date."
+}

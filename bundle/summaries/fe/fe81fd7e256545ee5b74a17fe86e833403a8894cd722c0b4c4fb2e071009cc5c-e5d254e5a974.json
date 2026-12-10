@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14363,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-11-19",
+  "kind": "Notification",
+  "note": "issued 2025-11-19",
+  "number": "CBDT notification S.O. 5293(E)",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-so-5293e-2025-capital-gains-accounts-scheme-amendment-fe81fd7e2565.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7755 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 19 निम् बर, 2025 (आय-कर) का.आ. 5293(अ).— क े न्द्रीय सरकार, आयकर अजधजनयम, 1961 (1961 का 43",
+ "provenance": {
+  "bytes": 1453063,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-so-5293e-2025-capital-gains-accounts-scheme-amendment",
+  "document_type": "notification-scheme",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/267831.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1453063 bytes, SHA-256 fe81fd7e256545ee5b74a17fe86e833403a8894cd722c0b4c4fb2e071009cc5c; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-so-5293e-2025-capital-gains-accounts-scheme-amendment-fe81fd7e2565.pdf",
+  "publication_date": "2025-11-19",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "fe81fd7e256545ee5b74a17fe86e833403a8894cd722c0b4c4fb2e071009cc5c",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT notification S.O. 5293(E) dated 19.11.2025 — amendments to Capital Gains Accounts Scheme, 1988 (Gazette CG-DL-E-19112025-267831)",
+  "url": "https://egazette.gov.in/WriteReadData/2025/267831.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-scheme: CBDT notification S.O. 5293(E) dated 19.11.2025 — amendments to Capital Gains Accounts Scheme, 1988 (Gazette CG-DL-E-19112025-267831). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2025-11-19. 6 of 6 page(s) carry searchable text (14,363 characters). Registered as Notification CBDT notification S.O. 5293(E) dated 2025-11-19; status: issued_instrument."
+}

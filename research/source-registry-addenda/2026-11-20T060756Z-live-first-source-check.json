@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-20T06:07:56Z",
+  "discovery_window_start_utc": "2026-11-20T05:11:21Z",
+  "discovery_window_end_utc": "2026-11-20T06:07:56Z",
+  "main_sha_at_start": "bed7e9019dcd03af99eda4fc1f31f15ace86c8aa",
+  "tree_sha_at_start": "0f3793c9f8262fd1af376aee4c77de07f7791ba9",
+  "live_blob_shas": {
+    "research/download-queue.json": "93657d3ff63c15c05c570e46fa7edf6037736a45",
+    "research/download-manifest.json": "8d9c5d4e7cbc3eef495d3b1e69c267d4f9534b25",
+    "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+    "research/COVERAGE.md": "143a6bafeaee1b4c712317717b4179ae422c2d58",
+    "research/backfill-plan.md": "0c3f75caba26b145278819982a9e0fffe81cd73c",
+    "research/LATEST.md": "696fd834af6ed26f77647fd77ffa7bc14f941bcf",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "scripts/ingest_official_pdfs.py": "9b39764192e0cc88cdb4753621ab501a35b30367"
+  },
+  "delta": {
+    "new_official_releases_verified": 0,
+    "new_queue_candidates": 0,
+    "existing_gazette_listing_reconfirmed": 1,
+    "existing_metadata_candidates_identity_enriched_this_window": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "document_level_failures": 0,
+    "historical_candidates_added": 0,
+    "historical_pdfs_added": 0
+  },
+  "source_observations": [
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "channel": "web-reader-direct-open",
+      "status": "inaccessible",
+      "detail": "Official eGazette index lists Gazette ID CG-DL-E-19112026-278058 as Tariff Value Notification dated 19-Nov-2026; this was already queued. Direct official PDF open was inaccessible. No identity classification or media claim made."
+    },
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/",
+      "channel": "web-reader-search-index",
+      "status": "index_reached_direct_homepage_timeout",
+      "detail": "Search result exposed recent extraordinary Gazette entries for 19-Nov-2026, including 278058 and 278059. Direct homepage open timed out in the prior source check. Prior Actions TLS certificate-verification failure remains unresolved."
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "channel": "web-reader-page-open",
+      "status": "reached",
+      "detail": "Latest dated statutory cards were Notification 141/2026 dated 04-Nov (displayed 06-Nov) and Notification 139/2026 dated 30-Oct (displayed 03-Nov); proposed 27-Oct Rules item is a bill/draft-stage item. No later dated release surfaced."
+    },
+    {
+      "host": "www.incometaxindia.gov.in",
+      "url": "https://www.incometaxindia.gov.in/notifications",
+      "channel": "prior-runner-observation",
+      "status": "http_403_cooldown",
+      "detail": "Existing cooldown through 2026-11-20T19:43:12Z after repeated 403 responses; not retried."
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "url": "https://taxinformation.cbic.gov.in/",
+      "channel": "web-reader-search-and-open",
+      "status": "search_reached_direct_502_timeout",
+      "detail": "Search result still surfaced 10/2026-Central Tax (Rate), dated 28-Oct-2026; direct portal open returned 502/timeout. No newer instrument verified."
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "url": "https://gstcouncil.gov.in/archive-press-release",
+      "channel": "web-reader-search-index",
+      "status": "reached",
+      "detail": "Latest substantive press release surfaced was 57th GST Council Meeting recommendations dated 08-Oct-2026; nonbinding until implemented by operative instruments. Newsletter index showed 85th edition, April 2026."
+    },
+    {
+      "host": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/",
+      "channel": "web-reader-search-index",
+      "status": "reached_latest_orders_unrelated",
+      "detail": "Latest order uploads surfaced for 20-Nov-2026 around 10:06-10:16 IST; surfaced matters were not tax/revenue cases. No new substantive tax judgment/order body identified."
+    },
+    {
+      "host": "itat.gov.in",
+      "url": "https://itat.gov.in/judicial/notice_board",
+      "channel": "web-reader-search-index",
+      "status": "reached_listing_only",
+      "detail": "Cause/pronouncement lists for 20-Nov were uploaded 19-Nov. These are not signed individual orders; direct page access had timed out in the prior source check."
+    },
+    {
+      "host": "cestat.gov.in",
+      "url": "https://cestat.gov.in/order-status",
+      "channel": "web-reader-page-open",
+      "status": "reached_search_form_no_rows_captcha",
+      "detail": "Daily/misc/interim and final order search pages opened but returned no result rows and require CAPTCHA/search inputs. Notice/report index showed 17-Nov administrative notices and dispatch reports, not substantive orders."
+    },
+    {
+      "host": "gstat.gov.in",
+      "url": "https://gstat.gov.in/announcements",
+      "channel": "prior-runner-observation",
+      "status": "ssl_handshake_failure",
+      "detail": "Prior collector probe recorded SSLV3_ALERT_HANDSHAKE_FAILURE. No Actions runner was allocated for a fresh probe."
+    },
+    {
+      "host": "jawaharcustoms.gov.in",
+      "url": "https://jawaharcustoms.gov.in/information.aspx?PageID=3899",
+      "channel": "prior-portal-discovery",
+      "status": "timeout",
+      "detail": "Prior portal discovery recorded URL timeout; not retried in this bounded window."
+    },
+    {
+      "host": "wm.incometaxindia.gov.in",
+      "url": "https://wm.incometaxindia.gov.in/notification-rss-feed/-/asset_publisher/bxhj/rss",
+      "channel": "prior-portal-discovery",
+      "status": "http_403",
+      "detail": "Prior portal discovery recorded HTTP 403; no retry attempted."
+    },
+    {
+      "host": "www.mea.gov.in",
+      "url": "https://www.mea.gov.in/indian-treaties.htm",
+      "channel": "prior-source-observation",
+      "status": "not_retested",
+      "detail": "No new treaty protocol surfaced in targeted search; official treaty catalogue was not independently reached during this window."
+    }
+  ],
+  "runner_probe_status": "not_run_runner_not_allocated",
+  "actions": {
+    "run_number": 983,
+    "run_id": 44667720635,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44667720635",
+    "scheduled_attempt_1": {
+      "job_id": 136061006018,
+      "conclusion": "failure",
+      "steps": 0,
+      "log_retrieval": "404 BlobNotFound"
+    },
+    "rerun_attempt_2": {
+      "job_id": 136118524068,
+      "rerun_request_accepted": true,
+      "conclusion": "failure",
+      "steps": 0,
+      "log_retrieval": "404 BlobNotFound"
+    },
+    "latest_scheduled_run_seen_at_utc": "2026-11-20T03:26:23Z",
+    "later_scheduled_run_observed": false,
+    "collector_attempts": 0
+  },
+  "queue_snapshot": {
+    "records": 1015,
+    "unique_ids": 1015,
+    "duplicate_ids": 0,
+    "direct_pdf_urls": 370,
+    "candidate_pdf_urls": 103,
+    "candidate_only_pdf_urls": 98,
+    "no_direct_or_candidate_pdf_url": 547,
+    "updated_at_utc": "2026-11-20T05:15:33Z",
+    "blob_sha": "93657d3ff63c15c05c570e46fa7edf6037736a45",
+    "content_read_status": "large JSON body returned empty; counts carried from persisted audit and current main commit diff showed no document-record changes"
+  },
+  "manifest_snapshot": {
+    "records": 2716,
+    "unique_document_ids": 2714,
+    "duplicate_ids": 2,
+    "downloaded": 2715,
+    "pending_identity_verification": 1,
+    "declared_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "updated_at_utc": "2026-11-20T05:16:03Z",
+    "blob_sha": "8d9c5d4e7cbc3eef495d3b1e69c267d4f9534b25",
+    "content_read_status": "large JSON body returned empty; counts carried from persisted audit and current main commit diff showed no document-record changes"
+  },
+  "tree_lfs_snapshot": {
+    "checked_at_utc": "2026-11-20T06:07:56Z",
+    "pdf_paths": 2726,
+    "lfs_pointer_text_paths": 2459,
+    "lfs_pointer_text_bytes": 322272,
+    "ordinary_git_pdf_paths": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "unmatched_lfs_pointer_paths": 21,
+    "unmatched_pointer_count_as_of_last_crosswalk": "last audited 2026-11-20T01:04:19Z",
+    "archive_wide_payload_rehash_performed": false
+  },
+  "protected_records": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "bytes": 421278,
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "manifest_status": "downloaded_as_of_latest_manifest_checkpoint",
+      "pointer_matches_manifest": true,
+      "requeued": false,
+      "payload_redownloaded": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "bytes": 929515,
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "manifest_status": "downloaded_as_of_latest_manifest_checkpoint",
+      "pointer_matches_manifest": true,
+      "requeued": false,
+      "payload_redownloaded": false
+    }
+  ],
+  "historical_coverage_complete": false,
+  "report_path": "research/reports/2026/11/20/20261120T060756Z-live-first-discovery-and-actions-retry-blocker.md"
+}

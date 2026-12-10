@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 261904,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 83,
+  "pages_with_text": 83,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/finance-act-2018-gazette-184302-296402f97e17.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "THE FINANCE ACT, 2018 NO. 13 OF 2018 [28th March, 2018.] An Act to give effect to the financial proposals of the Central Government for the financial year 2018-2019. BE it enacted by Parliament in the Sixty-ninth Year of the Republic of India as follows:— CHAPTER I PRELIMINARY 1. (1) This Act may be called the Finance Act, 2018. (2) Save as otherwise provided in this Act, sections 2 to 55 shall co",
+ "provenance": {
+  "bytes": 292482,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2018-gazette-184302",
+  "document_type": "Act",
+  "effective_date": "2018-04-01",
+  "final_url": "https://egazette.gov.in/WriteReadData/2018/184302.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Enacted Finance Act, 2018. Not a Bill. Historical reference for past-to-date coverage. Indexed official Gazette PDF.",
+  "path": "documents/official/income-tax/2018/finance-act-2018-gazette-184302-296402f97e17.pdf",
+  "publication_date": "2018-03-29",
+  "publisher": "Ministry of Law and Justice / Gazette of India",
+  "sha256": "296402f97e17a4a22c66267364d207e1e620b62a221624631c86add0a692f8e1",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "The Finance Act, 2018 (No. 13 of 2018) — official Gazette Extraordinary",
+  "url": "https://egazette.gov.in/WriteReadData/2018/184302.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: The Finance Act, 2018 (No. 13 of 2018) — official Gazette Extraordinary. Issued by Ministry of Law and Justice / Gazette of India. Published 2018-03-29, effective 2018-04-01. 83 of 83 page(s) carry searchable text (261,904 characters). Historical reference copy: not the law in force after its consolidation date."
+}

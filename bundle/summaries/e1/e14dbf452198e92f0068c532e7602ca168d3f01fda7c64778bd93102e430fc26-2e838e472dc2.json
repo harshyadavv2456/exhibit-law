@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2505,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/gstcouncil-meeting-notice-56th-gst-council-meeting-0-61e4378a-e14dbf452198.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GOODS AND SERVICES TAX COUNCIL माल माल और और सेवा सेवा कर कर प रषद प रषद 5th Floor, Tower-II, Jeevan Bharti Building, Connaught Circus, New Delhi - 110001 5 व व मं जल मं जल , टावर टावर - II, जीवन जीवन भारती भारती िब डग िब डग , कनॉट कनॉट सक स सक स , नई नई िद ी िद ी – 110001 Tel: +91-11-23762656, Fax: +91-11-23738814 Email: gstc.secretariat@gov.in, Web: www.gstcouncil.gov.in ------------------------",
+ "provenance": {
+  "bytes": 39139,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host gstcouncil.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstcouncil-meeting-notice-56th-gst-council-meeting-0-61e4378a",
+  "document_type": "GST Council official explanatory material (check legal status)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2025-08/meeting_notice_56th_gst_council_meeting_0.pdf",
+  "path": "documents/official/gst/2025/gstcouncil-meeting-notice-56th-gst-council-meeting-0-61e4378a-e14dbf452198.pdf",
+  "publication_date": "2025",
+  "sha256": "e14dbf452198e92f0068c532e7602ca168d3f01fda7c64778bd93102e430fc26",
+  "title": "Notice for the 56th GST Council Meeting to be held on 3rd and 4th September, 2025- reg",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2025-08/meeting_notice_56th_gst_council_meeting_0.pdf"
+ },
+ "schema": 1,
+ "summary": "GST Council official explanatory material (check legal status): Notice for the 56th GST Council Meeting to be held on 3rd and 4th September, 2025- reg. Published 2025. 2 of 2 page(s) carry searchable text (2,505 characters)."
+}

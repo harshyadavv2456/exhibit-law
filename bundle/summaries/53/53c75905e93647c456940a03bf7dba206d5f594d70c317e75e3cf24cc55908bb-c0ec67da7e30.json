@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 19515,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-125-pb-2025-2026-01-22-53c75905e936.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 10 GSTAT Single Bench Court No. 3 NAPA/125/PB/2025 DGAP .............Appellant Versus PAN REALTORS PVT. LTD. .............Respondent Counsel for Appellant Counsel for Respondent Hon’ble Sh. Anil Kumar Gupta, Member (Technical) Form GST APL-04A [See rules 113(1) & 115] Summary of the order and demand after issue of order by the GST Appellate Tribunal whether remand order : No Order refere",
+ "provenance": {
+  "bytes": 440621,
+  "category": "case-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.naa.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstat-naa-final-order-napa-125-pb-2025-2026-01-22",
+  "document_type": "Substantive GSTAT final order — anti-profiteering jurisdiction",
+  "final_url": "https://www.naa.gov.in/docs/1769173370PAN%20REALTORS%20PVT.%20LTD.%20%20Final%20Order%20dtd%2022.01.2026.pdf",
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-125-pb-2025-2026-01-22-53c75905e936.pdf",
+  "publication_date": "2026-01-23",
+  "sha256": "53c75905e93647c456940a03bf7dba206d5f594d70c317e75e3cf24cc55908bb",
+  "title": "GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/125/PB/2025 for Pan Realtors Pvt. Ltd., dated 2026-01-22 (official order-body PDF unresolved)",
+  "url": "https://www.naa.gov.in/docs/1769173370PAN%20REALTORS%20PVT.%20LTD.%20%20Final%20Order%20dtd%2022.01.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Substantive GSTAT final order — anti-profiteering jurisdiction: GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/125/PB/2025 for Pan Realtors Pvt. Ltd., dated 2026-01-22 (official order-body PDF unresolved). Published 2026-01-23. 10 of 10 page(s) carry searchable text (19,515 characters)."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1927,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No. GST/INV/Arrest-caveat/18-19/Pt Government of India Ministry of Finance Central Board of Indireet Taxes and Custom: Department of Revenue GST Investigation Wing ******* Dated: 30th May, 2019 INSTRUCTION: 02/2019-20 Subject: Directions of Hon'ble Supreme Court in the matter of SLP Nos. 4322-4324/2019 - reg. The Hon'ble Supreme Court vide its Order dated 29.05.2019 in regard to SLPs No. 4322-43",
+ "provenance": {
+  "bytes": 614200,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-d8bf5032c0f82bbc",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-02-19-20.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/e36c54ddde7e/d8bf5032c0f82bbc_Instruction-02-19-20.pdf",
+  "sha256": "d8bf5032c0f82bbc00b412daaca8d661151eac40125e112dd59ab48a2b07d18d",
+  "title": "Instruction-02-19-20",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-02-19-20.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instruction-02-19-20. 1 of 1 page(s) carry searchable text (1,927 characters)."
+}

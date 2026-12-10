@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3694,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/gst-fq-cooperative-society-8593e9e034ba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "New Delhi 5th September, 2017 Subject: FAQs on levy of GST on supply of services to the Co-operative society- reg S. No. Question Answer 1. The society collects the following charges from the members on quarterly basis as follows: 1.Property Tax -actual as per Municipal Corporation of Greater Mumbai (MCGM) 2.Water Tax- Municipal Corporation of Greater Mumbai (MCGM) 3.Non- Agricultural Tax - Mahara",
+ "provenance": {
+  "bytes": 203987,
+  "collection_permission": "public_official_document",
+  "document_id": "gst-fq-cooperative-society",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gst-fq-cooperative-society.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/gst-fq-cooperative-society-8593e9e034ba.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "8593e9e034bac3d1bc925a22052a2041cbce3dfb7764c17ebd1670c3d3a43294",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on levy of GST on supply of services to the Co-operative society",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gst-fq-cooperative-society.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on levy of GST on supply of services to the Co-operative society. Issued by GST Council Secretariat / CBIC. 2 of 2 page(s) carry searchable text (3,694 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5841,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-03-18",
+  "kind": "Circular",
+  "note": "issued 2020-03-18",
+  "number": "132/02/2020-GST",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-132-02-2020-2463e9991c9f.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "Circular No. 132/2/2020 - GST CBEC-20/16/15/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 18th March, 2020 To, The Pr. Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/S",
+ "provenance": {
+  "bytes": 176850,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-132-02-2020",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-132.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-132-02-2020-2463e9991c9f.pdf",
+  "publication_date": "2020-03-18",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "2463e9991c9fe4df4b633de290f30fa3b90ccf2904f58ad9f2a3a3e9326f7660",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 132/02/2020-GST dated 2020-03-18 — To issue clarification in respect of appeal in regard to non-constitution of Appellate Tribunal -reg.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-132.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 132/02/2020-GST dated 2020-03-18 — To issue clarification in respect of appeal in regard to non-constitution of Appellate Tribunal -reg.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2020-03-18. 3 of 3 page(s) carry searchable text (5,841 characters). Registered as Circular 132/02/2020-GST dated 2020-03-18; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

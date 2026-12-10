@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2433,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-05-01",
+  "kind": "Notification",
+  "note": "issued 2021-05-01",
+  "number": "08/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-08-central-tax-hindi-2021-c2c3d115-f7a0b66d689e.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग II, खंड 3, उपखंड (i) में प्रकाशनार्थ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) केन्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अधधसूचना सं- 08/2021 - केन्द्रीय कर नई दिल्ली, तारीख 1 मई, 2021 सा. का. नि. ............ (अ).- सरकार, केन्द्रीय माल और सेवा कर अधिनियम, 2017 (2017 का 12) की िारा 50 की उपिारा (1) के साथ पठित िारा 148 द्वारा पदत्त शक्ततयों का प्रयोग करते हुए, पररषद",
+ "provenance": {
+  "bytes": 180928,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-08-central-tax-hindi-2021-c2c3d115",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-08-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-08-central-tax-hindi-2021-c2c3d115-f7a0b66d689e.pdf",
+  "publication_date": "2021-05-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "f7a0b66d689e65edfc44209cff29f0fb4e196d4a5cd908e77fc48ad2923e9764",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "08/2021-Central Tax dated 01.05.2021 View (205 KB) View (177 KB) Seeks to provide relief by lowering of interest rate for the month of March and April, 2021",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-08-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 08/2021-Central Tax dated 01.05.2021 View (205 KB) View (177 KB) Seeks to provide relief by lowering of interest rate for the month of March and April, 2021. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-05-01. 3 of 3 page(s) carry searchable text (2,433 characters). Registered as Notification 08/2021-Central Tax dated 2021-05-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

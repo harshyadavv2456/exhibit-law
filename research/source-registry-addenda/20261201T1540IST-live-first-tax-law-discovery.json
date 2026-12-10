@@ -1,0 +1,85 @@
+{
+  "discovery_timestamp_ist": "2026-12-01T15:40:46+05:30",
+  "discovery_type": "metadata-only official Gazette release sweep",
+  "repository_state_before_write": {
+    "last_reported_main_sha": "2de76b962066eb84e6465695e1ab97c7b52f971a",
+    "main_sha_currently_verifiable": false,
+    "queue_blob_sha": "fddcf7b1264a0afbcbb2eb38f8d716461878479b",
+    "manifest_blob_sha": "112f004e24afe797c43fa0ffde008b11fba70928",
+    "source_registry_blob_sha": "7b164880eb5a55d87ef77d8dd49fad4a789867f4",
+    "queue_body_readable": false,
+    "manifest_body_readable": false
+  },
+  "caveat": "This shard is a discovery record only. It is not a canonical queue insertion and does not represent archived PDF media. Canonical queue and manifest could not be safely parsed through the authorized GitHub file connector; compare document_id/Gazette ID against the live queue before any insertion.",
+  "candidates": [
+    {
+      "gazette_id": "CG-DL-E-30112026-278307",
+      "publication_date": "2026-11-30",
+      "issuer": "Ministry of Finance, Department of Revenue, CBDT",
+      "instrument": "Notification No. 157/2026; S.O. 6485(E); F. No. 370142/41/2026-TPL",
+      "subject": "No deduction of tax under section 393(1), Table Sl. No. 4(ii), Income-tax Act, 2025, on qualifying business-trust unit income that is dividend from an SPV exercising section 200 option",
+      "effective_date": "Date of Gazette publication (2026-11-30); applies for tax year 2026-27",
+      "status": "official Gazette listing surfaced; instrument identity and operative text corroborated by secondary transcription; official binary first-page/media validation pending",
+      "priority": "recent-official-release",
+      "official_source": "https://egazette.gov.in/",
+      "secondary_text_reference": "https://www.gazettetracker.com/g/CG-DL-E-30112026-278307"
+    },
+    {
+      "gazette_id": "CG-DL-E-30112026-278319",
+      "publication_date": "2026-11-30",
+      "issuer": "Ministry of Finance, Department of Revenue, CBIC",
+      "instrument": "Notification No. 99/2026-Customs (N.T.); S.O. 6498(E)",
+      "subject": "Substitutes tariff-value Tables 1–3 under Notification No. 36/2001-Customs (N.T.), Customs Act section 14(2)",
+      "effective_date": "2026-12-01",
+      "status": "official Gazette listing surfaced; exact instrument/text corroborated by secondary transcription; official binary first-page/media validation pending",
+      "priority": "recent-official-release",
+      "official_source": "https://egazette.gov.in/",
+      "secondary_text_reference": "https://www.gazettetracker.com/g/CG-DL-E-30112026-278319"
+    },
+    {
+      "gazette_id": "CG-DL-E-30112026-278304",
+      "publication_date": "2026-11-30",
+      "issuer": "Ministry of Finance, Department of Revenue",
+      "instruments": [
+        {
+          "number": "59/2026-Central Excise",
+          "gazette_reference": "G.S.R. 1014(E)",
+          "amendment": "Substitutes diesel entry with Rs. 8 per litre in Notification No. 06/2026-Central Excise"
+        },
+        {
+          "number": "60/2026-Central Excise",
+          "gazette_reference": "G.S.R. 1015(E)",
+          "amendment": "Substitutes ATF entry with Rs. 7.5 per litre in Notification No. 08/2026-Central Excise"
+        }
+      ],
+      "effective_date": "2026-12-01",
+      "status": "official Gazette PDF text surfaced and instrument identity/first-page text is searchable; actual binary download, local PDF signature, hash, LFS and manifest validation pending",
+      "priority": "recent-official-release",
+      "official_source": "https://egazette.gov.in/WriteReadData/2026/278304.pdf",
+      "official_pdf_text_reference": "https://egazette.gov.in/WriteReadData/2026/278304.pdf#page=2",
+      "secondary_reference": "https://gazettetracker.com/g/CG-DL-E-30112026-278304"
+    }
+  ],
+  "deduplication_notes": [
+    {
+      "gazette_id": "CG-DL-E-30112026-278311",
+      "publication_date": "2026-11-30",
+      "note": "This Gazette entry republishes/reflects the already-known Notification No. 155/2026, G.S.R. 1016(E), Income-tax (Ninth Amendment) Rules, 2026, also identified under Gazette ID CG-DL-E-27112026-278237. Do not create a second legal-document queue item; retain Gazette publication as a source alias/version record after live queue comparison.",
+      "reference": "https://www.gazettetracker.com/g/CG-DL-E-30112026-278311"
+    },
+    {
+      "gazette_id": "CG-DL-E-30112026-278301",
+      "note": "Glufosinate/anti-dumping Gazette entry was already discovered and committed in the prior collector run; not duplicated in this shard."
+    }
+  ],
+  "non_new_listing_observation": {
+    "source": "https://www.gstat.gov.in/Whats-new",
+    "note": "The Latest Updates table now shows 01-12-2026 for BharatKosh circular and bench reconstitution, but the official homepage still dates these 03-Nov-2026 and 01-Aug-2026 respectively, while the archive confirms 01-Aug for the bench order. Treat as index-date drift, not new/revised instruments."
+  },
+  "media_status": {
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "manifest_records_added": 0,
+    "canonical_queue_mutated": false
+  }
+}

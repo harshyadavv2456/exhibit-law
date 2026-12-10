@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 51005,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 22,
+  "pages_with_text": 22,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2022/incometax-map-guidance-2022-4e47ee35-7d40d0714f94.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 22 MAP GUIDANCE/2022 F. No. 500/09/2016-APA-I Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes Foreign Tax and Tax Research Division-I APA-I Section New Delhi, dated the 10th June, 2022 Subject: Updated Mutual Agreement Procedure (MAP) Guidance – Regarding The Board has issued a guidance on MAP procedure and matters connected thereto for the ben",
+ "provenance": {
+  "bytes": 906532,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-map-guidance-2022-4e47ee35",
+  "document_type": "guidance (international taxation)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/43000/MAP-Guidance-2022.pdf/9747c4dd-2afb-8134-ac15-9851a6081ca5",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2022/incometax-map-guidance-2022-4e47ee35-7d40d0714f94.pdf",
+  "publication_date": "2022",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7d40d0714f945dbd6bab40b7dcbc0952321bad084a069ba25a7e3fab28179bc4",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "MAP-Guidance-2022",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/43000/MAP-Guidance-2022.pdf/9747c4dd-2afb-8134-ac15-9851a6081ca5"
+ },
+ "schema": 1,
+ "summary": "Guidance (international taxation): MAP-Guidance-2022. Issued by Income Tax Department / CBDT, Government of India. Published 2022. 22 of 22 page(s) carry searchable text (51,005 characters). Historical reference copy: not the law in force after its consolidation date."
+}

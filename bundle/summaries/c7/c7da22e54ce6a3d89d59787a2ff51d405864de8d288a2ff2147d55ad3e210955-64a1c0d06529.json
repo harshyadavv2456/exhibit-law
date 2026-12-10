@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 31623,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 18,
+  "pages_with_text": 18,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/cbic-01012018-gst-concept-and-status-08564856-c7da22e54ce6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 18 GST – CONCEPT & STATUS Updated as on 01st January 2018 INTRODUCTION : The introduction of Goods and Services Tax on 1st of July 2017 was a very significant step in the field of indirect tax reforms in India. By amalgamating a large number of Central and State taxes into a single tax, the aim was to mitigate cascading or double taxation in a major way and pave the way for a common nati",
+ "provenance": {
+  "bytes": 338082,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-01012018-gst-concept-and-status-08564856",
+  "document_type": "guidance/explanatory note (CBIC, as on 1 January 2018)",
+  "final_url": "https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-01012018-gst-concept-and-status-08564856-c7da22e54ce6.pdf",
+  "publication_date": "2018-01-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c7da22e54ce6a3d89d59787a2ff51d405864de8d288a2ff2147d55ad3e210955",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "जीएसटी अवधारणा व स्थिति",
+  "url": "https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance/explanatory note (CBIC, as on 1 January 2018): जीएसटी अवधारणा व स्थिति. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-01-01. 18 of 18 page(s) carry searchable text (31,623 characters). Historical reference copy: not the law in force after its consolidation date."
+}

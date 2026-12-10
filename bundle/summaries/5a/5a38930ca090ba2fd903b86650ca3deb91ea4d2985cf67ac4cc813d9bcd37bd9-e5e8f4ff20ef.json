@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4100,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2021/gstcouncil-circular-165-21-2021-gst-5a38930ca090.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 165/21/2021-GST CBEC-20/16/38/2020 -GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, dated the 17th November, 2021 To The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors General (All) Mada",
+ "provenance": {
+  "bytes": 15128,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-circular-165-21-2021-gst",
+  "document_type": "GST circular (CBIC, CGST Act)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-final-165-21-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/gstcouncil-circular-165-21-2021-gst-5a38930ca090.pdf",
+  "publication_date": "2021",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "5a38930ca090ba2fd903b86650ca3deb91ea4d2985cf67ac4cc813d9bcd37bd9",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 165/21/2021-GST — Clarification in respect of applicability of Dynamic Quick Response (QR) Code on B2C invoices and compliance of notification 14/2020- Central Tax dated 21st March, 2020",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-final-165-21-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST Act): Circular No. 165/21/2021-GST — Clarification in respect of applicability of Dynamic Quick Response (QR) Code on B2C invoices and compliance of notification 14/2020- Central Tax dated 21st March, 2020. Issued by GST Council Secretariat / CBIC, Government of India. Published 2021. 2 of 2 page(s) carry searchable text (4,100 characters). Historical reference copy: not the law in force after its consolidation date."
+}

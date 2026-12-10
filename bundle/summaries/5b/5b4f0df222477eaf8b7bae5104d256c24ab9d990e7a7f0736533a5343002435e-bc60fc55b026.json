@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 871,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-notification-49-2023-central-tax-5b4f0df22247.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB - SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 49/2023 – Central Tax New Delhi, dated the 29th September, 2023 G.S.R. (E). — In exercise of the powers conferred under sub -section (5) of section 15 of the Central Goods and Ser",
+ "provenance": {
+  "bytes": 111517,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-49-2023-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/49_eng.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-notification-49-2023-central-tax-5b4f0df22247.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "5b4f0df222477eaf8b7bae5104d256c24ab9d990e7a7f0736533a5343002435e",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 49/2023-Central Tax — Seeks to notify supply of online money gaming, supply of online gaming other than online money gaming and supply of actionable claims in casinos under section 15(5) of CGST Act",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/49_eng.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 49/2023-Central Tax — Seeks to notify supply of online money gaming, supply of online gaming other than online money gaming and supply of actionable claims in casinos under section 15(5) of CGST Act. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 1 of 1 page(s) carry searchable text (871 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1984,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-22",
+  "kind": "Circular",
+  "note": "issued 2017-11-22",
+  "number": "21/21/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-21-21-2017-93d669de486e.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 21/21/2017-GST F. No. 354/320/2017 –TRU (Pt ) Government of India Ministry of Finance Department of Revenue Tax Research Unit North Block, New Delhi Dated the 22nd of November, 2017 To, The Principal Chief Commissioner/Chief Commissioners/ Principal Commissioner/ Commissioner of Central Tax (All) / Director General of Systems Subject: Clarification on Inter -state movement of rigs, to",
+ "provenance": {
+  "bytes": 267264,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-21-21-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-21-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-21-21-2017-93d669de486e.pdf",
+  "publication_date": "2017-11-22",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "93d669de486e06c1d1bc977d8bc70237e877f4114be2f5295b7c37dfb9c8bd50",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 21/21/2017-GST dated 2017-11-22 — GST dated 22.11.2017 is issued to clarify on Inter-state movement of rigs, tools and spares, and all goods on wheels [like cranes].",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-21-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 21/21/2017-GST dated 2017-11-22 — GST dated 22.11.2017 is issued to clarify on Inter-state movement of rigs, tools and spares, and all goods on wheels [like cranes].. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-11-22. 2 of 2 page(s) carry searchable text (1,984 characters). Registered as Circular 21/21/2017-GST dated 2017-11-22; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

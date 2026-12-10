@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1613,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-hncircular-17-2015-5970ef80-3d90cdb422bc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "निर्धारण वर्ा 2014-15 से पूवा की अवधर् के लिए र्धरध 2(14)(iii)(b) के प्रयोजिधर्ा दूरी कध मधपि पररपत्र संख्यध 17/2015 [F .NO.279/MISC./140/2015-ITJ], ददिधंक 6-10-2015 आयकर अधिनियम की िारा 2(14)(iii) के अिुसार, अन्य बातों के साथ-साथ, िगरपालिका या छाविी बोर्ड से इसकी निकटता के आिार पर, \"कृ षि भूलम\" को पूूंजीगत सूंपषि की पररभािा से बाहर रखा गया है। िगरपालिका से उक्त भूलम की दूरी मापिे की षवधि िे काफी ",
+ "provenance": {
+  "bytes": 94959,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular-17-2015-5970ef80",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular-17-2015.pdf/78e4629e-265b-17ac-5ea8-f9b51c4e92f7",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-hncircular-17-2015-5970ef80-3d90cdb422bc.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3d90cdb422bc5f134ceb4006caab2b3299200f9a3f11fc5a2e59ac769ac28e76",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HnCircular-17-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular-17-2015.pdf/78e4629e-265b-17ac-5ea8-f9b51c4e92f7"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: HnCircular-17-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 1 of 1 page(s) carry searchable text (1,613 characters). Historical reference copy: not the law in force after its consolidation date."
+}

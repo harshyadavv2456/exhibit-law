@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2963,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (ii)] Government of India Ministry of Finance (Department of Revenue) [Central Board of Indirect Taxes and Customs] ORDER No. 01/2019-Central Tax New Delhi, the 1st February, 2019 S.O. (E). --- WHEREAS, sub-section (1) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereafter in thi",
+ "provenance": {
+  "bytes": 78639,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-7fdb1904f0b0beff",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD1_2019_CT.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/609cd1ef9605/7fdb1904f0b0beff_ROD1_2019_CT.pdf",
+  "sha256": "7fdb1904f0b0beffe3cb3a49330c2df758cca280e28e7f262585570d6800096f",
+  "title": "ROD1_2019_CT",
+  "url": "https://cbic-gst.gov.in/pdf/ROD1_2019_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD1_2019_CT. 2 of 2 page(s) carry searchable text (2,963 characters)."
+}

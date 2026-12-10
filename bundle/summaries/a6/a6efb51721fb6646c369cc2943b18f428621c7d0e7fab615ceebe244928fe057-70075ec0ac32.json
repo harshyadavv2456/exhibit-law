@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6066,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-4-2015-5e9a8e5e-a6efb51721fb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR No.4 /2015 Govemment of India Ministry of Finance Department of Revenue Central Board of Direct Taxes North Block, New Delhi Dated 26th March, 201 5 Subject: Clarification regarding Explanation 5 to clause (i) of sub-section (l) of section 9 of Income-tax Act, l96l ('Act') - regarding Section 9 of the Income-tax Act provides for incomes which are deemed to accrue or arise in India. Clause",
+ "provenance": {
+  "bytes": 1119621,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-4-2015-5e9a8e5e",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular_4_2015.pdf/af90848c-24a1-8002-ed77-5660288966c7",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-4-2015-5e9a8e5e-a6efb51721fb.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "a6efb51721fb6646c369cc2943b18f428621c7d0e7fab615ceebe244928fe057",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular_4_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular_4_2015.pdf/af90848c-24a1-8002-ed77-5660288966c7"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular_4_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (6,066 characters). Historical reference copy: not the law in force after its consolidation date."
+}

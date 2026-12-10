@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3033,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "F No. GST/INV/Seizure/19-20 Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST-Investigation Wing Room No.01, 10th Floor, Tower-2, 124, Jeevan Bharti Building, Connaught Circus, New Delhi- 110001. Dated the 9 December, 2019 INSTRUCTIONS NO. 04/2019 Subject: Judgment of Hon'ble Supreme Court in the case of State of Uttar Pradesh & ors vs. M/s Kay Pan Fragrance",
+ "provenance": {
+  "bytes": 3172956,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-041d25bb15cd1d8b",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-04-19-20.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/b8049debc077/041d25bb15cd1d8b_Instruction-04-19-20.pdf",
+  "sha256": "041d25bb15cd1d8bd1be03a9ffa6fa6e652e712f55bf7f3e9fa82f39459eac88",
+  "title": "Instruction-04-19-20",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-04-19-20.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instruction-04-19-20. 2 of 2 page(s) carry searchable text (3,033 characters)."
+}

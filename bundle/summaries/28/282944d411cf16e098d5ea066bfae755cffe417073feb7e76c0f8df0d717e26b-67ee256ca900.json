@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-07-central-tax-english-2021-bc622f3c-810cbd68a6b6.pdf",
+   "target_date": "2021-01-01",
+   "target_number": "01/2021-Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-01-central-tax-hindi-2021-033fe7c8-282944d411cf.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2523,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-01-01",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "01/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-01-central-tax-hindi-2021-033fe7c8-282944d411cf.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग ।।, खंड 3, उप खंड (i) में प्रकाशनार्थ] भारत सरकार वित् त मंत्रालय (राजस् ि विभाग) क े न्द्रीय अप्रत्यक्ष कर एिं सीमाशुल्क बोडथ अवधसूचना संख् या 01/2021-क े न्द्रीय कर नई दिल् ली,तारीख 01 जनिरी,2021 सा.का.वन. ( अ). क े न्द्रीय माल और सेिा कर अवधवनयम, 2017 (2017 का 12) की धारा 164 के तहत प्रित्त शवियों का प्रयोग करते हुए, क े न्द्रीय सरकार, पररषि की वसफाररशों पर, क े ",
+ "provenance": {
+  "bytes": 417555,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-01-central-tax-hindi-2021-033fe7c8",
+  "document_type": "GST notification/corrigendum — official Hindi version (CBIC)",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-01-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-01-central-tax-hindi-2021-033fe7c8-282944d411cf.pdf",
+  "publication_date": "2021-01-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "282944d411cf16e098d5ea066bfae755cffe417073feb7e76c0f8df0d717e26b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "01/2021-Central Tax dated 01.01.2021 View (205 KB) View (408 KB) Seeks to make amendment (2021) to CGST Rules, 2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-01-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification/corrigendum — official Hindi version (CBIC): 01/2021-Central Tax dated 01.01.2021 View (205 KB) View (408 KB) Seeks to make amendment (2021) to CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-01-01. 2 of 2 page(s) carry searchable text (2,523 characters). Registered as Notification 01/2021-Central Tax dated 2021-01-01; status: amended_by_later_instrument. Later instruments: cbic-notfctn-07-central-tax-english-2021-bc622f3c-810cbd68a6b6.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

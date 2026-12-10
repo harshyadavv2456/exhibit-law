@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-01-central-tax-english-2021-48bea970-85491ce8d0e1.pdf",
+   "target_date": "2020-12-22",
+   "target_number": "94/2020-Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-94-central-tax-hindi-2020-7ae73587-ed9cf404545b.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2721,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-01-01",
+  "kind": "Notification",
+  "note": "issued 2021-01-01",
+  "number": "01/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-01-central-tax-english-2021-48bea970-85491ce8d0e1.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 01/2021 – Central Tax New Delhi, the 1st January, 2021 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017),",
+ "provenance": {
+  "bytes": 209435,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-01-central-tax-english-2021-48bea970",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-01-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-01-central-tax-english-2021-48bea970-85491ce8d0e1.pdf",
+  "publication_date": "2021-01-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "85491ce8d0e1254db23fbeb95b39c5f51953b1e4b59f4b700403411455c34cd5",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "01/2021-Central Tax dated 01.01.2021 View (205 KB) View (408 KB) Seeks to make amendment (2021) to CGST Rules, 2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-01-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 01/2021-Central Tax dated 01.01.2021 View (205 KB) View (408 KB) Seeks to make amendment (2021) to CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-01-01. 1 of 1 page(s) carry searchable text (2,721 characters). Registered as Notification 01/2021-Central Tax dated 2021-01-01; status: issued_instrument. It amends 94/2020-Central Tax of 2020-12-22. Historical reference copy: not the law in force after its consolidation date."
+}

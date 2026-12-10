@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5755,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 105/24/2019-GST Page 1 of 3 CBEC-20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 28th June, 2019 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Genera",
+ "provenance": {
+  "bytes": 391482,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-46205a7fb0fba93a",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-105.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/7d99ee1e38a7/46205a7fb0fba93a_circular-cgst-105.pdf",
+  "sha256": "46205a7fb0fba93a5e22eee49dcc28e737f3cd7aab747f9ea7d81241b5a53dba",
+  "title": "circular-cgst-105",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-105.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: circular-cgst-105. 3 of 3 page(s) carry searchable text (5,755 characters)."
+}

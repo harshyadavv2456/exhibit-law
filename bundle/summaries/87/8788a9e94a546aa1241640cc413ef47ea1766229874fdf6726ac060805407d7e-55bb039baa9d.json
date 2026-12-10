@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4890,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 168/24/2021 - GST F.No. CBIC – 20021/04/2021– GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ****** New Delhi, dated the 30th December, 2021 To, The Pr. Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors Genera",
+ "provenance": {
+  "bytes": 117323,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-8788a9e94a546aa1",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-168-24-2021-GST-30122021.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/9aa32882047e/8788a9e94a546aa1_Circular-168-24-2021-GST-30122021.pdf",
+  "sha256": "8788a9e94a546aa1241640cc413ef47ea1766229874fdf6726ac060805407d7e",
+  "title": "Circular-168-24-2021-GST-30122021",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-168-24-2021-GST-30122021.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-168-24-2021-GST-30122021. 2 of 2 page(s) carry searchable text (4,890 characters)."
+}

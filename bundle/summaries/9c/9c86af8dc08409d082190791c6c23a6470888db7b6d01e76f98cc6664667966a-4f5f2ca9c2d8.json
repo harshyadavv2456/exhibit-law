@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6384,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "cBEC-20/l 6/05/202 I -cST Govcrnment of India Ministry of Finance Department of Revenuc L3 Central Board of Indirect Taxes and Customs GST Policy Wing ,.*:t** New Delhi, dated 7th January,2022 To. The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors General (All) Madam/Sir. Subject: Guidel",
+ "provenance": {
+  "bytes": 990188,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9c86af8dc08409d0",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Guidelines-recovery-section-79-CGST-Act-2017.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d319aeda6811/9c86af8dc08409d0_Guidelines-recovery-section-79-CGST-Act-2017.pdf",
+  "sha256": "9c86af8dc08409d082190791c6c23a6470888db7b6d01e76f98cc6664667966a",
+  "title": "Guidelines-recovery-section-79-CGST-Act-2017",
+  "url": "https://cbic-gst.gov.in/pdf/Guidelines-recovery-section-79-CGST-Act-2017.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Guidelines-recovery-section-79-CGST-Act-2017. 3 of 3 page(s) carry searchable text (6,384 characters)."
+}

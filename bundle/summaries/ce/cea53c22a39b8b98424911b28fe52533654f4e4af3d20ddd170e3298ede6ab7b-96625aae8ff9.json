@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 23683,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faq-minin-cea53c22a39b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "@CBEC_India @askGST_GoI cbecindia Follow us on: Directorate General of Taxpayer Services CENTRAL BOARD OF EXCISE & CUSTOMS www.cbec.gov.in SECTORAL SERIES Mining GST",
+ "provenance": {
+  "bytes": 1817817,
+  "collection_permission": "public_official_document",
+  "document_id": "faq-minin",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faq-minin.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faq-minin-cea53c22a39b.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "cea53c22a39b8b98424911b28fe52533654f4e4af3d20ddd170e3298ede6ab7b",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on Sectoral series Mining",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faq-minin.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on Sectoral series Mining. Issued by GST Council Secretariat / CBIC. 10 of 10 page(s) carry searchable text (23,683 characters). Historical reference copy: not the law in force after its consolidation date."
+}

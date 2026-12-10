@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1360,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-15",
+  "kind": "Notification",
+  "note": "issued 2017-11-15",
+  "number": "64/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-64-central-tax-english-23839095-75f3e8811c99.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 64/2017 – Central Tax New Delhi, the 15th November, 2017 G.S.R……(E):- In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereafte",
+ "provenance": {
+  "bytes": 343800,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-64-central-tax-english-23839095",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-64-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-64-central-tax-english-23839095-75f3e8811c99.pdf",
+  "publication_date": "2017-11-15",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "75f3e8811c99d2503ffec4990504225b2202815051ee6b117a9d4e612daa8a6b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "64/2017-Central Tax ,dt. 15-11-2017 View (336 KB) देखें (76 KB) Seeks to limit the maximum late fee payable for delayed filing of return in FORM GSTR-3B from October, 2017 onwards",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-64-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 64/2017-Central Tax ,dt. 15-11-2017 View (336 KB) देखें (76 KB) Seeks to limit the maximum late fee payable for delayed filing of return in FORM GSTR-3B from October, 2017 onwards. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-15. 1 of 1 page(s) carry searchable text (1,360 characters). Registered as Notification 64/2017-Central Tax dated 2017-11-15; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

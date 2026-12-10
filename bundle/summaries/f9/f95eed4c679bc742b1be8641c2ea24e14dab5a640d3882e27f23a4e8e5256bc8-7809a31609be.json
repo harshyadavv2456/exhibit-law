@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 484621,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 225,
+  "pages_with_text": 224,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/finance-bill-2024-as-introduced-indiabudget-2024-25-f95eed4c679b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 55 OF 2024 THE FINANCE (NO. 2) BILL, 2024 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 2042626,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-bill-2024-as-introduced-indiabudget-2024-25",
+  "document_type": "Bill",
+  "final_url": "https://www.indiabudget.gov.in/budget2024-25/doc/Finance_Bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "BILL as introduced. Not enacted law; see the corresponding enacted Finance Act.",
+  "path": "documents/official/income-tax/2024/finance-bill-2024-as-introduced-indiabudget-2024-25-f95eed4c679b.pdf",
+  "publication_date": "2024",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "f95eed4c679bc742b1be8641c2ea24e14dab5a640d3882e27f23a4e8e5256bc8",
+  "title": "Finance (No. 2) Bill, 2024 (Bill No. 55 of 2024) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2024-25/doc/Finance_Bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill: Finance (No. 2) Bill, 2024 (Bill No. 55 of 2024) as introduced in Lok Sabha. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2024. 224 of 225 page(s) carry searchable text (484,621 characters)."
+}

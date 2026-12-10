@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3897,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-04-23",
+  "kind": "Circular",
+  "note": "issued 2024-04-23",
+  "number": "6/2024",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-6-2024-inoperative-pan-tds-tcs-c00e8574ed3e.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.6 /2024 F.No. 275/4/2024-IT(B) Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, the23 April, 2024 Sub: Partial modification of Circular No. 3 of 2023 dated 28.03.2023 regarding consequences of PAN becoming inoperative as per rule 114AAA of the Income- tax Rules, 1962- reg. Circular No. 3 of 2023 dated 28.03.2023 issued by the Board ",
+ "provenance": {
+  "bytes": 1481322,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-6-2024-inoperative-pan-tds-tcs",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/Circular%20no%206%20of%202024%20on%20TDS%20TCS.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Scanned image PDF (no text layer). Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1481322 bytes, SHA-256 c00e8574ed3e25aadcb1b2d961070c34ab3075dee327496a4347111fb3b4b900; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-6-2024-inoperative-pan-tds-tcs-c00e8574ed3e.pdf",
+  "publication_date": "2024-04-23",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "c00e8574ed3e25aadcb1b2d961070c34ab3075dee327496a4347111fb3b4b900",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 6/2024 dated 23.04.2024 — partial modification of Circular 3/2023 (inoperative PAN, TDS/TCS)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/Circular%20no%206%20of%202024%20on%20TDS%20TCS.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 6/2024 dated 23.04.2024 — partial modification of Circular 3/2023 (inoperative PAN, TDS/TCS). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2024-04-23. 2 of 2 page(s) carry searchable text (3,897 characters). Registered as Circular 6/2024 dated 2024-04-23; status: issued_instrument."
+}

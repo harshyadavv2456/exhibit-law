@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3354,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular362016-4201d37c-e935c760fa3b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 36/2016 Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ITA.II division, North Block, New Delhi, the 25th of October, 2016 Subject: Taxability of the compensation received by the land owners for the land cquired under the Right to Fair Compensation and Transparency in Land Acquisition ehabilitation and Resettlement Act, 2013 ('RFCTLAAR Act)-",
+ "provenance": {
+  "bytes": 24205,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular362016-4201d37c",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular362016.pdf/331753bc-2416-2638-4d20-01a0fb80a741",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular362016-4201d37c-e935c760fa3b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e935c760fa3bac4814b519fdfd84fc79a1255be82b5196118b83883df82c4e9f",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular362016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular362016.pdf/331753bc-2416-2638-4d20-01a0fb80a741"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular362016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,354 characters). Historical reference copy: not the law in force after its consolidation date."
+}

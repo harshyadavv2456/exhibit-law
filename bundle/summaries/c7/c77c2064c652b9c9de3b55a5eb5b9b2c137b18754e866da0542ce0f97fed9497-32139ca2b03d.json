@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2023/cgst-circular-197-09-2023-c77c2064c652.pdf",
+   "target_date": "2021-12-29",
+   "target_number": "40/2021- Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-40-central-tax-hindi-2021-29473318-c05c2e8b7c2b.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 15273,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2023-07-17",
+  "kind": "Circular",
+  "note": "issued 2023-07-17",
+  "number": "197/09/2023-GST",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-197-09-2023-c77c2064c652.pdf",
+  "status": "issued_instrument",
+  "year": 2023
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Circular No. 197/09/2023- GST F. No. CBIC-20001/5/2023-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 17th July, 2023 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors Gene",
+ "provenance": {
+  "bytes": 922899,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-197-09-2023",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-197.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-197-09-2023-c77c2064c652.pdf",
+  "publication_date": "2023-07-17",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "c77c2064c652b9c9de3b55a5eb5b9b2c137b18754e866da0542ce0f97fed9497",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 197/09/2023-GST dated 2023-07-17 — Clarification on refund-related issues",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-197.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 197/09/2023-GST dated 2023-07-17 — Clarification on refund-related issues. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2023-07-17. 5 of 5 page(s) carry searchable text (15,273 characters). Registered as Circular 197/09/2023-GST dated 2023-07-17; status: issued_instrument. It amends 40/2021- Central Tax of 2021-12-29. Historical reference copy: not the law in force after its consolidation date."
+}

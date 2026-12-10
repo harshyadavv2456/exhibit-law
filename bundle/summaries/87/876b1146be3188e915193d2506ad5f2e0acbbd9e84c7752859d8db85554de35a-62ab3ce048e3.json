@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 32100,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 11,
+  "pages_with_text": 11,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 178/10/2022-GST F. No. 190354/176/2022-TRU Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** Room No. 146G, North Block, New Delhi, the 3rd August, 2022 To, The Principal Chief Commissioners/Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject:",
+ "provenance": {
+  "bytes": 186355,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-876b1146be3188e9",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/cir-178-08-2022-cgst.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/0a72ffe2f53e/876b1146be3188e9_cir-178-08-2022-cgst.pdf",
+  "sha256": "876b1146be3188e915193d2506ad5f2e0acbbd9e84c7752859d8db85554de35a",
+  "title": "cir-178-08-2022-cgst",
+  "url": "https://cbic-gst.gov.in/pdf/cir-178-08-2022-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: cir-178-08-2022-cgst. 11 of 11 page(s) carry searchable text (32,100 characters)."
+}

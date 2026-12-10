@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2074,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-18032025-261692-0a80e5d5c104.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1797 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई ददल्ली, 18 माचड, 2025 का. आ. 1241(अ).—आयकर अजधजनयम, 1961 की धारा 138 की उप-धारा (1) क े खंड (क) क ",
+ "provenance": {
+  "bytes": 1234150,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-18032025-261692",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/261692.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-18032025-261692-0a80e5d5c104.pdf",
+  "publication_date": "18-Mar-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "0a80e5d5c10435036437c0c28da681edae2d3594a2a8e10bc07553de65d082ec",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 138 of the Income Tax Act, 1961 notifying Additional Chief Secretary (IT), Department of Information and Technology, Government of National Capital Territory of Delhi",
+  "url": "https://egazette.gov.in/WriteReadData/2025/261692.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 138 of the Income Tax Act, 1961 notifying Additional Chief Secretary (IT), Department of Information and Technology, Government of National Capital Territory of Delhi. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 18-Mar-2025. 2 of 2 page(s) carry searchable text (2,074 characters). Historical reference copy: not the law in force after its consolidation date."
+}

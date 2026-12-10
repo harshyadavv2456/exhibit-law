@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4088,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/cbic-circularno-34-cgst-d0bf2b38-a77957843278.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 34/8/2018-GST 1 F. No. 354/17/2018-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** Room No. 146G, North Block, New Delhi, 1st March 2018 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Clarificati",
+ "provenance": {
+  "bytes": 379447,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circularno-34-cgst-d0bf2b38",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/circularno-34-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-circularno-34-cgst-d0bf2b38-a77957843278.pdf",
+  "publication_date": "2018",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "a77957843278792c77ef6f63bf279a6b72e3d91d4158f3cbf77d350da588012b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "34/8/2018-GST View (371 KB) 01-03-2018 Clarification regarding GST in respect of certain services",
+  "url": "https://cbic-gst.gov.in/pdf/circularno-34-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 34/8/2018-GST View (371 KB) 01-03-2018 Clarification regarding GST in respect of certain services. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018. 3 of 3 page(s) carry searchable text (4,088 characters). Historical reference copy: not the law in force after its consolidation date."
+}

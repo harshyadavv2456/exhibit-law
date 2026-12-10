@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1132,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-28",
+  "kind": "Notification",
+  "note": "issued 2017-06-28",
+  "number": "12/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification12-igst-ecc86895-5857adbf8f10.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 12/2017-Integrated Tax (Rate) New Delhi, the 28th June, 2017 G.S.R......(E).- In exercise of the powers conferred by clause (xiii ) of secti on 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017) read with sub-",
+ "provenance": {
+  "bytes": 146602,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification12-igst-ecc86895",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification12-IGST.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification12-igst-ecc86895-5857adbf8f10.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "5857adbf8f107f144b1861a0f0d0aebc825f2fc4bd4b665fd1930bfb2c1c1763",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "12/2017-Integrated Tax (Rate) ,dt. 28-06-2017 View (143 KB) देखें (317 KB) To notify the supplies not eligible for refund of unutilized ITC under IGST Act",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification12-IGST.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 12/2017-Integrated Tax (Rate) ,dt. 28-06-2017 View (143 KB) देखें (317 KB) To notify the supplies not eligible for refund of unutilized ITC under IGST Act. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-28. 1 of 1 page(s) carry searchable text (1,132 characters). Registered as Notification 12/2017-Integrated Tax (Rate) dated 2017-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 127501,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 49,
+  "pages_with_text": 49,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-final-findings-seamless-tubes-ssr-04-2026-2026-10-23-f155f848cfb2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Non-Confidential (CASE No. AD (SSR) -04/2026) – Final Findings 1 Case No. – AD (SSR) – 04/2026 F. No. 7/08/2026-DGTR Government of India Ministry of Commerce & Industry Department of Commerce Directorate General of Trade Remedies [ADDRESS-1] FINAL FINDINGS Sunset Review Anti-Dumping Investigation concerning imports of “Seamless Tubes, Pipes & Hollow Profiles of Iron, Alloy or Non-Alloy Steel” orig",
+ "provenance": {
+  "bytes": 669702,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-final-findings-seamless-tubes-ssr-04-2026-2026-10-23",
+  "document_type": "DGTR final findings — official administrative findings; not the binding Customs anti-dumping-duty notification",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/English%20NCV_Seamless%20SSR.pdf",
+  "path": "documents/official/official-law/2026/dgtr-final-findings-seamless-tubes-ssr-04-2026-2026-10-23-f155f848cfb2.pdf",
+  "publication_date": "2026-10-23",
+  "sha256": "f155f848cfb2aabc36e8114382cf07b651fd85a08c35a52b1bcb57aff45ebf11",
+  "title": "DGTR Final Findings — Sunset Review of Anti-Dumping Duty on Seamless Tubes, Pipes & Hollow Profiles from China PR (Case AD (SSR)-04/2026; binary validation pending)",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/English%20NCV_Seamless%20SSR.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR final findings — official administrative findings; not the binding Customs anti-dumping-duty notification: DGTR Final Findings — Sunset Review of Anti-Dumping Duty on Seamless Tubes, Pipes & Hollow Profiles from China PR (Case AD (SSR)-04/2026; binary validation pending). Published 2026-10-23. 49 of 49 page(s) carry searchable text (127,501 characters)."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11055,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-notification-no-139-2026-4b14f8d1-0208d78845cc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 30th October, 2026 INCOME-TAX G.S.R. 961(E).— In exercise of the powers conferred by section 533 read with sections 352(4) [Table: Sl. No. 8] and 354A of the Income -tax Act, 2025 (30 of 2025) (the Act), the Central Board of Direct Taxes",
+ "provenance": {
+  "bytes": 320031,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "incometax-notification-no-139-2026-4b14f8d1",
+  "document_type": "CBDT Notification No. 139/2026 — Income-tax (Eighth Amendment) Rules, 2026",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-No-139-2026.pdf",
+  "path": "documents/official/income-tax/2026/incometax-notification-no-139-2026-4b14f8d1-0208d78845cc.pdf",
+  "publication_date": "2026-10-30",
+  "sha256": "0208d78845ccc95b0bd3701877ecfb30ecaca552ac4eae94156116699382aa9a",
+  "title": "CBDT Notification No. 139/2026, G.S.R. 961(E) — Income-tax (Eighth Amendment) Rules, 2026 (Rule 189A; Form No. 112A)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-No-139-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Notification No. 139/2026 — Income-tax (Eighth Amendment) Rules, 2026: CBDT Notification No. 139/2026, G.S.R. 961(E) — Income-tax (Eighth Amendment) Rules, 2026 (Rule 189A; Form No. 112A). Published 2026-10-30. 4 of 4 page(s) carry searchable text (11,055 characters)."
+}

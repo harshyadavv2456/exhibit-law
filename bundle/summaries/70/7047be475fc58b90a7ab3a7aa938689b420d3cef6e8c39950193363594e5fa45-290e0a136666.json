@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7503,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-07-06",
+  "kind": "Circular",
+  "note": "issued 2022-07-06",
+  "number": "174/06/2022-GST",
+  "path": "documents/official/gst/circulars/2022/cgst-circular-174-06-2022-7047be475fc5.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 174/06/2022-GST Page 1 of 5 F. No. CBIC-20001/2/2022-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 6th July, 2022 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors ",
+ "provenance": {
+  "bytes": 226698,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-174-06-2022",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-174-06-2022-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2022/cgst-circular-174-06-2022-7047be475fc5.pdf",
+  "publication_date": "2022-07-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "7047be475fc58b90a7ab3a7aa938689b420d3cef6e8c39950193363594e5fa45",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 174/06/2022-GST dated 2022-07-06 — Prescribing manner of re-credit in electronic credit ledger using FORM GST PMT-03A.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-174-06-2022-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 174/06/2022-GST dated 2022-07-06 — Prescribing manner of re-credit in electronic credit ledger using FORM GST PMT-03A.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2022-07-06. 5 of 5 page(s) carry searchable text (7,503 characters). Registered as Circular 174/06/2022-GST dated 2022-07-06; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

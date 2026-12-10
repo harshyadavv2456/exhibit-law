@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3272,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-17",
+  "kind": "Circular",
+  "note": "issued 2021-06-17",
+  "number": "152/08/2021-GST",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-152-08-2021-fba0df68ea89.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 152/08/2021-GST CBIC-190354/36/2021-TRU Section-CBEC Government of India Ministry of Finance Department of Revenue ***** North Block, New Delhi, Dated the 17th June, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Sub– Clarification regardin",
+ "provenance": {
+  "bytes": 426704,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-152-08-2021",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_152.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-152-08-2021-fba0df68ea89.pdf",
+  "publication_date": "2021-06-17",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "fba0df68ea89d2f63ee858d5f3a4ba66bfb10934400be8af7217a4fc313c3fb8",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 152/08/2021-GST dated 2021-06-17 — Clarification regarding rate of tax applicable on construction services provided to a Government Entity, in relation to construction such as of a Ropeway on turnkey basis",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_152.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 152/08/2021-GST dated 2021-06-17 — Clarification regarding rate of tax applicable on construction services provided to a Government Entity, in relation to construction such as of a Ropeway on turnkey basis. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2021-06-17. 2 of 2 page(s) carry searchable text (3,272 characters). Registered as Circular 152/08/2021-GST dated 2021-06-17; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

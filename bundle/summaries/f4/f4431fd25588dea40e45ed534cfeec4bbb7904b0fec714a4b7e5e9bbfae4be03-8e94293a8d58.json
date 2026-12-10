@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 22322,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 11,
+  "pages_with_text": 11,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/guidance-note-for-importers-exporters-v2-f4431fd25588.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Indian Customs gears up for GST roll-out Guidance Note for Importers and Exporters I. Introduction: The purpose of this guidance note is to bring clarity about the impact of GST,which would come into force with effect from 01.07.2017, for importers and exporters. On the imports side there would be no impact on levy of Basic Customs duty, Education Cess, Anti-dumping duty, Safeguard duty and the li",
+ "provenance": {
+  "bytes": 524136,
+  "collection_permission": "public_official_document",
+  "document_id": "guidance-note-for-importers-exporters-v2",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://cbic-gst.gov.in/pdf/Guidance-Note-for-Importers-Exporters-v2.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/guidance-note-for-importers-exporters-v2-f4431fd25588.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "f4431fd25588dea40e45ed534cfeec4bbb7904b0fec714a4b7e5e9bbfae4be03",
+  "source_page_url": "https://cbic-gst.gov.in/faqs-user-manual-new-gst-registration.html",
+  "title": "Guidance Note for Importers and Exporters",
+  "url": "https://cbic-gst.gov.in/pdf/Guidance-Note-for-Importers-Exporters-v2.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): Guidance Note for Importers and Exporters. Issued by GST Council Secretariat / CBIC. 11 of 11 page(s) carry searchable text (22,322 characters). Historical reference copy: not the law in force after its consolidation date."
+}

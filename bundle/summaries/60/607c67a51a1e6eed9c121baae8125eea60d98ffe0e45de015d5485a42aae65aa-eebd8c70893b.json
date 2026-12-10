@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2042,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-14",
+  "kind": "Notification",
+  "note": "issued 2017-11-14",
+  "number": "49/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-49-igst-rate-english-dd63abd9-607c67a51a1e.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण के भाग ।।, खंड 3, उपखंड (i) में प्रकाशनार्थ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) अधिसूचना सं. 49/2017- एकीकृ त कर (दर) नई दिल्ली, 14 निंबर, 2017 सा.का.नन......(अ)- एकीकृ त माल एवं सेवा कर अधिनियम, 2017 (2017 का 13) की िारा 6 की उपिारा (1) के तहत प्रदत ्त शक्‍त तयों का प्रयोग करते हुए क ें द्र सरकार, इस बात से संतुष ्ट होते हुए कक ऐसा करिा जिहहत में आवश ्यक है, पररषद ",
+ "provenance": {
+  "bytes": 270094,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-49-igst-rate-english-dd63abd9",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-49-igst-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-49-igst-rate-english-dd63abd9-607c67a51a1e.pdf",
+  "publication_date": "2017-11-14",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "607c67a51a1e6eed9c121baae8125eea60d98ffe0e45de015d5485a42aae65aa",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "49/2017-Integrated Tax (Rate) ,dt. 14-11-2017 View (120 KB) देखें (360 KB) Seeks to amend notification No. 9/2017-IT(R) so as to extend exemption to admission to “protected monument” and to consolidate entry at Sl. No. 12A & 12B.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-49-igst-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 49/2017-Integrated Tax (Rate) ,dt. 14-11-2017 View (120 KB) देखें (360 KB) Seeks to amend notification No. 9/2017-IT(R) so as to extend exemption to admission to “protected monument” and to consolidate entry at Sl. No. 12A & 12B.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-14. 2 of 2 page(s) carry searchable text (2,042 characters). Registered as Notification 49/2017-Integrated Tax (Rate) dated 2017-11-14; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

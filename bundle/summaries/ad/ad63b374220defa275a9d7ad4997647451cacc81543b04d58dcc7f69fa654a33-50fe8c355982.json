@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 45395,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 36,
+  "pages_with_text": 31,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Chapter 1 Introduction 1 Chapter 2 Vision, Mission and Values 3 Chapter 3 Challenges & Opportunities in the New Decade 5 Chapter 4 Strategic Plan 12 4.1 Objective: To formulate progressive tax policy 12 4.2 Objective: To provide efficient and effective administration 14 4.3 Objective: To Promote Voluntary Compliance 24 Chapter 5 Conclusions 29 Table of ConTenTs",
+ "provenance": {
+  "bytes": 396070,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-ad63b374220defa2",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2020-02/vision-mission-values-2020-07012011.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/ad63b374220defa275a9d7ad4997647451cacc81543b04d58dcc7f69fa654a33.pdf",
+  "sha256": "ad63b374220defa275a9d7ad4997647451cacc81543b04d58dcc7f69fa654a33",
+  "title": "ad63b374220defa275a9d7ad4997647451cacc81543b04d58dcc7f69fa654a33.pdf",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2020-02/vision-mission-values-2020-07012011.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ad63b374220defa275a9d7ad4997647451cacc81543b04d58dcc7f69fa654a33.pdf. 31 of 36 page(s) carry searchable text (45,395 characters)."
+}

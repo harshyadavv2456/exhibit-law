@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9400,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2025/cbic-advisory-no-12-sys-wzu-2025-with-rbi-iedpms-user-manual-bc71c51c-31fc1570e764.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "काया लय , अपर महा नदेशक ( णाल ) , पि चमी े इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन सीमाशु क भवन , बैलाड ए टेट , मुंबई 400001 - [ADDRESS-1] दूरभाष [PHONE-1] - , फै स 022-220825148 - Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in Date: 11.11.2025 Advisory No. 12/SYS/WZU/2025 Subject: Remittance against post-OOC/ post-LEO amended Courier Bill ",
+ "provenance": {
+  "bytes": 811024,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-12-sys-wzu-2025-with-rbi-iedpms-user-manual-bc71c51c",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2025/advisory%20no.%2012%20sys%20wzu%202025%20with%20rbi%20iedpms%20user%20manual.pdf",
+  "path": "documents/official/official-law/2025/cbic-advisory-no-12-sys-wzu-2025-with-rbi-iedpms-user-manual-bc71c51c-31fc1570e764.pdf",
+  "publication_date": "2025-11-11",
+  "sha256": "31fc1570e764070fb1589785badac9f288271ff78d63e23f07a1796d8f991f97",
+  "title": "12 12/SYS/WZU/2025 11.11.2025 2025 Remittance against post-OOC/ post-LEO amended Courier Bill of Entry (CBE) and Courier Shipping Bill (CSB) – Cases where payment already closed earlier or partial payment has been made/received by consignee/consignor merged with RBI I/EDPMS User Manual. View",
+  "url": "https://courier.cbic.gov.in/advisory/2025/advisory no. 12 sys wzu 2025 with rbi iedpms user manual.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 12 12/SYS/WZU/2025 11.11.2025 2025 Remittance against post-OOC/ post-LEO amended Courier Bill of Entry (CBE) and Courier Shipping Bill (CSB) – Cases where payment already closed earlier or partial payment has been made/received by consignee/consignor merged with RBI I/EDPMS User Manual. View. Published 2025-11-11. 13 of 13 page(s) carry searchable text (9,400 characters)."
+}

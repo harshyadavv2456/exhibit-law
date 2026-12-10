@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5365,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र संo.95/14/2019–जीएसटी फा. संo.सीबीईसी-20/16/04/2018-जीएसटी (पाटट.I) भाित सिकाि वित्त मत्रांलय िाजस्ि विभाग केन् दीय अप्रत् यक्ष कि औि सीमा शुल् क बोर्ट जीएसटी (नीतत स् कंध) ***** नई ददल्ली, ददनांक 28 मार्ट, 2019 सेिा में, प्रधान मुख् य आयुक् त / मुख् य आयुक् त / प्रधान आयुक् त / केन् रीय कि आयुक् त(सभी) प्रधान महातनदेशक / महातनदेशक (सभी) महोदया/महोदय, विषय: नए पंजीकरण मंजूरी हेतु आिेदनों क",
+ "provenance": {
+  "bytes": 142239,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-3dc8f6f193177510",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/GST-Circular-95-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/8184b5e8e480/3dc8f6f193177510_139_KB.pdf",
+  "sha256": "3dc8f6f193177510de5b1583d38c717b93e9151f417bd6a0fb3ee6ae480af7ff",
+  "title": "देखें (139 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/GST-Circular-95-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (139 KB). 3 of 3 page(s) carry searchable text (5,365 characters)."
+}

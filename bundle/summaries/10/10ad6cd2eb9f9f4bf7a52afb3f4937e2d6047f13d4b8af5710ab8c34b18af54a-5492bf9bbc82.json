@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6280,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circularno-4-29062009-f2565fa8-10ad6cd2eb9f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 04/2009 F.No.142/19/2007-TPL Government of India Ministry of Finance Department of Revenue (Central Board of Direct Taxes) **** New Delhi, the 29 th June, 2009 Subject:- Remittances to non-residents under sectio n 195 of the Income-tax Act –– matters connected thereto - reg. Section 195 of the Income-tax Act, 1961 mandates deduction of income tax from payments made or credit given to ",
+ "provenance": {
+  "bytes": 43710,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circularno-4-29062009-f2565fa8",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/CircularNo.4_29062009.pdf/90a56995-d0e5-0c6b-61a4-37e21af10799",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circularno-4-29062009-f2565fa8-10ad6cd2eb9f.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "10ad6cd2eb9f9f4bf7a52afb3f4937e2d6047f13d4b8af5710ab8c34b18af54a",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CircularNo.4_29062009.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/CircularNo.4_29062009.pdf/90a56995-d0e5-0c6b-61a4-37e21af10799"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CircularNo.4_29062009.pdf. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (6,280 characters). Historical reference copy: not the law in force after its consolidation date."
+}

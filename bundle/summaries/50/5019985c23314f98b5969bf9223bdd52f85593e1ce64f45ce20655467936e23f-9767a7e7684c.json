@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3169,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/circular-15-2024-cbdt-5019985c2331.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "- F.No.400/08/2024-IT(B) Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ******** Circular No . .. ~? ... /2024 New Delhi, 4th November, 2024 Subject: Order under section 119(1) of the Income-tax Act, 1961 fixing monetary limits of the orities in respect of reduction or waiver of interest paid or payable under section ome-tax Act- reg. income-tax auth 22",
+ "provenance": {
+  "bytes": 347220,
+  "collection_permission": "public_official_document",
+  "document_id": "circular-15-2024-cbdt",
+  "document_type": "Circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-15-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Circular fixing monetary limits for reduction/waiver of interest under section 220(2).",
+  "path": "documents/official/income-tax/2024/circular-15-2024-cbdt-5019985c2331.pdf",
+  "publication_date": "2024-11-04",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "5019985c23314f98b5969bf9223bdd52f85593e1ce64f45ce20655467936e23f",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 15/2024 — Monetary limits for waiver of interest under s.220(2)",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-15-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 15/2024 — Monetary limits for waiver of interest under s.220(2). Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2024-11-04. 2 of 2 page(s) carry searchable text (3,169 characters)."
+}

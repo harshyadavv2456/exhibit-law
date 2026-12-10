@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6985,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/services-clarification-7f1d8d8d2a22.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "S. No. Questions/ Clarifications sought Clarifications 1 1. Will GST be charged on actual tariff or declared tariff for accommodation services? 2. What will be GST rate if cost goes up (more than declared tariff) owing to additional bed. 3. Where will the declared tariff be published? 4. Same room may have different tariff at different times depending on season or flow of tourists as per dynamic p",
+ "provenance": {
+  "bytes": 223545,
+  "collection_permission": "public_official_document",
+  "document_id": "services-clarification",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/services-clarification.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/services-clarification-7f1d8d8d2a22.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "7f1d8d8d2a22e47635c369e5e10e6cb625b6add0f863dd090ac30f7b1e907df2",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on GST on Services Pages",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/services-clarification.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on GST on Services Pages. Issued by GST Council Secretariat / CBIC. 3 of 3 page(s) carry searchable text (6,985 characters). Historical reference copy: not the law in force after its consolidation date."
+}

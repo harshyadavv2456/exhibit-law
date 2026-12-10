@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16410,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-12-16",
+  "kind": "Circular",
+  "note": "issued 2024-12-16",
+  "number": "19/2024",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-19-2024-dtvsv-guidance-note-2-655fbf7a75d8.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 370142/2212024 -TPL Government of India Ministry of Finance Department of Revenue Circular No. 19 of2024 Central Board of Direct Taxes ****************************************** Dated: 16th December, 2024 Sub.: Guidance Note 2/2024 on provisions of the Direct Tax Vivad se Vis/lWas Scheme, 2024 - reg. The Direct Tax Vivad Se Vishwas Scheme, 2024 (hereinafter referred as 'DTVSV Scheme, 2024' ",
+ "provenance": {
+  "bytes": 1024915,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-19-2024-dtvsv-guidance-note-2",
+  "document_type": "circular-explanatory",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-12/circular-19-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Explanatory guidance note (FAQ form) under s.97 DTVSV Scheme. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1024915 bytes, SHA-256 655fbf7a75d86fcf3084500f3e2c07f177a7997a8222cfe968e9b78d8efe1744; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-19-2024-dtvsv-guidance-note-2-655fbf7a75d8.pdf",
+  "publication_date": "2024-12-16",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "655fbf7a75d86fcf3084500f3e2c07f177a7997a8222cfe968e9b78d8efe1744",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 19/2024 dated 16.12.2024 — Guidance Note 2/2024 on DTVSV Scheme 2024 (FAQs)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-12/circular-19-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular-explanatory: CBDT Circular No. 19/2024 dated 16.12.2024 — Guidance Note 2/2024 on DTVSV Scheme 2024 (FAQs). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2024-12-16. 6 of 6 page(s) carry searchable text (16,410 characters). Registered as Circular 19/2024 dated 2024-12-16; status: issued_instrument."
+}

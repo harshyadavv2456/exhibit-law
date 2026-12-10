@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1833,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-3-faqs-31a378e7-dfa5dff069af.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 3 – Frequently Asked Questions (FAQs) Form no. 3 – Frequently Asked Questions (FAQs) Certificate of an Accountant under rule 7 (Zero Coupon Bonds) 1. What is Form no. 3? Form no. 3 is a certificate prescribed under rule 7 to certify utilisation of funds raised through notified Zero Coupon Bonds. 2. Who is required to file Form no. 3? Every issuer of a notified Zero Coupon Bond, namely: • ",
+ "provenance": {
+  "bytes": 264141,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-3-faqs-31a378e7",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-3-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-3-faqs-31a378e7-dfa5dff069af.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "dfa5dff069af5f26eb01525b0b1025f37f975273423f3b611b123f755c6f2542",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "3 5BA Certificate of an accountant under rule 7 for entity issuing zero coupon bond click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-3-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 3 5BA Certificate of an accountant under rule 7 for entity issuing zero coupon bond click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (1,833 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6402,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No: 140/10/2020 - GST CBEC-20/10/05/2020 -GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, dated the 10th June, 2020 To The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/",
+ "provenance": {
+  "bytes": 468558,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-2a1fe34a773bf25a",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-GIC-Approval-Director-Renumeration.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/654aa042b18c/2a1fe34a773bf25a_Circular-GIC-Approval-Director-Renumeration.pdf",
+  "sha256": "2a1fe34a773bf25ace483d79de345c8eb5945a41dd75f5e1c0bd02a30afa4594",
+  "title": "Circular-GIC-Approval-Director-Renumeration",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-GIC-Approval-Director-Renumeration.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-GIC-Approval-Director-Renumeration. 3 of 3 page(s) carry searchable text (6,402 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 958,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-03-07",
+  "kind": "Notification",
+  "note": "issued 2018-03-07",
+  "number": "13/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-ntfn-13-2018-66a8986d-b5f8bbdc0574.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Excise and Customs Notification No. 13/2018 – Central Tax New Delhi, the 7 th March, 2018 G.S.R…. (E).- In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Cent",
+ "provenance": {
+  "bytes": 265291,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-ntfn-13-2018-66a8986d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-13-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-ntfn-13-2018-66a8986d-b5f8bbdc0574.pdf",
+  "publication_date": "2018-03-07",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b5f8bbdc05744703e5d463e84ca95e5cbc4abaa52de3a0ce87ac3da61b37d443",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "13/2018-Central Tax ,dt. 07-03-2018 View (260 KB) देखें (366 KB) Rescinding notification No. 06/2018 - CT dated 23.01.2018",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-13-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 13/2018-Central Tax ,dt. 07-03-2018 View (260 KB) देखें (366 KB) Rescinding notification No. 06/2018 - CT dated 23.01.2018. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-03-07. 1 of 1 page(s) carry searchable text (958 characters). Registered as Notification 13/2018-Central Tax dated 2018-03-07; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

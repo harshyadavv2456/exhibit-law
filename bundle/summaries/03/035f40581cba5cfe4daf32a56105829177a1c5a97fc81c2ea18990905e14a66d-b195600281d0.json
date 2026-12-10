@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 410660,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 102,
+  "pages_with_text": 102,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/indiabudget-budget2018-2019-ub2018-19-fb-bill-035f40581cba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "B ILL No. 4 OF 2018 THE FINANCE BILL, 2018 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 1082988,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2018-2019-ub2018-19-fb-bill",
+  "document_type": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act)",
+  "final_url": "https://www.indiabudget.gov.in/budget2018-2019/ub2018-19/fb/bill.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Introduced Bill text, not the enacted Finance Act; provisions may have been amended before enactment. The enacted Finance Act (Gazette/India Code) remains a separate gap.",
+  "path": "documents/official/income-tax/2018/indiabudget-budget2018-2019-ub2018-19-fb-bill-035f40581cba.pdf",
+  "publication_date": "2018",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "035f40581cba5cfe4daf32a56105829177a1c5a97fc81c2ea18990905e14a66d",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2018-2019/bill.asp",
+  "title": "The Finance Bill, 2018 (Bill No. 4 of 2018) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2018-2019/ub2018-19/fb/bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act): The Finance Bill, 2018 (Bill No. 4 of 2018) as introduced in Lok Sabha. Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2018. 102 of 102 page(s) carry searchable text (410,660 characters). Historical reference copy: not the law in force after its consolidation date."
+}

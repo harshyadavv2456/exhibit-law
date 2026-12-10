@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1864,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (ii) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमाशुल्क बोडथ आदेश सं 03 /2018-क ें रीय कर नई ददल्ली 31 ददसंबर, 2018 का.आ........(अ).– क े न्द्रीय माल और सेिा कर अवधवनयम, 2017 (2017 का 12) (वजसे इस आदेश में इसक े पश्चात् उक्त अवधवनयम कहा गया है) की धारा 44 की उपधारा (1) में यह उपबंवधत है दक इनपुट सेिा वितरक,",
+ "provenance": {
+  "bytes": 634210,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-6aa2a1b9985cf24f",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD-3-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c8f76430715d/6aa2a1b9985cf24f_ROD-3-Hindi.pdf",
+  "sha256": "6aa2a1b9985cf24fffe6c1f7e429f2fa7a152de6a406ac6ab3b44020e66eca43",
+  "title": "ROD-3-Hindi",
+  "url": "https://cbic-gst.gov.in/pdf/ROD-3-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD-3-Hindi. 1 of 1 page(s) carry searchable text (1,864 characters)."
+}

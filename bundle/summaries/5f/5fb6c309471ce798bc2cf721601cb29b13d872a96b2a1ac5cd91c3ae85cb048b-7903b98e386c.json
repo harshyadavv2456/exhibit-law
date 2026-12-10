@@ -1,0 +1,60 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/circulars/2020/cgst-circular-135-05-2020-361b7c4bbe3a.pdf",
+   "target_date": "2019-11-18",
+   "target_number": "125/44/2019 -GST",
+   "target_path": "documents/official/gst/circulars/2019/cgst-circular-125-44-2019-5fb6c309471c.pdf"
+  }
+ ],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/circulars/2019/cgst-circular-125-44-2019-5fb6c309471c.pdf",
+   "target_date": "2017-11-15",
+   "target_number": "17/17/2017-GST",
+   "target_path": "documents/official/gst/circulars/2017/cgst-circular-17-17-2017-5749ab136936.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 84054,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 29,
+  "pages_with_text": 29,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-11-18",
+  "kind": "Circular",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "125/44/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-125-44-2019-5fb6c309471c.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 125/44/2019 - GST P a g e 1 of 29 CBEC-20/16/04/18-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 18th November, 2019 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) / The Principal Director Generals/ Director Ge",
+ "provenance": {
+  "bytes": 936558,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-125-44-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-125.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-125-44-2019-5fb6c309471c.pdf",
+  "publication_date": "2019-11-18",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "5fb6c309471ce798bc2cf721601cb29b13d872a96b2a1ac5cd91c3ae85cb048b",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 125/44/2019-GST dated 2019-11-18 — Seeks to clarify the fully electronic refund process through FORM GST RFD-01 and single disbursement.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-125.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 125/44/2019-GST dated 2019-11-18 — Seeks to clarify the fully electronic refund process through FORM GST RFD-01 and single disbursement.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-11-18. 29 of 29 page(s) carry searchable text (84,054 characters). Registered as Circular 125/44/2019-GST dated 2019-11-18; status: amended_by_later_instrument. It supersedes 17/17/2017-GST of 2017-11-15. Later instruments: cgst-circular-135-05-2020-361b7c4bbe3a.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3173,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2023/cbdt-notification-39-2023-cost-inflation-index-fy-2023-24-1e1d51761fdf.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3694 GI/2023 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 12 िून, 2023 आय-कर का.आ. 2571(अ).—क े न्द्रीय सरकार, आय-कर अजधजनयम, 1961 (1961 का 43) की ध",
+ "provenance": {
+  "bytes": 1043020,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-39-2023-cost-inflation-index-fy-2023-24",
+  "document_type": "notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2023/246459.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "CII under s.48 Explanation (v), IT Act 1961. Downloaded from the official eGazette on 2026-12-06T19:46:21Z; verified %PDF- header, 1043020 bytes, SHA-256 1e1d51761fdfbd53dec2138d08ae8ddec119cf4ff895673ace0668b17d048e57; first-page identity read (S.O. and table rows).",
+  "path": "documents/official/notifications/income-tax/2023/cbdt-notification-39-2023-cost-inflation-index-fy-2023-24-1e1d51761fdf.pdf",
+  "publication_date": "2023-06-12",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "1e1d51761fdfbd53dec2138d08ae8ddec119cf4ff895673ace0668b17d048e57",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "CBDT Notification No. 39/2023 (S.O. 2571(E), 12 June 2023) — Cost Inflation Index for FY 2023-24",
+  "url": "https://egazette.gov.in/WriteReadData/2023/246459.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 39/2023 (S.O. 2571(E), 12 June 2023) — Cost Inflation Index for FY 2023-24. Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2023-06-12. 2 of 2 page(s) carry searchable text (3,173 characters)."
+}

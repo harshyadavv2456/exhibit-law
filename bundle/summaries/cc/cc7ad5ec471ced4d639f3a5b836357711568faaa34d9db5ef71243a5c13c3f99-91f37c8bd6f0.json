@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2185,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-155-faqs-95f02278-cc7ad5ec471c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 155 – Frequently Asked Questions No Objection Certificate for a person not domiciled in India under section 420(1) of the Act Name of form as per I.T. Rules, 1962 Form 30B Name of form as per I.T. Rules, 2026 155 Corresponding section of I.T. Act, 1961 230(1) Corresponding section of I.T. Act, 2025 420(1) Corresponding Rule of I.T. Rules, 1962 43 Corresponding Rule of I.T. Rules, 2026 228 1. ",
+ "provenance": {
+  "bytes": 64138,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-155-faqs-95f02278",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-155-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-155-faqs-95f02278-cc7ad5ec471c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "cc7ad5ec471ced4d639f3a5b836357711568faaa34d9db5ef71243a5c13c3f99",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "155 30B No Objection Certificate for a person not domiciled in India under section 420(1) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-155-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 155 30B No Objection Certificate for a person not domiciled in India under section 420(1) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,185 characters). Historical reference copy: not the law in force after its consolidation date."
+}

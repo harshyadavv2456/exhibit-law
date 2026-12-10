@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2950,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2024/cbic-advisory-no-06-syswzu-2024-dated-28-08-2024-c177afb5-c1e3f7397b3e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Date: 28.08.2024 Advisory No. 06/SYS/WZU/2024 Subject: Disaster Recovery Drill for ECCS application from 01.09.2024 to 03.09.2024 It is hereby informed that Directorate General of Systems would be conducting a Disaster Recovery (DR) Drill for Express Cargo Clearance System (ECCS) application from 11pm on 1 st September 2024 to 10 am on 03 rd September, 2024 . During this period, the ECCS applica",
+ "provenance": {
+  "bytes": 347308,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-06-syswzu-2024-dated-28-08-2024-c177afb5",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2024/Advisory%20No.%2006-SYSWZU-2024%20dated%2028.08.2024.pdf",
+  "path": "documents/official/official-law/2024/cbic-advisory-no-06-syswzu-2024-dated-28-08-2024-c177afb5-c1e3f7397b3e.pdf",
+  "publication_date": "2024-08-28",
+  "sha256": "c1e3f7397b3efc1ec831acf4837995bd6c2a9844baf8495093915fb9e854921a",
+  "title": "20 06/SYS/WZU/2024 28.08.2024 2024 Disaster Recovery Drill for ECCS application from 01.09.2024 to 03.09.2024 View",
+  "url": "https://courier.cbic.gov.in/advisory/2024/Advisory No. 06-SYSWZU-2024 dated 28.08.2024.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 20 06/SYS/WZU/2024 28.08.2024 2024 Disaster Recovery Drill for ECCS application from 01.09.2024 to 03.09.2024 View. Published 2024-08-28. 2 of 2 page(s) carry searchable text (2,950 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1191,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-01",
+  "kind": "Notification",
+  "note": "issued 2021-06-01",
+  "number": "22/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-22-central-tax-hindi-2021-bb362c42-9eb8c739f998.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग II, खंड 3, उपखंड (i) प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं 22/2021-क े न्द्रीय कर नई वदल्ली, तारीख 1 जून, 2021 सा.का.नि.....(अ).- क े न्द्रीय माल एवं सेवा कर अनिनियम, 2017 (2017 का 12) (निसे इसक े पश्चात इस अनिसूचिा में उक्त अनिनियम कहा गया है ) की िारा128 द्वारा प्रदत्त शक्तक्तयों का प्रयोग करत",
+ "provenance": {
+  "bytes": 479190,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-22-central-tax-hindi-2021-bb362c42",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-22-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-22-central-tax-hindi-2021-bb362c42-9eb8c739f998.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9eb8c739f99833d9b006e8a3cc7b9ee56f7650c3713a9534c692753df5f94142",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "22/2021-Central Tax dated 01.06.2021 View (197 KB) View (468 KB) Seeks to rationalize late fee for delay in filing of return in FORM GSTR-7.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-22-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 22/2021-Central Tax dated 01.06.2021 View (197 KB) View (468 KB) Seeks to rationalize late fee for delay in filing of return in FORM GSTR-7.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-01. 1 of 1 page(s) carry searchable text (1,191 characters). Registered as Notification 22/2021-Central Tax dated 2021-06-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

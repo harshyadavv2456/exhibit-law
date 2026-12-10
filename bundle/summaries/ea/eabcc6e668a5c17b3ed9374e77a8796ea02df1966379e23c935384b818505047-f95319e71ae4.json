@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 164087,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 32,
+  "pages_with_text": 32,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2014/indiabudget-budget2014-2015-ub2014-15-mem-mem1-eabcc6e668a5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FINANCE (No. 2) BILL, 2014 PROVISIONS RELATING TO DIRECT TAXES Introduction The provisions of the Finance (No.2) Bill, 2014 relating to direct taxes seek to amend the Income-tax Act and Finance (No.2) Act, 2004, inter alia, in order to provide for – A. Rates of Income-tax B. Additional Resource Mobilisation Measures C. Measures to Promote Socio-economic Growth D. Relief and Welfare Measures E. Wid",
+ "provenance": {
+  "bytes": 118067,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2014-2015-ub2014-15-mem-mem1",
+  "document_type": "Memorandum explaining Finance Bill provisions (explanatory, not law)",
+  "final_url": "https://www.indiabudget.gov.in/budget2014-2015/ub2014-15/mem/mem1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Explanatory/ancillary budget document; not a statutory instrument.",
+  "path": "documents/official/income-tax/2014/indiabudget-budget2014-2015-ub2014-15-mem-mem1-eabcc6e668a5.pdf",
+  "publication_date": "2014",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "eabcc6e668a5c17b3ed9374e77a8796ea02df1966379e23c935384b818505047",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2014-2015/memo.asp",
+  "title": "Memorandum explaining the provisions in the Finance (No. 2) Bill, 2014",
+  "url": "https://www.indiabudget.gov.in/budget2014-2015/ub2014-15/mem/mem1.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions (explanatory, not law): Memorandum explaining the provisions in the Finance (No. 2) Bill, 2014. Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2014. 32 of 32 page(s) carry searchable text (164,087 characters). Historical reference copy: not the law in force after its consolidation date."
+}

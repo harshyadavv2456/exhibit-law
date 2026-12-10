@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-08T08:19:59Z",
+  "checked_at_ist": "2026-11-08 13:49:59 IST",
+  "main_sha_at_start": "5ca7a5ec443895e6e4c6869adb33eed132f57e75",
+  "main_sha_after_queue_reconciliation": "3aa1699c7d052385211fe5549bcc075557a0829d",
+  "blob_shas_at_start": {
+    "research/download-queue.json": "f2d62d9af8d28c5ce48f780d353509ec1b55d197",
+    "research/download-manifest.json": "e238eb461c60365066294b7d55cb9f8f06e3770e",
+    "research/source-registry.json": "39653a24dadad8e7c6aaedf94bbfd52668545c1a",
+    ".github/workflows/ingest-official-pdfs.yml": "61c0968cde5001f7bba0e2ddeae02926a46642f3"
+  },
+  "queue_after": {
+    "blob_sha": "c338dfded336a934357ed41ee59192ea9ae956ac",
+    "records": 874,
+    "unique_ids": 874,
+    "duplicate_ids": 0,
+    "direct_pdf_urls": 325,
+    "candidate_pdf_urls": 58,
+    "candidate_only_pdf_urls": 53,
+    "no_pdf_url": 496,
+    "utf8_bytes": 3895822,
+    "characters": 3891890
+  },
+  "manifest": {
+    "blob_sha": "e238eb461c60365066294b7d55cb9f8f06e3770e",
+    "records": 2708,
+    "downloaded_status": 2707,
+    "pending_identity_verification": 1,
+    "pdf_records": 2697,
+    "declared_total_bytes": 1816515074,
+    "updated_at_utc": "2026-11-07T14:16:57Z",
+    "last_run_summary_stale": true,
+    "note": "No manifest change is justified because no new PDF binary was ingested. The manifest summary remains stale; do not rewrite it as if a collector run occurred."
+  },
+  "newly_discovered_recent_court_records": [
+    {
+      "document_id": "delhi-hc-cusaa-132-2022-harish-goyal-v-commissioner-customs-2026-11-06",
+      "court": "Delhi High Court",
+      "case_number": "CUSAA 132/2022",
+      "decision_date": "2026-11-06",
+      "official_listing_url": "https://www.delhihighcourt.nic.in/web/",
+      "official_pdf_url": "https://delhihighcourt.nic.in/app/showFileJudgment/75906112026CUSAA1322022_152450.pdf",
+      "text_reader_observation": "Eight-page official-host PDF text identifies the appeal under section 130 of the Customs Act, 1962; substantial question concerned penalty under section 112(b)(i); appeal allowed and penalty/order set aside.",
+      "binary_status": "not downloaded locally; %PDF signature, actual byte count, SHA-256 and LFS pointer not verified",
+      "permission_status": "permission_required_before_reproduction",
+      "permission_evidence_url": "https://delhihighcourt.nic.in/web/term-conditions",
+      "permission_note": "Delhi High Court terms prohibit regular/systematic downloading and storage in a database/retrieval system, and prohibit reproduction or storage on another website without prior written permission. Metadata only; do not archive the PDF pending written permission."
+    },
+    {
+      "document_id": "bombay-hc-itxal-39-2026-everest-kanto-cylinder-v-dcit-2026-11-05",
+      "court": "Bombay High Court",
+      "case_number": "ITXAL/39/2026",
+      "order_date": "2026-11-05",
+      "official_listing_url": "https://bombayhighcourt.gov.in/bhc/front/recentjudgment?page=1",
+      "listing_status": "official recent reported orders/judgments list identifies parties, coram and date; row marked O (Reported Orders), not J (Reported Judgements)",
+      "official_pdf_url": "",
+      "binary_status": "not resolved; no first-page, byte count, SHA-256 or LFS validation",
+      "permission_status": "terms_review_pending",
+      "next_action": "Use the official unified search without bypassing CAPTCHA/access controls; establish reproduction terms before any media archival."
+    }
+  ],
+  "release_sweep": {
+    "window_start_utc": "2026-11-08T07:13:57Z",
+    "window_end_utc": "2026-11-08T08:19:59Z",
+    "new_binding_tax_instruments_published_since_previous_check": 0,
+    "recent_unqueued_court_records_added": 2,
+    "newly_verified_pdf_binaries": 0,
+    "actual_lfs_bytes_uploaded": 0,
+    "observations": {
+      "income_tax": "Notification 141/2026 (published 06-Nov) and Notification 139/2026 (published 03-Nov) remain represented; the 27-Oct Seventh Amendment Rules item is a proposal, not enacted law.",
+      "cbic": "Latest surfaced binding instrument remains Notification 10/2026-Central Tax (Rate), dated 28-Oct; no later CBIC tax instrument confirmed.",
+      "gst_council": "57th-meeting recommendations and FAQs dated 08-Oct remain the latest surfaced substantive materials; recommendations remain nonbinding until implemented.",
+      "dgtr": "Four 08-Nov SETU procedural extension letters were already queued. PTBP and R-134a case-page rows show November 2026 listing dates, but their linked PDFs are dated 09-Sep-2025 and 09-Jul-2025 respectively; retain existing date-conflict records and do not treat as new publications. Soda Ash SGQR final findings are dated November 2026 and already represented by the existing DGTR candidate; Gazette publication 07-Nov is the same instrument, not a second document.",
+      "egazette": "07-Nov Gazette weekly issue candidates remain in the queue; no new Income Tax/CBIC/GST instrument identified. eGazette runner TLS remains untested in this run because no runner-side step executed.",
+      "supreme_court": "06-Nov tax/customs-titled listings remain metadata-only until exact order bodies and official PDF binaries are resolved; no new substantive order body confirmed.",
+      "high_courts": "Delhi CUSAA 132/2022 official PDF text was inspected; Bombay ITXAL/39/2026 official listing was discovered. Both were absent from the live queue and were added metadata-only/permission-gated.",
+      "itat": "06-Nov pronouncement lists surfaced, but no individual substantive tax order body was resolved.",
+      "cestat_gstat": "No new substantive CESTAT/GSTAT order body confirmed."
+    }
+  },
+  "actions": {
+    "workflow_file_sha": "61c0968cde5001f7bba0e2ddeae02926a46642f3",
+    "cron_utc": "21 * * * *",
+    "run_number": 870,
+    "run_id": 42459406390,
+    "latest_attempt": 3,
+    "latest_job_id": 128674451400,
+    "latest_attempt_conclusion": "failure_before_steps",
+    "latest_attempt_steps": 0,
+    "latest_attempt_log_error": "404 BlobNotFound",
+    "collector_attempts": 0,
+    "collector_failures": 0,
+    "note": "The workflow file still has the hourly schedule and discovery-before-ingestion steps. Attempt 3 produced no workflow steps or logs; the exact infrastructure cause is not available. No runner-side source checks occurred."
+  },
+  "protected_lfs_pointer_checks": {
+    "notification_121_2026": {
+      "path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf",
+      "pointer_oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "pointer_size_bytes": 421278,
+      "manifest_oid_and_size_match": true,
+      "binary_rematerialized": false
+    },
+    "dgit_systems_notification_3_2026": {
+      "path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf",
+      "pointer_oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "pointer_size_bytes": 929515,
+      "manifest_oid_and_size_match": true,
+      "binary_rematerialized": false
+    }
+  },
+  "historical_gaps": {
+    "income_tax_acts": "Income-tax Act 1961 original text and amendment history; Income-tax Act 2025 as-enacted text and amendments/commencement history.",
+    "finance_acts": "Year-by-year Finance Acts, Bills and explanatory memoranda.",
+    "rules": "Income-tax Rules 1962/2026, amendments and corrigenda.",
+    "gst_cbic": "CGST/IGST/UTGST/Compensation Acts, post-2017 amendments, Rules, notifications, circulars and orders.",
+    "treaties": "DTAA/TIEA/MoU protocols and amendments.",
+    "courts": "Substantive searchable SC/HC/ITAT/CESTAT/GSTAT decisions; no dedicated High Court discovery step currently appears in the workflow.",
+    "gstat_naa": "NAA/GSTAT page 14 remains inaccessible; no unverified catalogue entries inferred.",
+    "integrity": "The unmanifested ordinary Git Finance Act 2025 PDF path remains an archive-hygiene exception pending binary signature/hash reconciliation."
+  },
+  "repository_write_summary": {
+    "queue_candidate_additions": 2,
+    "queue_counter_reconciliation": true,
+    "manifest_changed": false,
+    "media_changed": false,
+    "queue_integrity_reconciliation": true,
+    "queue_integrity_reconciliation_commit_sha": "d6762ad051f4fe3032c93fe6f731e89f85704825",
+    "final_queue_attempt_metadata_reconciled": true,
+    "final_queue_attempt_metadata_commit_sha": "3aa1699c7d052385211fe5549bcc075557a0829d"
+  },
+  "main_sha_after_queue_updates": "3aa1699c7d052385211fe5549bcc075557a0829d"
+}

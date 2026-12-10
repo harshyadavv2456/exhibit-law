@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4126,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2020/cbic-adv-iv-04-477fb3ee-9737cecb7c90.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 OFFICE OF THE ADDITIONAL DIRECTOR GENERAL (SYSTEMS) [ADDRESS-1] Phone Number: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in F. No. IV (04)/10/2020-Sys (W) Date: 23.06.2020 To, 1. The Principal Commissioner of Customs, Airport and Air Cargo Complex, Air India Sats, AIR Freight Terminal, Kempegowda, [ADDRESS-2] 2. The Commissioner of Customs, ACC(Export), New Custom House, [ADDRESS-3]",
+ "provenance": {
+  "bytes": 425311,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-adv-iv-04-477fb3ee",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2020/Adv-IV(04).pdf",
+  "path": "documents/official/official-law/2020/cbic-adv-iv-04-477fb3ee-9737cecb7c90.pdf",
+  "publication_date": "2020-06-23",
+  "sha256": "9737cecb7c90f124220b32450c5042e3f0bddc2dd0416e7a53d9a802fb9df99b",
+  "title": "Advisory for ECCS Migration to CBIC Data Centres",
+  "url": "https://courier.cbic.gov.in/advisory/2020/Adv-IV(04).pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: Advisory for ECCS Migration to CBIC Data Centres. Published 2020-06-23. 2 of 2 page(s) carry searchable text (4,126 characters)."
+}

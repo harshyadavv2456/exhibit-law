@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3471,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-7-07f24013-da96009367dd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Proposed FORM 7 is the statutory application through which a sponsor seeks prior approval of a scientific research programme for the purposes of section 45(3)(c) of the Income-tax Act, 2025. The form establishes a pre-approval, programme-specific framework ensuring that tax incentives are extended only to genuine scientific research subjected to institutional scrutiny and post-approval monitoring.",
+ "provenance": {
+  "bytes": 158768,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-7-07f24013",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-7",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-7-07f24013-da96009367dd.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "da96009367dd4d6f9239586cab16b37f3c8e1e4f87ab3377c4cf0e307a58f2c8",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "7 3CG Application for approval of scientific research programme under section 45(3)(c) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-7"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 7 3CG Application for approval of scientific research programme under section 45(3)(c) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,471 characters). Historical reference copy: not the law in force after its consolidation date."
+}

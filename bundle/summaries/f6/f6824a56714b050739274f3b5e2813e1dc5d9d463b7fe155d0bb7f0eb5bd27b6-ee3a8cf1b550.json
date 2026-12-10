@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 128704,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 51,
+  "pages_with_text": 51,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/forms/income-tax/validation-rules/2026/efiling-cbdt-e-filing-itr-7-validation-rules-v-1-0-ay26-27-f6824a56714b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project ITR 7 – Validation Rules for AY 2026-27 Version 1.0 09th July 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 578951,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-cbdt-e-filing-itr-7-validation-rules-v-1-0-ay26-27",
+  "document_type": "form-validation-rules",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/CBDT_e-Filing_ITR-7_Validation%2BRules_V%201.0_AY26-27.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official e-filing technical documentation for return/form preparation (AY 2026-27 unless stated). Not law; governs portal validation/schema.",
+  "path": "documents/official/forms/income-tax/validation-rules/2026/efiling-cbdt-e-filing-itr-7-validation-rules-v-1-0-ay26-27-f6824a56714b.pdf",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department e-Filing portal (incometax.gov.in), CBDT",
+  "sha256": "f6824a56714b050739274f3b5e2813e1dc5d9d463b7fe155d0bb7f0eb5bd27b6",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+  "title": "CBDT e-Filing validation rules: CBDT_e-Filing_ITR-7_Validation_Rules_V_1.0_AY26-27.pdf",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/CBDT_e-Filing_ITR-7_Validation%2BRules_V%201.0_AY26-27.pdf"
+ },
+ "schema": 1,
+ "summary": "Form-validation-rules: CBDT e-Filing validation rules: CBDT_e-Filing_ITR-7_Validation_Rules_V_1.0_AY26-27.pdf. Issued by Income Tax Department e-Filing portal (incometax.gov.in), CBDT. Published 2026. 51 of 51 page(s) carry searchable text (128,704 characters)."
+}

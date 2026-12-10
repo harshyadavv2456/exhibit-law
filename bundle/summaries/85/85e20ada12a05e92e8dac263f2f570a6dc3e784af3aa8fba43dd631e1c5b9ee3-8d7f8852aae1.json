@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 21543,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/email-faq-1-85e20ada12a0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Email FAQs -I The emails were received by the GST Policy Wing from various sources and were scrutinized and developed into short FAQs . It should be noted that the emails received or the replies quoted are only for educational and guidance purposes and do not hold any legal validity. S.No. Query Reply Composition Whether a person can avail the composition Renting is a service and supplier of servi",
+ "provenance": {
+  "bytes": 580310,
+  "collection_permission": "public_official_document",
+  "document_id": "email-faq-1",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/email-faq-1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/email-faq-1-85e20ada12a0.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "85e20ada12a05e92e8dac263f2f570a6dc3e784af3aa8fba43dd631e1c5b9ee3",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST e-mail FAQs FAQ-I",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/email-faq-1.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST e-mail FAQs FAQ-I. Issued by GST Council Secretariat / CBIC. 8 of 8 page(s) carry searchable text (21,543 characters). Historical reference copy: not the law in force after its consolidation date."
+}

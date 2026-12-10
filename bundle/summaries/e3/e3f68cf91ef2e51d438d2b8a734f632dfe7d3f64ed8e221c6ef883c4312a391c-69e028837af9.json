@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2212,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/cbic-rod-4-central-tax-56975d31-e3f68cf91ef2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (ii)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Order No. 04/2018-Central Tax New Delhi, the 31st December, 2018 S.O.(E). --- WHEREAS, sub-section (4) of section 52 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereafter in this ",
+ "provenance": {
+  "bytes": 117152,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-rod-4-central-tax-56975d31",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD-4-Central-Tax.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-rod-4-central-tax-56975d31-e3f68cf91ef2.pdf",
+  "publication_date": "2018-12-31",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e3f68cf91ef2e51d438d2b8a734f632dfe7d3f64ed8e221c6ef883c4312a391c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Order-04/2018-Central Tax View (119 KB) View (637 KB) 31-12-2018 Seeks to extend the due date for furnishing the statement in FORM GSTR-8 by e-commerce companies for the months of October to December, 2018 till 31.01.2019.",
+  "url": "https://cbic-gst.gov.in/pdf/ROD-4-Central-Tax.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Order-04/2018-Central Tax View (119 KB) View (637 KB) 31-12-2018 Seeks to extend the due date for furnishing the statement in FORM GSTR-8 by e-commerce companies for the months of October to December, 2018 till 31.01.2019.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-12-31. 1 of 1 page(s) carry searchable text (2,212 characters). Historical reference copy: not the law in force after its consolidation date."
+}

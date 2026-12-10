@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 30527,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/labour/2026/epfo-wage-ceiling-faq-2026-47c22e56faaf.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India",
+ "opening_text": "FREQUENTLY ASKED QUESTIONS (FAQs) Revision of EPFO Statutory Wage Ceiling From ₹15,000 per month to ₹25,000 per month Notification Effective Date Revised Wage Ceiling Earlier Wage Ceiling S.O. 5109(E) dated 17 September 2026 17 September 2026 ₹25,000 per month ₹15,000 per month Q1. What is the wage ceiling under EPFO? Answer: The wage ceiling under EPFO is the maximum monthly wage taken into accou",
+ "provenance": {
+  "bytes": 347156,
+  "collection_permission": "public_official_document",
+  "document_id": "epfo-wage-ceiling-faq-2026",
+  "document_type": "faq",
+  "final_url": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2026/09/EPFO_Wage_Ceiling_FAQs.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/labour/2026/epfo-wage-ceiling-faq-2026-47c22e56faaf.pdf",
+  "publication_date": "2026",
+  "publisher": "Employees' Provident Fund Organisation",
+  "sha256": "47c22e56faaf6735bb8bd0b70db502e2f86efd4adb654cc4593ff85be6eb1052",
+  "source_page_url": "https://pmvbry-cdn.epfindia.gov.in/",
+  "title": "EPFO FAQs: Revision of statutory wage ceiling from Rs 15,000 to Rs 25,000 (S.O. 5109(E), 17 Sep 2026)",
+  "url": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2026/09/EPFO_Wage_Ceiling_FAQs.pdf"
+ },
+ "schema": 1,
+ "summary": "Faq: EPFO FAQs: Revision of statutory wage ceiling from Rs 15,000 to Rs 25,000 (S.O. 5109(E), 17 Sep 2026). Issued by Employees' Provident Fund Organisation. Published 2026. 13 of 13 page(s) carry searchable text (30,527 characters)."
+}

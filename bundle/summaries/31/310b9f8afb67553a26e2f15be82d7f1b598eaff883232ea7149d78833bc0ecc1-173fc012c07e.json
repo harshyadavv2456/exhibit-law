@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3690,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.23/23/2017-GST F. No. 349/58/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, dated 21st December, 2017 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/Sir, Subject",
+ "provenance": {
+  "bytes": 282496,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-310b9f8afb67553a",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_23_Accounts.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/1c9495d2a0f7/310b9f8afb67553a_Circular_23_Accounts.pdf",
+  "sha256": "310b9f8afb67553a26e2f15be82d7f1b598eaff883232ea7149d78833bc0ecc1",
+  "title": "Circular_23_Accounts",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_23_Accounts.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_23_Accounts. 2 of 2 page(s) carry searchable text (3,690 characters)."
+}

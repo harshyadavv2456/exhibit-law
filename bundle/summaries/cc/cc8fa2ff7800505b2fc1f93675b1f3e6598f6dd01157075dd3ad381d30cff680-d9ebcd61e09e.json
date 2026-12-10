@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 970,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-09-04",
+  "kind": "Notification",
+  "note": "issued 2018-09-04",
+  "number": "42/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notification-42-2018-central-tax-english-26835ec1-cc8fa2ff7800.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs Notification No.42/2018 – Central Tax New Delhi, the 4th September 2018 G.S.R. …..(E).- In pursuance of section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017) and clause (b) of sub -",
+ "provenance": {
+  "bytes": 124354,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-42-2018-central-tax-english-26835ec1",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-42-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notification-42-2018-central-tax-english-26835ec1-cc8fa2ff7800.pdf",
+  "publication_date": "2018-09-04",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "cc8fa2ff7800505b2fc1f93675b1f3e6598f6dd01157075dd3ad381d30cff680",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "42/2018-Central Tax ,dt. 04-09-2018 View (122 KB) देखें (78 KB) Seeks to extend the time limit for making the declaration in FORM GST ITC-01 for specified classes of taxpayers",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-42-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 42/2018-Central Tax ,dt. 04-09-2018 View (122 KB) देखें (78 KB) Seeks to extend the time limit for making the declaration in FORM GST ITC-01 for specified classes of taxpayers. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-09-04. 1 of 1 page(s) carry searchable text (970 characters). Registered as Notification 42/2018-Central Tax dated 2018-09-04; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

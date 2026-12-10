@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2732,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/companies/2020/egazette-caro-2020-223784-c057dfd5503a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6178 GI/2020 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY कारपोरेट कायय मंत्रालय ओदि नई ददल्ली, 17 ददसम् बर, 2020 का.आ. 4588(अ).—क ें द्रीय सरकार, क ं पनी अजधजनयम, 2013 (2013 का 18) की धारा 143 की उप-धारा (11) द्वारा प्रदत्त िजियों ",
+ "provenance": {
+  "bytes": 1438392,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-caro-2020-223784",
+  "document_type": "order",
+  "final_url": "https://egazette.gov.in/WriteReadData/2020/223784.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/companies/2020/egazette-caro-2020-223784-c057dfd5503a.pdf",
+  "publication_date": "2020",
+  "publisher": "Ministry of Corporate Affairs (Gazette of India)",
+  "sha256": "c057dfd5503ad88049dc0b3ba22818a66721c04237b91550193a159446d8e219",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Companies (Auditor's Report) Second Amendment Order, 2020 (S.O. 4588(E), 17 December 2020): CARO 2020 applies from 1 April 2021",
+  "url": "https://egazette.gov.in/WriteReadData/2020/223784.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: Companies (Auditor's Report) Second Amendment Order, 2020 (S.O. 4588(E), 17 December 2020): CARO 2020 applies from 1 April 2021. Issued by Ministry of Corporate Affairs (Gazette of India). Published 2020. 2 of 2 page(s) carry searchable text (2,732 characters)."
+}

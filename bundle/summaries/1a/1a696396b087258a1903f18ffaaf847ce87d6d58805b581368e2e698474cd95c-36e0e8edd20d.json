@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2021/cgst-circular-158-14-2021-1a696396b087.pdf",
+   "target_date": "2021-08-29",
+   "target_number": "34/2021-Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-34-central-tax-hindi-2021-8878dbe2-08c932c574fe.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9475,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-09-06",
+  "kind": "Circular",
+  "note": "issued 2021-09-06",
+  "number": "158/14/2021-GST",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-158-14-2021-1a696396b087.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 158/14/2021-GST Page 1 of 5 File No. CBIC-20006/17/2021-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, dated the 6th September, 2021 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / D",
+ "provenance": {
+  "bytes": 135822,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-158-14-2021",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20158_14_2021_gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-158-14-2021-1a696396b087.pdf",
+  "publication_date": "2021-09-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "1a696396b087258a1903f18ffaaf847ce87d6d58805b581368e2e698474cd95c",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 158/14/2021-GST dated 2021-09-06 — Clarification regarding extension of time limit to apply for revocation of cancellation of registration in view of Notification No. 34/2021-Central Tax dated 29th August, 2021",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20158_14_2021_gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 158/14/2021-GST dated 2021-09-06 — Clarification regarding extension of time limit to apply for revocation of cancellation of registration in view of Notification No. 34/2021-Central Tax dated 29th August, 2021. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2021-09-06. 5 of 5 page(s) carry searchable text (9,475 characters). Registered as Circular 158/14/2021-GST dated 2021-09-06; status: issued_instrument. It amends 34/2021-Central Tax of 2021-08-29. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 375426,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 143,
+  "pages_with_text": 141,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cgst-rules-2017-part-a-895f8a608dd7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Goods and Services Tax (CGST) Rules, 2017 Part – A (Rules) Notified vide Notification No. 3 /2017 -Central Tax (Dated 19 th June 2017) and further as amended by Notification No. 7/2017 -Central Tax (Dated 27 th June 2017), Notification No. 10/2017 -Central Tax (Dated 28 th June 2017), Notification No. 15/2017-Central Tax (Dated 1 st July 2017), Notification No. 17/2017 -Central Tax (Dated ",
+ "provenance": {
+  "bytes": 1761403,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-rules-2017-part-a",
+  "document_type": "Rules",
+  "final_url": "https://cbic-gst.gov.in/pdf/CGST-Rules-2017-Part-A-Rules.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official CBIC-hosted reference text of CGST Rules, 2017 (Part A). Convenience compilation; must be read with subsequent amending notifications. Distinct from historical early copies already archived.",
+  "path": "documents/official/gst/2026/cgst-rules-2017-part-a-895f8a608dd7.pdf",
+  "publisher": "CBIC, Government of India",
+  "sha256": "895f8a608dd7b4b5d8e5bb95ff11c4c99051b85b4f6c486804abd96ef17d672a",
+  "source_page_url": "https://cbic-gst.gov.in/",
+  "title": "Central Goods and Services Tax Rules, 2017 — Part A (Rules)",
+  "url": "https://cbic-gst.gov.in/pdf/CGST-Rules-2017-Part-A-Rules.pdf"
+ },
+ "schema": 1,
+ "summary": "Rules: Central Goods and Services Tax Rules, 2017 — Part A (Rules). Issued by CBIC, Government of India. 141 of 143 page(s) carry searchable text (375,426 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8511,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-06-26",
+  "kind": "Circular",
+  "note": "issued 2024-06-26",
+  "number": "217/11/2024-GST",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-217-11-2024-7a9a6862326b.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Circular No. 217/11/2024-GST F. No. CBIC-20001/4/2024-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** North Block, New Delhi Dated the 26thJune, 2024 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General",
+ "provenance": {
+  "bytes": 134746,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-217-11-2024",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-217-11-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-217-11-2024-7a9a6862326b.pdf",
+  "publication_date": "2024-06-26",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "7a9a6862326bd8a86d3e6e3cb6d5b3265ee1ded8a46d512b891b97afbf2275e4",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 217/11/2024-GST dated 2024-06-26 — Entitlement of ITC by the insurance companies on the expenses incurred for repair of motor vehicles in case of reimbursement mode of insurance claim settlement.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-217-11-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 217/11/2024-GST dated 2024-06-26 — Entitlement of ITC by the insurance companies on the expenses incurred for repair of motor vehicles in case of reimbursement mode of insurance claim settlement.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2024-06-26. 5 of 5 page(s) carry searchable text (8,511 characters). Registered as Circular 217/11/2024-GST dated 2024-06-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

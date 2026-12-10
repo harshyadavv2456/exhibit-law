@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5683,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-19012024-251493-9a964f8f4f7f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "478 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 19 िनिरी, 2024 का.आ. 311(अ).—क ें द्रीय सरकार की यह राय है दक श्री एस. सरथ, आयकर अजधकारी (से",
+ "provenance": {
+  "bytes": 1161529,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-19012024-251493",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/251493.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-19012024-251493-9a964f8f4f7f.pdf",
+  "publication_date": "19-Jan-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "9a964f8f4f7f4c7d21249ada91c77917e755f99eb65ccdc8c3f71b317c7159b2",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification No 12 of 2024 in exercise of the power conferred by section 4 of the Departmental Inquiries (Enforcement of Attendance of Witnesses and Production of Documents) Act 1972",
+  "url": "https://egazette.gov.in/WriteReadData/2024/251493.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification No 12 of 2024 in exercise of the power conferred by section 4 of the Departmental Inquiries (Enforcement of Attendance of Witnesses and Production of Documents) Act 1972. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 19-Jan-2024. 2 of 2 page(s) carry searchable text (5,683 characters). Historical reference copy: not the law in force after its consolidation date."
+}

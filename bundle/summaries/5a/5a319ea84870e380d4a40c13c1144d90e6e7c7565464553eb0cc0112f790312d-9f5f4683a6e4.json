@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10834,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-notification-120-2026-fourth-amendment-rules-5a319ea84870.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 17th September, 2026 INCOME-TAX G.S.R. 822(E).— In exercise of the powers conferred by section 533 read with sections 262, 273, 413, 514 and 515 of the Income-tax Act, 2025 (30 of 2025), the Central Board of Direct Taxes hereby makes the",
+ "provenance": {
+  "bytes": 329260,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-notification-120-2026-fourth-amendment-rules",
+  "document_type": "Notification / Rules amendment",
+  "effective_date": "Rules 2–4 deemed effective 2026-04-01; rules 5–8 effective on Gazette publication 2026-09-17",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-120-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official CBDT notification dated 17 September 2026 amending the Income-tax Rules, 2026. Among other changes, substitutes Forms 169 and 171 and extends the specified registration deadlines in rules 246(4) and 256(4) from 30 September 2026 to 31 March 2027. Effective-date clauses differ between rules 2–4 and rules 5–8; preserve the notification's exact commencement clause.",
+  "path": "documents/official/income-tax/2026/income-tax-notification-120-2026-fourth-amendment-rules-5a319ea84870.pdf",
+  "publication_date": "2026-09-17",
+  "publisher": "Central Board of Direct Taxes, Department of Revenue, Ministry of Finance, Government of India",
+  "sha256": "5a319ea84870e380d4a40c13c1144d90e6e7c7565464553eb0cc0112f790312d",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/?mobile-app=1",
+  "title": "Notification No. 120/2026 (G.S.R. 822(E)) — Income-tax (Fourth Amendment) Rules, 2026",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-120-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification / Rules amendment: Notification No. 120/2026 (G.S.R. 822(E)) — Income-tax (Fourth Amendment) Rules, 2026. Issued by Central Board of Direct Taxes, Department of Revenue, Ministry of Finance, Government of India. Published 2026-09-17, effective Rules 2–4 deemed effective 2026-04-01; rules 5–8 effective on Gazette publication 2026-09-17. 5 of 5 page(s) carry searchable text (10,834 characters)."
+}

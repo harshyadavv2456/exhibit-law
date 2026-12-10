@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2275,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-press-release-indian-advance-pricing-agreement-regime-moves-4-9-2017-ac9883ce-4fa78b16c1ff.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 04th September, 2017. PRESS RELEASE Indian Advance Pricing Agreement regime moves forward with signing of four APAs by CBDT in August, 2017 The Central Board of Direct Taxes (CBDT) has entered into 4 more Advance Pricing Agreements (APAs) during August, 2017. Out of these 4 Agreements, 3 are Unil",
+ "provenance": {
+  "bytes": 170828,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-indian-advance-pricing-agreement-regime-moves-4-9-2017-ac9883ce",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Indian-Advance-Pricing-Agreement-regime-moves-4-9-2017.pdf/3d1093d0-18c3-08d1-84a9-7d4b8d81e0ab",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-press-release-indian-advance-pricing-agreement-regime-moves-4-9-2017-ac9883ce-4fa78b16c1ff.pdf",
+  "publication_date": "2017-09-04",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "4fa78b16c1ff7fcb72847ecade7306f3e47d2fc5ddfcc6e949b42d78994f38e5",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=comprehensive agreement)",
+  "title": "Press-Release-Indian-Advance-Pricing-Agreement-regime-moves-4-9-2017.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Indian-Advance-Pricing-Agreement-regime-moves-4-9-2017.pdf/3d1093d0-18c3-08d1-84a9-7d4b8d81e0ab"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-Release-Indian-Advance-Pricing-Agreement-regime-moves-4-9-2017.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2017-09-04. 1 of 1 page(s) carry searchable text (2,275 characters). Historical reference copy: not the law in force after its consolidation date."
+}

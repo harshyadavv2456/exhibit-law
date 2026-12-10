@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5282,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-15-2014-8bb447af-7ed8365217df.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULARNO.-15/2014 F.No.133/50/2014-TPL Government of India Ministry of Finance Department of Revenue (Central Board of Direct Taxes) --------- New Delhi, the 17th October, 2014 Sub: Approval of long term bonds and rate of interest fo r the purpose of Section 194LC of the Income-tax Act, 1961-regarding. … Section 194LC of the Income-tax Act, 1961, introduced by the Finance Act 2012, provided for ",
+ "provenance": {
+  "bytes": 27375,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-15-2014-8bb447af",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR_15_2014.pdf/ad10f316-1275-72f5-5ee6-28a18103a92e",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-15-2014-8bb447af-7ed8365217df.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7ed8365217df6e7a2413eab3a9393f70632090758449f2012bfddf5dea9cdffe",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR_15_2014.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR_15_2014.pdf/ad10f316-1275-72f5-5ee6-28a18103a92e"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CIRCULAR_15_2014.pdf. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (5,282 characters). Historical reference copy: not the law in force after its consolidation date."
+}

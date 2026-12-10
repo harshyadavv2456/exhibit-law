@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 133146,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 117,
+  "pages_with_text": 117,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/undated/gstcouncil-press-release-press-information-bureau-0-fd560707-2b596a6fcc58.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Ministry of Finance Recommendations of the 56th Meeting of the GST Council held at New Delhi, today Posted On : 03 SEP 2025 10 : 39PM by PIB Delhi Next-generation GST reforms, as announced by Prime Minister Shri Narendra Modi from the ramparts of Red Fort on 15th August 2025, represent a strategic, principled, and citizen-centric evolution of a landmark tax framework, which will enhance the qualit",
+ "provenance": {
+  "bytes": 426271,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host gstcouncil.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstcouncil-press-release-press-information-bureau-0-fd560707",
+  "document_type": "GST Council recommendations/press release (nonbinding until implemented by law)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau_0.pdf",
+  "path": "documents/official/gst/undated/gstcouncil-press-release-press-information-bureau-0-fd560707-2b596a6fcc58.pdf",
+  "sha256": "2b596a6fcc583922fb31b4a601e0e905d84fd1edf20e0fcf77dce6ab82585484",
+  "title": "Recommendations of the 56th Meeting of the GST Council held at New Delhi",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau_0.pdf"
+ },
+ "schema": 1,
+ "summary": "GST Council recommendations/press release (nonbinding until implemented by law): Recommendations of the 56th Meeting of the GST Council held at New Delhi. 117 of 117 page(s) carry searchable text (133,146 characters)."
+}

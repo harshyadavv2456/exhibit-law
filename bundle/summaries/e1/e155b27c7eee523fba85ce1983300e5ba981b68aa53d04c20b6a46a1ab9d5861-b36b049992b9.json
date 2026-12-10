@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3517,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-corrigendum-62-2026-gsr-267-e-e155b27c7eee.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] 8 अल्पकाजलक पूंिीगत लाभ की प्रक ृ जत में आय/हाजन का हस्ट्तांतरण, (अनुसूची पीटीआई भरें) (क8क + क 8क + क8ग ) क 8 (iv) पृष्ठ संख्या 68 पर, अनुसूची-सीिी में, पंजि ख9 क े अंतगडत, एक उप-पंजि 'क' को हटा दिया िाएगा। (v) पृष्ठ संख्या 70 पर, अनुसूची-सीिी में, पंजि ई में, अक्षर और अंक \"ख1 2क\" को \"ख11क\" से प्रजतस्ट्र्ाजपत दकया िाएगा। (vi) पृष्ठ संख्या",
+ "provenance": {
+  "bytes": 339372,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-corrigendum-62-2026-gsr-267-e",
+  "document_type": "Corrigendum",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-62-2026-1-pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official corrigendum to G.S.R. 231(E) dated 30 March 2026; source text refers to legacy Income-tax Rules, 1962 and ITR schedules. Preserve with the instrument it corrects.",
+  "path": "documents/official/income-tax/2026/income-tax-corrigendum-62-2026-gsr-267-e-e155b27c7eee.pdf",
+  "publication_date": "2026-04-10",
+  "publisher": "CBDT, Department of Revenue, Ministry of Finance, Government of India",
+  "sha256": "e155b27c7eee523fba85ce1983300e5ba981b68aa53d04c20b6a46a1ab9d5861",
+  "source_page_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-62-2026-1-pdf",
+  "title": "Corrigendum Notification No. 62/2026 — G.S.R. 267(E), dated 10 April 2026",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-62-2026-1-pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigendum: Corrigendum Notification No. 62/2026 — G.S.R. 267(E), dated 10 April 2026. Issued by CBDT, Department of Revenue, Ministry of Finance, Government of India. Published 2026-04-10. 2 of 2 page(s) carry searchable text (3,517 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1697,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-notification-133-2026-appeals-hierarchy-be6fe4e04e59.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 30th September, 2026 (INCOME TAX) S.0. 5368(E).— In exercise of the powers conferred by section 238 of the Income-tax Act, 2025, the Central Board of Direct Taxes hereby makes the following further amendments to the Notification of the Government of India, Ministry of Finance, Department of Reve",
+ "provenance": {
+  "bytes": 253145,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-notification-133-2026-appeals-hierarchy",
+  "document_type": "Notification",
+  "effective_date": "From publication in the Official Gazette",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-133-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Income Tax Department e-Filing portal PDF. S.O. 5368(E), dated 2026-09-30, issued under section 238 of the Income-tax Act, 2025; amends the 1988 notification concerning the administrative subordination of Joint Commissioners (Appeals) and Additional Commissioners (Appeals). PDF content was read from the official PDF result; actual bytes, signature, size and SHA-256 must be independently validated by the ingestion workflow before archival.",
+  "path": "documents/official/income-tax/2026/income-tax-notification-133-2026-appeals-hierarchy-be6fe4e04e59.pdf",
+  "publication_date": "2026-09-30",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "be6fe4e04e59bd725bd9d2762dfd87124d69b4d0f383645b431ca4029bb31c26",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 133/2026, S.O. 5368(E) — amendment to the 1988 notification governing JCIT(A)/Addl. CIT(A) hierarchy",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-133-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 133/2026, S.O. 5368(E) — amendment to the 1988 notification governing JCIT(A)/Addl. CIT(A) hierarchy. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2026-09-30, effective From publication in the Official Gazette. 1 of 1 page(s) carry searchable text (1,697 characters)."
+}

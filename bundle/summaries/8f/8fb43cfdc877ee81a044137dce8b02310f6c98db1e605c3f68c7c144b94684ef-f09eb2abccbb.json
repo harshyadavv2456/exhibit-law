@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 49649,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 18,
+  "pages_with_text": 18,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2019/indiabudget-budget2019-20-i-ub2019-20-fb-bill-8fb43cfdc877.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 5 OF 2019 THE FINANCE BILL, 2019 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 106760,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2019-20-i-ub2019-20-fb-bill",
+  "document_type": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act)",
+  "final_url": "https://www.indiabudget.gov.in/budget2019-20(I)/ub2019-20/fb/bill.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Introduced Bill text, not the enacted Finance Act; provisions may have been amended before enactment. The enacted Finance Act (Gazette/India Code) remains a separate gap.",
+  "path": "documents/official/income-tax/2019/indiabudget-budget2019-20-i-ub2019-20-fb-bill-8fb43cfdc877.pdf",
+  "publication_date": "2019",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "8fb43cfdc877ee81a044137dce8b02310f6c98db1e605c3f68c7c144b94684ef",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2019-20(I)/bill.asp",
+  "title": "The Finance Bill, 2019 (Bill No. 5 of 2019) as introduced in Lok Sabha (interim budget)",
+  "url": "https://www.indiabudget.gov.in/budget2019-20(I)/ub2019-20/fb/bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act): The Finance Bill, 2019 (Bill No. 5 of 2019) as introduced in Lok Sabha (interim budget). Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2019. 18 of 18 page(s) carry searchable text (49,649 characters). Historical reference copy: not the law in force after its consolidation date."
+}

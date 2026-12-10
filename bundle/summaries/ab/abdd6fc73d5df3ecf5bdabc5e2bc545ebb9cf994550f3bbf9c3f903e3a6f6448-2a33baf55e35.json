@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3401,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत क े याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (ii) भें प्रकाशनाथथ] बायत सयकाय वित्त भंत्रारम (याजस्ि विबाग) क े न्द्रीम अप्रत्मऺ कय औय सीभाशुल्क फोडथ अधधसूचना सं. 09/2019 - क े न्द्रीम कय नई ददल्री, 03 ददसंफय, 2019 का.आ.....(अ).- क े न्द्रीम भार औय सेिा कय अधधधनमभ, 2017 (2017 का 12) (जजसे इस आदेश भें इसके ऩश्चात् उक्त अधधधनमभ कहा गमा है) की धाया 112 की उऩधाया (1) भें मह उऩफंधधत है दक इस इस अधधधन",
+ "provenance": {
+  "bytes": 466733,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-abdd6fc73d5df3ec",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/RoD-GST-Appellate-Tribunal-HINDI.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/8839378bee7c/abdd6fc73d5df3ec_RoD-GST-Appellate-Tribunal-HINDI.pdf",
+  "sha256": "abdd6fc73d5df3ecf5bdabc5e2bc545ebb9cf994550f3bbf9c3f903e3a6f6448",
+  "title": "RoD-GST-Appellate-Tribunal-HINDI",
+  "url": "https://cbic-gst.gov.in/pdf/RoD-GST-Appellate-Tribunal-HINDI.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: RoD-GST-Appellate-Tribunal-HINDI. 2 of 2 page(s) carry searchable text (3,401 characters)."
+}

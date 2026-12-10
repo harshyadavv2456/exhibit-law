@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3203,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2020/cbdt-notification-32-2020-cost-inflation-index-fy-2020-21-f9fc76a9d100.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2562 GI/2020 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. NO. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई ददल्ली 12 िून, 2020 आय-कर का.आ. 18 79(अ).—क े न्‍द द्रीय सरकार , आय-कर अजधजनयम , 1961 (1961 का 43) ",
+ "provenance": {
+  "bytes": 1713316,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-32-2020-cost-inflation-index-fy-2020-21",
+  "document_type": "notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2020/219919.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "CII under s.48 Explanation (v), IT Act 1961. Downloaded from the official eGazette on 2026-12-06T19:46:21Z; verified %PDF- header, 1713316 bytes, SHA-256 f9fc76a9d100199d6aafe5807f619700d5b852c76dc2ef1a14c3b985dbabd9c8; first-page identity read (S.O. and table rows).",
+  "path": "documents/official/notifications/income-tax/2020/cbdt-notification-32-2020-cost-inflation-index-fy-2020-21-f9fc76a9d100.pdf",
+  "publication_date": "2020-06-12",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "f9fc76a9d100199d6aafe5807f619700d5b852c76dc2ef1a14c3b985dbabd9c8",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "CBDT Notification No. 32/2020 (S.O. 1879(E), 12 June 2020) — Cost Inflation Index for FY 2020-21",
+  "url": "https://egazette.gov.in/WriteReadData/2020/219919.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 32/2020 (S.O. 1879(E), 12 June 2020) — Cost Inflation Index for FY 2020-21. Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2020-06-12. 2 of 2 page(s) carry searchable text (3,203 characters)."
+}

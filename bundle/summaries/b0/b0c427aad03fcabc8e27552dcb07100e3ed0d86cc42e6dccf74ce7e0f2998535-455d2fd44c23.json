@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11540,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 40,
+  "pages_with_text": 39,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "File No: DGSYS/APP/CZU/RGMO/1/2025-ACES/GST O/o-ADG-DGS-ZU-CHENNAI-Part(1) Date: as e-signed ADVISORY No. 06/2026 – Procedure for filing HSNS Returns in Form HSNS RET-01 Sub: HSNS Cess - HSNS Returns Filing Procedure on CBIC Taxpayer’s portal – Regarding. ***** Attention is invited to The Health Security se National Security Cess (HSNS Cess) Act, 2025 notified on 16.12.2025 and introduced with eff",
+ "provenance": {
+  "bytes": 4739816,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-b0c427aad03fcabc",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/AdvisoryNo.06of2026dated12.03.26onfilingofHSNSReturns_RET-01.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c2e17d7cf85d/b0c427aad03fcabc_AdvisoryNo.06of2026dated12.03.26onfilingofHSNSReturns_RET-01.pdf",
+  "sha256": "b0c427aad03fcabc8e27552dcb07100e3ed0d86cc42e6dccf74ce7e0f2998535",
+  "title": "AdvisoryNo.06of2026dated12.03.26onfilingofHSNSReturns_RET-01",
+  "url": "https://cbic-gst.gov.in/pdf/AdvisoryNo.06of2026dated12.03.26onfilingofHSNSReturns_RET-01.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: AdvisoryNo.06of2026dated12.03.26onfilingofHSNSReturns_RET-01. 39 of 40 page(s) carry searchable text (11,540 characters)."
+}

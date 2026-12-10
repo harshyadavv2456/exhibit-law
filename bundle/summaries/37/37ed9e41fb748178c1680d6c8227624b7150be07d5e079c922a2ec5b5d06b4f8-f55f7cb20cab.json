@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11391,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 37,
+  "pages_with_text": 37,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "ADVISORY NO. 08/2026 – Central Excise Amendment Declaration Filing Procedure Sub: Filing Procedure of Central Excise Amendment Declaration in Form CE DEC-01 for Central Excise Taxpayers –Regarding ***** Attention is invited to Chewing Tobacco, Jarda Scented Tobacco and Gutkha Packing Machines (Capacity Determination and Collection of Duty) Rules, 2025 (hereinafter referred as ‘The Rules’) issued v",
+ "provenance": {
+  "bytes": 4120956,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-37ed9e41fb748178",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/AdvisoryNo 08 of 2026_CE Declaration_Change _Addition_disposal of machines.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/9e0d5e7471e6/37ed9e41fb748178_Please_Click_here_for_Advisory.pdf",
+  "sha256": "37ed9e41fb748178c1680d6c8227624b7150be07d5e079c922a2ec5b5d06b4f8",
+  "title": "Please Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/AdvisoryNo 08 of 2026_CE Declaration_Change _Addition_disposal of machines.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Please Click here for Advisory.. 37 of 37 page(s) carry searchable text (11,391 characters)."
+}

@@ -1,0 +1,59 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2017/cbic-notfctn-37-central-tax-english-8061fe7b-271124b37ac7.pdf",
+   "target_date": "2017-07-07",
+   "target_number": "16/2017- Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-16-central-tax-english-013881f0-6484684e0183.pdf"
+  },
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/circulars/2017/cgst-circular-8-08-2017-f08359dbd6dc.pdf",
+   "target_date": "2017-07-07",
+   "target_number": "16/2017 – Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-16-central-tax-english-013881f0-6484684e0183.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1895,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-07-07",
+  "kind": "Notification",
+  "note": "amended or superseded by 2 later instrument(s) in the archive",
+  "number": "16/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-16-central-tax-english-013881f0-6484684e0183.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUBSECTION (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 16/2017 – Central Tax New Delhi, the 7th July, 2017 G.S.R… ( )E.:- In exercise of the powers conferred by sub -rule (5) of rule 96A of the Central Goods and Services Tax Rules, 2017, the Centr",
+ "provenance": {
+  "bytes": 213898,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-16-central-tax-english-013881f0",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-16-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-16-central-tax-english-013881f0-6484684e0183.pdf",
+  "publication_date": "2017-07-07",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "6484684e0183f1ab4b63359afab4be502b08b2ff76f6d151a2a4df74d42e1754",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "16/2017-Central Tax,dt. 07-07-2017 View (209 KB) Corrigendum, (85 KB) dated 10-07-2017 देखें (287 KB) Corrigendum, (99 KB) dated 10-07-2017 Notification No. 16/2017-CT (conditions and safeguards for furnishing a Letter of Undertaking in place of a bond for export without payment of integrated tax)",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-16-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 16/2017-Central Tax,dt. 07-07-2017 View (209 KB) Corrigendum, (85 KB) dated 10-07-2017 देखें (287 KB) Corrigendum, (99 KB) dated 10-07-2017 Notification No. 16/2017-CT (conditions and safeguards for furnishing a Letter of Undertaking in place of a bond for export without payment of integrated tax). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-07-07. 1 of 1 page(s) carry searchable text (1,895 characters). Registered as Notification 16/2017-Central Tax dated 2017-07-07; status: amended_by_later_instrument. Later instruments: cbic-notfctn-37-central-tax-english-8061fe7b-271124b37ac7.pdf supersedes it; cgst-circular-8-08-2017-f08359dbd6dc.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1595,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-1-fbc9b79b-639e614ee1ca.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No 1 (Form No 3BB) Purpose This form is a monthly Statement to be furnished by a stock exchange in respect of transactions in which client codes have been modiﬁed after registering in the system. This form is ﬁled under Rule 4 of Income-tax Rules, 2026 (Rule 6DDA of Income-tax Rules, 1962). Who Should File? All stock exchanges are supposed to ﬁle this form for the purposes of Section 66(33) o",
+ "provenance": {
+  "bytes": 101617,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-1-fbc9b79b",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-1",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-1-fbc9b79b-639e614ee1ca.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "639e614ee1ca3e624f013a385c3b5d8678dac70199dff6173a8b72f277080877",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "1 3BB Monthly Statement to be furnished by a stock exchange in respect of transactions in which client codes have been modified after registering in the system for the month of ……. click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-1"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 1 3BB Monthly Statement to be furnished by a stock exchange in respect of transactions in which client codes have been modified after registering in the system for the month of ……. click here click here. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,595 characters). Historical reference copy: not the law in force after its consolidation date."
+}

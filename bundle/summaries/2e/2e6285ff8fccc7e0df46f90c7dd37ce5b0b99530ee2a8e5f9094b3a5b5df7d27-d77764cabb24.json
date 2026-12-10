@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10142,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgft-public-notice-33-2026-27-ind-nz-fta-trq-hbp-277372-2e6285ff8fcc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8086 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग I—खण् ड 1 PART I—Section 1 प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वाजणज्य और उद्योग मंत्रालय (वाजणज्य जवभाग) (जवदेि व्यापार महाजिदेिालय) सावविजिक सूचिा िई ददल्ली, 17 अक् तूबर, 2026 सं. 33 /2026-27 जवषय: भारत-न्यूिीलैंड मुक्त व्यापार समझौते (इंजडया-न्यूजीलैंड एफटीए) के अंतग",
+ "provenance": {
+  "bytes": 633882,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgft-public-notice-33-2026-27-ind-nz-fta-trq-hbp-277372",
+  "document_type": "DGFT public notice amending Handbook of Procedures 2023",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277372.pdf",
+  "path": "documents/official/official-law/2026/dgft-public-notice-33-2026-27-ind-nz-fta-trq-hbp-277372-2e6285ff8fcc.pdf",
+  "publication_date": "2026-10-23",
+  "sha256": "2e6285ff8fccc7e0df46f90c7dd37ce5b0b99530ee2a8e5f9094b3a5b5df7d27",
+  "title": "DGFT Public Notice No. 33/2026-27 — India–New Zealand FTA tariff-rate quotas added to Handbook of Procedures (customs-adjacent)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277372.pdf"
+ },
+ "schema": 1,
+ "summary": "DGFT public notice amending Handbook of Procedures 2023: DGFT Public Notice No. 33/2026-27 — India–New Zealand FTA tariff-rate quotas added to Handbook of Procedures (customs-adjacent). Published 2026-10-23. 5 of 5 page(s) carry searchable text (10,142 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2472,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-123-2d150dc0-c86d6de705af.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 123 (Earlier Form No. 12BA) Page 1 of 2 Form No. 123: Statement Showing Particulars of Perquisites, Other Fringe Benefits or Amenities and Profit in lieu of Salary with value thereof Name of form as per I.T. Rules, 1962 12BA Name of form as per I.T. Rules, 2026 123 Corresponding section of I.T. Act, 1961 192 Corresponding section of I.T. Act, 2025 392(5)(a) Corresponding Rule of I.T. Rule",
+ "provenance": {
+  "bytes": 530026,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-123-2d150dc0",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-123",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-123-2d150dc0-c86d6de705af.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "c86d6de705af6edb119da6a7c6ee2a00eea2b9e87f9300861495f76f94d6d44f",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "123 12BA Statement showing particulars of perquisites, other fringe benefits or amenities and profits in lieu of salary with value thereof click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-123"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 123 12BA Statement showing particulars of perquisites, other fringe benefits or amenities and profits in lieu of salary with value thereof click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,472 characters). Historical reference copy: not the law in force after its consolidation date."
+}

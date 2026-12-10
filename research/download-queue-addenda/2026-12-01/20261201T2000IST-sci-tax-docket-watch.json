@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "discovery_run": "2026-12-01T20:00:00+05:30",
+  "classification": "metadata_only_official_case_listing",
+  "canonical_queue_insertion": false,
+  "reason": "The live multi-megabyte canonical queue was not readable through the authorized connector; this record is not represented as queued or archived.",
+  "candidates": [
+    {
+      "court": "Supreme Court of India",
+      "case": "Ernst and Young U.S. LLP v. Commissioner of Income Tax",
+      "case_number": "SLP(C) No. 36320/2026",
+      "diary_number": "56993/2026",
+      "listing_upload_time": "2026-12-01 16:56:40 IST",
+      "official_listing_url": "https://www.sci.gov.in/latest-orders/",
+      "official_daily_cause_list_url": "https://api.sci.gov.in/jonew/cl/2026-12-01/M_J_1.pdf",
+      "official_advance_cause_list_url": "https://api.sci.gov.in/jonew/cl/advance/2026-12-01/M_J.pdf",
+      "verified_cause_list_status": "FOR ADMISSION",
+      "order_date": null,
+      "substantive_order_verified": false,
+      "binary_pdf_downloaded": false,
+      "first_page_identity_verified": false,
+      "sha256": null,
+      "lfs_object": null,
+      "status": "watch_only_docket_listing_not_a_substantive_judgment",
+      "notes": "The official 1-Dec-2026 daily cause list identifies the matter as FOR ADMISSION. Do not archive the cause list as a judgment or infer that an order was issued merely from the latest-orders upload timestamp."
+    }
+  ]
+}

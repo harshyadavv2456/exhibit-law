@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2074,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-12-29",
+  "kind": "Notification",
+  "note": "issued 2017-12-29",
+  "number": "71/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-71of2017-7be15c42-9c0988f17ecb.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) [Central Board of Excise and Customs] Notification No. 71/2017 – Central Tax New Delhi, the 29th December, 2017 G.S.R. (E): — In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017), and",
+ "provenance": {
+  "bytes": 124780,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-71of2017-7be15c42",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-71-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-71of2017-7be15c42-9c0988f17ecb.pdf",
+  "publication_date": "2017-12-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9c0988f17ecb07555f91d669b52cdbedde07f8950e9ebc7178fa23ef1f911a1f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "71/2017-Central Tax ,dt. 29-12-2017 View (122 KB) देखें (192 KB) Extends the due dates for quarterly furnishing of FORM GSTR-1 for taxpayers with aggregate turnover of upto Rs.1.5 crore",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-71-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 71/2017-Central Tax ,dt. 29-12-2017 View (122 KB) देखें (192 KB) Extends the due dates for quarterly furnishing of FORM GSTR-1 for taxpayers with aggregate turnover of upto Rs.1.5 crore. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-12-29. 1 of 1 page(s) carry searchable text (2,074 characters). Registered as Notification 71/2017-Central Tax dated 2017-12-29; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

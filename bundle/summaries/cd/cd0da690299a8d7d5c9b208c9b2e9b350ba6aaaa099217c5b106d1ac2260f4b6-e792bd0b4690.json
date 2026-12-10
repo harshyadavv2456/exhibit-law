@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2549,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-no-4-2003-4186950d-cd0da690299a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 4/2003, dated 14-5-2003 1. The Central Board of Excise and Customs, De partment of Revenue, has amended the CENVAT Credit Rules, 2002 vide notifications No. 25/2003-Central Exci se (N.T.) dated 25th March, 2003 and No. 35/2003-Central Excise (N.T.) dated 10th April, 2003. The new rule 9A of CENVAT Credit Rules, inter alia, provides that a manufact urer, producer, first stage dealer or",
+ "provenance": {
+  "bytes": 24474,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-4-2003-4186950d",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_No_4_2003.pdf/8a29e21b-3914-16e3-7dd3-a8c76ee456fb",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-no-4-2003-4186950d-cd0da690299a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "cd0da690299a8d7d5c9b208c9b2e9b350ba6aaaa099217c5b106d1ac2260f4b6",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_No_4_2003.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_No_4_2003.pdf/8a29e21b-3914-16e3-7dd3-a8c76ee456fb"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_No_4_2003.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (2,549 characters). Historical reference copy: not the law in force after its consolidation date."
+}

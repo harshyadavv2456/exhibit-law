@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2068,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/incometax-circular6-2018-4cc5dd34-05f9500a033f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 6/2018 F. No. 370142/9/2018-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes TPL Division **** New Delhi, Dated the 17th of August, 2018 Order under section 119 of the Income-tax Act, 1961 Section 44AB of the Income-tax Act, 1961 (‘the Act’) read with rule 6G of the Income -tax Rules, 1962 (‘the Rules’) requires prescribed persons to furn",
+ "provenance": {
+  "bytes": 77493,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular6-2018-4cc5dd34",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular6-2018.pdf/3727aeac-1762-c7ae-962d-1ba42a037b02",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2018/incometax-circular6-2018-4cc5dd34-05f9500a033f.pdf",
+  "publication_date": "2018",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "05f9500a033fdeabecdce1ead78108ddd29834f509c0578f71a00a20b405668b",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular6-2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular6-2018.pdf/3727aeac-1762-c7ae-962d-1ba42a037b02"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular6-2018.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2018. 1 of 1 page(s) carry searchable text (2,068 characters). Historical reference copy: not the law in force after its consolidation date."
+}

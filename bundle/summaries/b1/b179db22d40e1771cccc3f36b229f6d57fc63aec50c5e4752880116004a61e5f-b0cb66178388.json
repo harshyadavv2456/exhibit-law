@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1804,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2023-08-25",
+  "kind": "Notification",
+  "note": "issued 2023-08-25",
+  "number": "44/2023-Central Tax",
+  "path": "documents/official/gst/2023/cgst-central-tax-notification-44-2023-b179db22d40e.pdf",
+  "status": "issued_instrument",
+  "year": 2023
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION NO. 44/2023–CENTRAL TAX New Delhi, the 25th August, 2023 G.S.R.....(E).–In exercise of the powers conferred by sub -section (6) of section 39 read with section 168 of the Central Goods ",
+ "provenance": {
+  "bytes": 200675,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-central-tax-notification-44-2023",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-44-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "CGST Central Tax notification; may since be amended or rescinded.",
+  "path": "documents/official/gst/2023/cgst-central-tax-notification-44-2023-b179db22d40e.pdf",
+  "publication_date": "2023-08-25",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "b179db22d40e1771cccc3f36b229f6d57fc63aec50c5e4752880116004a61e5f",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 44/2023-Central Tax dated 25.08.2023",
+  "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-44-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 44/2023-Central Tax dated 25.08.2023. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023-08-25. 1 of 1 page(s) carry searchable text (1,804 characters). Registered as Notification 44/2023-Central Tax dated 2023-08-25; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

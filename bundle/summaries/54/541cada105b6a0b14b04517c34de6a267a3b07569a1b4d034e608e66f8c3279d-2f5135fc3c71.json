@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 265066,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 153,
+  "pages_with_text": 153,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2022/union-of-india-v-mohit-minerals-2022-05-19-541cada105b6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "1 Reportable IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION Civil Appeal No. 1390 of 2022 Union of India & Anr. ....Appellants Versus M/s Mohit Minerals Pvt. Ltd. Through Director .... Respondent WITH C.A. No. 1390/2022 With C.A. No. 1394/2022 With C.A. No. 1417/2022 With C.A. No. 1419/2022 With C.A. No. 1445/2022 With C.A. No. 1414/2022 With C.A. No. 1402/2022 With C.A. No. 1412/2022 ",
+ "provenance": {
+  "bytes": 757313,
+  "collection_permission": "public_official_document",
+  "document_id": "union-of-india-v-mohit-minerals-2022-05-19",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Supreme Court merits judgment (2022 INSC 596). The initial webapi host timed out; this alternate official api.sci.gov.in document endpoint was discovered and queued for retry.",
+  "path": "documents/official/case-law/2022/union-of-india-v-mohit-minerals-2022-05-19-541cada105b6.pdf",
+  "publication_date": "2022-05-19",
+  "publisher": "Supreme Court of India",
+  "sha256": "541cada105b6a0b14b04517c34de6a267a3b07569a1b4d034e608e66f8c3279d",
+  "source_page_url": "https://api.sci.gov.in/pdfdate/index1.php?dno=230832020&dt=2022-05-19&filename=supremecourt%2F2020%2F23083%2F23083_2020_4_1501_35969_Judgement_19-May-2022.pdf",
+  "title": "Union of India v. Mohit Minerals Pvt. Ltd. — Supreme Court judgment",
+  "url": "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Union of India v. Mohit Minerals Pvt. Ltd. — Supreme Court judgment. Issued by Supreme Court of India. Published 2022-05-19. 153 of 153 page(s) carry searchable text (265,066 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1414,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-12-13",
+  "kind": "Notification",
+  "note": "issued 2022-12-13",
+  "number": "25/2022 - Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-25-2022-hindi-38b69602-32281d4297ac.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं. 25/2022 - क ें द्रीय कर नई वदल्ली, तारीख 13 वदसंबर,2022 सा.का.वन...(अ).- आयुक्त, क े न्द्रीय माल और सेिाकर अवधवनयम, 2017 (2017 का 12) की धारा 168 के साथ पवित धारा 37 की उप-धारा (1) के पर ं तुक द्वारा प्रदत्त शक्तक्तयों का प्रयोग करते ह",
+ "provenance": {
+  "bytes": 618392,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-25-2022-hindi-38b69602",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-25-2022-Hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-25-2022-hindi-38b69602-32281d4297ac.pdf",
+  "publication_date": "2022-12-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "32281d4297ac77759f25e6ff5bbd10ca9529fbe0bcf7f48bded9097e24c2e468",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "25/2022 - Central Tax dated 13.12.2022 View (285 KB) View (604 KB) Seeks to extend the due date for furnishing FORM GSTR-1 for November, 2022 for registered persons whose principal place of business is in certain districts of Tamil Nadu.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-25-2022-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 25/2022 - Central Tax dated 13.12.2022 View (285 KB) View (604 KB) Seeks to extend the due date for furnishing FORM GSTR-1 for November, 2022 for registered persons whose principal place of business is in certain districts of Tamil Nadu.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-12-13. 1 of 1 page(s) carry searchable text (1,414 characters). Registered as Notification 25/2022 - Central Tax dated 2022-12-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

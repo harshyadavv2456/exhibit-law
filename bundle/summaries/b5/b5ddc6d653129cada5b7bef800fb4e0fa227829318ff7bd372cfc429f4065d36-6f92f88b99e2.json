@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8713,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 16,
+  "pages_with_text": 16,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "DSC Webinar Integrated E-Filing and CPC 2.0 Project Income Tax Department 20th Oct 2023",
+ "provenance": {
+  "bytes": 394714,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-b5ddc6d653129cad",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-10/DSC%20Tutorial.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/b5ddc6d653129cada5b7bef800fb4e0fa227829318ff7bd372cfc429f4065d36.pdf",
+  "sha256": "b5ddc6d653129cada5b7bef800fb4e0fa227829318ff7bd372cfc429f4065d36",
+  "title": "DSC Webinar Integrated E-Filing and CPC 2.0 Project Income Tax Department 20th Oct 2023",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-10/DSC%20Tutorial.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: DSC Webinar Integrated E-Filing and CPC 2.0 Project Income Tax Department 20th Oct 2023. 16 of 16 page(s) carry searchable text (8,713 characters)."
+}

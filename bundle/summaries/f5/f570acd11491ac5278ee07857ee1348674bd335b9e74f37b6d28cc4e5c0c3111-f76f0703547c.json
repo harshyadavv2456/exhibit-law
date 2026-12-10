@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4878,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-5-faqs-8426979d-f570acd11491.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FAQ — FORM 5 Statement regarding Preliminary Expenses under Section 44(3) of the Income -tax Act, 2025 Name of Form as per I.T. Rules, 1962 3AF Name of Form as per I.T. Rules, 2026 5 Corresponding section of I.T. Act, 1961 35D(4), 35E(6) Corresponding section of I.T. Act, 2025 44(3) Corresponding Rule of I.T. Rules, 1962 6AB Corresponding Rule of I.T. Rules, 2026 27 1. What is Form 5? Form 5 is an",
+ "provenance": {
+  "bytes": 301003,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-5-faqs-8426979d",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-5-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-5-faqs-8426979d-f570acd11491.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f570acd11491ac5278ee07857ee1348674bd335b9e74f37b6d28cc4e5c0c3111",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "5 3AF Statement regarding preliminary expenses incurred by the assessee to be furnished under Section 44(3) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-5-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 5 3AF Statement regarding preliminary expenses incurred by the assessee to be furnished under Section 44(3) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,878 characters). Historical reference copy: not the law in force after its consolidation date."
+}

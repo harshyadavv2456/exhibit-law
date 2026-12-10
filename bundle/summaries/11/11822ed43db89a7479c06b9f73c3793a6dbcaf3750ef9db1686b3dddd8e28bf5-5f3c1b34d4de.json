@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11572,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 45/19/2018-GST F. No. CBEC/20/16/4/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 30th May, 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors General (All) Madam / Si",
+ "provenance": {
+  "bytes": 159247,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-11822ed43db89a74",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circulars_45_refund.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/98015e6be820/11822ed43db89a74_Circulars_45_refund.pdf",
+  "sha256": "11822ed43db89a7479c06b9f73c3793a6dbcaf3750ef9db1686b3dddd8e28bf5",
+  "title": "Circulars_45_refund",
+  "url": "https://cbic-gst.gov.in/pdf/Circulars_45_refund.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circulars_45_refund. 5 of 5 page(s) carry searchable text (11,572 characters)."
+}

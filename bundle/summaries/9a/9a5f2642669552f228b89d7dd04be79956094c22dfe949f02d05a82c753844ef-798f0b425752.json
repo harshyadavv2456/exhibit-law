@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1271,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2020/cbic-taxation-ordinance-4c40f362-9a5f26426695.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "vlk/kkj.k EXTRAORDINARY Hkkx II — [k.M 1 PART II — Section 1 izkf/kdkj ls izdkf'kr PUBLISHED BY AUTHORITY lañ 21] ubZ fnYyh] eaxyokj] ekpZ 31] 2020@pS= 11] 1942 ¼'kd½ No. 21] NEW DELHI, TUESDAY, MARCH 31, 2020/CHAITRA 11, 1942 (SAKA) bl Hkkx esa fHkUu i`\"B la[;k nh tkrh gS ftlls fd ;g vyx ladyu ds :i esa j[kk tk ldsA Separate paging is given to this Part in order that it may be filed as a separate",
+ "provenance": {
+  "bytes": 1427423,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-taxation-ordinance-4c40f362",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ordinance/Taxation-Ordinance.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-taxation-ordinance-4c40f362-9a5f26426695.pdf",
+  "publication_date": "2020",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9a5f2642669552f228b89d7dd04be79956094c22dfe949f02d05a82c753844ef",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "The Taxation and Other Laws (Relaxation of Certain Provisions) Ordinance, 2020",
+  "url": "https://cbic-gst.gov.in/pdf/ordinance/Taxation-Ordinance.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: The Taxation and Other Laws (Relaxation of Certain Provisions) Ordinance, 2020. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020. 6 of 6 page(s) carry searchable text (1,271 characters). Historical reference copy: not the law in force after its consolidation date."
+}

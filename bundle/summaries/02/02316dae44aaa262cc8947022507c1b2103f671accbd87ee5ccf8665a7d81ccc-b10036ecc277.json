@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4355,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-94-2026-rule-157-amendment-02316dae44aa.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5541 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 21 िुलाई, 2026 (आय-कर) सा.का.जन. 646(अ).— क ेन्द्रीय प्रत्यक्ष कर बोडड, आय-कर अजधजनयम, 2025 ",
+ "provenance": {
+  "bytes": 589041,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-94-2026-rule-157-amendment",
+  "document_type": "notification-rules",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274685.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 589041 bytes, SHA-256 02316dae44aaa262cc8947022507c1b2103f671accbd87ee5ccf8665a7d81ccc; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-94-2026-rule-157-amendment-02316dae44aa.pdf",
+  "publication_date": "2026-07-21",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "02316dae44aaa262cc8947022507c1b2103f671accbd87ee5ccf8665a7d81ccc",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 94/2026, G.S.R. 646(E) — amendment of rule 157, Income-tax Rules 2026 (Gazette CG-DL-E-21072026-274685)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274685.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-rules: CBDT Notification No. 94/2026, G.S.R. 646(E) — amendment of rule 157, Income-tax Rules 2026 (Gazette CG-DL-E-21072026-274685). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2026-07-21. 3 of 3 page(s) carry searchable text (4,355 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4630,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-118-668f8ca4-fc537d7a5171.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: High Court",
+ "opening_text": "Form 118 – Guidance Note Application for deferment of filing of appeal on identical question of law Name of form as per I.T. Rules, 1962 Form 8A Name of form as per I.T. Rules, 2026 Form 118 Corresponding section of I.T. Act, 1961 158AB Corresponding section of I.T. Act, 2025 376 Corresponding Rule of I.T. Rules, 1962 16 Corresponding Rule of I.T. Rules, 2026 195 Purpose Form No. 118 is prescribed",
+ "provenance": {
+  "bytes": 269457,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-118-668f8ca4",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-118",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-118-668f8ca4-fc537d7a5171.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "fc537d7a51719f57a5fac04fc0dbc65840282042dc971882babe878d80ba93f4",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "118 8A In the High Court of _______ or Income-tax Appellate Tribunal _______ click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-118"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 118 8A In the High Court of _______ or Income-tax Appellate Tribunal _______ click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,630 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4688,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-160-faqs-edd88f97-503b53f9cf31.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 160 – Frequently Asked Questions Application for refund of tax deducted and paid where no tax was deductible Name of form as per I.T. Rules, 1962 Form 29D Name of form as per I.T. Rules, 2026 160 Corresponding section of I.T. Act, 1961 239A Corresponding section of I.T. Act, 2025 434 Corresponding Rule of I.T. Rules, 1962 40G Corresponding Rule of I.T. Rules, 2026 229 1. What is Form 160? Ans",
+ "provenance": {
+  "bytes": 362335,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-160-faqs-edd88f97",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-160-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-160-faqs-edd88f97-503b53f9cf31.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "503b53f9cf3182b29fba0ff08ff40bc72e9c4a6c067f89b93e655ed8401ce266",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "160 29D Application by a person under section 434 for refund of tax deducted click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-160-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 160 29D Application by a person under section 434 for refund of tax deducted click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (4,688 characters). Historical reference copy: not the law in force after its consolidation date."
+}

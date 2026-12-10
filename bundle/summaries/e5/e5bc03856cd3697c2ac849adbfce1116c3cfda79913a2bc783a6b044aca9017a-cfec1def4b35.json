@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-03-central-tax-english-2020-5291be3a-e5bc03856cd3.pdf",
+   "target_date": "2019-11-26",
+   "target_number": "62/2019 –Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-62-central-tax-english-2019-44871978-0298dfe3a1cd.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1573,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-01-01",
+  "kind": "Notification",
+  "note": "issued 2020-01-01",
+  "number": "03/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-03-central-tax-english-2020-5291be3a-e5bc03856cd3.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 03/2020 – Central Tax New Delhi, the 01st January, 2020 G.S.R......(E). -In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2",
+ "provenance": {
+  "bytes": 346578,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-03-central-tax-english-2020-5291be3a",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-03-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-03-central-tax-english-2020-5291be3a-e5bc03856cd3.pdf",
+  "publication_date": "2020-01-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e5bc03856cd3697c2ac849adbfce1116c3cfda79913a2bc783a6b044aca9017a",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "03/2020-Central Tax, dt. 01-01-2020 View (968 KB) View (767 KB) Seeks to amend the notification No. 62/2019-CT dt. 26.11.2019 to amend the transition plan for the UTs of J&K and Ladakh",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-03-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 03/2020-Central Tax, dt. 01-01-2020 View (968 KB) View (767 KB) Seeks to amend the notification No. 62/2019-CT dt. 26.11.2019 to amend the transition plan for the UTs of J&K and Ladakh. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-01-01. 1 of 1 page(s) carry searchable text (1,573 characters). Registered as Notification 03/2020-Central Tax dated 2020-01-01; status: issued_instrument. It supersedes 62/2019 –Central Tax of 2019-11-26. Historical reference copy: not the law in force after its consolidation date."
+}

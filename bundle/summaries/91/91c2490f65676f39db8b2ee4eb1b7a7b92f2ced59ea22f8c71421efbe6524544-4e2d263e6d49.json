@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2938,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "TAXPAYERS’ CHARTER THE INCOME TAX DEPARTMENT 1. provide fair, courteous, and reasonable treatment The Department shall provide prompt, courteous, and professional assistance in all dealings with the taxpayer. 2. treat taxpayer as honest The Department shall treat every taxpayer as honest unless there is a reason to believe otherwise. 3. provide mechanism for appeal and review The Department shall ",
+ "provenance": {
+  "bytes": 208103,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-91c2490f65676f39",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/taxpayer-charter-english.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/91c2490f65676f39db8b2ee4eb1b7a7b92f2ced59ea22f8c71421efbe6524544.pdf",
+  "sha256": "91c2490f65676f39db8b2ee4eb1b7a7b92f2ced59ea22f8c71421efbe6524544",
+  "title": "TAXPAYERS’ CHARTER THE INCOME TAX DEPARTMENT is committed to 1. provide fair, courteous, and reasonable 8. maintain conf",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/taxpayer-charter-english.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: TAXPAYERS’ CHARTER THE INCOME TAX DEPARTMENT is committed to 1. provide fair, courteous, and reasonable 8. maintain conf. 1 of 1 page(s) carry searchable text (2,938 characters)."
+}

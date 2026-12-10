@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3024,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/incometax-amendment-circular-3-2018-16899f98-17407a7c9c76.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To, F No 279/Misc. 142/2007-ITJ (Pt) Government of India Ministry of Finance Department of Revenue Central Board Direct Taxes New Delhi the 20th August , 2018 All the Principal Chief Commissioners of Income Tax Subject: Amendment to para 10 of the Circular No. 3 of 2018 dated 11.07.2018-reg: Madam/Sir, Kindly refer to the above. 2. The monetary limits for filing of appeals by the Department before",
+ "provenance": {
+  "bytes": 435726,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-amendment-circular-3-2018-16899f98",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Amendment-circular-3-2018.pdf/d6df63c7-a286-7335-7585-acbf9ecbe8eb",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2018/incometax-amendment-circular-3-2018-16899f98-17407a7c9c76.pdf",
+  "publication_date": "2018",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "17407a7c9c761e6a32b17a1f8239e0635e96850da872d64232f23e0d1df09142",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Amendment-circular-3-2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Amendment-circular-3-2018.pdf/d6df63c7-a286-7335-7585-acbf9ecbe8eb"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Amendment-circular-3-2018.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2018. 2 of 2 page(s) carry searchable text (3,024 characters). Historical reference copy: not the law in force after its consolidation date."
+}

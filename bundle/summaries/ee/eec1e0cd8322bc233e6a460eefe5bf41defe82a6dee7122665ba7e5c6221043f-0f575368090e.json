@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-72-central-tax-english-2020-f2a30d30-eec1e0cd8322.pdf",
+   "target_date": "2020-08-20",
+   "target_number": "62/2020 - Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-62-central-tax-english-2020-ea6f7e4d-6483210ce0e6.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2489,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-09-30",
+  "kind": "Notification",
+  "note": "issued 2020-09-30",
+  "number": "72/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-72-central-tax-english-2020-f2a30d30-eec1e0cd8322.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 72/2020 – Central Tax New Delhi, the 30th September, 2020 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 o f 20",
+ "provenance": {
+  "bytes": 212401,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-72-central-tax-english-2020-f2a30d30",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-72-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-72-central-tax-english-2020-f2a30d30-eec1e0cd8322.pdf",
+  "publication_date": "2020-09-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "eec1e0cd8322bc233e6a460eefe5bf41defe82a6dee7122665ba7e5c6221043f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "72/2020-Central Tax dated 30.09.2020 View (208 KB) View (498 KB) Seeks to make the Eleventh amendment (2020) to the CGST Rules.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-72-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 72/2020-Central Tax dated 30.09.2020 View (208 KB) View (498 KB) Seeks to make the Eleventh amendment (2020) to the CGST Rules.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-09-30. 2 of 2 page(s) carry searchable text (2,489 characters). Registered as Notification 72/2020-Central Tax dated 2020-09-30; status: issued_instrument. It amends 62/2020 - Central Tax of 2020-08-20. Historical reference copy: not the law in force after its consolidation date."
+}

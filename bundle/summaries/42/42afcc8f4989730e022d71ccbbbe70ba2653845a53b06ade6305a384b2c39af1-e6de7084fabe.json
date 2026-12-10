@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-37-central-tax-english-2020-761c87d1-42afcc8f4989.pdf",
+   "target_date": "2019-06-28",
+   "target_number": "31/2019 – Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-31-central-tax-english-2019-18f9807b-3e41cbaf3a60.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1014,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-04-28",
+  "kind": "Notification",
+  "note": "issued 2020-04-28",
+  "number": "37/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-37-central-tax-english-2020-761c87d1-42afcc8f4989.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 37/2020 – Central Tax New Delhi, the 28th April, 2020 G.S.R. ….(E).— In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017) ",
+ "provenance": {
+  "bytes": 205224,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-37-central-tax-english-2020-761c87d1",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-37-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-37-central-tax-english-2020-761c87d1-42afcc8f4989.pdf",
+  "publication_date": "2020-04-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "42afcc8f4989730e022d71ccbbbe70ba2653845a53b06ade6305a384b2c39af1",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "37/2020-Central Tax, dt. 28-04-2020 View (200 KB) View (165 KB) Seeks to give effect to the provisions of rule 87 (13) and FORM GST PMT-09 of the CGST Rules, 2017.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-37-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 37/2020-Central Tax, dt. 28-04-2020 View (200 KB) View (165 KB) Seeks to give effect to the provisions of rule 87 (13) and FORM GST PMT-09 of the CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-04-28. 1 of 1 page(s) carry searchable text (1,014 characters). Registered as Notification 37/2020-Central Tax dated 2020-04-28; status: issued_instrument. It amends 31/2019 – Central Tax of 2019-06-28. Historical reference copy: not the law in force after its consolidation date."
+}

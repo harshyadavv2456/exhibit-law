@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 243,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Citizens: (i) Simpler tax system (ii) Reduction in prices of goods and services due to elimination of cascading (iii) Uniform prices throughout the country (iv) Transparency in taxation system (v) Increase in employment opportunities",
+ "provenance": {
+  "bytes": 305429,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-8e508fdaf044a3ca",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/citizens.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/260f42d00e21/8e508fdaf044a3ca_document.pdf",
+  "sha256": "8e508fdaf044a3ca1ebfdd6ff5329242ee19ff9ee0e01bbe856b4015066eb7e2",
+  "title": "नागरिक",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/citizens.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: नागरिक. 1 of 1 page(s) carry searchable text (243 characters)."
+}

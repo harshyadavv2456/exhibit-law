@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5515,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-130-131-132-133-c3aee1f8-7adbce4f58a1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 130_131_132_133 (Earlier Form No. 16/16A/16B/16C/16D/16E/27D) Page 1 of 4 TDS/TCS certificates under section 395(4) of the Income-tax Act, 2025 in Form Nos. 130_131_132_133 Name of form as per I.T. Rules, 1962 1. 16 2. 16A 3. 16B, 16C, 16D & 16E 4. 27D Name of form as per I.T. Rules, 2026 1. 130 2. 131 3. 132 4. 133 Corresponding section of I.T. Act, 1961 203 Corresponding section of I.T.",
+ "provenance": {
+  "bytes": 528484,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-130-131-132-133-c3aee1f8",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-130-131-132-133",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-130-131-132-133-c3aee1f8-7adbce4f58a1.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7adbce4f58a1fe1459fc9b1303b09f5d4d1e84673a50da2555875deb6bdbb93e",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "130 16. Certificate under section 395 for tax deducted at source on salary paid to an employee under section 392 or pension or interest income of specified senior citizen under section 393(1) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-130-131-132-133"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 130 16. Certificate under section 395 for tax deducted at source on salary paid to an employee under section 392 or pension or interest income of specified senior citizen under section 393(1) click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (5,515 characters). Historical reference copy: not the law in force after its consolidation date."
+}

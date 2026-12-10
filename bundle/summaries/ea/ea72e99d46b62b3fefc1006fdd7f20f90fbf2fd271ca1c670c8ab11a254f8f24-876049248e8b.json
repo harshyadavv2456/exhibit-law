@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1884,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-pressrelease-indian-advance-pricing-agreement-3-4-19-702cc3ca-ea72e99d46b6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 3rd April, 2019 PRESS RELEASE Indian Advance Pricing Agreement regime moves forward with signing of 18 APAs by CBDT in March, 2019 The Central Board of Direct Taxes (CBDT) has entered into 18 APAs in the month of March 2019, which includes 03 Bilateral APAs (BAPAs). With the signing of these APAs",
+ "provenance": {
+  "bytes": 80956,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-pressrelease-indian-advance-pricing-agreement-3-4-19-702cc3ca",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease_Indian_Advance_Pricing_Agreement_3_4_19.pdf/8189e30e-f3f2-5882-01b0-f22c9c11eae8",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-pressrelease-indian-advance-pricing-agreement-3-4-19-702cc3ca-ea72e99d46b6.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ea72e99d46b62b3fefc1006fdd7f20f90fbf2fd271ca1c670c8ab11a254f8f24",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=comprehensive agreement)",
+  "title": "PressRelease_Indian_Advance_Pricing_Agreement_3_4_19.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease_Indian_Advance_Pricing_Agreement_3_4_19.pdf/8189e30e-f3f2-5882-01b0-f22c9c11eae8"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): PressRelease_Indian_Advance_Pricing_Agreement_3_4_19.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,884 characters). Historical reference copy: not the law in force after its consolidation date."
+}

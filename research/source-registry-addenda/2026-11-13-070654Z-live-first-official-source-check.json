@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-13T07:06:54Z",
+  "checked_at_ist": "2026-11-13 12:36:54 IST",
+  "window_start_utc": "2026-11-13T05:10:00Z",
+  "window_end_utc": "2026-11-13T07:06:54Z",
+  "main_sha_at_start": "ca3fe9677574724f8a0b7f5deee897662329434a",
+  "tree_sha_at_start": "fb99d1e9f6112f987a3bb748bdb89c137992f4ee",
+  "tree_entries": 4361,
+  "queue_blob_sha_at_start": "05791a98d0e032c79dd732620588e3e18e0c2d4b",
+  "manifest_blob_sha_at_start": "78ce30cc9ede80d6ca7d1f9c9ca7941be6ce4d85",
+  "workflow_blob_sha_at_start": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+  "discovery": {
+    "new_in_scope_publications_verified": 0,
+    "new_tax_instruments": 0,
+    "new_substantive_judgment_bodies": 0,
+    "new_guidance_candidates": 0,
+    "new_queue_ids": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "collector_failures": 0,
+    "excluded_new_gazette_items": [
+      {
+        "gazette_id": "CG-DL-E-13112026-277870",
+        "publish_date": "2026-11-13",
+        "subject": "Ministry of Home Affairs declaration of IRF as an unlawful association",
+        "exclusion_reason": "Not a tax-law publication"
+      }
+    ],
+    "excluded_listing_only_items": [
+      "ITAT Mumbai pronouncement list dated 2026-11-11",
+      "ITAT Cuttack cause list dated 2026-11-13"
+    ]
+  },
+  "queue_snapshot": {
+    "records": 902,
+    "unique_ids": 902,
+    "duplicate_ids": 0,
+    "updated_at_utc": "2026-11-13T06:27:57Z",
+    "direct_pdf_urls": 352,
+    "no_direct_or_candidate_pdf_url": 497
+  },
+  "manifest_snapshot": {
+    "records": 2714,
+    "unique_ids": 2712,
+    "downloaded_status": 2713,
+    "pending_identity_verification": 1,
+    "pdf_records": 2703,
+    "declared_bytes": 1819848171,
+    "downloaded_status_bytes": 1819026303,
+    "pending_bytes": 821868,
+    "explicit_verified_media_objects": 33,
+    "first_page_identity_flags": 202
+  },
+  "lfs_tree_snapshot": {
+    "pdf_paths": 2724,
+    "pointer_paths": 2457,
+    "pointer_text_bytes": 322010,
+    "ordinary_git_pdf_paths": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "unmanifested_pointer_paths": 21,
+    "archive_wide_payload_rehash_performed": false
+  },
+  "protected_records": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded",
+      "actual_byte_count_from_existing_media_verification": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "current_lfs_pointer_oid_matches": true,
+      "current_lfs_pointer_size_matches": true,
+      "requeued": false,
+      "binary_rematerialized_this_pass": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded",
+      "actual_byte_count_from_existing_media_verification": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "current_lfs_pointer_oid_matches": true,
+      "current_lfs_pointer_size_matches": true,
+      "requeued": false,
+      "binary_rematerialized_this_pass": false
+    }
+  ],
+  "official_source_observations": [
+    {
+      "source": "eGazette",
+      "host": "egazette.gov.in",
+      "access_method": "web_search_index",
+      "result": "responded",
+      "observation": "Current index lists 13-Nov-2026 Gazette ID CG-DL-E-13112026-277870, an MHA item unrelated to tax. Direct page open unavailable; no PDF fetched.",
+      "runner_status": "not_retested",
+      "prior_runner_blocker": "SSL: CERTIFICATE_VERIFY_FAILED"
+    },
+    {
+      "source": "Income Tax Department e-Filing",
+      "host": "www.incometax.gov.in",
+      "access_method": "web_search_and_open",
+      "result": "responded_stale_or_undated_updates",
+      "observation": "Rollout of Income Tax Rule 2026 forms references Notification 22/2026; no newly dated instrument verified.",
+      "runner_status": "not_retested"
+    },
+    {
+      "source": "CBIC Tax Information Portal",
+      "host": "taxinformation.cbic.gov.in",
+      "access_method": "web_search_index",
+      "result": "search_surface_only_direct_open_timeout",
+      "observation": "Search result still shows 28-Oct-2026 Notification 10/2026-Central Tax (Rate), already represented.",
+      "runner_status": "not_retested",
+      "prior_runner_blocker": "issuer-chain TLS failure/502"
+    },
+    {
+      "source": "ITAT",
+      "host": "itat.gov.in",
+      "access_method": "web_search_index_and_direct_open",
+      "result": "search_result_responded_direct_open_timeout",
+      "observation": "Visible items are pronouncement/cause lists, not substantive decision bodies.",
+      "runner_status": "not_retested"
+    },
+    {
+      "source": "GSTAT",
+      "host": "gstat.gov.in",
+      "access_method": "web_open",
+      "result": "responded",
+      "observation": "Homepage reports e-Journal decisions through 31-Aug-2026; no new order body verified.",
+      "runner_status": "not_retested",
+      "prior_runner_blocker": "strict-TLS certificate failure"
+    },
+    {
+      "source": "Supreme Court and High Courts",
+      "access_method": "targeted_official_domain_search",
+      "result": "no_new_tax_decision_body_verified",
+      "observation": "No newly published official tax-relevant decision body with a verifiable PDF was found in this window.",
+      "runner_status": "not_retested"
+    }
+  ],
+  "actions": {
+    "workflow": ".github/workflows/ingest-official-pdfs.yml",
+    "run_number": 938,
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43348226656",
+    "attempt": 3,
+    "conclusion": "failure",
+    "visible_steps": 0,
+    "job_log_result": "404 BlobNotFound",
+    "collector_executed": false,
+    "runner_host_probes": 0,
+    "cron_unchanged": "21 * * * * UTC"
+  },
+  "historical_gaps": [
+    "Original as-enacted Income-tax Act 1961 and amendment/commencement history",
+    "Finance Act 2010 and 2009-2014 Finance Act/Bill/memorandum series",
+    "Income-tax Rules 1962/2026 amendment chains and annual forms/schemas",
+    "Consolidated GST Acts and post-2017 amendments",
+    "Treaty/protocol version history",
+    "Substantive SC/HC/ITAT/CESTAT/GSTAT decision corpus",
+    "278 last-known search-index gaps",
+    "21 unmanifested LFS pointer paths",
+    "1 pending identity-verification manifest record"
+  ],
+  "coverage_status": "incomplete",
+  "notes": "Web observations are not runner reachability tests. Gazette index entries and court/tribunal lists are not verified PDF media or substantive judgments. No repository document media or queue mutation was made."
+}

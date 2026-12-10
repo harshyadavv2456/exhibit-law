@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2660,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-04-30",
+  "kind": "Circular",
+  "note": "issued 2019-04-30",
+  "number": "101/20/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-101-20-2019-76ffcefa278f.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 101/20/2019-GST 1 F. No. 354/27/2019-TRU Government of India Ministry of Finance Department of Revenue Tax Research Unit **** North Block, New Delhi, Dated the 30th April, 2019 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: GST exemptio",
+ "provenance": {
+  "bytes": 354686,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-101-20-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-101.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-101-20-2019-76ffcefa278f.pdf",
+  "publication_date": "2019-04-30",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "76ffcefa278fad715879df26aa72b9f29320216a659b5a1b89d9802d29b923d1",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 101/20/2019-GST dated 2019-04-30 — GST exemption on the upfront amount payable in installments for long term lease of plots, under Notification No. 12/2017, Central Tax (Rate), S.No. 41, dated 28.06.2017.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-101.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 101/20/2019-GST dated 2019-04-30 — GST exemption on the upfront amount payable in installments for long term lease of plots, under Notification No. 12/2017, Central Tax (Rate), S.No. 41, dated 28.06.2017.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-04-30. 2 of 2 page(s) carry searchable text (2,660 characters). Registered as Circular 101/20/2019-GST dated 2019-04-30; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

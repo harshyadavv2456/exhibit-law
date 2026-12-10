@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-12T19:10:00Z",
+  "main_sha_before_research_documentation": "1d37e950bfe4e8902961502f62344443e323bbad",
+  "documentation_commits": {
+    "run_report": "4976919e6fff2b04c1ff029753eb65adc652c97a",
+    "latest": "012fee5e2c65d20de2a16efcc6a4a66fae99c404",
+    "coverage": "e72ac54d904dd9e819c863c9dd97a7b8495b6cd6"
+  },
+  "blob_shas_at_check": {
+    "research/download-queue.json": "0a425c2ca46dac2edb595e7c556890aaac4386b3",
+    "research/download-manifest.json": "9d79deebb9887f13396e22d047a912dfebafc9c3",
+    "research/source-registry.json": "6f6de09419ed7735ab53edbf018a416b391e7c84",
+    "research/COVERAGE.md_before_update": "093b911ef4cbb7cee04450c519be0519625c6065",
+    "research/backfill-plan.md": "cfd88ba57e395d44cfb53a9eddf45738743f7300",
+    "research/LATEST.md_before_update": "8098ec133ed956ebda0c52dbf091e4d83758244d",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "scripts/ingest_official_pdfs.py": "0bea4f6a245ffe4257df69cff4cd38361c2d3a5d"
+  },
+  "read_limitations": {
+    "git_tree": "No Git tree-read action is exposed by the connected GitHub tools; get_repo and fetch_commit(main) succeeded, but full recursive tree enumeration was unavailable.",
+    "queue_and_manifest": "Current queue and manifest blob SHAs were fetched, but the connector returned empty content bodies for these large JSON files in both UTF-8 and base64 modes. No item-level reparse or direct queue mutation was attempted.",
+    "runner_probes": "No runner-side host connectivity test was available in this run. Web retrieval/search observations must not be represented as GitHub Actions reachability."
+  },
+  "queue": {
+    "blob_sha": "0a425c2ca46dac2edb595e7c556890aaac4386b3",
+    "records": 908,
+    "unique_ids": 908,
+    "duplicate_ids": 0,
+    "direct_pdf_url_count": 358,
+    "candidate_or_alternate_pdf_url_count": 58,
+    "candidate_only_pdf_url_count": 53,
+    "without_any_pdf_url_count": 497,
+    "latest_manifest_summary_time_utc": "2026-11-12T18:47:12Z",
+    "queued_entries": 908,
+    "remaining_queue_entries": 908,
+    "attempted_entries": 0
+  },
+  "manifest": {
+    "blob_sha": "9d79deebb9887f13396e22d047a912dfebafc9c3",
+    "records": 2708,
+    "unique_document_ids": 2706,
+    "duplicate_document_ids": 2,
+    "downloaded_status": 2707,
+    "pending_identity_verification": 1,
+    "pdf_paths": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_path_declared_bytes": 1811249274,
+    "note": "Counts are from the latest full inventory and the current main diff, which shows only timestamp/summary metadata changes; they are not a new full JSON parse or payload rehash."
+  },
+  "archive_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_media_attempts": 0,
+    "collector_media_failures": 0
+  },
+  "sources": [
+    {
+      "host": "dgtr.gov.in",
+      "status": "official homepage and case-detail pages opened",
+      "observation": "Current page date widget shows 13-11-2026; latest visible dated What's New items are four 12-Nov procedural letters/lists already known from prior queue coverage. No new post-checkpoint item verified.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "status": "official e-Filing homepage opened",
+      "observation": "Latest dated statutory updates remain Notification 141/2026 (instrument 4-Nov; portal listing 6-Nov; effective 1-Apr-2026) and Notification 139/2026 (30-Oct; portal listing 3-Nov). Seventh Amendment Rules item remains a proposal.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "status": "search index responded; direct open timed out",
+      "observation": "Latest visible indexed entry remains 10/2026-Central Tax (Rate), dated 28-Oct-2026.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "www.gstcouncil.gov.in",
+      "status": "official homepage and archive search results opened",
+      "observation": "Latest press release remains 57th GST Council meeting recommendations dated 8-Oct-2026; recommendations are nonbinding until implemented by operative instruments.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "gstat.gov.in",
+      "status": "search index responded; direct opens timed out",
+      "observation": "Latest Updates index shows BharatKosh payment circular dated 12-11-2026; prior coverage already records it as an existing administrative candidate with conflicting earlier dates. The bench-reconstitution item shows 12-11 in the index but its detail record says 1-Aug. No direct PDF URL or publication time was resolved.",
+      "runner_reachability": "not tested; prior strict-TLS handshake failures are recorded in historical source metadata"
+    },
+    {
+      "host": "www.sci.gov.in",
+      "status": "search index responded; direct open timed out",
+      "observation": "Latest visible judgment listing is J. Rajesh (Minor) v M. Kumaran, dated/uploaded 6-Nov-2026; no tax nexus apparent.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "itat.gov.in",
+      "status": "official homepage, notice board and What's New pages opened",
+      "observation": "Latest visible uploads are 11-Nov pronouncement lists/notices. An indexed ITA No.3936/Del/2025 PDF has inconsistent hearing/pronouncement dates and is not treated as a new release.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "cestat.gov.in",
+      "status": "official homepage and final-order search pages opened",
+      "observation": "Final-order search requires CAPTCHA input; no bypass attempted.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "egazette.gov.in",
+      "status": "no current runner probe",
+      "observation": "Previously documented GitHub Actions certificate-verification failure remains; no TLS bypass.",
+      "runner_reachability": "historical failure only; not retested"
+    }
+  ],
+  "actions": {
+    "run_number": 935,
+    "run_id": 43221705551,
+    "rerun_job_id": 131423831565,
+    "conclusion": "failure before visible steps",
+    "steps_exposed": 0,
+    "logs": "HTTP 404 BlobNotFound",
+    "collector_executed": false,
+    "runner_cause": "not exposed by available Actions metadata",
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43221705551"
+  },
+  "coverage_status": "incomplete; no subject/year family declared complete",
+  "full_report": "research/reports/2026/11/13/20261113T1910Z-hourly-release-sweep-actions-retry.md",
+  "timestamp_correction": "The 19:10 checkpoint was 2026-11-12T19:10:00Z (2026-11-13 00:40 IST); the original 13-Nov UTC date was an error. Existing path retained for continuity."
+}

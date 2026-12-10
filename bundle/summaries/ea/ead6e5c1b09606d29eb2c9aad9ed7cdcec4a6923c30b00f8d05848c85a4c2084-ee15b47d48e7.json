@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1953,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/incometax-press-release-cbdt-issues-circular-on-faqs-relating-dated-17-10-2024-512d75f5-ead6e5c1b096.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 17th March, 2025 PRESS RELEASE CBDT issues Circular on Frequently Asked Questions (FAQs) relating to Revised Guidelines for Compounding of Offences under Income -Tax Act, 1961 dated 17.10.2024– reg. The revised Guidelines for Compounding of Offences under the Income -Tax Act, 1961 (hereina",
+ "provenance": {
+  "bytes": 203237,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-cbdt-issues-circular-on-faqs-relating-dated-17-10-2024-512d75f5",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-issues-Circular-on-FAQs-relating-dated-17.10.2024.pdf/95a504d3-1d9b-cb8b-87f8-5113eba770e6",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/incometax-press-release-cbdt-issues-circular-on-faqs-relating-dated-17-10-2024-512d75f5-ead6e5c1b096.pdf",
+  "publication_date": "2024-10-17",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ead6e5c1b09606d29eb2c9aad9ed7cdcec4a6923c30b00f8d05848c85a4c2084",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Press-Release-CBDT-issues-Circular-on-FAQs-relating-dated-17.10.2024.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-issues-Circular-on-FAQs-relating-dated-17.10.2024.pdf/95a504d3-1d9b-cb8b-87f8-5113eba770e6"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): Press-Release-CBDT-issues-Circular-on-FAQs-relating-dated-17.10.2024.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2024-10-17. 1 of 1 page(s) carry searchable text (1,953 characters). Historical reference copy: not the law in force after its consolidation date."
+}

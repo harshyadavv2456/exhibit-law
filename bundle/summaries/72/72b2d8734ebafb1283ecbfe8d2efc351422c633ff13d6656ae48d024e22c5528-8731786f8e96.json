@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 15454,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-notification-no-02-2026-hsns-cess-744f42a1-72b2d8734eba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "668 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मत्ांलय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 30 िनिरी, 2026 सं. 02/2026 – एचएसएनएस उपकर सा.का.जन. 78(अ).— क ें द्रीय सरकार, स्ट्िास्ट््य सुरक्षा से राष्ट्रीय सुरक्षा उपकर ",
+ "provenance": {
+  "bytes": 798639,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-no-02-2026-hsns-cess-744f42a1",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Notification No 02_2026 - HSNS CESS.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2026/cbic-notification-no-02-2026-hsns-cess-744f42a1-72b2d8734eba.pdf",
+  "publication_date": "2026",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "72b2d8734ebafb1283ecbfe8d2efc351422c633ff13d6656ae48d024e22c5528",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Notification No 02/2026 - HSNS CESS",
+  "url": "https://cbic-gst.gov.in/pdf/Notification No 02_2026 - HSNS CESS.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Notification No 02/2026 - HSNS CESS. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2026. 7 of 7 page(s) carry searchable text (15,454 characters). Historical reference copy: not the law in force after its consolidation date."
+}

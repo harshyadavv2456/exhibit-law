@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-27-central-tax-english-2021-e559facd-04eca55b63bf.pdf",
+   "target_date": "2021-05-18",
+   "target_number": "15/2021 - Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-15-central-tax-hindi-2021-7d62fd11-3002de43195f.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7476,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-05-18",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "15/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-15-central-tax-hindi-2021-7d62fd11-3002de43195f.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क ें द्रीय अप्रत्यक्ष कर और सीमाशुल्क बोडथ अवधसूचना सं 15/ 2021 - क ें द्रीय कर नई वदल ्‍ली, तारीख 18 मई, 2021 सा.का.नन...........(अ).- क ें द्रीय सरकार, क ें द्रीय माल और सेवा कर अनधननयम, 2017 (2017 का 12) की धारा 164 द्वारा प्रदत्त शक्तिय ों का प्रय ग करते हुए, पररषद की नसफ़ाररश ों पर, क ें",
+ "provenance": {
+  "bytes": 910244,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-15-central-tax-hindi-2021-7d62fd11",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-15-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-15-central-tax-hindi-2021-7d62fd11-3002de43195f.pdf",
+  "publication_date": "2021-05-18",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "3002de43195f137ead8e988df8984c53f4b8e8808114c2b972c00b58466a2c50",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "15/2021-Central Tax dated 18.05.2021 View (284 KB) View (889 KB) Seeks to make fourth amendment (2021) to CGST Rules, 2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-15-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 15/2021-Central Tax dated 18.05.2021 View (284 KB) View (889 KB) Seeks to make fourth amendment (2021) to CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-05-18. 5 of 5 page(s) carry searchable text (7,476 characters). Registered as Notification 15/2021-Central Tax dated 2021-05-18; status: amended_by_later_instrument. Later instruments: cbic-notfctn-27-central-tax-english-2021-e559facd-04eca55b63bf.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

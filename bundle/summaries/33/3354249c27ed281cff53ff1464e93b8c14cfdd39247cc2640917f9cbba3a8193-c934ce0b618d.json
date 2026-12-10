@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 739,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-07-05",
+  "kind": "Notification",
+  "note": "issued 2022-07-05",
+  "number": "10/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-10-2022-english-b0497f8b-3354249c27ed.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 10/2022 – Central Tax New Delhi, the 5th July, 2022 G.S.R. ......(E).— In exercise of the powers conferred by the first proviso to section 44 of the Central Goods and Services Tax A",
+ "provenance": {
+  "bytes": 194798,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-10-2022-english-b0497f8b",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-10-2022-English.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-10-2022-english-b0497f8b-3354249c27ed.pdf",
+  "publication_date": "2022-07-05",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "3354249c27ed281cff53ff1464e93b8c14cfdd39247cc2640917f9cbba3a8193",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "10/2022- Central Tax, dated 05.07.2022 View (191 KB) View (131 KB) Seeks to exempt taxpayers having AATO upto Rs. 2 crores from the requirement of furnishing annual return for FY 2021-22",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-10-2022-English.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 10/2022- Central Tax, dated 05.07.2022 View (191 KB) View (131 KB) Seeks to exempt taxpayers having AATO upto Rs. 2 crores from the requirement of furnishing annual return for FY 2021-22. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-07-05. 1 of 1 page(s) carry searchable text (739 characters). Registered as Notification 10/2022- Central Tax dated 2022-07-05; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

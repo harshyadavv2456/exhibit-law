@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8751,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-14",
+  "kind": "Notification",
+  "note": "issued 2017-11-14",
+  "number": "45/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-45-cgst-rate-english-ca90de45-7ee7f147b412.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) Notification No. 45/2017-Central Tax (Rate) New Delhi, the 14th November, 2017 G.S.R….(E).- In exercise of the powers conferred b y sub -section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017) ( hereafter in t",
+ "provenance": {
+  "bytes": 283100,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-45-cgst-rate-english-ca90de45",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/notfctn-45-cgst-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-45-cgst-rate-english-ca90de45-7ee7f147b412.pdf",
+  "publication_date": "2017-11-14",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "7ee7f147b41239a76a7ecef9d2d8f3666f78801a42e372ef9ca2a8251a6fb276",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "45/2017-Central Tax (Rate) ,dt. 14-11-2017 View (36 KB) देखें (221 KB) seeks to provide concessional GST rate of 2.5% on scientific and technical equipments supplied to public funded research institutions.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/notfctn-45-cgst-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 45/2017-Central Tax (Rate) ,dt. 14-11-2017 View (36 KB) देखें (221 KB) seeks to provide concessional GST rate of 2.5% on scientific and technical equipments supplied to public funded research institutions.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-14. 4 of 4 page(s) carry searchable text (8,751 characters). Registered as Notification 45/2017-Central Tax (Rate) dated 2017-11-14; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

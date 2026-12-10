@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10834,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "8 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 17th September, 2026 INCOME-TAX G.S.R. 822(E).— In exercise of the powers conferred by section 533 read with sections 262, 273, 413, 514 and 515 of the Income-tax Act, 2025 (30 of 2025), the Central Board of Direct Taxes hereby makes the",
+ "provenance": {
+  "bytes": 329260,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-5a319ea84870e380",
+  "document_type": "notification",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-120-2026.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/5a319ea84870e380d4a40c13c1144d90e6e7c7565464553eb0cc0112f790312d.pdf",
+  "sha256": "5a319ea84870e380d4a40c13c1144d90e6e7c7565464553eb0cc0112f790312d",
+  "title": "8 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-120-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: 8 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF. 5 of 5 page(s) carry searchable text (10,834 characters)."
+}

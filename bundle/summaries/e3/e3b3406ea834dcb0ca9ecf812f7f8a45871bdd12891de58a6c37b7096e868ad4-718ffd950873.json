@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3504,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/itr1-schema-change-ay2023-24-v1-2-e3b3406ea834.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project AY 2023-24 - ITR 1 - Schema Change Document Version 1.2 16 October 2025 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1] Page 1",
+ "provenance": {
+  "bytes": 221593,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr1-schema-change-ay2023-24-v1.2",
+  "document_type": "form-schema-documentation",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-10/ITR%201_Schema%20change%20document_AY2023-24_V1.2.pdf",
+  "path": "documents/official/income-tax/2025/itr1-schema-change-ay2023-24-v1-2-e3b3406ea834.pdf",
+  "publication_date": "2025-10-16",
+  "sha256": "e3b3406ea834dcb0ca9ecf812f7f8a45871bdd12891de58a6c37b7096e868ad4",
+  "title": "ITR-1 Schema Change Document AY 2023-24 V1.2",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-10/ITR%201_Schema%20change%20document_AY2023-24_V1.2.pdf"
+ },
+ "schema": 1,
+ "summary": "Form-schema-documentation: ITR-1 Schema Change Document AY 2023-24 V1.2. Published 2025-10-16. 6 of 6 page(s) carry searchable text (3,504 characters)."
+}

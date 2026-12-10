@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2017/cbic-notification19-igst-rate-057767fd-cb9bff57ca16.pdf",
+   "target_date": "2017-06-30",
+   "target_number": "16/2017- Integrated Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notification16-igst-rate-da47393a-000e8ec7c426.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2563,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-08-18",
+  "kind": "Notification",
+  "note": "issued 2017-08-18",
+  "number": "19/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification19-igst-rate-057767fd-cb9bff57ca16.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN PART II, SECTION 3, SUB-SECTION (i) OF THE GAZETTE OF INDIA, EXTRAORDINARY] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No.19/2017- Integrated Tax (Rate) New Delhi, the 18th August, 2017 G.S.R. (E ).- In exercise of the powers conferred by sub -section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017), the Central ",
+ "provenance": {
+  "bytes": 266915,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification19-igst-rate-057767fd",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification19-IGST-rate.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification19-igst-rate-057767fd-cb9bff57ca16.pdf",
+  "publication_date": "2017-08-18",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "cb9bff57ca169ce6dd1534911c4efc5f79b1117e850308792f319a84200aedc4",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "19/2017-Integrated Tax (Rate) ,dt. 18-08-2017 View (261 KB) देखें (125 KB) Seeks to reduce IGST rate on specified parts of tractors from 28% to 18 %.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification19-IGST-rate.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 19/2017-Integrated Tax (Rate) ,dt. 18-08-2017 View (261 KB) देखें (125 KB) Seeks to reduce IGST rate on specified parts of tractors from 28% to 18 %.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-08-18. 1 of 1 page(s) carry searchable text (2,563 characters). Registered as Notification 19/2017-Integrated Tax (Rate) dated 2017-08-18; status: issued_instrument. It amends 16/2017- Integrated Tax (Rate) of 2017-06-30. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7675,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular42-2016-8925c8a5-9c4a7358d6c5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 42 of 2016 F.No.142/11/2016-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (TPL Division) *** New Delhi, dated 23rd December, 2016 Clarifications on the Direct Tax Dispute Resolution Scheme, 2016 The Direct Tax Dispute Resolution Scheme, 2016 (hereinafter referred to as ‘ the Scheme’) incorporated as Chapter X of the Finance Act, 2016 p",
+ "provenance": {
+  "bytes": 103543,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular42-2016-8925c8a5",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular42_2016.pdf/91bfe9a0-dc11-d193-57d1-40186f6ad563",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular42-2016-8925c8a5-9c4a7358d6c5.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "9c4a7358d6c5d68bd990c27524ffea47b48cbb9c52d73d8ae96556f1e9258fd6",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular42_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular42_2016.pdf/91bfe9a0-dc11-d193-57d1-40186f6ad563"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular42_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,675 characters). Historical reference copy: not the law in force after its consolidation date."
+}

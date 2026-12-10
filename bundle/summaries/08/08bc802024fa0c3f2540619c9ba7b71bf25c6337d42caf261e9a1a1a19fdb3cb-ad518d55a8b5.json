@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 234,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "•L ll нbK ma aolch •Z T bbKlke ppt N •g •9 ấốố vấấ â cá 'L Hố Âố â b •8 '6",
+ "provenance": {
+  "bytes": 2302892,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-08bc802024fa0c3f",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2022-11/TAXPAYERS-CHARTER-hindi.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/08bc802024fa0c3f2540619c9ba7b71bf25c6337d42caf261e9a1a1a19fdb3cb.pdf",
+  "sha256": "08bc802024fa0c3f2540619c9ba7b71bf25c6337d42caf261e9a1a1a19fdb3cb",
+  "title": "08bc802024fa0c3f2540619c9ba7b71bf25c6337d42caf261e9a1a1a19fdb3cb.pdf",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2022-11/TAXPAYERS-CHARTER-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: 08bc802024fa0c3f2540619c9ba7b71bf25c6337d42caf261e9a1a1a19fdb3cb.pdf. 3 of 4 page(s) carry searchable text (234 characters)."
+}

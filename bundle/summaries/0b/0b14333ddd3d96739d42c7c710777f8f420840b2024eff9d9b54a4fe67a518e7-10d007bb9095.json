@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1499,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-dfa-3365773-extension-puc-pcn-clavulanic-acid-9d24709b-0b14333ddd3d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 6/51/2026-DGTR Government of India Ministry of Commerce & Industry Department of Commerce Directorate General of Trade Remedies Date: 22nd October, 2026 SETU Case ID: AD/OI/054/2026 To, All Interested Parties Subject: Extension of timeline for filing comments on the scope of the Product under Consideration (PUC) and Product Control Number (PCN) Methodology in the anti - dumping investigatio",
+ "provenance": {
+  "bytes": 54273,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-dfa-3365773-extension-puc-pcn-clavulanic-acid-9d24709b",
+  "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/DFA_3365773_Extension_PUC_PCN_Clavulanic_Acid.pdf",
+  "path": "documents/official/official-law/2026/dgtr-dfa-3365773-extension-puc-pcn-clavulanic-acid-9d24709b-0b14333ddd3d.pdf",
+  "publication_date": "2026-10-22",
+  "sha256": "0b14333ddd3d96739d42c7c710777f8f420840b2024eff9d9b54a4fe67a518e7",
+  "title": "22 Oct 2026 Initiation of Anti-Dumping Investigation concerning imports of Clavulanic Acid (also known as Potassium Clavulanate) and its Amine Salt originating in or exported from China PR and the European Union Extension of timeline for filing comments on PUC/PCN Methodology Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Download DFA_3365773_Extension_PUC_PCN_Clavulanic_Acid.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/DFA_3365773_Extension_PUC_PCN_Clavulanic_Acid.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR procedural extension notice (not a duty-imposition notification): 22 Oct 2026 Initiation of Anti-Dumping Investigation concerning imports of Clavulanic Acid (also known as Potassium Clavulanate) and its Amine Salt originating in or exported from China PR and the European Union Extension of timeline for filing comments on PUC/PCN Methodology Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Download DFA_3365773_Extension_PUC_PCN_Clavulanic_Acid.pdf. Published 2026-10-22. 1 of 1 page(s) carry searchable text (1,499 characters)."
+}

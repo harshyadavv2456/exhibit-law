@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6728,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-05012024-251189-e8cc168b5809.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "152 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय अप्रत्यक्ष कर और सीमा िुल्क बोडड) अजधसूचना नई दिल्ली, 5 िनिरी, 2024 संख्या 01/2024-क ें द्रीय कर सा.का.जन. 30(अ).— क े न्द्द्रीय माल ",
+ "provenance": {
+  "bytes": 1620524,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-05012024-251189",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/251189.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-05012024-251189-e8cc168b5809.pdf",
+  "publication_date": "05-Jan-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "e8cc168b5809880c292dc2a80a92606439106a2c7e5b96dbe90bf32185702c74",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "NOTIFICATION TO EXTEND DUE DATE",
+  "url": "https://egazette.gov.in/WriteReadData/2024/251189.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: NOTIFICATION TO EXTEND DUE DATE. Issued by Ministry of Finance / GST authorities, Government of India. Published 05-Jan-2024. 3 of 3 page(s) carry searchable text (6,728 characters). Historical reference copy: not the law in force after its consolidation date."
+}

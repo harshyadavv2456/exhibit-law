@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5689,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "SERVICES UNDER REVERSE CHARGE AS APPROVED BY GST COUNCIL 1 The fitment of rates of services were discussed on 19 May 2017 during the 14 th GST Council meeting held at Srinagar, Jammu & Kashmir. The Council has broadly approved th e GST rates for services at Nil , 5%, 12%, 18% and 28% . The list of services that will be under reverse charge as approved by the GST Council is given below . The inform",
+ "provenance": {
+  "bytes": 271455,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-195480ef33ea0e83",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/List%20of%20Services%20under%20reverse%20charge.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/894929f0c09c/195480ef33ea0e83_document.pdf",
+  "sha256": "195480ef33ea0e83fcbf57436198ea7f28d3f1e993e031741a3d6527e204446e",
+  "title": "विपरीत प्रभार के तहत सेवाओं की सूची",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/List%20of%20Services%20under%20reverse%20charge.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: विपरीत प्रभार के तहत सेवाओं की सूची. 5 of 5 page(s) carry searchable text (5,689 characters)."
+}

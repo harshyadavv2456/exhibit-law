@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5603,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-03-28",
+  "kind": "Notification",
+  "note": "issued 2026-03-28",
+  "number": "DGIT(Systems) Notification No. 01/CPC(TDS)/2026",
+  "path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-1-cpc-tds-2026-uin-procedure-461ba08116eb.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No.: CB/657 /2026-ITO(SYSTEMS)(CPC-TDS)-2-DEL Governm ent of India Ministry of Finance Central Board of Direct Taxes Directorate of Income-tax (Systems) New Delhi. Notification No. 01/CPC{TDS) /2026 New Delhi, 28th of March 2026 Subject: Procedure, formats and standards for generation and allotment of Unique Identification Number (UIN) in respect of Form No. 121 and quarterly furnishing of Part ",
+ "provenance": {
+  "bytes": 905706,
+  "collection_permission": "public_official_document",
+  "document_id": "dgit-systems-notification-1-cpc-tds-2026-uin-procedure",
+  "document_type": "notification-procedure",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification-No-01-CPC-TDS-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 905706 bytes, SHA-256 461ba08116eb6a0a45a889dbcd53568173af123a782c821a968468b36d5a40ce; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-1-cpc-tds-2026-uin-procedure-461ba08116eb.pdf",
+  "publication_date": "2026-03-28",
+  "publisher": "Directorate of Income Tax (Systems), CBDT",
+  "sha256": "461ba08116eb6a0a45a889dbcd53568173af123a782c821a968468b36d5a40ce",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "DGIT(Systems) Notification No. 01/CPC(TDS)/2026 dated 28.03.2026 — procedure/formats for generation and allotment of Unique Identification Number",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification-No-01-CPC-TDS-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-procedure: DGIT(Systems) Notification No. 01/CPC(TDS)/2026 dated 28.03.2026 — procedure/formats for generation and allotment of Unique Identification Number. Issued by Directorate of Income Tax (Systems), CBDT. Published 2026-03-28. 3 of 3 page(s) carry searchable text (5,603 characters). Registered as Notification DGIT(Systems) Notification No. 01/CPC(TDS)/2026 dated 2026-03-28; status: issued_instrument."
+}

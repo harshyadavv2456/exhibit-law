@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 86543,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 17,
+  "pages_with_text": 17,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2013/indiabudget-budget2013-2014-ub2013-14-mem-mem1-8cfee7124a4f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FINANCE BILL, 2013 PROVISIONS RELATING TO DIRECT TAXES Introduction The provisions of the Finance Bill, 2013 relating to direct taxes seek to amend the Income-tax Act, Wealth-tax Act and Finance (No.2) Act, 2004, inter alia, in order to provide for – A. Tax rates B. Additional Resource Mobilisation C. Measures to Promote Socio-economic Growth D. Relief and Welfare Measures E. Widening of Tax Base ",
+ "provenance": {
+  "bytes": 65458,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2013-2014-ub2013-14-mem-mem1",
+  "document_type": "Memorandum explaining Finance Bill provisions (explanatory, not law)",
+  "final_url": "https://www.indiabudget.gov.in/budget2013-2014/ub2013-14/mem/mem1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Explanatory/ancillary budget document; not a statutory instrument.",
+  "path": "documents/official/income-tax/2013/indiabudget-budget2013-2014-ub2013-14-mem-mem1-8cfee7124a4f.pdf",
+  "publication_date": "2013",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "8cfee7124a4f4494126489df417123ff550b0c54e0a9d66d712277543cfdf7f3",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2013-2014/memo.asp",
+  "title": "Memorandum explaining the provisions in the Finance Bill, 2013 — Part 1 (direct taxes)",
+  "url": "https://www.indiabudget.gov.in/budget2013-2014/ub2013-14/mem/mem1.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions (explanatory, not law): Memorandum explaining the provisions in the Finance Bill, 2013 — Part 1 (direct taxes). Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2013. 17 of 17 page(s) carry searchable text (86,543 characters). Historical reference copy: not the law in force after its consolidation date."
+}

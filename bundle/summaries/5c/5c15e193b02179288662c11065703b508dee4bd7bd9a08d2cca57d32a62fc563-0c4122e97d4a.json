@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14328,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-19052025-263221-5c15e193b021.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3283 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्व विभाग) (क े न्द्रीय प्रत्यक्ष कर बोर्ड) अविसूचना नई दिल्ली, 19 मई, 2025 सं. 49 /2025 सा.का.वन. 322(अ).—क े न्द्रीय प्रत्यक्ष कर बोर्ड, आयकर अदिदनयम, 1961",
+ "provenance": {
+  "bytes": 2541805,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-19052025-263221",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/263221.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-19052025-263221-5c15e193b021.pdf",
+  "publication_date": "19-May-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "5c15e193b02179288662c11065703b508dee4bd7bd9a08d2cca57d32a62fc563",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "ITR U",
+  "url": "https://egazette.gov.in/WriteReadData/2025/263221.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: ITR U. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 19-May-2025. 7 of 7 page(s) carry searchable text (14,328 characters). Historical reference copy: not the law in force after its consolidation date."
+}

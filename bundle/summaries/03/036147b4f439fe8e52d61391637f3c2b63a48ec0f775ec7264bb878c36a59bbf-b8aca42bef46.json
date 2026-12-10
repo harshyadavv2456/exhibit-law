@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 299122,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 128,
+  "pages_with_text": 128,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-03052025-262842-036147b4f439.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2920 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 1 मई, 2025 सं. 42/2025 सा.का.नि. 286(अ)—क ें द्रीय प्रत्यक्ष कर बोर्ड, आय-कर अधिनियम, 1961 (",
+ "provenance": {
+  "bytes": 2954424,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-03052025-262842",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/262842.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-03052025-262842-036147b4f439.pdf",
+  "publication_date": "03-May-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "036147b4f439fe8e52d61391637f3c2b63a48ec0f775ec7264bb878c36a59bbf",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "ITR Form 5 for AY 2025, 26",
+  "url": "https://egazette.gov.in/WriteReadData/2025/262842.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: ITR Form 5 for AY 2025, 26. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 03-May-2025. 128 of 128 page(s) carry searchable text (299,122 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5530,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-18-faqs-2721dddd-af50091716a0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form18 – Frequently Asked Questions Application for notification of affordable housing project as specified business under section 46 of the Act Name of form as per I.T. Rules, 1962 Form 3CN Name of form as per I.T. Rules, 2026 18 Corresponding section of I.T. Act, 1961 35AD Corresponding section of I.T. Act, 2025 46 Corresponding Rule of I.T. Rules, 1962 11-OA Corresponding Rule of I.T. Rules, 20",
+ "provenance": {
+  "bytes": 301719,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-18-faqs-2721dddd",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-18-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-18-faqs-2721dddd-af50091716a0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "af50091716a0d8076bd83ed9727801be8584c9e17aebf767d0afe7c6a08da056",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "18 3CN Application for notification of affordable housing project as specified business under section 46 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-18-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 18 3CN Application for notification of affordable housing project as specified business under section 46 click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (5,530 characters). Historical reference copy: not the law in force after its consolidation date."
+}

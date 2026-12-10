@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13226,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/taxation-and-other-laws-amendment-act-2026-cfffceb03a2c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "REGISTERED NO. DL—(N)04/0007/2003—26jftLVªh lañ Mhñ ,yñ—¼,u½04@0007@2003—26 xxxGIDHxxx xxxGIDExxx vlk/kkj.k EXTRAORDINARY Hkkx II — [k.M 1 PART II — Section 1 izkf/kdkj ls izdkf'kr PUBLISHED BY AUTHORITY lañ 37] ubZ fnYyh] lkseokj] vxLr 17] [EMAIL-1] 26] 1948 ¼'kd½ No. 37] NEW DELHI, MONDAY, AUGUST 17, 2026/SRA V ANA 26, 1948 (Saka) bl Hkkx esa fHkUu i`\"B la[;k nh tkrh gS ftlls fd ;g vyx ladyu ds ",
+ "provenance": {
+  "bytes": 519890,
+  "collection_permission": "public_official_document",
+  "document_id": "taxation-and-other-laws-amendment-act-2026",
+  "document_type": "Enacted Act",
+  "effective_date": "As specified in the Act (amends Payment and Settlement Systems Act 2007, Income-tax Act 2025, and Finance Act 2026)",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/275521.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Enacted primary legislation; received Presidential assent and published 2026-08-17. Amends the Income-tax Act, 2025 and Finance Act, 2026 (among others). Distinct from the Finance Bill 2026 (as introduced), explanatory memoranda, and prior Finance Acts. Local sandbox verification 2026-10-14T09:38Z: 519,890 bytes, SHA-256 cfffceb03a2cccd2e19e89c176ecab3056f99913b255e26b0b622c15457c77cd, %PDF-. Actions runners continue URLError.",
+  "path": "documents/official/income-tax/2026/taxation-and-other-laws-amendment-act-2026-cfffceb03a2c.pdf",
+  "publication_date": "2026-08-17",
+  "publisher": "Ministry of Law and Justice, Legislative Department, Government of India",
+  "sha256": "cfffceb03a2cccd2e19e89c176ecab3056f99913b255e26b0b622c15457c77cd",
+  "source_page_url": "https://egazette.gov.in/WriteReadData/2026/275521.pdf",
+  "title": "The Taxation and Other Laws (Amendment) Act, 2026 (Act No. 21 of 2026) — enacted Act, Gazette of India",
+  "url": "https://egazette.gov.in/WriteReadData/2026/275521.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Act: The Taxation and Other Laws (Amendment) Act, 2026 (Act No. 21 of 2026) — enacted Act, Gazette of India. Issued by Ministry of Law and Justice, Legislative Department, Government of India. Published 2026-08-17, effective As specified in the Act (amends Payment and Settlement Systems Act 2007, Income-tax Act 2025, and Finance Act 2026). 7 of 7 page(s) carry searchable text (13,226 characters)."
+}

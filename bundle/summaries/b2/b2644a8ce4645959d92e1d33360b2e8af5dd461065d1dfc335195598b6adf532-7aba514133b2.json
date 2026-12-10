@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5815,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 77/51/2018-GST Page 1 of 3 F. No. CBEC-20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, Dated the 31st December, 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/Directors G",
+ "provenance": {
+  "bytes": 260173,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-b2644a8ce4645959",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_77-51-2018_Composition.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/071d6632e05d/b2644a8ce4645959_Circular_77-51-2018_Composition.pdf",
+  "sha256": "b2644a8ce4645959d92e1d33360b2e8af5dd461065d1dfc335195598b6adf532",
+  "title": "Circular_77-51-2018_Composition",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_77-51-2018_Composition.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_77-51-2018_Composition. 3 of 3 page(s) carry searchable text (5,815 characters)."
+}

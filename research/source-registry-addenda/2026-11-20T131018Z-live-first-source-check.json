@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-20T13:10:18Z",
+  "local_time": "20-Nov-2026 18:40 IST",
+  "discovery_window_start_utc": "2026-11-20T08:05:47Z",
+  "discovery_window_end_utc": "2026-11-20T13:10:18Z",
+  "main_sha_at_start": "b7253a96c1743daf9a808abd928cff23a8bfb19f",
+  "tree_sha_at_start": "647f7bb13242e8415322e4c92052a64650d3b4dd",
+  "live_blob_shas": {
+    "research/download-queue.json": "c032a2b13d037abce397f139eec71bad04cc3ef5",
+    "research/download-manifest.json": "82c30cd3ce46a216a14d2a7b61de6b0f13637ec5",
+    "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+    "research/LATEST.md": "03ca02f6d3d4be5d472f35ea1c4c3deb9a49fa0c",
+    "research/COVERAGE.md": "76a5e147e9e82e9f0abe6344817de84bb6ae237f",
+    "research/backfill-plan.md": "ca5d9d33403dd8e5955f458eec974798dbc3a4e3",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "scripts/ingest_official_pdfs.py": "9b39764192e0cc88cdb4753621ab501a35b30367"
+  },
+  "delta": {
+    "newly_queued_since_previous_successful_check": 3,
+    "queue_candidates_added_by_this_run": 0,
+    "new_official_procedural_release_body_identity_checked": 1,
+    "new_binding_tax_instruments": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_verified_pdfs_archived": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts_this_run": 0,
+    "document_level_failures_this_run": 0,
+    "historical_candidates_added": 0,
+    "historical_pdfs_added": 0
+  },
+  "newly_queued_candidate_ids_since_previous_check": [
+    "dgtr-issue-of-disclosure-statement-fd6b6afd",
+    "dgtr-letter-20regarding-20further-20extension-of-time-for-qr-filing-20-38fd5ec2",
+    "dgtr-letter-20regarding-20further-20extension-of-time-for-qr-filing-20-d9f67664"
+  ],
+  "verified_procedural_release": {
+    "document_id": "dgtr-letter-20regarding-20further-20extension-of-time-for-qr-filing-20-38fd5ec2",
+    "publisher": "Directorate General of Trade Remedies, Department of Commerce, Ministry of Commerce & Industry, Government of India",
+    "file_number": "6/58/2026-DGTR",
+    "publication_date": "2026-11-20",
+    "subject": "Further extension of time for filing questionnaire responses in the anti-dumping investigation concerning imports of 6-Amino Penicillanic Acid (6-APA) from China PR and the European Union",
+    "operative_effect": "Questionnaire-response deadline extended from 22-Nov-2026 to 30-Nov-2026; the letter states no further extension will be granted.",
+    "official_case_page": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-6-amino-penicillanic-acid-6-apa",
+    "official_pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Letter%20regarding%20further%20extension%20of%20time%20for%20QR%20filing%206APA.pdf",
+    "identity_check": "Official case page lists the 20/11/2026 entry; the linked PDF text identifies F. No. 6/58/2026-DGTR, date 20.11.2026 and the 6-APA subject/deadline.",
+    "classification": "DGTR procedural trade-remedy proceeding document; not a duty-imposition notification or general tax instrument.",
+    "reproduction_terms": "DGTR Website Policy section 1 requires prior permission to reproduce site material; section 2 permits direct linking without prior permission. Candidate remains permission_required; no archival copy made.",
+    "permission_policy_url": "https://dgtr.gov.in/en/website-policy",
+    "archive_status": "not_archived_permission_required"
+  },
+  "other_new_candidates": [
+    {
+      "document_id": "dgtr-letter-20regarding-20further-20extension-of-time-for-qr-filing-20-d9f67664",
+      "status": "queued_permission_required",
+      "identity_status": "metadata_only",
+      "note": "Penicillin G letter candidate has an official-host URL in the queue, but the current Penicillin G case page does not show a 20-Nov row and the direct PDF was not accessible to the web reader; first-page identity not verified."
+    },
+    {
+      "document_id": "dgtr-issue-of-disclosure-statement-fd6b6afd",
+      "status": "queued_permission_required",
+      "identity_status": "metadata_only",
+      "note": "Halo-Isobutene-Isoprene Rubber disclosure-statement candidate is listed with an official-host PDF URL, but no case-specific source page or first-page body identity was verified in this check."
+    }
+  ],
+  "catalogue_date_link_mismatches": [
+    {
+      "source_page": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-plastic-processing-machines-0",
+      "listing_claim": "Corrigendum Notification dated 20/11/2026",
+      "linked_pdf": "https://dgtr.gov.in/sites/default/files/2025-06/PPM_NCV_Corrigendum%2026.06.25.pdf",
+      "first_page_identity": "Corrigendum Notification, Case No. ADD (O.I.) 08/2024, F. No. 6/09/2024-DGTR, dated 26-Jun-2025",
+      "conclusion": "Not a new 20-Nov-2026 publication. Keep existing date-conflict candidate; do not create a duplicate or treat the row date as the PDF publication date."
+    },
+    {
+      "source_page": "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-duty-concerning-imports-1112-tetrafluoroethane-or-r-134a-china-pr",
+      "listing_claim": "Postponed Oral hearing dated 20/11/2026",
+      "linked_pdf": "https://dgtr.gov.in/sites/default/files/2025-07/Postponed%20OH%20R134a.pdf",
+      "first_page_identity": "F. No. 6/30/2024-DGTR, dated 09-Jul-2025; postpones hearing scheduled for 11-Jul-2025",
+      "conclusion": "Not a new 20-Nov-2026 publication. Do not queue as a new 2026 instrument without a corrected official PDF link."
+    }
+  ],
+  "existing_gazette_candidates_reconfirmed": [
+    {
+      "gazette_id": "CG-DL-E-19112026-278064",
+      "instrument": "CBDT Notification No. 148/2026, S.O. 6290(E), Sakhalin-1 Unincorporated Joint Venture",
+      "publication_date": "2026-11-19",
+      "effective_date": "deemed effective 2023-04-01; applies from AY 2023-24 onwards",
+      "status": "already_queued; official PDF text extracted, raw binary and LFS payload not verified"
+    },
+    {
+      "gazette_id": "CG-DL-E-19112026-278059",
+      "instrument": "CBDT Notification No. 146/2026, S.O. 6292(E), Kerala Abkari Workers Welfare Fund Board section 10(46) exemption",
+      "publication_date": "2026-11-19",
+      "status": "already_queued; official PDF text-layer identity lead exists, raw binary and LFS payload not verified"
+    },
+    {
+      "gazette_id": "CG-DL-E-19112026-278058",
+      "instrument": "Ministry of Finance tariff-value notification listing",
+      "publication_date": "2026-11-19",
+      "status": "already_queued_unclassified; exact instrument and PDF identity unresolved"
+    },
+    {
+      "gazette_id": "CG-DL-E-19112026-278062",
+      "instrument": "Ministry of Finance Schedule III/Table notification listing",
+      "publication_date": "2026-11-19",
+      "status": "already_queued_unclassified; exact instrument and PDF identity unresolved"
+    }
+  ],
+  "official_release_sweep": {
+    "previous_successful_check_utc": "2026-11-20T08:05:47Z",
+    "checked_at_utc": "2026-11-20T13:10:18Z",
+    "income_tax_efiling": {
+      "status": "reached",
+      "latest_dated_updates": [
+        "06-Nov-2026: Notification 141/2026 dated 04-Nov-2026; effective 01-Apr-2026",
+        "03-Nov-2026: Notification 139/2026 dated 30-Oct-2026"
+      ],
+      "result": "No later dated statutory update surfaced on the official e-Filing latest-news page."
+    },
+    "cbic": {
+      "status": "search_surface_reached_direct_portal_timeout_from_prior_check",
+      "latest_item_surfaced": "10/2026-Central Tax (Rate), dated 28-Oct-2026",
+      "result": "No newer official CBIC tax notification/circular verified in this bounded check."
+    },
+    "gst_council": {
+      "status": "reached",
+      "latest_substantive_release": "57th GST Council meeting recommendations, 08-Oct-2026",
+      "legal_status": "nonbinding recommendations until implemented by the appropriate notification/legislation"
+    },
+    "supreme_court": {
+      "status": "latest_orders_page_reached_in_previous_check",
+      "result": "No new tax/revenue order body surfaced in this bounded check."
+    },
+    "itat": {
+      "status": "search_results_reached_open_timed_out",
+      "result": "20-Nov additions were a 2027 holiday list, old-records weeding notice and cause/pronouncement lists; no substantive signed order body verified."
+    },
+    "high_courts": {
+      "status": "listing_only",
+      "result": "Delhi High Court listing remains listing-only; AM Mining India W.P.(C)13257/2026 is already queued without judgment body."
+    },
+    "cestat": {
+      "status": "homepage_reached_final_order_search_unavailable",
+      "result": "Final-order search remained unavailable/CAPTCHA-gated; no bypass attempted."
+    },
+    "gstat": {
+      "status": "prior_ssl_handshake_failure_not_retested",
+      "result": "No GSTAT order body verified."
+    },
+    "egazette": {
+      "status": "official_pdf_text_searchable_web_reader_but_runner_blocker_persists",
+      "result": "278059/278064 text was searchable; homepage/direct opens previously timed out and prior GitHub Actions SSL certificate-verification failure remains. No runner allocated in current run."
+    },
+    "india_code": {
+      "status": "text_extracted_binary_and_terms_unverified",
+      "result": "CGST Act consolidation text dated 11-Jun-2026 remains terms-review-pending and binary-unverified."
+    },
+    "treaties": {
+      "status": "mea_old_endpoint_not_found_or_403",
+      "result": "No new DTAA/TIEA/MoU protocol verified."
+    },
+    "dgtr": {
+      "status": "web_reader_reached_runner_not_tested",
+      "result": "6-APA procedural PDF body identity checked; DGTR reproduction permission required. Two other new candidates remain metadata-only."
+    },
+    "legacy_income_tax_host": {
+      "status": "http_403_cooldown_active",
+      "cooldown_until_utc": "2026-11-20T19:43:12Z",
+      "result": "Do not retry during active cooldown."
+    }
+  },
+  "queue_snapshot": {
+    "updated_at_utc": "2026-11-20T12:37:09Z",
+    "blob_sha": "c032a2b13d037abce397f139eec71bad04cc3ef5",
+    "records": 1018,
+    "unique_ids": 1018,
+    "direct_pdf_urls": 373,
+    "candidate_pdf_urls": 103,
+    "candidate_only_pdf_urls": 98,
+    "no_any_pdf_url": 547,
+    "latest_persisted_ingestion_summary": {
+      "time_utc": "2026-11-20T12:37:09Z",
+      "queued_entries": 1018,
+      "attempted_entries": 0,
+      "remaining_queue_entries": 1018,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "duplicate_content_skips": 0,
+      "duplicate_content_bytes": 0,
+      "duplicate_content_details": [],
+      "failures_this_run": 0,
+      "verified_title_metadata_fixes": 0,
+      "verified_document_type_metadata_fixes": 0,
+      "source_cooldown_skips": 0,
+      "source_cooldown_skipped_hosts": [],
+      "manual_source_cooldown_skips": 0,
+      "manual_source_cooldown_hosts": [
+        "www.incometaxindia.gov.in"
+      ],
+      "permission_skips": 886,
+      "permission_skip_document_ids": [
+        "dgtr-issue-of-disclosure-statement-fd6b6afd",
+        "dgtr-letter-20regarding-20further-20extension-20of-20time-20for-20qr-20filing-20-38fd5ec2",
+        "dgtr-letter-20regarding-20further-20extension-20of-20time-20for-20qr-20filing-20-d9f67664",
+        "delhi-hc-wpc-13257-2026-am-mining-india-collector-stamps-2026-11-19",
+        "sc-order-diary-14364-2025-nitin-khandelwal-2026-11-19",
+        "dgtr-registered-interested-party-9-9e259874",
+        "sc-order-diary-21929-2025-kitchen-xpress-2026-11-18",
+        "sc-order-diary-27509-2026-rajasthan-metals-2026-11-17",
+        "dgtr-counterbalance-forklifts-ad-oi-061-2026-meeting-extension-2026-11-17",
+        "dgtr-pty-notice-extension-of-timeline-17-11-2026-4f45af9a",
+        "dgtr-amoxy-exten-855d3cd2",
+        "egazette-live-cgdle16112026277953-candidate",
+        "sc-judgment-diary-43631-2025-sterling-wilson-2026-11-16",
+        "dgtr-acetone-updation-of-e-mail-id-7a8cd044",
+        "dgtr-hrc-updation-of-e-mail-id-bfe6af43",
+        "dgtr-phenol-updation-of-e-mail-id-9a353a57",
+        "jnch-pn-143-f37b199f",
+        "dgtr-letter-regarding-clarification-of-pucpcn-and-extension-of-time-for-qr-filin-1a5db49e",
+        "dgtr-letter-regarding-clarification-of-pucpcn-and-extension-of-time-for-qr-filin-482b1f12",
+        "dgtr-letter-regarding-clarification-of-pucpcn-and-extension-of-time-for-qr-filin-efb65c11",
+        "dgtr-rock-breaker-interested-party-final-4323a72a",
+        "dgtr-extention-of-timeline-ceramic-b0b98aee",
+        "dgtr-notification-dcc-puc-pcn-eqr-extension-1-f07e173d",
+        "dgtr-notification-persulphates-puc-pcn-eqr-extension-f06e93b9",
+        "dgtr-notification-sodium-cyanide-puc-pcn-eqr-extension-1-0937be05",
+        "dgtr-extension-of-timeline-cpp-fc533e9f",
+        "dgtr-puc-pcn-notification-acb0c3eb",
+        "dgtr-eng-initiation-notification-aluminium-extrusion-09-11-2026-fa46a121",
+        "dgtr-notification-2nd-extension-clavulanic-acid-tracked-1-4145ad5d",
+        "dgtr-setu-extension-ad-oi-046-2026-t-shaped-elevator-lift-solid-guide-rail-2026-11-08",
+        "dgtr-setu-extension-ad-oi-049-2026-ptop-formaldehyde-tackifier-resin-2026-11-08",
+        "dgtr-setu-extension-ad-oi-057-2026-penicillin-g-and-its-salts-2026-11-08",
+        "dgtr-setu-extension-ad-oi-059-2026-6-aminopenicillanic-acid-2026-11-08",
+        "sc-order-diary-50871-2026-arbin-taj-a-dggi-2026-11-06",
+        "delhi-hc-cusaa-132-2022-harish-goyal-v-commissioner-customs-2026-11-06",
+        "dgtr-english-ncv-ff-rubber-gloves-221c3fcc",
+        "dgtr-final-findings-ufs-ncv-d979b978",
+        "dgtr-letter-regarding-clarification-of-pucpcn-and-extension-of-time-for-qr-filin-541252e6",
+        "dgtr-pentaerythritol-questionnaire-extension-ad-oi-062-2026-2026-11-06",
+        "dgtr-puc-and-pcn-of-ceramic-c2a62548",
+        "bombay-hc-itxal-39-2026-everest-kanto-cylinder-v-dcit-2026-11-05",
+        "dgtr-ad-interim-extension-of-deadline-t-shaped-584b9322",
+        "dgtr-extension-letter-for-qr-filing-tackifier-247158b0",
+        "dgtr-nofication-qr-extension-cpvc-b3475145",
+        "dgtr-extension-copper-tubes-plain-dd8c8879",
+        "dgtr-letter-regarding-clarification-of-puc-pcn-and-extension-of-time-for-qr-fili-2eae2570",
+        "dgtr-letter-regarding-clarification-of-puc-pcn-and-extension-of-time-for-qr-fili-a239a41e",
+        "dgtr-letter-regarding-clarification-of-puc-pcn-and-extension-of-time-for-qr-fili-bac0cd2a",
+        "dgtr-ncv-english-soda-ash-ff-665d96b9",
+        "dgtr-pentaerythritol-puc-pcn-notice-9aec8bec",
+        "dgtr-puc-pcn-caprolactam-993f9ab6",
+        "egazette-cg-dl-e-04112026-277657-aperc-corrigendum-secondary-lead",
+        "egazette-live-cgdle04112026277668-candidate",
+        "dgtr-puc-pcn-notification-5-b7b05ae8",
+        "jnch-pn-140-742f4cf4",
+        "egazette-live-cg-dl-e-30102026-277542-candidate",
+        "nac-caar-del-samsung-102-2025-heater-metal-sheath",
+        "nac-caar-mum-arc-101-2025-26-sanmina-inductors",
+        "nac-caar-mum-arc-214-2024-25-digital-cinema",
+        "nac-caar-mum-arc-58-2025-26-niko-tools-laser-sources",
+        "nac-caar-mum-arc-93-2026-27-excalibur-crossbow",
+        "cbic-notification-02-2026-central-tax-rate",
+        "cbic-notification-02-2026-integrated-tax-rate",
+        "cbic-notification-02-2026-union-territory-tax-rate",
+        "cbic-notification-03-2026-central-tax-rate",
+        "cbic-notification-03-2026-integrated-tax-rate",
+        "cbic-notification-03-2026-union-territory-tax-rate",
+        "cbic-notification-04-2026-central-tax-rate",
+        "cbic-notification-04-2026-integrated-tax-rate",
+        "cbic-notification-04-2026-union-territory-tax-rate",
+        "cbic-notification-05-2026-central-tax-rate",
+        "cbic-notification-05-2026-integrated-tax-rate",
+        "cbic-notification-05-2026-union-territory-tax-rate",
+        "cbic-notification-06-2026-central-tax",
+        "cbic-notification-07-2026-central-tax",
+        "cbic-notification-09-2026-central-tax-rate-secondary-lead",
+        "cbic-notification-10-2026-central-tax-rate",
+        "cbic-notification-10-2026-integrated-tax-rate",
+        "cbic-notification-10-2026-union-territory-tax-rate",
+        "cbic-notification-34-2026-customs",
+        "egazette-cg-dl-e-28102026-277456-gst-council-recommendations-candidate",
+        "cbic-notification-06-2026-integrated-tax-rate",
+        "cbic-notification-06-2026-union-territory-tax-rate",
+        "cbic-notification-07-2026-central-tax-rate",
+        "cbic-notification-07-2026-integrated-tax-rate",
+        "cbic-notification-07-2026-union-territory-tax-rate",
+        "cbic-notification-08-2026-union-territory-tax-rate",
+        "egazette-cg-dl-e-27102026-277441-cgst-finance-act-2026-commencement-candidate",
+        "egazette-cg-dl-e-27102026-277451-cgst-rules-e-invoice-candidate",
+        "egazette-cg-dl-e-27102026-277454-gst-council-recommendations-candidate",
+        "egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate",
+        "egazette-cg-dl-e-24102026-277417-seamless-tubes-ssr",
+        "dgtr-oh-aluminum-wire-344debe9",
+        "dgtr-decor-paper-interested-party-list-2026-10-21",
+        "dgtr-final-findings-mica-pearlescent-pigment-ad-ssr-28112025-01-2026-10-21",
+        "dgtr-extension-caprolactam-puc-pcn-ad-oi-052-2026-date-conflict",
+        "dgtr-extension-internally-grooved-copper-tubes-ad-oi-055-2026-2026-10-16",
+        "dgtr-dgtr-cvd-pvc-suspension-resin-china-withdrawal-of-sampling-05-10-2026-20-28-ca7aea44",
+        "cbic-circular-257-03-2026-gst-secondary-lead",
+        "cbic-circular-258-04-2026-gst-secondary-lead"
+      ],
+      "item_retry_cooldown_skips": 2,
+      "item_retry_cooldown_skipped_hosts": [
+        "www.naa.gov.in",
+        "www.sci.gov.in"
+      ],
+      "source_cooldown_hosts": [
+        "www.incometaxindia.gov.in"
+      ],
+      "active_source_cooldowns": {
+        "www.incometaxindia.gov.in": {
+          "until_utc": "2026-11-20T19:43:12Z",
+          "reason": "previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+        }
+      }
+    }
+  },
+  "manifest_snapshot": {
+    "updated_at_utc": "2026-11-20T12:37:09Z",
+    "blob_sha": "82c30cd3ce46a216a14d2a7b61de6b0f13637ec5",
+    "records": 2716,
+    "unique_ids": 2714,
+    "duplicate_ids": [
+      [
+        "tree-5a319ea84870e380",
+        2
+      ],
+      [
+        "tree-62e34ef5e8c82fcd",
+        2
+      ]
+    ],
+    "downloaded": 2715,
+    "pending": 1,
+    "declared_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_status_bytes": 821868
+  },
+  "tree_snapshot": {
+    "main_sha": "b7253a96c1743daf9a808abd928cff23a8bfb19f",
+    "tree_sha": "647f7bb13242e8415322e4c92052a64650d3b4dd",
+    "entries": 4445,
+    "pdf_paths": 2726,
+    "pointer_sized_pdf_paths": 2459,
+    "pointer_text_git_bytes": 322272,
+    "ordinary_git_pdf_paths": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "unmatched_lfs_pointer_paths": 21,
+    "unmatched_pointer_count_source": "last crosswalk 2026-11-20T06:07:56Z; not recomputed in this check",
+    "full_lfs_payload_rehash": false
+  },
+  "protected_lfs_records": [
+    {
+      "title": "CBDT Notification No. 121/2026 — Income-tax (Fifth Amendment) Rules, 2026",
+      "path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf",
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size": 421278,
+      "pointer_text_rechecked": true,
+      "pointer_oid_and_size_match_manifest": true,
+      "payload_redownloaded": false,
+      "requeued": false
+    },
+    {
+      "title": "DGIT(Systems) Notification No. 3 of 2026 — Form 98 reporting-person/entity registration",
+      "path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf",
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size": 929515,
+      "pointer_text_rechecked": true,
+      "pointer_oid_and_size_match_manifest": true,
+      "payload_redownloaded": false,
+      "requeued": false
+    }
+  ],
+  "actions": {
+    "run_number": 984,
+    "run_id": 44740988891,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44740988891",
+    "head_sha": "b7253a96c1743daf9a808abd928cff23a8bfb19f",
+    "conclusion": "failure",
+    "job_id": 136304295530,
+    "runner_id": 0,
+    "job_steps": 0,
+    "log_retrieval": "404 BlobNotFound",
+    "collector_attempts": 0,
+    "new_pdfs": 0,
+    "actual_lfs_bytes": 0,
+    "failure_scope": "workflow job failed before runner allocation; no source or collector step ran; exact underlying runner-startup cause unavailable from the 404 log response"
+  },
+  "historical_gaps": [
+    "Original/as-enacted Income-tax Act 1961 and full amendment/commencement/savings chain",
+    "Original Income-tax Rules 1962, S.O. 969(E), amending notifications and corrigenda",
+    "Year-wise Finance Acts, Bills and memoranda, with enacted law separated from proposals",
+    "Income-tax Act 2025 and Income-tax Rules 2026 version, transition and amendment history",
+    "CGST/IGST/UTGST and Compensation Acts with post-2017 amendments, Rules and CBIC circulars/orders",
+    "DTAA/TIEA/MoU texts, protocols and effective-date/version history",
+    "Substantive signed Supreme Court, High Court, ITAT, CESTAT and GSTAT decisions",
+    "21 unmatched LFS pointer paths and archive-wide payload re-hash"
+  ],
+  "next_actions": [
+    "Keep hourly new-release discovery first; do not wait for historical backfill.",
+    "Respect DGTR reproduction permission; do not archive the three DGTR candidates without permission or an exact independently verified Gazette publication.",
+    "Resolve the DGTR PPM and R134a listing/PDF date mismatches before any new candidate is classified.",
+    "Seek exact official alternate URLs for Gazette 278058/278059/278064/278062; keep TLS verification enabled.",
+    "Respect www.incometaxindia.gov.in cooldown through 2026-11-20T19:43:12Z.",
+    "Continue historical subject/year catalogue reconciliation and full LFS pointer/payload audit."
+  ]
+}

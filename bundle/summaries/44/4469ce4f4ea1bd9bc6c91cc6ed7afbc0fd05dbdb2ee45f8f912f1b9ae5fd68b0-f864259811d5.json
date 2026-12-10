@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3741,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-corrigendum-copper-data-cables-2026-10-21-4469ce4f4ea1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To Be Published in Part I Section 1 of the Gazette of India Extraordinary F. No. 6/44/2025-DGTR Government of India Ministry of Commerce & Industry Department of Commerce Directorate General of Trade Remedies 4th Floor, Jeevan Tara Building, Parliament Street, New Delhi Dated: 21st October 2026 Corrigendum Notification Case No. AD (OI) – 39/2025 Subject: Anti-dumping investigation concerning impor",
+ "provenance": {
+  "bytes": 99405,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-corrigendum-copper-data-cables-2026-10-21",
+  "document_type": "DGTR corrigendum to final findings (recommendation only; not itself a binding Customs duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/Corrigendum%20CDC%20English.pdf",
+  "path": "documents/official/official-law/2026/dgtr-corrigendum-copper-data-cables-2026-10-21-4469ce4f4ea1.pdf",
+  "publication_date": "2026-10-21",
+  "sha256": "4469ce4f4ea1bd9bc6c91cc6ed7afbc0fd05dbdb2ee45f8f912f1b9ae5fd68b0",
+  "title": "Corrigendum Notification to final findings — Copper Data Cables from China PR (21 October 2026)",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/Corrigendum%20CDC%20English.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR corrigendum to final findings (recommendation only; not itself a binding Customs duty-imposition notification): Corrigendum Notification to final findings — Copper Data Cables from China PR (21 October 2026). Published 2026-10-21. 2 of 2 page(s) carry searchable text (3,741 characters)."
+}

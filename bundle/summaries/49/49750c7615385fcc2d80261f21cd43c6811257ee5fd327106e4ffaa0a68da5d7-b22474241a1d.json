@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2101,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No. CBEC-20/05/01/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST (Policy Wing) ***** New Delhi, the 16th August, 2018 Order no. 3/2018-Central Tax Subject: Constitution of Standing Committee under sub-rule (4) of rule 97 of Central Goods and Services Tax Rules, 2017 -reg. In excise of the power s conferred by sub-rule (4) of",
+ "provenance": {
+  "bytes": 76892,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-49750c7615385fcc",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Order-CWF-Standing-Committee.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/2a83e6ea67d8/49750c7615385fcc_Order-CWF-Standing-Committee.pdf",
+  "sha256": "49750c7615385fcc2d80261f21cd43c6811257ee5fd327106e4ffaa0a68da5d7",
+  "title": "Order-CWF-Standing-Committee",
+  "url": "https://cbic-gst.gov.in/pdf/Order-CWF-Standing-Committee.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Order-CWF-Standing-Committee. 2 of 2 page(s) carry searchable text (2,101 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5034,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-notification-no-4-2016-d-ac70a1f9-7eb855f77f6d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "SECTION 285BA OF THE INCOME-TAX ACT, 1961 - STATEMENT OF FINANCIAL TRANSACTION OR REPORTABLE ACCOUNT, OBLIGATION TO FURNISH - PROCEDURE FOR REGISTRATION AND SUBMISSION OF STATEMENT AS PER SECTION 285BA(1)(k) OF SAID ACT, READ WITH RULE 114G(7) OF INCOME TAX RULES, 1962 NOTIFICATION NO.4/2016 [DGIT(S)-ADG(S)-2/E-FILING NOTIFICATION/106/2016], DATED 6-4-2016 As per Sub-rule (10)(a) of rule 114G of t",
+ "provenance": {
+  "bytes": 49012,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-notification-no-4-2016-d-ac70a1f9",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/4166010/NOTIFICATION-NO-4-2016-D.pdf/33cdd458-74f2-eadd-2f30-162efedd5a73",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-notification-no-4-2016-d-ac70a1f9-7eb855f77f6d.pdf",
+  "publication_date": "2016",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7eb855f77f6da59df4d42c496dd2eac7d3ad40d574f9776d6bcac27193fabc02",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "NOTIFICATION-NO-4-2016-D",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/4166010/NOTIFICATION-NO-4-2016-D.pdf/33cdd458-74f2-eadd-2f30-162efedd5a73"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: NOTIFICATION-NO-4-2016-D. Issued by Income Tax Department / CBDT, Government of India. Published 2016. 2 of 2 page(s) carry searchable text (5,034 characters). Historical reference copy: not the law in force after its consolidation date."
+}

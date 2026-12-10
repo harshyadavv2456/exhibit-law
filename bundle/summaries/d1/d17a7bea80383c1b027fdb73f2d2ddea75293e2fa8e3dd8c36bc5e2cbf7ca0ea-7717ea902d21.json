@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17969,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2011/indiabudget-finance-bill-2011-chapter-ii-rates-income-tax-d17a7bea8038.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 2. (1) Subject to the provisions of sub-sections (2) and (3), for the assessment year commencing on the 1st day of April, 2011, income-tax shall be charged at the rates specified in Part I of the First Schedule and such tax shall be increased by a surcharge, for purposes of the Union, calculated in each case in the manner provided therein. (2) In the cases to which Paragraph A of Part I of the F",
+ "provenance": {
+  "bytes": 410652,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.indiabudget.gov.in (reviewed 2026-12-10)",
+  "document_id": "indiabudget-finance-bill-2011-chapter-ii-rates-income-tax",
+  "document_type": "Finance Bill as introduced — Chapter II component; Bill No. 8 of 2011, not an enacted Act text",
+  "final_url": "https://www.indiabudget.gov.in/budget2011-2012/ub2011-12/fb/bill2.pdf",
+  "path": "documents/official/income-tax/2011/indiabudget-finance-bill-2011-chapter-ii-rates-income-tax-d17a7bea8038.pdf",
+  "publication_date": "2011-02-28",
+  "sha256": "d17a7bea80383c1b027fdb73f2d2ddea75293e2fa8e3dd8c36bc5e2cbf7ca0ea",
+  "title": "Finance Bill, 2011 — Chapter II (Rates of Income-tax), Bill No. 8 of 2011, as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2011-2012/ub2011-12/fb/bill2.pdf"
+ },
+ "schema": 1,
+ "summary": "Finance Bill as introduced — Chapter II component; Bill No. 8 of 2011, not an enacted Act text: Finance Bill, 2011 — Chapter II (Rates of Income-tax), Bill No. 8 of 2011, as introduced in Lok Sabha. Published 2011-02-28. 4 of 4 page(s) carry searchable text (17,969 characters)."
+}

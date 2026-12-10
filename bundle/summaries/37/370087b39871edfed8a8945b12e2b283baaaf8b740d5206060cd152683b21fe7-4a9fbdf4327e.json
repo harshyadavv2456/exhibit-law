@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8103,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-161-24222015-370087b39871.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 161 – Application for Immunity from Penalty and Prosecution Purpose Form 161 is the prescribed form for making an application for immunity from imposition of penalty and initiation of prosecution under section 440(2) of the Income-tax Act, 2025. The purpose of Form 161 is to enable a taxpayer who accepts the assessment or reassessment order, pays the entire tax and interest demand within the ",
+ "provenance": {
+  "bytes": 303967,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-161-24222015",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-161",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-161-24222015-370087b39871.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "370087b39871edfed8a8945b12e2b283baaaf8b740d5206060cd152683b21fe7",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "161 68 Form of application under section 440(2) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-161"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 161 68 Form of application under section 440(2) click here click here. Issued by Income Tax Department / CBDT, Government of India. 6 of 6 page(s) carry searchable text (8,103 characters). Historical reference copy: not the law in force after its consolidation date."
+}

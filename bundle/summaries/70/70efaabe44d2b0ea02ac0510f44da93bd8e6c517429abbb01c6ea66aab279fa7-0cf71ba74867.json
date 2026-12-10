@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16686,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/fq-composition-levy-revised-70efaabe44d2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Frequently Asked Questions on Composition Levy Q 1. What is composition levy under GST? Ans. The composition levy is an alternative method of levy of tax designed for small taxpayers whose turnover is up to Rs. 75 lakhs ( Rs. 50 lakhs in case of few States ). The objective of composition scheme is to bring simplicity and to reduce the compliance cost for the small taxpayers. Moreover, it is option",
+ "provenance": {
+  "bytes": 527503,
+  "collection_permission": "public_official_document",
+  "document_id": "fq-composition-levy-revised",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/fq-composition-levy-revised.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/fq-composition-levy-revised-70efaabe44d2.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "70efaabe44d2b0ea02ac0510f44da93bd8e6c517429abbb01c6ea66aab279fa7",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on Composition Levy",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/fq-composition-levy-revised.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on Composition Levy. Issued by GST Council Secretariat / CBIC. 8 of 8 page(s) carry searchable text (16,686 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6703,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/incometax-circular-1-2025-4b25f678-195f2ecdef40.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 500/05/2020/FT&TR-I1 Government of India . Ministry ofJlinance Deportment of Revenuc Cer\\tml Dool'd of Dlrcct Taxes Foreign Tox & Tox Ttcscurch Division-II Circular No. 01/2025 Now Deihl, 21st January, 2025 Subject: Guidance for application of the Principal Purpose ·Tcst (PPT) under India's Double Taxation Avoidance Agreements-rog. The Multilateral Convention to Implement Tax Treaty Related",
+ "provenance": {
+  "bytes": 292826,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-1-2025-4b25f678",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-1-2025.pdf/b89f9a6a-3b94-4377-af85-8bf66503eea3",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/incometax-circular-1-2025-4b25f678-195f2ecdef40.pdf",
+  "publication_date": "2025",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "195f2ecdef403436fff3d27af409efcd53f970050ba6a4b8f813026ec1d2b31b",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "Circular-1-2025.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-1-2025.pdf/b89f9a6a-3b94-4377-af85-8bf66503eea3"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular-1-2025.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2025. 3 of 3 page(s) carry searchable text (6,703 characters). Historical reference copy: not the law in force after its consolidation date."
+}

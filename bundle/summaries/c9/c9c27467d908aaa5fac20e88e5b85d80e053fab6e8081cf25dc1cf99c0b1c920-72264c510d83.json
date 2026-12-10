@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2020/cgst-circular-143-13-2020-6245194492ed.pdf",
+   "target_date": "2020-11-10",
+   "target_number": "84/2020 – Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-84-central-tax-english-2020-555f6d1e-c9c27467d908.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3133,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-11-10",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "84/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-84-central-tax-english-2020-555f6d1e-c9c27467d908.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 84/2020 – Central Tax New Delhi, the 10th November, 2020 G.S.R. .....(E).— In exercise of the powers conferred by proviso to sub -section (1) of section 39 read with proviso to sub ",
+ "provenance": {
+  "bytes": 387173,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-84-central-tax-english-2020-555f6d1e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-84-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-84-central-tax-english-2020-555f6d1e-c9c27467d908.pdf",
+  "publication_date": "2020-11-10",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c9c27467d908aaa5fac20e88e5b85d80e053fab6e8081cf25dc1cf99c0b1c920",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "84/2020-Central Tax dated 10.11.2020 View (587 KB) View (504 KB) Seeks to notify class of persons under proviso to section 39(1).",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-84-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 84/2020-Central Tax dated 10.11.2020 View (587 KB) View (504 KB) Seeks to notify class of persons under proviso to section 39(1).. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-11-10. 2 of 2 page(s) carry searchable text (3,133 characters). Registered as Notification 84/2020-Central Tax dated 2020-11-10; status: amended_by_later_instrument. Later instruments: cgst-circular-143-13-2020-6245194492ed.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

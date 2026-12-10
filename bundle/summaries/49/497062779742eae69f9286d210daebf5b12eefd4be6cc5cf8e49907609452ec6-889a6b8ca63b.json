@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6698,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-138-3449e53e-497062779742.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 138 (Earlier Form No. 24Q) Page 1 of 4 Form No. 138 – Quarterly Statement of Deduction of Tax under section 397(3)(b) of the Act in respect of Salary paid to Employee under section 392, or income of Specified Senior Citizen under section 393(1) [Table: Sl. No.8(iii)] for the quarter ended…(Tax Year) Name of form as per I.T. Rules, 1962 24Q Name of form as per I.T. Rules, 2026 138 Correspo",
+ "provenance": {
+  "bytes": 759312,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-138-3449e53e",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-138",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-138-3449e53e-497062779742.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "497062779742eae69f9286d210daebf5b12eefd4be6cc5cf8e49907609452ec6",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "138 24Q. Quarterly statement of deduction of tax under section 397(3)(b) of the Act in respect of salary paid to employee under section 392, or income of specified senior citizen under section 393(1) [Table: Sl. No. 8(iii)], for the quarter ended ……….. (June/September/December/March) ……. (Tax Year)] click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-138"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 138 24Q. Quarterly statement of deduction of tax under section 397(3)(b) of the Act in respect of salary paid to employee under section 392, or income of specified senior citizen under section 393(1) [Table: Sl. No. 8(iii)], for the quarter ended ……….. (June/September/December/March) ……. (Tax Year)] click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (6,698 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 814,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-23",
+  "kind": "Notification",
+  "note": "issued 2017-10-23",
+  "number": "50/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-50-2017-ct-5a7215bf-fe0a58bd37ce.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No . 50 /2017 – Central Tax New Delhi, the 24 th Oct ober , 2017 G.S.R. ( E) : - In exercise of the powers conferred by section 128 of the Central Goods and S ervices Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 72868,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-50-2017-ct-5a7215bf",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/50_2017_CT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-50-2017-ct-5a7215bf-fe0a58bd37ce.pdf",
+  "publication_date": "2017-10-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "fe0a58bd37cece588cd2b0e38710b216cc9026707ea9483aa6f4cb2fdbdaee77",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "50/2017-Central Tax ,dt. 23-10-2017 View (72 KB) देखें (484 KB) Seeks to waive late fee payable for delayed filing of FORM GSTR-3B for Aug & Sep, 2017",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/50_2017_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 50/2017-Central Tax ,dt. 23-10-2017 View (72 KB) देखें (484 KB) Seeks to waive late fee payable for delayed filing of FORM GSTR-3B for Aug & Sep, 2017. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-23. 1 of 1 page(s) carry searchable text (814 characters). Registered as Notification 50/2017-Central Tax dated 2017-10-23; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

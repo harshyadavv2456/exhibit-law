@@ -1,0 +1,162 @@
+{
+  "run_started_at_utc": "2026-11-09T21:07:24Z",
+  "checkpoint_ist": "2026-11-10 02:37",
+  "main_sha_at_start": "53674b5fe3cb1f0901c00edadf1cf58a50fb536a",
+  "live_blobs": {
+    "research/download-queue.json": "cb1bb0098cc1bc8aec783779bc302c973d114a77",
+    "research/download-manifest.json": "1d2c2e01012f9a5ec0919730e63e721eca5885c8",
+    ".github/workflows/ingest-official-pdfs.yml": "61c0968cde5001f7bba0e2ddeae02926a46642f3"
+  },
+  "queue": {
+    "updated_at_utc": "2026-11-09T20:27:32Z",
+    "records": 888,
+    "unique_ids": 888,
+    "duplicates": 0,
+    "direct_pdf_urls": 338,
+    "candidate_pdf_url_records": 58,
+    "candidate_only_pdf_url_records": 53,
+    "no_pdf_url_records": 497,
+    "recent_priority_records": 143,
+    "new_ids_added_this_run": 0
+  },
+  "manifest": {
+    "updated_at_utc": "2026-11-09T20:27:59Z",
+    "records": 2708,
+    "downloaded": 2707,
+    "pending_identity_verification": 1,
+    "pdf_path_records": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_declared_bytes": 1811249274,
+    "structured_media_verified_records": 33,
+    "structured_media_verified_bytes": 36369157,
+    "pdf_records_without_structured_media_verification": 2664,
+    "last_run_summary": {
+      "time_utc": "2026-11-09T20:27:59Z",
+      "attempted_entries": 0,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "failures_this_run": 0,
+      "permission_skips": 764,
+      "item_retry_cooldown_skips": 15,
+      "item_retry_cooldown_hosts": [
+        "egazette.gov.in",
+        "www.naa.gov.in"
+      ],
+      "active_manual_source_cooldown": {
+        "host": "www.incometaxindia.gov.in",
+        "until_utc": "2026-11-10T18:38:49Z",
+        "reason": "11 HTTP 403 failures; do not retry during active cooldown"
+      }
+    },
+    "last_actual_attempt_batch": {
+      "attempted_entries": 15,
+      "failures": 15,
+      "egazette_identity_mismatches": 8,
+      "naa_identity_mismatches": 6,
+      "naa_not_pdf": 1,
+      "attempted_at_utc_range": [
+        "2026-11-09T18:38:52Z",
+        "2026-11-09T18:39:08Z"
+      ],
+      "runner_attribution": "not recorded; do not attribute to Actions #912"
+    }
+  },
+  "official_release_sweep": {
+    "new_unrepresented_binding_instruments": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_queue_ids": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_added": 0,
+    "sources": {
+      "incometax.gov.in": "Latest dated portal entries 06-Nov (Notification 141/2026) and 03-Nov (Notification 139/2026), both already in manifest; 27-Oct Seventh Amendment Rules is a proposal. FADS help/manual records already queued as HTML-only guidance; Notification 114/2026 FADS Rules already downloaded.",
+      "setu.dgtr.gov.in": "AD/OI/054/2026 09-Nov Clavulanic Acid extension and 09-Nov Aluminium Extrusion initiation already queued; four 08-Nov procedural extensions already represented; AD/OI/063/2026 date 12-Nov future-dated and excluded.",
+      "itat.gov.in": "09-Nov Delhi pronouncement lists are discovery indexes only; no individual decision body verified.",
+      "taxinformation.cbic.gov.in": "Official search index latest visible dated item Notification 10/2026-Central Tax (Rate), 28-Oct, already queued; direct portal open timed out.",
+      "gstcouncil.gov.in": "57th-meeting press release and FAQ dated 08-Oct are already manifest-downloaded; nonbinding until implemented.",
+      "sci.gov.in": "Visible latest orders/judgments 06-Nov, uploaded 08-Nov; displayed matters have no apparent tax/customs nexus.",
+      "egazette.gov.in": "Homepage shows 09-Nov GNCTD appointment and 07-Nov gold-hallmarking/railway entries; no tax-specific item surfaced; 07-Nov weekly Gazette candidates already queued. Web access does not test Actions runner TLS.",
+      "runner_tests": "No runner-side source connectivity test executed in this pass."
+    }
+  },
+  "actions": {
+    "run_number": 912,
+    "run_id": 42648849248,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42648849248",
+    "latest_accessible_job_id": 129405404238,
+    "status": "completed",
+    "conclusion": "failure",
+    "visible_steps": 0,
+    "log_retrieval": "404 BlobNotFound",
+    "collector_executed": false,
+    "runner_source_tests": false,
+    "workflow_yaml_cron_utc": "21 * * * *"
+  },
+  "protected_notifications": {
+    "Notification 121/2026": {
+      "status": "downloaded",
+      "bytes": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "media_verification": "verified"
+    },
+    "DGIT(Systems) Notification 3 of 2026": {
+      "status": "downloaded",
+      "bytes": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "media_verification": "verified"
+    }
+  },
+  "tree_lfs": {
+    "recursive_tree_current": "not_available_through_connected_private_repository_reader",
+    "last_verified_tree_at_utc": "2026-11-09T16:13:46Z",
+    "last_verified_tree_entries": 4281,
+    "pdf_paths": 2718,
+    "lfs_pointer_text_files": 2451,
+    "lfs_pointer_git_bytes": 321223,
+    "manifest_declared_lfs_payload_bytes": 1553106091,
+    "ordinary_git_pdfs": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "unmanifested_pdf_paths": 21,
+    "note": "Historical crosswalk only; not refreshed in this pass."
+  },
+  "historical_backfill": {
+    "new_candidate_ids": 0,
+    "new_verified_historical_pdf_urls": 0,
+    "highest_value_gaps": [
+      "Original as-enacted Income-tax Act 1961 and amendment/commencement history",
+      "Income-tax Act 2025 authoritative text/version/commencement history",
+      "Finance Acts/Bills/memoranda by year, especially 2009-2014 enacted texts",
+      "Income-tax Rules 1962/2026, amending notifications, corrigenda, forms and validation schemas",
+      "Original GST Acts and post-2017 amendments; CBIC instruments",
+      "Treaty texts/protocols and effective dates",
+      "Substantive SC/HC/ITAT/CESTAT/GSTAT decisions",
+      "Full LFS payload/hash/first-page audit and authorized ordinary-Git PDF migration"
+    ]
+  },
+  "additional_integrity_and_historical_checks": {
+    "notification_139_2026": {
+      "status": "downloaded",
+      "media_verification": "verified",
+      "bytes": 320031,
+      "sha256": "0208d78845ccc95b0bd3701877ecfb30ecaca552ac4eae94156116699382aa9a"
+    },
+    "notification_141_2026": {
+      "status": "downloaded",
+      "bytes": 323675,
+      "sha256": "384fa9068d15d5b67abf933f3e6b3b715a8cef7a5af8ca6a8a635fbd38a77061",
+      "structured_media_verification": "not_present",
+      "related_egazette_candidate": "egazette-live-cgdle04112026277668-candidate",
+      "related_egazette_candidate_status": "terms_review_pending; first-page identity pending",
+      "note": "Possible cross-source duplicate only; do not treat as a second archived copy."
+    },
+    "finance_act_2010_historical_gap": {
+      "official_full_as_enacted_pdf_found": false,
+      "third_party_results_excluded": [
+        "indiacode.ecourtsindia.com",
+        "taxguru.in"
+      ],
+      "official_partial_result": "India Code-hosted Delhi catalogue notification/extract, not the complete Central Finance Act",
+      "status": "gap_open"
+    }
+  }
+}

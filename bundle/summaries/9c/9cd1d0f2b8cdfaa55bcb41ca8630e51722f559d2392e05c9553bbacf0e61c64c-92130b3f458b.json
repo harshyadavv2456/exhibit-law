@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2694,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-pressrelease-signing-bilateral-agreement-india-usa-15-3-2019-73e1d350-9cd1d0f2b8cd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 15th March, 2019 PRESS RELEASE SIGNING OF BILATERAL AGREEMENT FOR EXCHANGE OF CBC REPORTS BETWEEN INDIA AND THE USA Sub-section (4) of section 286 of the Income -tax Act, 1961 requires that a constituent entity of an international group, resident in India, other than a parent entity or an alterna",
+ "provenance": {
+  "bytes": 84673,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-pressrelease-signing-bilateral-agreement-india-usa-15-3-2019-73e1d350",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease_Signing_Bilateral_Agreement_India+_USA_15_3_2019.pdf/a6dfdde3-8147-7930-fe5d-0f81dc2629eb",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-pressrelease-signing-bilateral-agreement-india-usa-15-3-2019-73e1d350-9cd1d0f2b8cd.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "9cd1d0f2b8cdfaa55bcb41ca8630e51722f559d2392e05c9553bbacf0e61c64c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "PressRelease_Signing_Bilateral_Agreement_India _USA_15_3_2019.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease_Signing_Bilateral_Agreement_India+_USA_15_3_2019.pdf/a6dfdde3-8147-7930-fe5d-0f81dc2629eb"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): PressRelease_Signing_Bilateral_Agreement_India _USA_15_3_2019.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (2,694 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 28605,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2014/incometax-notification47-2014-43453599-4091fdb2fee7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MINISTRY OF FINANCE (Departemnt of Revenue) NOTIFICATION New Delhi, the 24th September, 2014 S.O. 2488(E).—Whereas, a Protocol (hereinafter referred to as the said Protocol) as set out in the Annexure, was entered into between the Government of the Republic of India and the Government of the Polish People’s Republic amending the Agreement between the Government of the Republic of India and the Gov",
+ "provenance": {
+  "bytes": 123099,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-notification47-2014-43453599",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification47_2014.pdf/268a3494-fc55-e123-bb1e-03fe8926fa2b",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2014/incometax-notification47-2014-43453599-4091fdb2fee7.pdf",
+  "publication_date": "2014",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "4091fdb2fee7b555911bee492706596b7bb5e3432c9fcb10ee4e37a37a69a8c9",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "notification47_2014.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification47_2014.pdf/268a3494-fc55-e123-bb1e-03fe8926fa2b"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: notification47_2014.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2014. 8 of 8 page(s) carry searchable text (28,605 characters). Historical reference copy: not the law in force after its consolidation date."
+}

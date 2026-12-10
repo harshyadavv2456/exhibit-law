@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-08T04:39:54Z",
+  "checked_at_ist": "2026-11-08 10:09:54 IST",
+  "repository": "harshyadavv2456/NeuroTrom-legal",
+  "main_sha_at_start": "01067a41a41e95aa4a3dedefc62921899f34eee2",
+  "tree_sha_at_start": "fa31ab8372608de1ea63f302cafe7cc6d826c55d",
+  "tree_entries_at_start": 4230,
+  "official_catalogues": {
+    "page10": {
+      "url": "https://www.naa.gov.in/news.php?cat=2&page=10&pagesize=30",
+      "range": "49/2020–20/2020",
+      "entries": 30,
+      "last_updated": "2026-11-04",
+      "new_candidates": 0
+    },
+    "page11": {
+      "url": "https://www.naa.gov.in/news.php?cat=2&page=11&pagesize=30",
+      "range": "19/2020–70/2019",
+      "entries": 30,
+      "last_updated": "2026-11-04",
+      "new_candidates": 4
+    },
+    "page12": {
+      "url": "https://www.naa.gov.in/news.php?cat=2&page=12&pagesize=30",
+      "range": "69/2019–40/2019",
+      "entries": 30,
+      "last_updated": "2026-11-04",
+      "new_candidates": 26
+    },
+    "page13": {
+      "url": "https://www.naa.gov.in/news.php?cat=2&page=13&pagesize=30",
+      "range": "39/2019–10/2019",
+      "entries": 30,
+      "last_updated": "2026-11-04",
+      "new_candidates": 0,
+      "next_batch": true
+    }
+  },
+  "pagination_correction": {
+    "stale_snapshot_date": "2026-08-14",
+    "stale_claim": "page 11 listed 76/2019–66/2019",
+    "current_live_pagination": {
+      "checked_at_utc": "2026-11-08T04:39:54Z",
+      "page10": "49/2020–20/2020",
+      "page11": "19/2020–70/2019",
+      "page12": "69/2019–40/2019",
+      "page13": "39/2019–10/2019"
+    },
+    "action": "Corrected queue/source-registry attribution: 76/2019–71/2019 no current page attribution; 70/2019 page 11; 69/2019–66/2019 page 12."
+  },
+  "candidates_added": [
+    {
+      "document_id": "gstat-naa-final-order-naa-19-2020-m-s-n-rai-pvt-ltd",
+      "title": "NAA Order No. 19/2020 — M/s N Rai Pvt. Ltd.",
+      "order_number": "19/2020",
+      "publication_date": "",
+      "catalogue_page_number": 11,
+      "source_page_url": "https://www.naa.gov.in/news.php?cat=2&page=11&pagesize=30",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_listing_metadata_only_third_party_link_excluded",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-18-2020-m-s-cilantro-diners-pvt-ltd",
+      "title": "NAA Order No. 18/2020 — M/s Cilantro Diners Pvt. Ltd.",
+      "order_number": "18/2020",
+      "publication_date": "",
+      "catalogue_page_number": 11,
+      "source_page_url": "https://www.naa.gov.in/news.php?cat=2&page=11&pagesize=30",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_listing_metadata_only_third_party_link_excluded",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-17-2020-party-identity-pending",
+      "title": "NAA Order No. 17/2020 — party identity pending first-page verification",
+      "order_number": "17/2020",
+      "publication_date": "",
+      "catalogue_page_number": 11,
+      "source_page_url": "https://www.naa.gov.in/news.php?cat=2&page=11&pagesize=30",
+      "candidate_pdf_url": "https://www.naa.gov.in/docs/Bonne%20Sante%20Order%20No%2017-2020%20dt.%2013.03.2020.pdf",
+      "source_resolution_status": "official_pdf_url_resolved_web_fetch_400_ok_no_binary_content",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-16-2020-m-s-patanjali-ayurveda-ltd",
+      "title": "NAA Order No. 16/2020 — M/s Patanjali Ayurveda Ltd.",
+      "order_number": "16/2020",
+      "publication_date": "2020-03-16",
+      "catalogue_page_number": 11,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=330",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-65-2019-m-s-gls-infratech-pvt-ltd",
+      "title": "NAA Order No. 65/2019 — M/s GLS Infratech Pvt. Ltd.",
+      "order_number": "65/2019",
+      "publication_date": "",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news.php?cat=2&page=12&pagesize=30",
+      "candidate_pdf_url": "https://www.naa.gov.in/docs/1575523769case_65.pdf",
+      "source_resolution_status": "official_pdf_url_resolved_pdf_metadata_seen_first_page_timeout",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-64-2019-m-s-vatika-limited",
+      "title": "NAA Order No. 64/2019 — M/s Vatika Limited",
+      "order_number": "64/2019",
+      "publication_date": "2019-12-03",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=247",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-63-2019-heeranandani",
+      "title": "NAA Order No. 63/2019 — Heeranandani",
+      "order_number": "63/2019",
+      "publication_date": "2019-12-02",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=245",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-62-2019-m-s-friends-land-developers",
+      "title": "NAA Order No. 62/2019 — M/s Friends Land Developers",
+      "order_number": "62/2019",
+      "publication_date": "2019-11-28",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=241",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-61-2019-m-s-navkar-associates-pvt-ltd",
+      "title": "NAA Order No. 61/2019 — M/s Navkar Associates Pvt. Ltd.",
+      "order_number": "61/2019",
+      "publication_date": "2019-11-28",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=239",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-60-2019-signature-global-developers-synera",
+      "title": "NAA Order No. 60/2019 — Signature Global Developers (Synera)",
+      "order_number": "60/2019",
+      "publication_date": "2019-11-21",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=235",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-59-2019-johnson-johnson",
+      "title": "NAA Order No. 59/2019 — Johnson & Johnson",
+      "order_number": "59/2019",
+      "publication_date": "2019-11-21",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=233",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-58-2019-shree-mahalakshmi-enterprises",
+      "title": "NAA Order No. 58/2019 — Shree Mahalakshmi Enterprises",
+      "order_number": "58/2019",
+      "publication_date": "2019-11-21",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=231",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-57-2019-aster-infrahome-pvt-ltd",
+      "title": "NAA Order No. 57/2019 — Aster Infrahome Pvt. Ltd.",
+      "order_number": "57/2019",
+      "publication_date": "2019-11-21",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=229",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-56-2019-horizon-projects-pvt-ltd",
+      "title": "NAA Order No. 56/2019 — Horizon Projects Pvt. Ltd.",
+      "order_number": "56/2019",
+      "publication_date": "2019-11-15",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=227",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-55-2019-ocean-seven-buildtech-pvt-ltd",
+      "title": "NAA Order No. 55/2019 — Ocean Seven Buildtech Pvt. Ltd.",
+      "order_number": "55/2019",
+      "publication_date": "2019-11-08",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=223",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-54-2019-gyan-books",
+      "title": "NAA Order No. 54/2019 — GYAN BOOKS",
+      "order_number": "54/2019",
+      "publication_date": "2019-11-08",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=221",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-53-2019-man-reality-ltd-mumbai",
+      "title": "NAA Order No. 53/2019 — Man reality Ltd, Mumbai",
+      "order_number": "53/2019",
+      "publication_date": "2019-11-05",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=225",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-52-2019-nani-resorts-floriculture-pvt-ltd",
+      "title": "NAA Order No. 52/2019 — Nani Resorts & Floriculture Pvt Ltd",
+      "order_number": "52/2019",
+      "publication_date": "",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news.php?cat=2&page=12&pagesize=30",
+      "candidate_pdf_url": "https://www.naa.gov.in/docs/1571999475NANI%20FINAL%20ORDER.pdf",
+      "source_resolution_status": "official_pdf_url_resolved_content_length_limit_no_page_content",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-51-2019-shree-infra-ltd",
+      "title": "NAA Order No. 51/2019 — Shree Infra Ltd.",
+      "order_number": "51/2019",
+      "publication_date": "",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news.php?cat=2&page=12&pagesize=30",
+      "candidate_pdf_url": "https://www.naa.gov.in/docs/1571725794SHREE%20INFRA%20ORDER.pdf",
+      "source_resolution_status": "official_pdf_url_resolved_pdf_metadata_seen_first_page_timeout",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-50-2019-glenmark-pharmaceuticals-pvt-ltd",
+      "title": "NAA Order No. 50/2019 — Glenmark Pharmaceuticals Pvt. Ltd.",
+      "order_number": "50/2019",
+      "publication_date": "",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news.php?cat=2&page=12&pagesize=30",
+      "candidate_pdf_url": "https://www.naa.gov.in/docs/1571726430GLENMARK%20ORDER%20NEW.pdf",
+      "source_resolution_status": "official_pdf_url_resolved_first_page_visual_observation_only",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-49-2019-bhartiya-city-developers-nh-ii",
+      "title": "NAA Order No. 49/2019 — Bhartiya City Developers (NH-II)",
+      "order_number": "49/2019",
+      "publication_date": "2019-10-14",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=203",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-48-2019-lodha-developers",
+      "title": "NAA Order No. 48/2019 — Lodha Developers",
+      "order_number": "48/2019",
+      "publication_date": "2019-10-03",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=200",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-47-2019-paramount-propbuilt-pvt-ltd",
+      "title": "NAA Order No. 47/2019 — Paramount Propbuilt Pvt. Ltd.",
+      "order_number": "47/2019",
+      "publication_date": "2019-09-26",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=198",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-46-2019-hp-sales-india-pvt-ltd",
+      "title": "NAA Order No. 46/2019 — HP Sales India Pvt. Ltd.",
+      "order_number": "46/2019",
+      "publication_date": "2019-07-28",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=194",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-45-2019-m-s-signature-builders-pvt-ltd-solera-2",
+      "title": "NAA Order No. 45/2019 — M/s Signature Builders Pvt. Ltd. (Solera-2)",
+      "order_number": "45/2019",
+      "publication_date": "2019-06-28",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=191",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-44-2019-vatika-ltd",
+      "title": "NAA Order No. 44/2019 — Vatika Ltd.",
+      "order_number": "44/2019",
+      "publication_date": "2019-07-28",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=189",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-43-2019-unicharm-india-pvt-ltd",
+      "title": "NAA Order No. 43/2019 — Unicharm India Pvt. Ltd.",
+      "order_number": "43/2019",
+      "publication_date": "2019-06-26",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=187",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-42-2019-adarsh-marbles",
+      "title": "NAA Order No. 42/2019 — Adarsh Marbles",
+      "order_number": "42/2019",
+      "publication_date": "2019-06-28",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=185",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-41-2019-bhutani-international-medicos",
+      "title": "NAA Order No. 41/2019 — Bhutani International Medicos",
+      "order_number": "41/2019",
+      "publication_date": "2019-06-26",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=181",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    },
+    {
+      "document_id": "gstat-naa-final-order-naa-40-2019-pinky-sales",
+      "title": "NAA Order No. 40/2019 — Pinky Sales",
+      "order_number": "40/2019",
+      "publication_date": "2019-06-26",
+      "catalogue_page_number": 12,
+      "source_page_url": "https://www.naa.gov.in/news_detail.php?newsid=183",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_detail_page_metadata_only_no_direct_pdf_body_resolved",
+      "third_party_copyright_review_status": "pending_item_level_review",
+      "archive_status": "metadata_only_not_archived"
+    }
+  ],
+  "copyright_policy_url": "https://www.naa.gov.in/page.php?id=copyright-policy",
+  "third_party_links_excluded": [
+    "NAA 19/2020 linked Nidan URL",
+    "NAA 18/2020 linked Nidan URL"
+  ],
+  "media_summary": {
+    "official_pdf_candidate_urls": 5,
+    "official_detail_pages": 23,
+    "listing_only_records": 2,
+    "visual_first_page_observations": 1,
+    "raw_pdf_binaries_downloaded": 0,
+    "archive_grade_identity_verified": 0,
+    "new_lfs_objects": 0,
+    "new_lfs_bytes": 0
+  },
+  "protected_notification_pointer_checks": {
+    "Notification 121/2026": {
+      "status": "downloaded",
+      "oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size": 421278,
+      "matched": true
+    },
+    "DGIT(Systems) Notification 3 of 2026": {
+      "status": "downloaded",
+      "oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size": 929515,
+      "matched": true
+    },
+    "Notification 141/2026": {
+      "status": "downloaded",
+      "oid": "384fa9068d15d5b67abf933f3e6b3b715a8cef7a5af8ca6a8a635fbd38a77061",
+      "size": 323675,
+      "matched": true
+    }
+  },
+  "manifest_snapshot": {
+    "records": 2708,
+    "downloaded": 2707,
+    "pending_identity": 1,
+    "declared_bytes": 1816515074,
+    "changed": false
+  },
+  "actions": {
+    "run_id": 42447410604,
+    "run_number": 865,
+    "attempt": 2,
+    "job_id": 128630441412,
+    "conclusion": "failure_before_steps",
+    "runner_allocated": false,
+    "logs_error": "404 BlobNotFound"
+  },
+  "automation": {
+    "enabled": true,
+    "schedule": "hourly",
+    "end_date": null
+  },
+  "no_pdf_binary_or_lfs_payload_added": true
+}

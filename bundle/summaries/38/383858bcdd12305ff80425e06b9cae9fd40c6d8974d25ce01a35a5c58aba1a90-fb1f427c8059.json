@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2954,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-07-01",
+  "kind": "Notification",
+  "note": "issued 2017-07-01",
+  "number": "14/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-14-central-tax-english-4d498c49-383858bcdd12.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB - SECTION (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 14 /2017 – Central Tax New Delhi, the 1 st July , 2017 10 Ashadha, 1939 Saka G.S.R (E). - In exercise of the powers conferred under section 3 read with section 5 of the Central Goods and Se",
+ "provenance": {
+  "bytes": 75772,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-14-central-tax-english-4d498c49",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-14-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-14-central-tax-english-4d498c49-383858bcdd12.pdf",
+  "publication_date": "2017-07-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "383858bcdd12305ff80425e06b9cae9fd40c6d8974d25ce01a35a5c58aba1a90",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "14/2017-Central Tax,dt. 01-07-2017 View (74 KB) देखें (107 KB) Assigning jurisdiction and power to officers of various directorates",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-14-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 14/2017-Central Tax,dt. 01-07-2017 View (74 KB) देखें (107 KB) Assigning jurisdiction and power to officers of various directorates. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-07-01. 2 of 2 page(s) carry searchable text (2,954 characters). Registered as Notification 14/2017-Central Tax dated 2017-07-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

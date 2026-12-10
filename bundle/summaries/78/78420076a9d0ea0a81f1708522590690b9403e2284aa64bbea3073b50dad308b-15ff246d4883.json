@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4355,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-89-faqs-af78b35c-78420076a9d0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 089 – Frequently Asked Questions Form 089 – Form for furnishing information under section 258(2)(a)of the Income tax Act, 2025 Name of form as per I.T. Rules, 1962 Form 47 Name of form as per I.T. Rules, 2026 FN089 Corresponding section of I.T. Act, 1961 138(1)(b) Corresponding section of I.T. Act, 2025 258(2)(a) Corresponding Rule of I.T. Rules, 1962 113 Corresponding Rule of I.T. Rules, 202",
+ "provenance": {
+  "bytes": 243934,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-89-faqs-af78b35c",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-89-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-89-faqs-af78b35c-78420076a9d0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "78420076a9d0ea0a81f1708522590690b9403e2284aa64bbea3073b50dad308b",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "89 47 Form for furnishing information under section 258(2) of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-89-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 89 47 Form for furnishing information under section 258(2) of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,355 characters). Historical reference copy: not the law in force after its consolidation date."
+}

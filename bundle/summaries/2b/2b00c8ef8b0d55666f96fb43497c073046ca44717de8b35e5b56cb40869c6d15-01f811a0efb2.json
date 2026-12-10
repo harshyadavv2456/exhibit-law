@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1412,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-decor-paper-statutory-deadline-extension-2026-10-15-2b00c8ef8b0d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 7/13/2026-DGTR Government of India Ministry of Commerce & Industry Department of Commerce Directorate General of Trade Remedies ***** IV Floor, Jeevan Tara Building, Parliament Street, New Delhi Dated: 15th October, 2026 NOTICE SETU Case ID: AD/SSR/010/2026 To, All interested parties Subject: Extension of statutory deadline for completion of anti-dumping investigation concerning imports of ",
+ "provenance": {
+  "bytes": 10674,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-decor-paper-statutory-deadline-extension-2026-10-15",
+  "document_type": "DGTR statutory-deadline procedural notice referencing Customs Tariff Act, 1975 and Anti-Dumping Rules, 1995",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/Extension%20of%20Statutory%20Deadline%20for%20Completion%20of%20the%20Investigation_-Decor%20Paper.pdf",
+  "path": "documents/official/official-law/2026/dgtr-decor-paper-statutory-deadline-extension-2026-10-15-2b00c8ef8b0d.pdf",
+  "publication_date": "2026-10-15",
+  "sha256": "2b00c8ef8b0d55666f96fb43497c073046ca44717de8b35e5b56cb40869c6d15",
+  "title": "Notice extending statutory deadline — Decor Paper anti-dumping investigation — 15 October 2026",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/Extension%20of%20Statutory%20Deadline%20for%20Completion%20of%20the%20Investigation_-Decor%20Paper.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR statutory-deadline procedural notice referencing Customs Tariff Act, 1975 and Anti-Dumping Rules, 1995: Notice extending statutory deadline — Decor Paper anti-dumping investigation — 15 October 2026. Published 2026-10-15. 1 of 1 page(s) carry searchable text (1,412 characters)."
+}

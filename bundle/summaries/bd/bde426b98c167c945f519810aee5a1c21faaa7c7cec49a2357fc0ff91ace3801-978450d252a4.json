@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7397,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-126-faqs-e6939c5f-bde426b98c16.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 126 (Earlier Form No. 15C/15D)- Frequently Asked Questions Name of form as per I.T. Rules, 1962 Form 15C/ Form 15D Name of form as per I.T. Rules, 2026 Form No. 126 Corresponding section of I.T. Act, 1961 195 Corresponding section of I.T. Act, 2025 393, 395 Corresponding Rule of I.T. Rules, 1962 29B Corresponding Rule of I.T. Rules, 2026 209 1. What is the Form No. 126? Ans. Form No. 126 ",
+ "provenance": {
+  "bytes": 162254,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-126-faqs-e6939c5f",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-126-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-126-faqs-e6939c5f-bde426b98c16.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "bde426b98c167c945f519810aee5a1c21faaa7c7cec49a2357fc0ff91ace3801",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "126 15C, 15D Application by a person specified in rule 209 for a certificate under section 395(1), for receipt of certain sums without deduction of tax click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-126-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 126 15C, 15D Application by a person specified in rule 209 for a certificate under section 395(1), for receipt of certain sums without deduction of tax click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,397 characters). Historical reference copy: not the law in force after its consolidation date."
+}

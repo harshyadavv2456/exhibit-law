@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 637189,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 390,
+  "pages_with_text": 390,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2024/itat-office-manual-9e4347e3be3a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "FOREWORD I am happy that the Income Tax Appellate Tribunal is releasing the Office Manual in bilingual. The Office Manual contains the Rules and Procedures in the administration of the Office of the Income Tax Appellate Tribunal and also in the matter of conduct of the proceedings before the Benches. The first edition of the Office Manual was published in the year 1976. The second edition of the s",
+ "provenance": {
+  "bytes": 1155788,
+  "collection_permission": "public_official_document",
+  "document_id": "itat-office-manual",
+  "document_type": "Guidance / Practice Note",
+  "final_url": "https://itat.gov.in/public/files/rti/OfficeManual.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official ITAT Office Manual containing rules and procedures. Not a statute; guidance/practice material.",
+  "path": "documents/official/case-law/2024/itat-office-manual-9e4347e3be3a.pdf",
+  "publication_date": "2024",
+  "publisher": "Income Tax Appellate Tribunal",
+  "sha256": "9e4347e3be3a805eb6339ec994fe71e449bcf38fa343439afdeb1cdb443598aa",
+  "source_page_url": "https://itat.gov.in/",
+  "title": "Income Tax Appellate Tribunal Office Manual (bilingual)",
+  "url": "https://itat.gov.in/public/files/rti/OfficeManual.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance / Practice Note: Income Tax Appellate Tribunal Office Manual (bilingual). Issued by Income Tax Appellate Tribunal. Published 2024. 390 of 390 page(s) carry searchable text (637,189 characters)."
+}

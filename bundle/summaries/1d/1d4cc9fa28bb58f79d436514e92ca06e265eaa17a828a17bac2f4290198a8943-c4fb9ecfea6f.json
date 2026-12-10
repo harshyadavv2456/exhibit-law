@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1924,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-272441-corrigendum-of-gst-settlement-of-fund-rules-2026-1d4cc9fa28bb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3334 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मत्ांलय (रािस्ट्ि जिभाग) िुजि पत् नई दिल्ली, 11 मई, 2026 सा.का.जन. 350(अ).— भारत के रािपत्, असाधारण, भाग II, खंड 3, उप-खंड (i) दिनांक 30 मार्च, 2026 में प्रकाजित भारत सरक",
+ "provenance": {
+  "bytes": 553462,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-11052026-272441",
+  "document_type": "GST-related Gazette corrigendum",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/272441.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-11052026-272441, issued 11-May-2026. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2026/egazette-272441-corrigendum-of-gst-settlement-of-fund-rules-2026-1d4cc9fa28bb.pdf",
+  "publication_date": "11-May-2026",
+  "publisher": "Not Applicable, Government of India (Gazette of India)",
+  "sha256": "1d4cc9fa28bb58f79d436514e92ca06e265eaa17a828a17bac2f4290198a8943",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigendum of GST Settlement of Fund Rules 2026",
+  "url": "https://egazette.gov.in/WriteReadData/2026/272441.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette corrigendum: Corrigendum of GST Settlement of Fund Rules 2026. Issued by Not Applicable, Government of India (Gazette of India). Published 11-May-2026. 2 of 2 page(s) carry searchable text (1,924 characters). Historical reference copy: not the law in force after its consolidation date."
+}

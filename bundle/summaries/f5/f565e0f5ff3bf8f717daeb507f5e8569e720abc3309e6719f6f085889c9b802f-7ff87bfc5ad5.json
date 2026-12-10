@@ -1,0 +1,53 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2272800,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 976,
+  "pages_with_text": 976,
+  "section_index": {
+   "code": "ITR2026",
+   "expected": 333,
+   "found": 333,
+   "headed": 249,
+   "ok": 1,
+   "path": "documents/official/income-tax/2026/income-tax-rules-2026-final-notified-f565e0f5ff3b.pdf",
+   "title": "Income-tax Rules, 2026"
+  }
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-rules-2026-final-notified-f565e0f5ff3b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण्‍ ड 3(i)] भारत‍का‍राजपत्र‍:‍असाधारण 1533 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 20th March, 2026 G.S.R. 198(E).—In exercise of powers conferred by section 533 of the Income-tax Act, 2025 (30 of 2025), the Central Board of Direct Taxes hereby makes the following rules, namely:– 1. Short title and commencement.–(1) These rul",
+ "provenance": {
+  "bytes": 10111559,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-rules-2026-final-notified",
+  "document_type": "Rules",
+  "effective_date": "2026-04-01",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/en-notified-it-rules-2026-20-03-2026-pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Income Tax Department result identifies this as notified Income-tax Rules, 2026. Preserve with publication date and check for later amendments/corrigenda before assuming it is the latest text.",
+  "path": "documents/official/income-tax/2026/income-tax-rules-2026-final-notified-f565e0f5ff3b.pdf",
+  "publication_date": "2026-03-20",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f565e0f5ff3bf8f717daeb507f5e8569e720abc3309e6719f6f085889c9b802f",
+  "source_page_url": "https://www.incometaxindia.gov.in/income-tax-act-202511",
+  "title": "Income-tax Rules, 2026 — notified final Rules (20 March 2026)",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/en-notified-it-rules-2026-20-03-2026-pdf"
+ },
+ "schema": 1,
+ "summary": "Rules: Income-tax Rules, 2026 — notified final Rules (20 March 2026). Issued by Income Tax Department / CBDT, Government of India. Published 2026-03-20, effective 2026-04-01. 976 of 976 page(s) carry searchable text (2,272,800 characters). Section index: 333 of 333 expected provisions parsed (ITR2026)."
+}

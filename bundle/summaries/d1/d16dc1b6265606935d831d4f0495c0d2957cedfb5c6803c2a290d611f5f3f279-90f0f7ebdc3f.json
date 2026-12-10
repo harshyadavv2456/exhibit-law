@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4921,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular9-2016-877124c1-d16dc1b62656.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 09/DV/2016 (Departmental View) F.No.279/Misc./M-116/2012-ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 26' April, 2016 Subject:- Commencement of limitation for penalty proceedings under sections 271D and 271E of the Income tax Act, 1961 - reg. It has been brought to the notice of the Central Board of Direct Taxes (her",
+ "provenance": {
+  "bytes": 1525702,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular9-2016-877124c1",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular9_2016.pdf/d5c83c93-d146-710e-e570-57cb29e2cc41",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular9-2016-877124c1-d16dc1b62656.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d16dc1b6265606935d831d4f0495c0d2957cedfb5c6803c2a290d611f5f3f279",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular9_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular9_2016.pdf/d5c83c93-d146-710e-e570-57cb29e2cc41"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular9_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (4,921 characters). Historical reference copy: not the law in force after its consolidation date."
+}

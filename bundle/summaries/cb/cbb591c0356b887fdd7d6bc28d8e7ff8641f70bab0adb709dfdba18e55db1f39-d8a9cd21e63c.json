@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2091,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-01",
+  "kind": "Notification",
+  "note": "issued 2021-06-01",
+  "number": "24/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-24-central-tax-hindi-2021-309fcde3-cbb591c0356b.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं 24 / 2021 - क ें द्रीय कर नई वदल्ली, तारीख 1 जून, 2021 सा.का.नन...........(अ) - क ें द्रीय माल और सेवा कर अनधननयम, 2017 (2017 का 12) ( निसे इसक े पश्चात इस अनधसूचना में उक्त अनधननयम कहा गया है) की धारा 168क के साथ पनित एकीक ृ त माल और स",
+ "provenance": {
+  "bytes": 571506,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-24-central-tax-hindi-2021-309fcde3",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-24-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-24-central-tax-hindi-2021-309fcde3-cbb591c0356b.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "cbb591c0356b887fdd7d6bc28d8e7ff8641f70bab0adb709dfdba18e55db1f39",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "24/2021-Central Tax dated 01.06.2021 View (301 KB) View (559 KB) Seeks to amend notification no. 14/2021-Central Tax in order to extend due date of compliances which fall during the period from \"15.04.2021 to 29.06.2021\" till 30.06.2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-24-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 24/2021-Central Tax dated 01.06.2021 View (301 KB) View (559 KB) Seeks to amend notification no. 14/2021-Central Tax in order to extend due date of compliances which fall during the period from \"15.04.2021 to 29.06.2021\" till 30.06.2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-01. 2 of 2 page(s) carry searchable text (2,091 characters). Registered as Notification 24/2021-Central Tax dated 2021-06-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

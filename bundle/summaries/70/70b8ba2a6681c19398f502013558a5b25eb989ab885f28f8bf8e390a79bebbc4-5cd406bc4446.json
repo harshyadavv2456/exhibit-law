@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3288,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular232016-0eca6127-70b8ba2a6681.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.23/2016 F.No.370142/17/2016-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (TPL Division) New Delhi, dated the 24*June, 2016 Subject: | Amendment in Section 206C of the Income-tax Act vide Finance Act 2016 - Clarifications regarding. section 206C of the Income-tax Act to provide that the seller shall collect tax at In order to curb the c",
+ "provenance": {
+  "bytes": 743473,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular232016-0eca6127",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR232016.pdf/ca30955e-7977-31d4-4dae-8697314c7ee2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular232016-0eca6127-70b8ba2a6681.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "70b8ba2a6681c19398f502013558a5b25eb989ab885f28f8bf8e390a79bebbc4",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR232016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR232016.pdf/ca30955e-7977-31d4-4dae-8697314c7ee2"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CIRCULAR232016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,288 characters). Historical reference copy: not the law in force after its consolidation date."
+}

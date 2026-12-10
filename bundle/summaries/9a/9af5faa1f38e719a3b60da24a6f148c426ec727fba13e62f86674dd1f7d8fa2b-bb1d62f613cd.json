@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1357,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 04/01/2019-GST F. No. CBEC-20/16/04/2018 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 1st February, 2019 To, The Principal Chief Commissioners / The Principal Directors General / Chief Commissioners / Directors General (All) / Principal Commissioners / Commissioners of Central ",
+ "provenance": {
+  "bytes": 347026,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9af5faa1f38e719a",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_04-01-19_IT.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d07f1d7c9baf/9af5faa1f38e719a_Circular_04-01-19_IT.pdf",
+  "sha256": "9af5faa1f38e719a3b60da24a6f148c426ec727fba13e62f86674dd1f7d8fa2b",
+  "title": "Circular_04-01-19_IT",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_04-01-19_IT.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_04-01-19_IT. 1 of 1 page(s) carry searchable text (1,357 characters)."
+}

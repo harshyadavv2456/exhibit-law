@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 460672,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 236,
+  "pages_with_text": 236,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": "2021-08-31",
+  "family": "central goods and services tax act, 2017",
+  "issue_date": null,
+  "kind": null,
+  "note": "newer consolidation as on 2022-01-01 exists in the archive",
+  "number": null,
+  "path": "documents/official/gst/2021/cgst-act-as-amended-2021-08-31-1ff27caaf129.pdf",
+  "status": "superseded_consolidation",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "AS ON 31.08.2021 THE CENTRAL GOODS AND SERVICES TAX ACT, 2017 (12 OF 2017) AS AMENDED BY THE:-  THE CENTRAL GOODS AND SERVICES TAX (EXTENSION TO JAMMU AND KASHMIR) ACT, 2017 (NO. 26 OF 2017);  THE FINANCE ACT, 2018 (NO. 13 OF 2018);  THE CENTRAL GOODS AND SERVICES TAX (AMENDMENT) ACT, 2018 (NO. 31 OF 2018);  THE FINANCE (NO. 2) ACT, 2019 (NO. 23 OF 2019);  THE FINANCE ACT, 2020 (NO. 12 OF 202",
+ "provenance": {
+  "bytes": 1748798,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-act-as-amended-2021-08-31",
+  "document_type": "Historical consolidated Act reference",
+  "final_url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Historic convenience consolidation, superseded as a reference by later amendments. Retain only for change-history and amendment comparison.",
+  "path": "documents/official/gst/2021/cgst-act-as-amended-2021-08-31-1ff27caaf129.pdf",
+  "publication_date": "2021-08-31",
+  "publisher": "CBIC, Government of India",
+  "sha256": "1ff27caaf1293da6578e4184e1df429f52ac53e5022b82bf20d42db887ad9f7f",
+  "source_page_url": "https://cbic-gst.gov.in/gst-acts.html",
+  "title": "Central Goods and Services Tax Act, 2017 — reference consolidation as on 31 August 2021",
+  "url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf"
+ },
+ "schema": 1,
+ "summary": "Historical consolidated Act reference: Central Goods and Services Tax Act, 2017 — reference consolidation as on 31 August 2021. Issued by CBIC, Government of India. Published 2021-08-31. 236 of 236 page(s) carry searchable text (460,672 characters). Historical reference copy: not the law in force after its consolidation date."
+}

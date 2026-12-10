@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2781,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2019/incometax-circular-6-2019-2fe14f8d-2c12782158a8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ***** Circular No.6/2019 North Block, New Delhi, the 31st of March, 2019 Subject: Giving effect to the judgement(s)/order(s) of Hon'ble Supreme Court on Aadhaar-PAN for filing return of income-regd.- As per clause (ii) of sub-section (1) of section 139AA of the Income-tax Act, 1961, with effect from 01.07.2",
+ "provenance": {
+  "bytes": 736043,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-6-2019-2fe14f8d",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_6-2019.pdf/d52854ce-f018-a61b-e0f2-6d9ce4fd045c",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2019/incometax-circular-6-2019-2fe14f8d-2c12782158a8.pdf",
+  "publication_date": "2019",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "2c12782158a802be7fdf4cd8b2a49e9eb68554ef91b388c3293753e639a364bf",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_6-2019.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_6-2019.pdf/d52854ce-f018-a61b-e0f2-6d9ce4fd045c"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_6-2019.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2019. 2 of 2 page(s) carry searchable text (2,781 characters). Historical reference copy: not the law in force after its consolidation date."
+}

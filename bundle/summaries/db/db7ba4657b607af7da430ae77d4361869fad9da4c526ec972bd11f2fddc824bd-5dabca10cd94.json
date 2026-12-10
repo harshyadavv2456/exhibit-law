@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 197003,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 161,
+  "pages_with_text": 161,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-29012024-251607-db7ba4657b60.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "534 GI/2024 (1) - 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx EXTRAORDINARY II - (i PART II Section 3 Sub-section (i) PUBLISHED BY AUTHORITY ( ) ( ) , 4 , 64( , , 1961 (1961 43) 139 295 , , 1962 , - 1. - 1) , 2024 (2) 1 , 2024 2. , 1962 , -II , -6 , , . 58] , , 24, 4 4, 5 No. 58] NEW DELHI, WEDNESDAY, JANUARY 24, 2024/ MAGHA 4, 1945 सी.जी.-डी.एल.-अ.-29012024-251607 CG-DL-E-29012024-251",
+ "provenance": {
+  "bytes": 28035875,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-29012024-251607",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/251607.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-29012024-251607-db7ba4657b60.pdf",
+  "publication_date": "29-Jan-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "db7ba4657b607af7da430ae77d4361869fad9da4c526ec972bd11f2fddc824bd",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Changes in the Income tax Return Form 6 as per the amendment in the provisions of the Income tax Act 1961 and in the Income tax Rules 1962 in consequence of the Finance Act 2023",
+  "url": "https://egazette.gov.in/WriteReadData/2024/251607.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Changes in the Income tax Return Form 6 as per the amendment in the provisions of the Income tax Act 1961 and in the Income tax Rules 1962 in consequence of the Finance Act 2023. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 29-Jan-2024. 161 of 161 page(s) carry searchable text (197,003 characters). Historical reference copy: not the law in force after its consolidation date."
+}

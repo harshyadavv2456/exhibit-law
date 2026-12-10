@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-12T13:04:23Z",
+  "main_sha_at_start": "03d24e0ff6349b02898b804eac9944781dc53fdc",
+  "tree_sha_at_start": "72d53200831eb3c9a3af2724f4b961ab1a2d47dc",
+  "blob_shas_at_start": {
+    "research/download-queue.json": "f6c336ed665dfd6c83b32a8793ab38e7183d0f6d",
+    "research/download-manifest.json": "c5a881c9c3018ad7374b148a7c299c868e72a81d",
+    "research/source-registry.json": "6f6de09419ed7735ab53edbf018a416b391e7c84",
+    "research/COVERAGE.md": "9911b8cabb79fc338ddbb1983bdf21fc548b45de",
+    "research/backfill-plan.md": "b47093ee5b3495c7c4776c0090839a71fdff0c09",
+    "research/LATEST.md": "f00d4a7bf2118e26d008943e7104b1564584163e",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+  },
+  "discovery_window_utc": {
+    "from": "2026-11-12T12:04:51Z",
+    "to": "2026-11-12T13:04:23Z"
+  },
+  "new_binding_tax_publications_verified": 0,
+  "new_substantive_tax_judgment_bodies": 0,
+  "new_guidance_versions": 0,
+  "new_queue_candidates": 0,
+  "historical_backfill_candidates_added": 0,
+  "historical_backfill_items_processed": 0,
+  "new_verified_pdfs": 0,
+  "actual_lfs_bytes_uploaded": 0,
+  "collector_attempts": 0,
+  "collector_failures": 0,
+  "queue_snapshot": {
+    "updated_at_utc": "2026-11-12T12:21:00Z",
+    "blob_sha": "f6c336ed665dfd6c83b32a8793ab38e7183d0f6d",
+    "serialized_bytes": 4020794,
+    "records": 907,
+    "unique_ids": 907,
+    "duplicate_ids": 0,
+    "direct_pdf_urls": 357,
+    "candidate_or_alternate_pdf_urls": 58,
+    "candidate_only_pdf_urls": 53,
+    "records_without_any_pdf_url": 497,
+    "records_changed_since_last_queue_integrity_checkpoint": false,
+    "existing_12_nov_dgtr_procedural_records": 3,
+    "existing_cbic_circular_candidates": [
+      "cbic-circular-265-11-2026-gst-primary-source-candidate",
+      "cbic-circular-266-12-2026-gst-primary-source-candidate"
+    ]
+  },
+  "manifest_snapshot": {
+    "updated_at_utc": "2026-11-12T12:21:29Z",
+    "blob_sha": "c5a881c9c3018ad7374b148a7c299c868e72a81d",
+    "records": 2708,
+    "downloaded_status": 2707,
+    "pending_identity_verification": 1,
+    "pdf_path_records": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_path_declared_bytes": 1811249274,
+    "last_run_summary_time_utc": "2026-11-12T12:21:29Z",
+    "last_run_summary": {
+      "queued_entries": 907,
+      "attempted_entries": 0,
+      "remaining_queue_entries": 907,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "failures_this_run": 0,
+      "permission_skips": 783,
+      "item_retry_cooldown_skips": 15,
+      "item_retry_cooldown_skipped_hosts": [
+        "egazette.gov.in",
+        "www.naa.gov.in"
+      ],
+      "manual_source_cooldown_skips": 0,
+      "manual_source_cooldown_hosts": [
+        "www.incometaxindia.gov.in"
+      ],
+      "active_manual_source_cooldown_until_utc": "2026-11-12T19:21:00Z"
+    },
+    "note": "This is the live manifest summary at 12:21:29Z, not a post-run summary for Actions run #935, which failed before runner allocation."
+  },
+  "lfs_snapshot": {
+    "pdf_paths_in_main_tree": 2718,
+    "lfs_pointer_text_paths": 2451,
+    "lfs_pointer_text_git_bytes": 321223,
+    "ordinary_git_pdf_paths": 267,
+    "ordinary_git_pdf_git_bytes": 258143183,
+    "manifest_tracked_lfs_pointers": 2430,
+    "manifest_tracked_lfs_payload_bytes_declared": 1553106091,
+    "unmanifested_pointer_paths": 21,
+    "unmanifested_official_alias_paths": [
+      "documents/official/income-tax/2025/finance-act-2025-official-gazette-6eb45d58a185.pdf"
+    ],
+    "note": "LFS pointer-text bytes and manifest-declared payload sizes are not new payload bytes uploaded during this run; no LFS payload transfer occurred."
+  },
+  "protected_document_checks": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded",
+      "media_verification_status": "verified",
+      "verified_at_utc": "2026-11-01T23:17:11Z",
+      "actual_pdf_signature": "%PDF-",
+      "first_page_identity": "CBDT Notification No. 121/2026, G.S.R. 830(E)",
+      "actual_byte_count": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "lfs_pointer_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "lfs_pointer_size_bytes": 421278,
+      "requeued": false,
+      "note": "Live manifest record and current pointer text were re-read; payload was not rematerialized in this pass."
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded",
+      "media_verification_status": "verified",
+      "verified_at_utc": "2026-11-01T23:17:11Z",
+      "actual_pdf_signature": "%PDF-",
+      "first_page_identity": "DGIT(Systems) Notification No. 3 of 2026, Form 98",
+      "actual_byte_count": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "lfs_pointer_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "lfs_pointer_size_bytes": 929515,
+      "requeued": false,
+      "note": "Live manifest record and current pointer text were re-read; payload was not rematerialized in this pass."
+    }
+  ],
+  "source_migrations_observed": [
+    {
+      "source": "India Code",
+      "legacy_host": "indiacode.nic.in",
+      "canonical_host": "indiacode.gov.in",
+      "observation": "The official legacy root displayed a migration notice directing users to https://indiacode.gov.in/. The new official root responded but exposed no readable lines; exact catalogue/API routes and current runner TLS access remain unresolved.",
+      "new_historical_media_verified": 0
+    }
+  ],
+  "official_source_checks": [
+    {
+      "source": "Income Tax Department e-Filing Latest News",
+      "host": "www.incometax.gov.in",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "access": "official_web_page",
+      "status": "responded",
+      "finding": "Latest dated statutory entry remains Notification 141/2026 (instrument 04-Nov-2026; portal listing 06-Nov-2026; effective 01-Apr-2026). Notification 139/2026 remains the preceding Rules item (30-Oct instrument; 03-Nov listing). The 27-Oct Seventh Amendment Rules item is a proposal, not enacted law. No later statutory item surfaced."
+    },
+    {
+      "source": "CBIC Tax Information Portal",
+      "host": "taxinformation.cbic.gov.in",
+      "url": "https://taxinformation.cbic.gov.in/",
+      "access": "official_search_index_and_web_open",
+      "status": "search_surface_28_oct_direct_open_timeout",
+      "finding": "Official search surface still shows the 28-Oct-2026 notification batch, including 10/2026 Central/Integrated/Union Territory Tax (Rate) and 09/2026 Central Tax (Rate). Direct portal open timed out. Existing Circular 265/11/2026-GST and 266/12/2026-GST candidate PDF endpoints were already queued; direct opens returned timeout and 502 respectively, so no PDF identity/date was verified and no new candidate was added.",
+      "candidate_pdf_urls": [
+        "https://taxinformation.cbic.gov.in/view-pdf/1003357/ENG/Circulars",
+        "https://taxinformation.cbic.gov.in/view-pdf/1003358/ENG/Circulars"
+      ]
+    },
+    {
+      "source": "CBIC-GST",
+      "host": "cbic-gst.gov.in",
+      "url": "https://cbic-gst.gov.in/",
+      "access": "official_web_page",
+      "status": "responded",
+      "finding": "Visible HSNS Cess list remains Notification 03/2026, Notification 02/2026, Notification 01/2026 and Advisory 09/2026 dated 05-Jun-2026; no newer item surfaced."
+    },
+    {
+      "source": "GST Council",
+      "host": "gstcouncil.gov.in",
+      "url": "https://gstcouncil.gov.in/what-s-new",
+      "access": "official_web_page",
+      "status": "responded",
+      "finding": "Latest substantive entries remain the 57th Meeting recommendations press release and related FAQ concerning the 08-Oct-2026 meeting. Recommendations are not operative amendments until implemented through appropriate legal instruments."
+    },
+    {
+      "source": "eGazette",
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in",
+      "access": "official_search_surface_and_web_open",
+      "status": "search_surface_responded_direct_open_timeout",
+      "finding": "The 12-Nov-2026 Recent Extra Ordinary Gazettes visible in the official search surface are Ministry of Road Transport and Highways notifications (Gazette IDs 277855, 277856, 277857 and 277859 (four entries)); no Ministry of Finance/Department of Revenue tax item was identified. Direct open timed out. Prior runner-side CERTIFICATE_VERIFY_FAILED remains documented; no TLS bypass."
+    },
+    {
+      "source": "Supreme Court of India",
+      "host": "sci.gov.in",
+      "url": "https://www.sci.gov.in/",
+      "access": "official_web_page",
+      "status": "responded_no_new_tax_body",
+      "finding": "The displayed latest judgment entries are dated 06-Nov-2026; latest orders list shows 05-Nov-2026 orders uploaded 10-Nov. No new tax-specific judgment/order body was identified."
+    },
+    {
+      "source": "Income Tax Appellate Tribunal",
+      "host": "itat.gov.in",
+      "url": "https://itat.gov.in/judicial/notice_board",
+      "access": "official_search_surface_and_web_open",
+      "status": "search_surface_responded_direct_open_timeout",
+      "finding": "Current search results show 10-Nov uploads of 11/12-Nov pronouncement/cause lists and administrative notices, not signed individual order bodies. Direct open timed out; no new substantive tax decision body was verified."
+    },
+    {
+      "source": "India Code",
+      "host": "indiacode.nic.in; indiacode.gov.in",
+      "url": "https://www.indiacode.nic.in/",
+      "access": "official_web_page",
+      "status": "legacy_redirect_new_host_no_readable_lines",
+      "finding": "Legacy root redirects to the canonical indiacode.gov.in host. The new root returned no readable lines and exact Act catalogue routes were not resolved. No new Act/Bill binary or catalogue candidate was verified."
+    },
+    {
+      "source": "MEA Indian Treaties Database",
+      "host": "mea.gov.in",
+      "url": "https://www.mea.gov.in/treaty.htm",
+      "access": "official_web_open",
+      "status": "403_forbidden",
+      "finding": "Treaty page returned HTTP 403; search surfaced no new tax treaty/protocol. No third-party treaty copy was used."
+    },
+    {
+      "source": "CESTAT",
+      "host": "cestat.gov.in",
+      "url": "https://cestat.gov.in/",
+      "access": "prior_observation",
+      "status": "not_retested_this_pass_prior_captcha_gate",
+      "finding": "Prior final-order search remained CAPTCHA-gated; no bypass attempted."
+    },
+    {
+      "source": "GSTAT",
+      "host": "gstat.gov.in",
+      "url": "https://gstat.gov.in/announcements",
+      "access": "prior_runner_observation",
+      "status": "not_retested_no_runner",
+      "finding": "Prior strict-TLS handshake failure remains recorded; no fresh runner probe was possible because Actions run #935 allocated no runner."
+    },
+    {
+      "source": "DGTR",
+      "host": "dgtr.gov.in",
+      "url": "https://www.dgtr.gov.in/en",
+      "access": "live_queue_and_prior_official_source_evidence",
+      "status": "existing_permission_skipped_candidates",
+      "finding": "Three 12-Nov-2026 DGTR procedural extension letters are already present in the live queue and appear in the manifest permission-skip list. They are procedural customs/trade-remedy notices, not duty-imposition notifications or enacted tax law. No duplicate added or binary fetched."
+    },
+    {
+      "source": "CESTAT",
+      "host": "cestat.gov.in",
+      "url": "https://cestat.gov.in/",
+      "access": "prior_observation",
+      "status": "not_retested_this_pass_prior_captcha_gate",
+      "finding": "Prior final-order search remains CAPTCHA-gated; no bypass attempted."
+    }
+  ],
+  "actions": {
+    "run_number": 935,
+    "run_id": 43221705551,
+    "event": "schedule",
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43221705551",
+    "created_at_utc": "2026-11-12T12:51:06Z",
+    "updated_at_utc": "2026-11-12T12:51:11Z",
+    "conclusion": "failure",
+    "job_id": 131194562083,
+    "runner_id": 0,
+    "runner_name": "",
+    "steps": [],
+    "log_fetch": "404 BlobNotFound",
+    "collector_executed": false,
+    "exact_failure_cause": "GitHub reported a failed job before runner allocation; no runner ID/name or steps were present and the log blob was unavailable, so the underlying infrastructure cause is not exposed."
+  },
+  "workflow_schedule": {
+    "cron": "21 * * * *",
+    "timezone": "UTC",
+    "discovery_before_ingestion": true,
+    "strict_tls": true,
+    "changed": false
+  },
+  "runner_reachability_updated": false,
+  "repository_writes_blocked": false,
+  "historical_coverage_complete": false,
+  "report_path": "research/reports/2026/11/12/20261112T1304Z-live-first-hourly-source-sweep-actions-935.md",
+  "notes": [
+    "No new binding tax-law publication, new substantive tax judgment/order body, or new guidance version was verified after the 12:04:51Z checkpoint.",
+    "No queue document was added, removed or modified; no manifest document record was modified.",
+    "The last manifest collector summary predates Actions run #935 and must not be described as a post-run collector result.",
+    "No candidate download was attempted; 0 candidate-download failures is not evidence of successful ingestion.",
+    "No historical item was processed because no Actions runner or collector execution occurred.",
+    "No TLS verification, CAPTCHA, site terms or permission restriction was bypassed.",
+    "No subject/year catalogue family is declared complete."
+  ]
+}

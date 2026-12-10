@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13750,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 7 परिपत्र सं. 113/32/2019-जीएसटी फा.सं. 354/131/2019-टीआियू भाित सिकाि वित्त मंत्रालय िाजस्ि विभाग केन्द्रीय अप्रत्यक्ष कि एिं सीमाशुल्क बोर्ड कि अनुसंधान इकाई ***** नॉर्थ ब्लॉक, नई दिल्ली दिन ांक 11 अक्टूबर, 2019 सेव में, प्रध न मुख्य आयुक्त/प्रध न मह ननिेशक, मुख्य आयुक्त/मह ननिेशक प्रध न आयुक्त/केन्द्रीय कर और सीम शुल्क आयुक्त महोिय /महोिय, विषयः- विभभन्द्न िस्तुओं (माल) के िगीकिण औि ज",
+ "provenance": {
+  "bytes": 166614,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-10c2cb1acf8cf3d6",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-113-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/ec04d1a19f4e/10c2cb1acf8cf3d6_163_KB.pdf",
+  "sha256": "10c2cb1acf8cf3d69ced048ca4aabe8c6df9027cbf82aaa1bb846a4e34b9ac4d",
+  "title": "देखें (163 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-113-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (163 KB). 7 of 7 page(s) carry searchable text (13,750 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1195,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-08-08",
+  "kind": "Notification",
+  "note": "issued 2017-08-08",
+  "number": "19/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-19-central-tax-english-40fdd577-069de47033d8.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) (Central Board of Excise and Customs) Notification No. 19/2017 – Central Tax New Delhi, 08th August, 2017 G.S.R. …..(E).— In exercise of the powers conferred by the first proviso to sub-section (2) of section 38 read with section 168 of the C",
+ "provenance": {
+  "bytes": 497438,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-19-central-tax-english-40fdd577",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-19-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-19-central-tax-english-40fdd577-069de47033d8.pdf",
+  "publication_date": "2017-08-08",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "069de47033d824fa2fdc41d0447b37d07630273ff0faa1ce1faa320f21e20222",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "19/2017-Central Tax,dt. 08-08-2017 View (358 KB) देखें (259 KB) Seeks to extend time period for filing of details of inward supplies in FORM GSTR-2 for months of July and August.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-19-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 19/2017-Central Tax,dt. 08-08-2017 View (358 KB) देखें (259 KB) Seeks to extend time period for filing of details of inward supplies in FORM GSTR-2 for months of July and August.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-08-08. 1 of 1 page(s) carry searchable text (1,195 characters). Registered as Notification 19/2017-Central Tax dated 2017-08-08; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

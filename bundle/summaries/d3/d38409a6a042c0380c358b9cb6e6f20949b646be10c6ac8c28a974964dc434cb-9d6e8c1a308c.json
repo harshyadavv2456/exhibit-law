@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1579,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-11-30",
+  "kind": "Circular",
+  "note": "issued 2024-11-30",
+  "number": "18/2024",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-18-2024-due-date-92e-ay-2024-25-d38409a6a042.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 225/205/2024I1TA-II Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ***** Circular No. 18/2024 New Delhi , dated 30th November, 2024 Subject: - Extension of due date for furnishing return of income in the case of an assessee who is required to furnish a report referred to in section 92E for the A Y 2024-25- reg. The Central Board of Direct Taxes (",
+ "provenance": {
+  "bytes": 124623,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-18-2024-due-date-92e-ay-2024-25",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-11/circular-18-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 124623 bytes, SHA-256 d38409a6a042c0380c358b9cb6e6f20949b646be10c6ac8c28a974964dc434cb; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-18-2024-due-date-92e-ay-2024-25-d38409a6a042.pdf",
+  "publication_date": "2024-11-30",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "d38409a6a042c0380c358b9cb6e6f20949b646be10c6ac8c28a974964dc434cb",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 18/2024 dated 30.11.2024 — extension of ITR due date (s.92E cases) AY 2024-25",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-11/circular-18-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 18/2024 dated 30.11.2024 — extension of ITR due date (s.92E cases) AY 2024-25. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2024-11-30. 1 of 1 page(s) carry searchable text (1,579 characters). Registered as Circular 18/2024 dated 2024-11-30; status: issued_instrument."
+}

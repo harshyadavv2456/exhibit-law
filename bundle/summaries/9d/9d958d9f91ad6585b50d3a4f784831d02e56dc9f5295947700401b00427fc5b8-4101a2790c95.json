@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6058,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-36-77bdc693-9d958d9f91ad.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 4 GUIDANCE NOTE Form 36 – CerƟﬁcate for deducƟon under secƟon 151(5) of the Act for author in receipt of royalty income, etc. Purpose: Form 36 is prescribed under Rule 70 of the Income-tax Rules and is required to be furnished for claiming deducƟon under secƟon 151(5) of the Income Tax Act, 2025 in respect of royalty income or consideraƟon received by an author for the publicaƟon of a bo",
+ "provenance": {
+  "bytes": 717111,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-36-77bdc693",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-36",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-36-77bdc693-9d958d9f91ad.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "9d958d9f91ad6585b50d3a4f784831d02e56dc9f5295947700401b00427fc5b8",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "36 10CCD Certificate under section 151(5) of the Act for authors of certain books in receipt of royalty income click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-36"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 36 10CCD Certificate under section 151(5) of the Act for authors of certain books in receipt of royalty income click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (6,058 characters). Historical reference copy: not the law in force after its consolidation date."
+}

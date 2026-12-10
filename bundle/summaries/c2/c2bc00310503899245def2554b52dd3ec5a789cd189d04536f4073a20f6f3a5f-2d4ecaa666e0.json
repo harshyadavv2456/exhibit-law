@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5508,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 77/51/2018-जीएसटी Page 1 of 3 फा.सं. सीबीईसी -20/16/04/2018-जीएसटी भाित सिकाि वित्त मंत्रालय िाजस्ि विभाग कें द्रीय अप्रत्यक्ष कि औि सीमा शुल्क बोर्ड जीएसटी पॉललसी विंग ***** नई दिल्ली, दिनांक 31 दिसंबि, 2018 सेवा में, प्रधान मुख्य आयुक्त / मुख्य आयुक्त / प्रधान आयुक्त / आयुक्त, कें द्रीय कर (सभी) प्रधान महाननदेशक / महाननदेशक (सभी) महोदया / महोदय, विषय: कि प्राधिकिणों द्िािा कम्पोजजशन ",
+ "provenance": {
+  "bytes": 158900,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-c2bc003105038992",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-77-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c3810d1b7f56/c2bc003105038992_156_KB.pdf",
+  "sha256": "c2bc00310503899245def2554b52dd3ec5a789cd189d04536f4073a20f6f3a5f",
+  "title": "देखें (156 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-77-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (156 KB). 3 of 3 page(s) carry searchable text (5,508 characters)."
+}

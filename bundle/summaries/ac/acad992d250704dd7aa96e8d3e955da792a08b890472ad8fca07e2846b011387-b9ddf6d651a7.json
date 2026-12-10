@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4142,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र संख्या.104/23/2019-जीएसटी 1 of P a g e 3 सीबीईसी-20/16/04/2018-जीएसटी भाित सिकाि वित्त मंत्रालय, िाजस्ि विभाग क ें द्रीय अप्रत्यक्ष कि औि सीमा शुल्क बोर्ड (जीएसटी पॉललसी विंग) **** नई दिल्ली दिन ांक 28 जून, 2019 सेव में प्रध न मुख्य आयुक्त / मुख्य आयुक्त, प्रध न आयुक्त/ केन्द्रीय कर आयुक्त (सभी), प्रध न मह ननिेशक/मह ननिेशक (सभी), प्रध न मुख्य लेख ननयांत्रक, सीसबीआईसी महोिय/महोिय , विषय: कि",
+ "provenance": {
+  "bytes": 155925,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-acad992d250704dd",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-104-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/6f2f2ff0288e/acad992d250704dd_153_KB.pdf",
+  "sha256": "acad992d250704dd7aa96e8d3e955da792a08b890472ad8fca07e2846b011387",
+  "title": "देखें (153 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-104-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (153 KB). 3 of 3 page(s) carry searchable text (4,142 characters)."
+}

@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1613888,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 572,
+  "pages_with_text": 572,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/income-tax-act-2025-original-gazette-7acfb16fd7f3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "REGISTERED NO. DL—(N)04/0007/2003—25jftLVªh lañ Mhñ ,yñ—¼,u½04@0007@2003—25 xxxGIDHxxx xxxGIDExxx vlk/kkj.k EXTRAORDINARY Hkkx II — [k.M 1 PART II — Section 1 izkf/kdkj ls izdkf'kr PUBLISHED BY AUTHORITY lañ 35] ubZ fnYyh] c`gLifrokj] vxLr 21] [EMAIL-1] 30] 1947 ¼'kd½ No. 35] NEW DELHI, THURSDAY, AUGUST 21, 2025/SHRA V ANA 30, 1947 (Saka) bl Hkkx esa fHkUu i`\"B la[;k nh tkrh gS ftlls fd ;g vyx lad",
+ "provenance": {
+  "bytes": 6428678,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-act-2025-original-gazette",
+  "document_type": "Enacted Act",
+  "effective_date": "1 April 2026 (save as otherwise provided)",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Original enacted primary legislation consolidating and amending the law relating to income-tax. Gazette ID CG-DL-E-22082025-265620. Distinct from later Finance Act amendments, consolidations hosted on incometaxindia.gov.in, and the Income-tax Act 1961. Local sandbox verification 2026-10-14T09:38Z: 6,428,678 bytes, SHA-256 7acfb16fd7f3db8b4f85fc532b6d6924478ef86fa2e5b7683d282f8825f8017c, %PDF-. Actions runners expected to hit URLError on egazette.",
+  "path": "documents/official/income-tax/2025/income-tax-act-2025-original-gazette-7acfb16fd7f3.pdf",
+  "publication_date": "2025-08-21",
+  "publisher": "Ministry of Law and Justice, Legislative Department, Government of India",
+  "sha256": "7acfb16fd7f3db8b4f85fc532b6d6924478ef86fa2e5b7683d282f8825f8017c",
+  "source_page_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "title": "The Income-tax Act, 2025 (Act No. 30 of 2025) — original enacted Act, Gazette of India, Extraordinary, Part II, Section 1",
+  "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Act: The Income-tax Act, 2025 (Act No. 30 of 2025) — original enacted Act, Gazette of India, Extraordinary, Part II, Section 1. Issued by Ministry of Law and Justice, Legislative Department, Government of India. Published 2025-08-21, effective 1 April 2026 (save as otherwise provided). 572 of 572 page(s) carry searchable text (1,613,888 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 30779,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 44,
+  "pages_with_text": 44,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/cbic-01062019-gst-an-update-2dfed8d2-00c451fa8af4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 GST – An Update (As on 1st June, 2019)",
+ "provenance": {
+  "bytes": 1890878,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-01062019-gst-an-update-2dfed8d2",
+  "document_type": "guidance/explanatory presentation (CBIC)",
+  "final_url": "https://cbic-gst.gov.in/pdf/01062019-GST-An-Update.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-01062019-gst-an-update-2dfed8d2-00c451fa8af4.pdf",
+  "publication_date": "2019-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "00c451fa8af44c79e4463e1e3ba4f58e3cf28bfee95801a0276bfb6883c56773",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "सविस्तार मार्गदर्शिका (01.06.2019)",
+  "url": "https://cbic-gst.gov.in/pdf/01062019-GST-An-Update.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance/explanatory presentation (CBIC): सविस्तार मार्गदर्शिका (01.06.2019). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-06-01. 44 of 44 page(s) carry searchable text (30,779 characters). Historical reference copy: not the law in force after its consolidation date."
+}

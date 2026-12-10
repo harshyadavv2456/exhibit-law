@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 49570,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 27,
+  "pages_with_text": 27,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-28",
+  "kind": "Notification",
+  "note": "issued 2017-06-28",
+  "number": "12/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification12-cgst-e7e1cc09-49028187048e.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 12/2017- Central Tax (Rate) New Delhi, the 28th June, 2017 G.S.R......(E).- In exercise of the powers conferred by sub -section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central Gov",
+ "provenance": {
+  "bytes": 451490,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification12-cgst-e7e1cc09",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification12-CGST.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification12-cgst-e7e1cc09-49028187048e.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "49028187048e53a3bd2d99c55f1a561b367ce1faabbf499ff3f7233ab69a5135",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "12/2017-Central Tax (Rate), dt. 28-06-2017 View (440 KB) देखें (990 KB) To notify the exemptions on supply of services under CGST Act",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification12-CGST.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 12/2017-Central Tax (Rate), dt. 28-06-2017 View (440 KB) देखें (990 KB) To notify the exemptions on supply of services under CGST Act. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-28. 27 of 27 page(s) carry searchable text (49,570 characters). Registered as Notification 12/2017-Central Tax (Rate) dated 2017-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

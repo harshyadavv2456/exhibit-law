@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 20846,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-10-06",
+  "kind": "Circular",
+  "note": "issued 2021-10-06",
+  "number": "163/19/2021-GST",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-163-19-2021-f9ef981990d7.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 163/19/2021-GST Page 1 of 9 Circular No. 163/19/2021-GST F. No. 190354/206/2021-TRU Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi Date: 6th October, 2021 To, Principal Chief Commissioners/ Principal Director Generals, Chief Commissioners/ Director Generals, Principal Commissioners/ Commissioners of Central Excise & Centr",
+ "provenance": {
+  "bytes": 680096,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-163-19-2021",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20163_18_2021_gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-163-19-2021-f9ef981990d7.pdf",
+  "publication_date": "2021-10-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "f9ef981990d7774d0863495ad7edca61404fa6c171117eb072cb141fc378a752",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 163/19/2021-GST dated 2021-10-06 — Clarification regarding GST rates & classification (goods) based on the recommendations of the GST Council in its 45th meeting held on 17th September, 2021 at Lucknow-reg.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20163_18_2021_gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 163/19/2021-GST dated 2021-10-06 — Clarification regarding GST rates & classification (goods) based on the recommendations of the GST Council in its 45th meeting held on 17th September, 2021 at Lucknow-reg.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2021-10-06. 9 of 9 page(s) carry searchable text (20,846 characters). Registered as Circular 163/19/2021-GST dated 2021-10-06; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

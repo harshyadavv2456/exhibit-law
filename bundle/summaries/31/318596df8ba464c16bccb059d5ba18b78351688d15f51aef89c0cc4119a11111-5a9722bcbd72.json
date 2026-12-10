@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-56-30-2018-318596df8ba4.pdf",
+   "target_date": "2017-06-28",
+   "target_number": "5/2017-Central Tax (Rate)",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12731,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-08-24",
+  "kind": "Circular",
+  "note": "issued 2018-08-24",
+  "number": "56/30/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-56-30-2018-318596df8ba4.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.56/30/2018-GST F. No. 354/290/2018-TRU Government of India Ministry of Finance Department of Revenue Tax Research Unit aR KK North Block, New Delhi 24™ August, 2018 To, The Principal Chief Commissioners/Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madan//Sir, Subject: Clarification regarding r",
+ "provenance": {
+  "bytes": 1134913,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-56-30-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no_56.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-56-30-2018-318596df8ba4.pdf",
+  "publication_date": "2018-08-24",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "318596df8ba464c16bccb059d5ba18b78351688d15f51aef89c0cc4119a11111",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 56/30/2018-GST dated 2018-08-24 — Clarification on removal of restriction on refund of accumulated Input Tax Credit on fabrics.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no_56.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 56/30/2018-GST dated 2018-08-24 — Clarification on removal of restriction on refund of accumulated Input Tax Credit on fabrics.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-08-24. 6 of 6 page(s) carry searchable text (12,731 characters). Registered as Circular 56/30/2018-GST dated 2018-08-24; status: issued_instrument. It amends 5/2017-Central Tax (Rate) of 2017-06-28. Historical reference copy: not the law in force after its consolidation date."
+}

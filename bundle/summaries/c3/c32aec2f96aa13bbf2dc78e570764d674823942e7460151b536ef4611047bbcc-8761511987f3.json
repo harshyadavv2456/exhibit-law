@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3038,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-132-faqs-1c0f5c3d-c32aec2f96aa.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 132 (Earlier Form No. 16B/16C/16D/16E) Page 1 of 2 Form No. 132 – Frequently Asked Questions (FAQ) Certificate u/s 395(4) of the Income-tax Act, 2025 for tax deducted at source Name of form as per I.T. Rules, 1962 16B, 16C, 16D, 16E Name of form as per I.T. Rules, 2026 132 Corresponding section of I.T. Act, 1961 203 Corresponding section of I.T. Act, 2025 395(4) Corresponding Rule of I.T.",
+ "provenance": {
+  "bytes": 256757,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-132-faqs-1c0f5c3d",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-132-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-132-faqs-1c0f5c3d-c32aec2f96aa.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "c32aec2f96aa13bbf2dc78e570764d674823942e7460151b536ef4611047bbcc",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "132 16B, 16C, 16D, 16E Certificate under section 395(4) for tax deducted at source click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-132-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 132 16B, 16C, 16D, 16E Certificate under section 395(4) for tax deducted at source click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,038 characters). Historical reference copy: not the law in force after its consolidation date."
+}

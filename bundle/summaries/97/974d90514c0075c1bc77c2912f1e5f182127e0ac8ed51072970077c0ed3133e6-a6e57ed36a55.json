@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 201032,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 127,
+  "pages_with_text": 127,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/sc-2023-insc-917-cit-delhi-v-bharti-hexacom-974d90514c00.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2023 INSC 917 1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO(S). 11128 OF 2016 C.I.T., DELHI ....APPELLANT(S) VS. BHARTI HEXACOM LTD. ...RESPONDENT(S) WITH CIVIL APPEAL NO(S). 4902/2022 CIVIL APPEAL NO(S). 162/2018 CIVIL APPEAL NO(S). 159/2021 CIVIL APPEAL NO(S). 4839/2017 CIVIL APPEAL NO(S). 153/2021 CIVIL APPEAL NO(S). 6897/2018 CIVIL APPEAL NO(S)._ _____",
+ "provenance": {
+  "bytes": 770950,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2023-insc-917-cit-delhi-v-bharti-hexacom",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2014/11734/11734_2014_15_1501_47713_Judgement_16-Oct-2023.pdf",
+  "path": "documents/official/income-tax/2023/sc-2023-insc-917-cit-delhi-v-bharti-hexacom-974d90514c00.pdf",
+  "publication_date": "2023-10-16",
+  "sha256": "974d90514c0075c1bc77c2912f1e5f182127e0ac8ed51072970077c0ed3133e6",
+  "title": "C.I.T., Delhi v. Bharti Hexacom Ltd. (2023 INSC 917), Civil Appeal No. 11128 of 2016",
+  "url": "https://api.sci.gov.in/supremecourt/2014/11734/11734_2014_15_1501_47713_Judgement_16-Oct-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: C.I.T., Delhi v. Bharti Hexacom Ltd. (2023 INSC 917), Civil Appeal No. 11128 of 2016. Published 2023-10-16. 127 of 127 page(s) carry searchable text (201,032 characters)."
+}

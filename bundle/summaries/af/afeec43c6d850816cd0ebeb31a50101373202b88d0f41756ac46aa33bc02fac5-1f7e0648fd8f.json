@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3142,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-70-2025-cost-inflation-index-fy-2025-26-afeec43c6d85.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4345 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग ) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 1 िुलाई, 2025 आय-कर का.आ. 2954(अ).— क ेन्द्रीय सरकार, आय-कर अजधजनयम, 1961 (1961 का 43) की",
+ "provenance": {
+  "bytes": 912032,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-70-2025-cost-inflation-index-fy-2025-26",
+  "document_type": "notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/264279.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "CII under s.48 Explanation (v), IT Act 1961. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 912032 bytes, SHA-256 afeec43c6d850816cd0ebeb31a50101373202b88d0f41756ac46aa33bc02fac5; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-70-2025-cost-inflation-index-fy-2025-26-afeec43c6d85.pdf",
+  "publication_date": "2025-07-01",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "afeec43c6d850816cd0ebeb31a50101373202b88d0f41756ac46aa33bc02fac5",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 70/2025 — Cost Inflation Index for FY 2025-26 (Gazette CG-DL-E-01072025-264279)",
+  "url": "https://egazette.gov.in/WriteReadData/2025/264279.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 70/2025 — Cost Inflation Index for FY 2025-26 (Gazette CG-DL-E-01072025-264279). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2025-07-01. 2 of 2 page(s) carry searchable text (3,142 characters)."
+}

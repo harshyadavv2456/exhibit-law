@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_local": "2026-11-29T16:33:58+05:30",
+  "run_utc": "2026-11-29T11:03:58Z",
+  "status": "metadata-only-addendum; canonical queue not changed",
+  "source_state": {
+    "main_sha_at_start": "58de331478cbf7d3892b0277126ac31bc3b9d3ec",
+    "queue_blob_sha_at_start": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "manifest_blob_sha_at_start": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "queue_content_available": false,
+    "manifest_content_available": false
+  },
+  "new_candidate": {
+    "document_id": "dgtr-pentaerythritol-second-extension-2026-11-25",
+    "title": "Second extension of time for filing questionnaire responses — Pentaerythritol anti-dumping investigation",
+    "publisher": "Directorate General of Trade Remedies, Department of Commerce, Ministry of Commerce & Industry, Government of India",
+    "document_type": "DGTR procedural extension notice",
+    "document_class": "trade-remedy-procedural-notice",
+    "case_id": "AD/OI/062/2026",
+    "file_no": "6/61/2026-DGTR",
+    "publication_date": "2026-11-25",
+    "deadline_extended_to": "2026-12-09",
+    "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Second%20extension%20of%20Time_Pentaerythritol.pdf",
+    "source_page_url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-pentaerythritol-originating-or-0",
+    "official_listing_verified": true,
+    "pdf_text_first_page_identity_verified_by_web_extraction": true,
+    "binary_signature_verified": false,
+    "binary_byte_count": null,
+    "sha256": null,
+    "lfs_oid": null,
+    "media_archived": false,
+    "collection_permission_status": "permission_required",
+    "permission_granted": false,
+    "permission_basis": "DGTR website policy; prior email permission required for reproduction",
+    "legal_status_note": "Procedural deadline extension in a trade-remedy investigation; not an anti-dumping duty imposition. Preserve as a customs/trade-remedy notice, not an enacted tax-law instrument."
+  },
+  "listing_observation": {
+    "publisher": "Goods and Services Tax Appellate Tribunal (GSTAT), Government of India",
+    "title": "Reconstitution of Benches and revised classification of categories of cases in GSTAT",
+    "observed_date_on_latest_updates": "2026-11-29",
+    "prior_official_observations": ["2026-11-28 Latest Updates", "2026-08-01 Public Announcements / Office Order 4/2026"],
+    "classification": "administrative/tribunal procedural listing; not a substantive judgment",
+    "detail_attachment_identity": "unresolved; direct page timed out; do not treat as a new/revised order until attachment bytes and first page are compared",
+    "source_url": "https://gstat.gov.in/Whats-new",
+    "duplicate_policy": "existing candidate/report only; no duplicate document_id created"
+  },
+  "run_metrics": {
+    "new_verified_pdf_binaries": 0,
+    "new_lfs_payload_bytes": 0,
+    "new_manifest_records_confirmed": 0,
+    "canonical_queue_changed": false
+  }
+}

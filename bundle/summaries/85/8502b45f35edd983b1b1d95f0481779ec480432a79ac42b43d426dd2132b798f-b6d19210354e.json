@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7386,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-10-15",
+  "kind": "Notification",
+  "note": "issued 2026-10-15",
+  "number": "86/2026-Customs (N.T.), CBIC, October 2026 (gazette",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-15102026-277192-8502b45f35ed.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GI/202 रजिस्ट्री सं. डी.एल.- REGD. No. D. L.- xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय अप्रत्यक्ष कर एिं सीमा िुल्क बोडड) अजधसूचना नई दिल्ली, अक् तूबर, सं. -सीमा िुल्क (गै.टै.) का.आ. (अ).— सीमा िुल्क अजधजनयम का की धारा की उपधारा द्वारा प्रित्त ",
+ "provenance": {
+  "bytes": 958801,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-cg-dl-e-15102026-277192",
+  "document_type": "tariff value notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277192.pdf",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-15102026-277192-8502b45f35ed.pdf",
+  "publication_date": "2026-10-15",
+  "sha256": "8502b45f35edd983b1b1d95f0481779ec480432a79ac42b43d426dd2132b798f",
+  "title": "Notification No. 86/2026-Customs (N.T.), CBIC, October 2026 (gazette dated 15 October 2026; S.O. number not legible in text layer) — tariff values under section 14(2) Customs Act substituting Tables 1–3 of Notification No. 36/2001-Customs (N.T.) (edible oils, brass scrap, gold, silver, etc.)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277192.pdf"
+ },
+ "schema": 1,
+ "summary": "Tariff value notification: Notification No. 86/2026-Customs (N.T.), CBIC, October 2026 (gazette dated 15 October 2026; S.O. number not legible in text layer) — tariff values under section 14(2) Customs Act substituting Tables 1–3 of Notification No. 36/2001-Customs (N.T.) (edible oils, brass scrap, gold, silver, etc.). Published 2026-10-15. 5 of 5 page(s) carry searchable text (7,386 characters). Registered as Notification 86/2026-Customs (N.T.), CBIC, October 2026 (gazette dated 2026-10-15; status: issued_instrument."
+}

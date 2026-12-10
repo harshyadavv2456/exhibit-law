@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2131,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-271699-corrigendum-to-notification-of-income-tax-return-form-u-78281457b856.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2596 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) िुजिपत्र नई दिल्ली, 10 अप्रैल, 2026 आय-कर सा.का.जन. 268(अ).— भारत सरकार, जित्त मंत्रालय, रािस्ट्ि जिभाग (क ें री",
+ "provenance": {
+  "bytes": 493581,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-10042026-271699",
+  "document_type": "CBDT Gazette corrigendum",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/271699.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-10042026-271699, issued 10-Apr-2026. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2026/egazette-271699-corrigendum-to-notification-of-income-tax-return-form-u-78281457b856.pdf",
+  "publication_date": "10-Apr-2026",
+  "publisher": "Central Board of Direct Taxes, Government of India (Gazette of India)",
+  "sha256": "78281457b85668dabb646a89d1b2af5bc5d9910bd74722680b31fab25ea95ec9",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigendum to Notification of Income tax return Form U",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271699.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette corrigendum: Corrigendum to Notification of Income tax return Form U. Issued by Central Board of Direct Taxes, Government of India (Gazette of India). Published 10-Apr-2026. 2 of 2 page(s) carry searchable text (2,131 characters). Historical reference copy: not the law in force after its consolidation date."
+}

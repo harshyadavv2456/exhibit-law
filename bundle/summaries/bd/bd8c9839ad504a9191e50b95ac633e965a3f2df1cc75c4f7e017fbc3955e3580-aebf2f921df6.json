@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 121546,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 41,
+  "pages_with_text": 41,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-ncv-english-1-331149ca-bd8c9839ad50.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "NON-CONFIDENTIAL To be published in the Gazette of India, Extraordinary, Part I, Section 1 F. No. 06/67/2025-DGTR Government of India Ministry of Commerce & Industry Department of Commerce (Directorate General of Trade Remedies) [ADDRESS-1] Dated: 26th October, 2026 Case No. CVD (OI)-07/2025 SETU Application No.: CVD/OI/15122025/01 NOTIFICATION PRELIMINARY FINDINGS Subject: Countervailing duty inv",
+ "provenance": {
+  "bytes": 457595,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-ncv-english-1-331149ca",
+  "document_type": "DGTR preliminary findings in a countervailing-duty investigation",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/NCV%20English%20(1).pdf",
+  "path": "documents/official/official-law/2026/dgtr-ncv-english-1-331149ca-bd8c9839ad50.pdf",
+  "publication_date": "2026-10-26",
+  "sha256": "bd8c9839ad504a9191e50b95ac633e965a3f2df1cc75c4f7e017fbc3955e3580",
+  "title": "Preliminary findings — countervailing-duty investigation concerning imports of PVC Suspension Resin originating in or exported from China PR (26 October 2026)",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/NCV%20English%20(1).pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR preliminary findings in a countervailing-duty investigation: Preliminary findings — countervailing-duty investigation concerning imports of PVC Suspension Resin originating in or exported from China PR (26 October 2026). Published 2026-10-26. 41 of 41 page(s) carry searchable text (121,546 characters)."
+}

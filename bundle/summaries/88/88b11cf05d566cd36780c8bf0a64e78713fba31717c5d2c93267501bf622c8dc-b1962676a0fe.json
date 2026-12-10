@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 39272,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 19,
+  "pages_with_text": 19,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/itr-4-validation-rules-ay2023-24-v1-0-88b11cf05d56.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project ITR 4 – Validation Rules for AY 2023-24 Version 1.0 23rd May 2023 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension New Delhi – 11",
+ "provenance": {
+  "bytes": 424143,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-4-validation-rules-ay2023-24-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-05/CBDT__e-Filing_ITR-4_Validation%20Rules_Version%201.0.pdf",
+  "path": "documents/official/income-tax/2023/itr-4-validation-rules-ay2023-24-v1-0-88b11cf05d56.pdf",
+  "publication_date": "2023-05-23",
+  "sha256": "88b11cf05d566cd36780c8bf0a64e78713fba31717c5d2c93267501bf622c8dc",
+  "title": "ITR 4 – Validation Rules for AY 2023-24, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-05/CBDT__e-Filing_ITR-4_Validation%20Rules_Version%201.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 4 – Validation Rules for AY 2023-24, Version 1.0. Published 2023-05-23. 19 of 19 page(s) carry searchable text (39,272 characters)."
+}

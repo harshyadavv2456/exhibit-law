@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2396,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-01-12",
+  "kind": "Notification",
+  "note": "issued 2021-01-12",
+  "number": "02/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-02-central-tax-english-2021-28df9804-9ceb9d7f0f79.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part-II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 02/2021 - Central Tax New Delhi, the12th January, 2021 G.S.R.(E). -In exercise of the powers conferred under section 3 read with section 5 of the Central Goods and Services Tax Act,",
+ "provenance": {
+  "bytes": 119683,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-02-central-tax-english-2021-28df9804",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-02-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-02-central-tax-english-2021-28df9804-9ceb9d7f0f79.pdf",
+  "publication_date": "2021-01-12",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9ceb9d7f0f79b51463458d698322a59416d493a6ae23052ffdde87df6b1e1bb8",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "02/2021-Central Tax dated 12.01.2021 View (117 KB) View (106 KB) Notifying amendment to jurisdiction of Central Tax officers.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-02-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 02/2021-Central Tax dated 12.01.2021 View (117 KB) View (106 KB) Notifying amendment to jurisdiction of Central Tax officers.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-01-12. 2 of 2 page(s) carry searchable text (2,396 characters). Registered as Notification 02/2021-Central Tax dated 2021-01-12; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

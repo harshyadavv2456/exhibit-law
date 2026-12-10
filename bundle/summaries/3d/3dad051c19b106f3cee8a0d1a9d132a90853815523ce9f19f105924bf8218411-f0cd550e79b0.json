@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2021/cgst-circular-148-04-2021-3dad051c19b1.pdf",
+   "target_date": "2020-12-22",
+   "target_number": "92/2020- Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-92-central-tax-english-2020-a33b4e49-5afbf348c81a.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5113,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-05-18",
+  "kind": "Circular",
+  "note": "issued 2021-05-18",
+  "number": "148/04/2021-GST",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-148-04-2021-3dad051c19b1.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 148/04/2021-GST CBEC-20/06/04/2020-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, dated the18th May, 2021 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) Madam/Sir, Subject: Standard Operating Procedure (SOP) for impl",
+ "provenance": {
+  "bytes": 391615,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-148-04-2021",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_148.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-148-04-2021-3dad051c19b1.pdf",
+  "publication_date": "2021-05-18",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "3dad051c19b106f3cee8a0d1a9d132a90853815523ce9f19f105924bf8218411",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 148/04/2021-GST dated 2021-05-18 — Seeks to prescribe Standard Operating Procedure (SOP) for implementation of the provision of extension of time limit to apply for revocation of cancellation of registration under section 30 of the CGST Act, 2017 and rule 23 of the CG",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_148.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 148/04/2021-GST dated 2021-05-18 — Seeks to prescribe Standard Operating Procedure (SOP) for implementation of the provision of extension of time limit to apply for revocation of cancellation of registration under section 30 of the CGST Act, 2017 and rule 23 of the CG. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2021-05-18. 3 of 3 page(s) carry searchable text (5,113 characters). Registered as Circular 148/04/2021-GST dated 2021-05-18; status: issued_instrument. It amends 92/2020- Central Tax of 2020-12-22. Historical reference copy: not the law in force after its consolidation date."
+}

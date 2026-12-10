@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17401,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-28",
+  "kind": "Notification",
+  "note": "issued 2017-06-28",
+  "number": "02/2017-Union Territory Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-2-utgst-rate-english-c9943c7f-14a9f6c87333.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN PART II, SECTION 3, SUB -SECTION (i) OF THE GAZETTE OF INDIA, EXTRAORDINARY] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No.2/2017-Union Territory Tax (Rate) New Delhi, the 28th June, 2017 G.S.R. (E). - In exercise of the powers conferred by sub -section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017), the",
+ "provenance": {
+  "bytes": 384368,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-2-utgst-rate-english-c9943c7f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-2-UTGST-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-2-utgst-rate-english-c9943c7f-14a9f6c87333.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "14a9f6c873331ed423a8410bfbecf665045e77f2c59777348eb7ef9e22e2f154",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax-rate.html",
+  "title": "02/2017-Union Territory Tax (Rate),dt. 28-06-2017 View (376 KB) Corrigendum (100 KB), dated 12-07-2017 Corrigendum (249 KB), dated 27-07-2017 देखें (862 KB) Corrigendum (100 KB), dated 12-07-2017 Corrigendum (235 KB), dated 27-07-2017 UTGST exempt goods notified under section 8 (1)",
+  "url": "https://cbic-gst.gov.in/pdf/ut-tax/notfctn-2-UTGST-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 02/2017-Union Territory Tax (Rate),dt. 28-06-2017 View (376 KB) Corrigendum (100 KB), dated 12-07-2017 Corrigendum (249 KB), dated 27-07-2017 देखें (862 KB) Corrigendum (100 KB), dated 12-07-2017 Corrigendum (235 KB), dated 27-07-2017 UTGST exempt goods notified under section 8 (1). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-28. 8 of 8 page(s) carry searchable text (17,401 characters). Registered as Notification 02/2017-Union Territory Tax (Rate) dated 2017-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

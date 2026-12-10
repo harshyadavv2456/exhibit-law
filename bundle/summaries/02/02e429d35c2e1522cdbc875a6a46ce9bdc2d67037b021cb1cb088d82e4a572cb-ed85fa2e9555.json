@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1814,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (ii) भें प्रकाशनाथथ] बायत सयकाय वित्त भंत्रारम (याजस्ि विबाग) [केन्द्रीम अप्रत्मक्ष कय एिं सीभाशुल्क फोडथ] आदेश सं. 02/2019-क ें रीम कय नई ददल्री, 1 पयियी, 2019 का.आ..........(अ).– केन्द्रीम भार औय सेवा कय अधधननमभ, 2017 (2017 का 12) (जिसे इस आदेश भें इसके ऩश्चात् उक्त अधधननमभ कहा गमा है) की धाया 52 की उऩधाया (4) भें मह उऩफंधधत है कक प्रत्मेक प्रचारक, ",
+ "provenance": {
+  "bytes": 329168,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-02e429d35c2e1522",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD2h_2019_CT.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/2d6ad1f85498/02e429d35c2e1522_ROD2h_2019_CT.pdf",
+  "sha256": "02e429d35c2e1522cdbc875a6a46ce9bdc2d67037b021cb1cb088d82e4a572cb",
+  "title": "ROD2h_2019_CT",
+  "url": "https://cbic-gst.gov.in/pdf/ROD2h_2019_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD2h_2019_CT. 1 of 1 page(s) carry searchable text (1,814 characters)."
+}

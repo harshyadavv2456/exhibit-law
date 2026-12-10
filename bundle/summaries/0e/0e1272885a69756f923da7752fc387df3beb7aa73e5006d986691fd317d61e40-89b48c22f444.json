@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13697,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-circular-24-2017-0ee858fc-0e1272885a69.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Circular Number 24/2017 F. No 133/23/2015-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (TPL Division) **** Dated 25th July, 2017 Subject: Clarifications on computation of book profit for the purposes of levy of Minimum Alternate Tax (MAT) under section 115JB of the Income -tax Act, 1961 for Indian Accounting Standards (Ind AS) compliant companie",
+ "provenance": {
+  "bytes": 36803,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-24-2017-0ee858fc",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_24_+2017.pdf/e92cdcdc-0666-b123-67ab-ff17bec2e2bf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-circular-24-2017-0ee858fc-0e1272885a69.pdf",
+  "publication_date": "2017",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0e1272885a69756f923da7752fc387df3beb7aa73e5006d986691fd317d61e40",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_24_ 2017.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_24_+2017.pdf/e92cdcdc-0666-b123-67ab-ff17bec2e2bf"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_24_ 2017.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2017. 5 of 5 page(s) carry searchable text (13,697 characters). Historical reference copy: not the law in force after its consolidation date."
+}

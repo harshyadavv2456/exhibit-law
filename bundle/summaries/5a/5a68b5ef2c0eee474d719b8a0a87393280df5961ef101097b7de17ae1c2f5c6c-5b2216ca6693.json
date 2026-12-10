@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2959,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "-(87)04/0007/2003—17 REGISTERED NO. DL—(N)04/0007/2003—17 The Gazette of India ЭНЧКО EXTRAORDINARY PART II - Section 1 PUBLISHED BY AUTHORITY #p 271 | 317,1939(719 No. 27) NEW DELHI, SATURDAY, JULY 8, 2017/ASHADHA 17, 1939 (SAKA) Separate paging is given to this Part in order that it may be filed as a separate compilation. MINISTRY OFLAWAND JUSTICE (Legislative Department) New Delhi, the 8th July,",
+ "provenance": {
+  "bytes": 1154389,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-5a68b5ef2c0eee47",
+  "document_type": "ordinance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ordinance/08072017-Ordinance-IGST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/f05101ebf53b/5a68b5ef2c0eee47_IGST.pdf",
+  "sha256": "5a68b5ef2c0eee474d719b8a0a87393280df5961ef101097b7de17ae1c2f5c6c",
+  "title": "IGST",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ordinance/08072017-Ordinance-IGST.pdf"
+ },
+ "schema": 1,
+ "summary": "Ordinance: IGST. 2 of 2 page(s) carry searchable text (2,959 characters)."
+}

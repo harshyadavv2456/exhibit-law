@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1632,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-09-29",
+  "kind": "Circular",
+  "note": "issued 2024-09-29",
+  "number": "10/2024",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-10-2024-audit-report-timelines-ay-2024-25-81edd0ab06d0.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 225/205/2024/ITA-ll Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ***** Circular No. 10/2024 New Delhi, dated 29th September, 2024 SUbject: - Extension of time lines fol' filing of various reports of audit for the Assessment Year 2024-25- reg. On consideration of difficulties faced by the taxpayers and other stakeholders in electronic filing of ",
+ "provenance": {
+  "bytes": 374404,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-10-2024-audit-report-timelines-ay-2024-25",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-09/circular-10-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 374404 bytes, SHA-256 81edd0ab06d012906358acd2b19c6506afcba445b3229cd27f7b0b28b50b3618; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-10-2024-audit-report-timelines-ay-2024-25-81edd0ab06d0.pdf",
+  "publication_date": "2024-09-29",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "81edd0ab06d012906358acd2b19c6506afcba445b3229cd27f7b0b28b50b3618",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 10/2024 dated 29.09.2024 — extension of timelines for audit reports AY 2024-25",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-09/circular-10-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 10/2024 dated 29.09.2024 — extension of timelines for audit reports AY 2024-25. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2024-09-29. 1 of 1 page(s) carry searchable text (1,632 characters). Registered as Circular 10/2024 dated 2024-09-29; status: issued_instrument."
+}

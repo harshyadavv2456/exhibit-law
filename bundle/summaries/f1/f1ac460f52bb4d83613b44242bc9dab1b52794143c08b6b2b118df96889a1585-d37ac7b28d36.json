@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8606,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-66-joint-development-agreements-6789d4f2-f1ac460f52bb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[As amended by Finance Act, 2025] Joint Development Agreements (JDA) Taxability under Section 45(5A) Taxability of Joint Development Agreements (JDA) If an individual or HUF enters into a joint development agreement (JDA) with a builder or joint developer, it shall be deemed that the capital asset is transferred during the year in which the c ertificate of completion for the whole or part of the p",
+ "provenance": {
+  "bytes": 267552,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-66-joint-development-agreements-6789d4f2",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6340093/66.Joint-Development-Agreements.pdf/de6f74ce-c9c6-b470-37e0-868ac8dcc7af",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-66-joint-development-agreements-6789d4f2-f1ac460f52bb.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f1ac460f52bb4d83613b44242bc9dab1b52794143c08b6b2b118df96889a1585",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "66.Joint-Development-Agreements.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6340093/66.Joint-Development-Agreements.pdf/de6f74ce-c9c6-b470-37e0-868ac8dcc7af"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: 66.Joint-Development-Agreements.pdf. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (8,606 characters). Historical reference copy: not the law in force after its consolidation date."
+}

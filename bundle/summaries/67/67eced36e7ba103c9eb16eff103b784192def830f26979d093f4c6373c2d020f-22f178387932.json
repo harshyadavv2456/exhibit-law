@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1057,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2022/gstcouncil-notification-23-2022-central-tax-67eced36e7ba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB - SECTION (ii)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 23/2022 – Central Tax New Delhi, the 23rd November, 2022 S.O…...(E).- In exercise of the powers conferred by sub -section (2) of s ection 171 of the Central Goods and Services Ta",
+ "provenance": {
+  "bytes": 109697,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-23-2022-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/ct23-2022.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/gstcouncil-notification-23-2022-central-tax-67eced36e7ba.pdf",
+  "publication_date": "2022",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "67eced36e7ba103c9eb16eff103b784192def830f26979d093f4c6373c2d020f",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 23/2022-Central Tax — Seeks to empower the Competition Commission of India to handle anti-profiteering cases under CGST Act, 2017 with effect from 01.12.2022.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/ct23-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 23/2022-Central Tax — Seeks to empower the Competition Commission of India to handle anti-profiteering cases under CGST Act, 2017 with effect from 01.12.2022.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2022. 1 of 1 page(s) carry searchable text (1,057 characters). Historical reference copy: not the law in force after its consolidation date."
+}

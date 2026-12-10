@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5277,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-36-faqs-9b4d955f-accbb20ae6b9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 36 – Frequently Asked Questions Certificate for claiming deduction under section 151(5) of the Income-tax Act, 2025 by authors of certain books in receipt of royalty income Name of form as per I.T. Rules, 1962 Form 10CCD Name of form as per I.T. Rules, 2026 36 Corresponding section of I.T. Act, 1961 80QQB Corresponding section of I.T. Act, 2025 151(5) Corresponding Rule of I.T. Rules, 1962 19",
+ "provenance": {
+  "bytes": 354860,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-36-faqs-9b4d955f",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-36-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-36-faqs-9b4d955f-accbb20ae6b9.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "accbb20ae6b92d369e900285ddba8fe02c6189dc2258b0a6883872913f5b5ed2",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "36 10CCD Certificate under section 151(5) of the Act for authors of certain books in receipt of royalty income click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-36-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 36 10CCD Certificate under section 151(5) of the Act for authors of certain books in receipt of royalty income click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (5,277 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 79870,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 47,
+  "pages_with_text": 47,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/gstcouncil-57th-meeting-faqs-2026-10-08-86b1f2f49276.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 47 Frequently Asked Questions (FAQs) on GST Law and procedures FAQ on GST registration application S. No. Question Answer 1. How can I submit an application for GST registration? You can submit the application for GST registration online on the GST portal ( https://www.gst.gov.in/) through Services → Registration → New Registration. 2. Where can I find the step - by-step procedure for fi",
+ "provenance": {
+  "bytes": 563840,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-57th-meeting-faqs-2026-10-08",
+  "document_type": "Official explanatory FAQ",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2026-10/faqs_on_recommendations_made_in_57th_gst_council_meeting.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official FAQ explaining recommendations made at the 57th GST Council meeting. Non-statutory explanatory material; do not treat it as an amendment or assume a measure is effective until the relevant legal instrument is issued.",
+  "path": "documents/official/gst/2026/gstcouncil-57th-meeting-faqs-2026-10-08-86b1f2f49276.pdf",
+  "publication_date": "2026-10-08",
+  "publisher": "GST Council Secretariat / Ministry of Finance, Government of India",
+  "sha256": "86b1f2f492760d9f1cd21cf046e5d010af498a8f22abbb2f47abbf9787f4ea4e",
+  "source_page_url": "https://gstcouncil.gov.in/what-s-new",
+  "title": "FAQs on recommendations of the 57th GST Council meeting held on 8 October 2026",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2026-10/faqs_on_recommendations_made_in_57th_gst_council_meeting.pdf"
+ },
+ "schema": 1,
+ "summary": "Official explanatory FAQ: FAQs on recommendations of the 57th GST Council meeting held on 8 October 2026. Issued by GST Council Secretariat / Ministry of Finance, Government of India. Published 2026-10-08. 47 of 47 page(s) carry searchable text (79,870 characters)."
+}

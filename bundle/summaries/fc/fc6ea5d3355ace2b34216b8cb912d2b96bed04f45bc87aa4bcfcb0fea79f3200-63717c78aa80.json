@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1339,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-press-release-guidance-note-fatca-01-01-2016-6b9a5c13-fc6ea5d3355a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes PRESS RELEASE New Delhi, 31st December, 2015 Subject: Guidance Note for implementation of FATCA and CRS –regarding-. An Inter-Governmental Agreement between India and USA was signed for implementation of Foreign Account Tax Compliance Act (FATCA). The Government of India has also joined the Multilateral Com",
+ "provenance": {
+  "bytes": 153613,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-guidance-note-fatca-01-01-2016-6b9a5c13",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Guidance-Note-FATCA-01-01-2016.pdf/bfb2b8a8-c527-3083-8294-81bca63614a1",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-press-release-guidance-note-fatca-01-01-2016-6b9a5c13-fc6ea5d3355a.pdf",
+  "publication_date": "2016-01-01",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "fc6ea5d3355ace2b34216b8cb912d2b96bed04f45bc87aa4bcfcb0fea79f3200",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Press-Release-Guidance-Note-FATCA-01-01-2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Guidance-Note-FATCA-01-01-2016.pdf/bfb2b8a8-c527-3083-8294-81bca63614a1"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): Press-Release-Guidance-Note-FATCA-01-01-2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016-01-01. 1 of 1 page(s) carry searchable text (1,339 characters). Historical reference copy: not the law in force after its consolidation date."
+}

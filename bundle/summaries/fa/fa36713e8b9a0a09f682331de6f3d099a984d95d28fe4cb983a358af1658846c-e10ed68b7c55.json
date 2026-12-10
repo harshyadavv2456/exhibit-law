@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14794,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 63/37/2018 - GST Page 1 of 10 F. No. 349/48/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 14th September, 2018 To The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/Commissioner of Central Tax (All) / The Principal Directors General/ Directors Gen",
+ "provenance": {
+  "bytes": 165418,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-fa36713e8b9a0a09",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/UIN_Circular_14092018.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/49874b9d8571/fa36713e8b9a0a09_UIN_Circular_14092018.pdf",
+  "sha256": "fa36713e8b9a0a09f682331de6f3d099a984d95d28fe4cb983a358af1658846c",
+  "title": "UIN_Circular_14092018",
+  "url": "https://cbic-gst.gov.in/pdf/UIN_Circular_14092018.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: UIN_Circular_14092018. 10 of 10 page(s) carry searchable text (14,794 characters)."
+}

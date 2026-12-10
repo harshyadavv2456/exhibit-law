@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 98851,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 39,
+  "pages_with_text": 39,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2021/dgtr-final-20finding-20ncv-6-e6ccf70b-2f12706b14e7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part-I Section I of the Gazette of India Extraordinary F.No.614512020-DGTR Government of India Ministry of Commerce & Industry Department of Commerce @irectorate General of Trade Remedies) [ADDRESS-1] Dated: 27th September, 2021 FINAL FINDING Case No. AD (OD- 38/2020 Subject: Anti-dumping investigation concerning imports of Calcined Gypsum Powder origrnating in or exported from ",
+ "provenance": {
+  "bytes": 2575838,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-final-20finding-20ncv-6-e6ccf70b",
+  "document_type": "DGTR final finding/recommendation (not itself a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2024-08/Final%20Finding%20NCV_6.pdf",
+  "path": "documents/official/official-law/2021/dgtr-final-20finding-20ncv-6-e6ccf70b-2f12706b14e7.pdf",
+  "publication_date": "2021-09-27",
+  "sha256": "2f12706b14e720e9a17d0fda8ffa6fd74996aa3553c907bd8b5e8c41a7c36f1b",
+  "title": "7 Final Findings Download (2.46 MB) 27/09/2021 18/02/2021 7 Final Findings Anti-dumping investigation concerning imports of Calcined Gypsum Powder originating in or exported from Iran, Oman, Saudi Arabia and UAE | Directorate General of Trade Remedies, MOCI, GOI Download (2.46 MB) Final%20Finding%20NCV_6.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2024-08/Final%20Finding%20NCV_6.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR final finding/recommendation (not itself a duty-imposition notification): 7 Final Findings Download (2.46 MB) 27/09/2021 18/02/2021 7 Final Findings Anti-dumping investigation concerning imports of Calcined Gypsum Powder originating in or exported from Iran, Oman, Saudi Arabia and UAE | Directorate General of Trade Remedies, MOCI, GOI Download (2.46 MB) Final%20Finding%20NCV_6.pdf. Published 2021-09-27. 39 of 39 page(s) carry searchable text (98,851 characters)."
+}

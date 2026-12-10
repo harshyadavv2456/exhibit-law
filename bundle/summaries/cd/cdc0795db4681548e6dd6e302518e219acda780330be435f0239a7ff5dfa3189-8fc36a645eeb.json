@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 735,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-09-13",
+  "kind": "Notification",
+  "note": "issued 2018-09-13",
+  "number": "51/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-51-central-tax-english-new-06a20583-cdc0795db468.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Subsection (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 51/2018 – Central Tax New Delhi, the 13th September, 2018 G.S.R. …..(E).— In exercise of the powers conferred by sub -section (3) of section 1 of the Central Goods and Services Tax A",
+ "provenance": {
+  "bytes": 97185,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-51-central-tax-english-new-06a20583",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-51-central-tax-english-new.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-51-central-tax-english-new-06a20583-cdc0795db468.pdf",
+  "publication_date": "2018-09-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "cdc0795db4681548e6dd6e302518e219acda780330be435f0239a7ff5dfa3189",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "51/2018-Central Tax ,dt. 13-09-2018 View (95 KB) देखें (162 KB) Seeks to bring section 52 of the CGST Act (provisions related to TCS) into force w.e.f 01.10.2018",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-51-central-tax-english-new.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 51/2018-Central Tax ,dt. 13-09-2018 View (95 KB) देखें (162 KB) Seeks to bring section 52 of the CGST Act (provisions related to TCS) into force w.e.f 01.10.2018. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-09-13. 1 of 1 page(s) carry searchable text (735 characters). Registered as Notification 51/2018-Central Tax dated 2018-09-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

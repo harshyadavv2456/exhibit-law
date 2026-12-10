@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12415,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-09-11",
+  "kind": "Circular",
+  "note": "issued 2024-09-11",
+  "number": "232/26/2024-GST",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-232-26-2024-0629c3d6b4ce.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Circular No. 232/26/2024-GST F. No. CBIC-20001/6/2024-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing *** New Delhi, dated the 10th September, 2024 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All), The Principal Directors General/ Director",
+ "provenance": {
+  "bytes": 291701,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-232-26-2024",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-10/cir-cgst-232-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-232-26-2024-0629c3d6b4ce.pdf",
+  "publication_date": "2024-09-11",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "0629c3d6b4ced7031dde59392798f1b9f32f0bdd33888b37f4f5f3a8c2c223ab",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 232/26/2024-GST dated 2024-09-11 — Clarification on place of supply of data hosting services provided by service providers located in India to cloud computing service providers located outside India.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-10/cir-cgst-232-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 232/26/2024-GST dated 2024-09-11 — Clarification on place of supply of data hosting services provided by service providers located in India to cloud computing service providers located outside India.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2024-09-11. 5 of 5 page(s) carry searchable text (12,415 characters). Registered as Circular 232/26/2024-GST dated 2024-09-11; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

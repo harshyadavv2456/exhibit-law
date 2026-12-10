@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7705,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2021/incometax-notification-135-2021-fe28c640-83ff7d5c09b1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण् ड 3(ii)] भारत का राजपत्र : असाधारण 3 5. दकसी भी जस्ट्थजत में पैराग्राफ 3 क े प्रािधानों का अथथ क े िल इसजलए सूचना क आपूर्तत करने से मना करने क े जलए दकसी संजिदाकारी राज्य को अनुमजत देने क े जलए नहीं लगाया जाएगा दक िह सूचना दकसी बैंक , अन्द्य जित्तीय संस्ट्थान , दकसी एजेंसी या दकसी न्द्यासी क्षर मता में कायथरत नाजमती या व्यजक्त क े पास है या यह दकसी व्यजक्त क े स्ट्िाजमत्ि जहत से संबंजध",
+ "provenance": {
+  "bytes": 532704,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-notification-135-2021-fe28c640",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification-135-2021.pdf/a17e191e-1a0c-dead-fbac-f111e59a4b3c",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2021/incometax-notification-135-2021-fe28c640-83ff7d5c09b1.pdf",
+  "publication_date": "2021",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "83ff7d5c09b1f658051b40546dd60e1e1693b89282409e0bc62e4df64de2e445",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "notification-135-2021.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification-135-2021.pdf/a17e191e-1a0c-dead-fbac-f111e59a4b3c"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: notification-135-2021.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2021. 3 of 3 page(s) carry searchable text (7,705 characters). Historical reference copy: not the law in force after its consolidation date."
+}

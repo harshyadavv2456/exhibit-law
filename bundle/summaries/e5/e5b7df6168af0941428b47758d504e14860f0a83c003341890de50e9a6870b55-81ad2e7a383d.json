@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4140,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular372016-59f36faf-e5b7df6168af.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 37/2016 F.No.279/Misc./140/2015/ITJ Government of India Ministry of Finance, Department of Revenue Central Board of Direct Taxes ****** New Delhi, Dated 2nd November 2016 Subject: Chapter VI-A deduction on enhanced profits- Reg. Chapter VI-A of the Income-tax Act, 1961 (\"the Act\"), provides for deductions in respect of certain incomes. In computing the profits and gains of a business ",
+ "provenance": {
+  "bytes": 739599,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular372016-59f36faf",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular372016.pdf/5de1c059-222d-ab32-0e12-5050d91812af",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular372016-59f36faf-e5b7df6168af.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e5b7df6168af0941428b47758d504e14860f0a83c003341890de50e9a6870b55",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular372016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular372016.pdf/5de1c059-222d-ab32-0e12-5050d91812af"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular372016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (4,140 characters). Historical reference copy: not the law in force after its consolidation date."
+}

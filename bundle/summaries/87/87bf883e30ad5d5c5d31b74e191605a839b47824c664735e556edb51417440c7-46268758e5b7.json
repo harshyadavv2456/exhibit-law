@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9629,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 92/11/2019- जीएसटी फा. सं. 20/16/04/2018- जीएसटी भाित सिकाि वित्त मंत्रालय िाजस्ि विभाग केन्द्रीय अप्रत्यक्ष कि एिं सीमाशुल्क बोर्ड, जीएसटी पॉललसी विंग ***** नई दिल्ली, दिनााँकः 07 मार्ड, 2019 सेिा में, प्रधान मुख्य आयुक्त/मुख्य आयुक्त/प्रधान आयुक्त/केन्द्रीय कि आयुक्त (सभी) प्रधान महाननिेशक/महाननिेशक (सभी) महोिया/महोिय, विषय:- जी एस टी के अंतर्गत विक्री प्रोत्साहन योजना की व्यािहारिकत",
+ "provenance": {
+  "bytes": 190958,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-87bf883e30ad5d5c",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/GST-circular-92-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/331b33f334e6/87bf883e30ad5d5c_187_KB.pdf",
+  "sha256": "87bf883e30ad5d5c5d31b74e191605a839b47824c664735e556edb51417440c7",
+  "title": "देखें (187 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/GST-circular-92-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (187 KB). 5 of 5 page(s) carry searchable text (9,629 characters)."
+}

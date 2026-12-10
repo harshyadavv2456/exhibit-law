@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "shard_id": "2026-11-29T1510Z-dgtr-ophthalmic-lenses-remand-final-findings",
+  "created_at_utc": "2026-11-29T15:10:00Z",
+  "created_by": "NeuroTrom live-first tax-law discovery",
+  "merge_on_main": false,
+  "canonical_queue_updated": false,
+  "purpose": "Metadata-only candidate shard. The authoritative queue and manifest were re-fetched, but their large bodies were returned empty by the authorized connector; this item is not claimed to be in the canonical queue or archived. Merge idempotently by document_id only after full queue reconciliation.",
+  "source_checkpoint": {
+    "main_sha": "f62ec77e7cc79cfb5bc8faa54d739c482f5a3287",
+    "main_tree_sha": "65fc94cd37e072030f1f1689f191a66759b67f1f",
+    "queue_blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "manifest_blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "queue_records_last_reconciled": 1038,
+    "manifest_records_last_reconciled": 2716
+  },
+  "source_check": {
+    "checked_at_utc": "2026-11-29T15:10:00Z",
+    "official_sources": [
+      "https://www.dgtr.gov.in/en/whats-new-investigation-related?id=39-tab",
+      "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-semi-finished-ophthalmic-lenses",
+      "https://egazette.gov.in/"
+    ],
+    "official_pdf_text_identity_source": "https://dgtr.gov.in/sites/default/files/2026-11/NCV%20English_Semi%20Finished%20Opthalmic%20Lenses.pdf",
+    "gazette_pdf_candidate": "https://egazette.gov.in/WriteReadData/2026/278266.pdf",
+    "official_listing_verified": true,
+    "official_pdf_text_identity_verified": true,
+    "binary_pdf_downloaded": false,
+    "pdf_signature_verified": false,
+    "raw_binary_first_page_parsed": false,
+    "actual_byte_count": null,
+    "sha256": null,
+    "lfs_oid": null,
+    "note": "DGTR official What's New page lists Final Findings—Remand proceeding dated 20-Nov-2026 (437.14 KB); official DGTR case catalogue lists it as item 15. Gazette ID CG-DL-E-28112026-278266 is listed on 28-Nov-2026. Indexed text from the official DGTR PDF identifies Case IDs AD/AA/001/2026 & AD/AA/002/2026, original case AD(OI)-06/2021, remand proceedings concerning Semi-Finished Ophthalmic Lenses from China PR, pursuant to CESTAT Final Orders 50782/2026 and 50783-50793/2026 dated 27-Apr-2026. Search/open indexing confirms identity text only; no raw binary validation.",
+    "collection_permission_status": "permission_required_pending",
+    "permission_granted": false,
+    "archive_status": "pending_permission_and_raw_binary_validation"
+  },
+  "new_documents": [
+    {
+      "document_id": "dgtr-final-findings-remand-semi-finished-ophthalmic-lenses-china-2026-11-20",
+      "authority": "DGTR, Department of Commerce, Ministry of Commerce & Industry",
+      "category": "customs-trade-remedies",
+      "document_class": "anti-dumping-remand-final-findings",
+      "title": "Final Findings — Remand proceedings in the anti-dumping investigation concerning imports of Semi-Finished Ophthalmic Lenses from China PR",
+      "case_ids": [
+        "AD/AA/001/2026",
+        "AD/AA/002/2026"
+      ],
+      "original_case_id": "AD(OI)-06/2021",
+      "file_number": "6/6/2021-DGTR",
+      "publication_date": "2026-11-20",
+      "gazette_publication_date": "2026-11-28",
+      "gazette_id": "CG-DL-E-28112026-278266",
+      "related_tribunal_orders": [
+        "CESTAT Final Order 50782/2026 dated 2026-04-27",
+        "CESTAT Final Orders 50783-50793/2026 dated 2026-04-27"
+      ],
+      "official_source_verified": true,
+      "official_listing_verified": true,
+      "official_pdf_text_identity_verified": true,
+      "source_url": "https://dgtr.gov.in/sites/default/files/2026-11/NCV%20English_Semi%20Finished%20Opthalmic%20Lenses.pdf",
+      "source_page_url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-semi-finished-ophthalmic-lenses",
+      "official_gazette_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278266.pdf",
+      "binary_pdf_verified": false,
+      "actual_pdf_binary_downloaded": false,
+      "first_page_identity_verified": false,
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "priority": "new-release-high",
+      "new_release_triage": true,
+      "collection_permission": "DGTR website policy requires prior permission for reproduction; permission not recorded",
+      "permission_granted": false,
+      "archive_status": "pending_permission_and_raw_binary_validation",
+      "download_status": "pending"
+    }
+  ]
+}

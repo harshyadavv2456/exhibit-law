@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 27493,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 20,
+  "pages_with_text": 20,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/sc-2025-insc-743-shital-fibers-29c6dc05df2b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2025 INSC 743 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO.14318 OF 2015 Shital Fibers Limited …Appellant versus Commissioner of Income Tax …Respondent with CIVIL APPEAL NOS. 14295/2015, 14299/2015, 14297/2015, 14301/2015, 14304/2015, 14305/2015, 14309/2015, 14324/2015, 14319/2015, 14313/2015, 14323/2015, 14314/2015, 14322/2015, 14320/2015, 14337/2015, 1433",
+ "provenance": {
+  "bytes": 184114,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2025-insc-743-shital-fibers",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2011/23423/23423_2011_3_1502_61934_Judgement_20-May-2025.pdf",
+  "path": "documents/official/income-tax/2025/sc-2025-insc-743-shital-fibers-29c6dc05df2b.pdf",
+  "publication_date": "2025-05-20",
+  "sha256": "29c6dc05df2b4e72a41f5b33b6c69df283578897a06bcf2e07d72ad9a0f3a902",
+  "title": "Shital Fibers Ltd v. CIT, 2025 INSC 743",
+  "url": "https://api.sci.gov.in/supremecourt/2011/23423/23423_2011_3_1502_61934_Judgement_20-May-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Shital Fibers Ltd v. CIT, 2025 INSC 743. Published 2025-05-20. 20 of 20 page(s) carry searchable text (27,493 characters)."
+}

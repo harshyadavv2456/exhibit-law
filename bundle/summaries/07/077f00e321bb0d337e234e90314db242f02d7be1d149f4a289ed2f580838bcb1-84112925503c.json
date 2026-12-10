@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11704,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 31,
+  "pages_with_text": 28,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-advisory-on-implementation-of-enhanced-return-to-origin-rto-functionality-i-15e8548d-077f00e321bb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[ADDRESS-1]",
+ "provenance": {
+  "bytes": 5960187,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-on-implementation-of-enhanced-return-to-origin-rto-functionality-i-15e8548d",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Advisory%20on%20Implementation%20of%20enhanced%20%E2%80%9CReturn%20to%20Origin%20(RTO)%E2%80%9D%20functionality%20in%20ECCS.pdf",
+  "path": "documents/official/official-law/2026/cbic-advisory-on-implementation-of-enhanced-return-to-origin-rto-functionality-i-15e8548d-077f00e321bb.pdf",
+  "publication_date": "2026-04-06",
+  "sha256": "077f00e321bb0d337e234e90314db242f02d7be1d149f4a289ed2f580838bcb1",
+  "title": "10 02/SYS/WZU/2026 06.04.2026 2026 Implementation of enhanced “Return to Origin (RTO)” functionality in Express Cargo Clearance System (ECCS) - reg. View",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Advisory on Implementation of enhanced “Return to Origin (RTO)” functionality in ECCS.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 10 02/SYS/WZU/2026 06.04.2026 2026 Implementation of enhanced “Return to Origin (RTO)” functionality in Express Cargo Clearance System (ECCS) - reg. View. Published 2026-04-06. 28 of 31 page(s) carry searchable text (11,704 characters)."
+}

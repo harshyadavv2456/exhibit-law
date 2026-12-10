@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7767,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-13032025-261612-1c44f93fda27.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1755 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय अप्रत्यक्ष कर और सीमा िुल्क बोडड) अधिसूचना नई दिल्ली, 13 मार्ड, 2025 सं. 10/2025 – क ें द्रीय कर सा.का.जि. 174(अ).—क ें द्रीय सरकार,",
+ "provenance": {
+  "bytes": 873410,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-13032025-261612",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/261612.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-13032025-261612-1c44f93fda27.pdf",
+  "publication_date": "13-Mar-2025",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "1c44f93fda27d83bcb7cab6d788fb692d98f2a72672fa1b1dd9ede51f0e5522a",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification to amend Notification No 02/2017 (Central Tax) to revise the territorial jurisdiction of Central Tax Commissionerates",
+  "url": "https://egazette.gov.in/WriteReadData/2025/261612.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Notification to amend Notification No 02/2017 (Central Tax) to revise the territorial jurisdiction of Central Tax Commissionerates. Issued by Ministry of Finance / GST authorities, Government of India. Published 13-Mar-2025. 4 of 4 page(s) carry searchable text (7,767 characters). Historical reference copy: not the law in force after its consolidation date."
+}

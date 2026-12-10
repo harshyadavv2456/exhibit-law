@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-54-central-tax-english-2019-42f6107b-5415463d3f71.pdf",
+   "target_date": "2019-08-21",
+   "target_number": "37/2019 – Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-37-central-tax-english-2019-2ebc65cd-d2391100841d.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3057,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-08-21",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "37/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-37-central-tax-english-2019-2ebc65cd-d2391100841d.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 37/2019 – Central Tax New Delhi, the 21st August, 2019 G.S.R.....(E).–In exercise of the powers conferred by section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 434439,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-37-central-tax-english-2019-2ebc65cd",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-37-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-37-central-tax-english-2019-2ebc65cd-d2391100841d.pdf",
+  "publication_date": "2019-08-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d2391100841dc8977ab21c8ca583eb80de2b20e16fd4d60b08e0087241a3cbbf",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "37/2019-Central Tax ,dt. 21-08-2019 View (425 KB) View (274 KB) Seeks to extend the due date for furnishing FORM GSTR-3B for the month of July, 2019.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-37-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 37/2019-Central Tax ,dt. 21-08-2019 View (425 KB) View (274 KB) Seeks to extend the due date for furnishing FORM GSTR-3B for the month of July, 2019.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-08-21. 3 of 3 page(s) carry searchable text (3,057 characters). Registered as Notification 37/2019-Central Tax dated 2019-08-21; status: amended_by_later_instrument. Later instruments: cbic-notfctn-54-central-tax-english-2019-42f6107b-5415463d3f71.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

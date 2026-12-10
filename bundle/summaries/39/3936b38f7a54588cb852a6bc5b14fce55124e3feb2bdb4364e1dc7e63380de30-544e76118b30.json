@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11178,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 52,
+  "pages_with_text": 50,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "File No: DGSYS/APP/CZU/RGMO/1/2025-ACES/GST O/o-ADG-DGS-ZU-CHENNAI-Part(1) Date:28.01.2026 ADVISORY NO. 01 /2026 – HSNS CESS REGISTRATION AND PAYMENT PROCEDURE Sub: HSNS Cess - Login procedure and Filing Application for New Registration and Payment in the CBIC Taxpayer’s portal – Regarding. ***** Attention is invited to The Health Security se National Security Cess (HSNS Cess) 2025 Act, notified o",
+ "provenance": {
+  "bytes": 5751029,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-3936b38f7a54588c",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/HSNS_Advisory_Helpdesk_01-2026.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/802a3407a38a/3936b38f7a54588c_HSNS_Advisory_Helpdesk_01-2026.pdf",
+  "sha256": "3936b38f7a54588cb852a6bc5b14fce55124e3feb2bdb4364e1dc7e63380de30",
+  "title": "HSNS_Advisory_Helpdesk_01-2026",
+  "url": "https://cbic-gst.gov.in/pdf/HSNS_Advisory_Helpdesk_01-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: HSNS_Advisory_Helpdesk_01-2026. 50 of 52 page(s) carry searchable text (11,178 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6267,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-67-44574609-7f8873366ae2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 67 – Report under Section 206(2) of the Income Tax Act, 2025 Purpose of Form 67 Form 67 is a report required to be furnished by a chartered accountant certifying the book profit computed under Section 206(2) of the Income Tax Act, 1961 (Alternate Minimum Tax – AMT). It ensures that the assesse’s computation of Adjusted Total Income and the corresponding AMT liability is in accordance with the",
+ "provenance": {
+  "bytes": 551415,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-67-44574609",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-67",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-67-44574609-7f8873366ae2.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7f8873366ae202ce367b1079878446f6852a7bdb4b442cd0f67b0b73eb4f9767",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "67 29C Report for computation of adjusted total income and alternate minimum tax for the purposes of section 206(2) of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-67"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 67 29C Report for computation of adjusted total income and alternate minimum tax for the purposes of section 206(2) of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (6,267 characters). Historical reference copy: not the law in force after its consolidation date."
+}

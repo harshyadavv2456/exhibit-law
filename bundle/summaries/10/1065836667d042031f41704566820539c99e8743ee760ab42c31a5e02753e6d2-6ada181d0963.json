@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2158,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-notification-119-2026-iit-roorkee-1065836667d0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(ii)] (ii) प्रत्येक कर िर्ड क े जलए आयकर अजधजनयम, 2025 की धारा 45(4)(a) क े तहत प्रपत्र संख्या 15 में जििरण तैयार करेगा और इसे आयकर जनय म, 2026 क े जनयम 31 क े अनुसार, िान प्राप्त होने िाले कर िर्ड क े तुरंत बाि आने िाली 31 मई को या उससे पहले आयकर महाजनिेिक (प्रणाली) या उनक े द्वारा अजधक ृ त व्यजक्त को प्रस्ट्तुत करेगा या प्रस्ट्तुत करिायेगा; (",
+ "provenance": {
+  "bytes": 250900,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-notification-119-2026-iit-roorkee",
+  "document_type": "Notification",
+  "effective_date": "2026-09-14",
+  "final_url": "https://www.incometaxindia.gov.in/documents/81799/15509036/Notification-No-119-2026%2B%281%29.pdf/2bdcc1f6-24c9-2f34-86b3-ea31cb8f6aea?t=1789456002523",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from the direct PDF linked by the official Income Tax Department notification listing dated 14 September 2026. Manifest-confirmed archive: documents/official/income-tax/2026/income-tax-notification-119-2026-iit-roorkee-1065836667d0.pdf; 250900 bytes; SHA-256 1065836667d042031f41704566820539c99e8743ee760ab42c31a5e02753e6d2. Notification No. 119/2026-CBDT, S.O. 5063(E), concerns IIT Roorkee under sections 45(3)(a)(i) and 45(4)(b) of the Income-tax Act, 2025 read with Rules 32 and 34 of the Income-tax Rules, 2026. Applicable tax years 2026–27 through 2030–31. The failed earlier foportal URL remains recorded in manifest.attempts; it was replaced by the official document link.",
+  "path": "documents/official/income-tax/2026/income-tax-notification-119-2026-iit-roorkee-1065836667d0.pdf",
+  "publication_date": "2026-09-14",
+  "publisher": "Central Board of Direct Taxes, Department of Revenue, Ministry of Finance, Government of India",
+  "sha256": "1065836667d042031f41704566820539c99e8743ee760ab42c31a5e02753e6d2",
+  "source_page_url": "https://www.incometaxindia.gov.in/w/notification-no.-119-of-2026-cbdt-no.-203/32/2025/ita-ii-/-so-..........-e-",
+  "title": "Notification No. 119/2026-CBDT, S.O. 5063(E) — IIT Roorkee scientific research approval",
+  "url": "https://www.incometaxindia.gov.in/documents/81799/15509036/Notification-No-119-2026%2B%281%29.pdf/2bdcc1f6-24c9-2f34-86b3-ea31cb8f6aea?t=1789456002523"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification No. 119/2026-CBDT, S.O. 5063(E) — IIT Roorkee scientific research approval. Issued by Central Board of Direct Taxes, Department of Revenue, Ministry of Finance, Government of India. Published 2026-09-14, effective 2026-09-14. 1 of 1 page(s) carry searchable text (2,158 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8269,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-06-13",
+  "kind": "Notification",
+  "note": "issued 2018-06-13",
+  "number": "26/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notification-26-2018-central-tax-english-67ad63b8-16f3089996e0.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs Notification No. 26/2018 – Central Tax New Delhi, the 13th June, 2018 G.S.R……(E).- In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the ",
+ "provenance": {
+  "bytes": 254705,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-26-2018-central-tax-english-67ad63b8",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-26-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notification-26-2018-central-tax-english-67ad63b8-16f3089996e0.pdf",
+  "publication_date": "2018-06-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "16f3089996e0c7c5fe5e8012e95bafc7db2bd4328a415f3faccb1fb5416906c6",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "26/2018-Central Tax ,dt. 13-06-2018 View (249 KB) देखें (980 KB) Seeks to make amendments (Fifth Amendment, 2018) to the CGST Rules, 2017.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-26-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 26/2018-Central Tax ,dt. 13-06-2018 View (249 KB) देखें (980 KB) Seeks to make amendments (Fifth Amendment, 2018) to the CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-06-13. 5 of 5 page(s) carry searchable text (8,269 characters). Registered as Notification 26/2018-Central Tax dated 2018-06-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

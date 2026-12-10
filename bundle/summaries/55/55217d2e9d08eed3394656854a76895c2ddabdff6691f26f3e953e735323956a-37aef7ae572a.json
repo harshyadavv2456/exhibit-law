@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8735,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-04082026-275173-55217d2e9d08.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6001 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्ि विभाग) (क ें द्रीय प्रत्यक्ष कर बोर्ड) अविसूचना नई दिल्ली, 4 अगस्त, 2026 का.आ. 4318(अ).— िहां दक, आयकर अविवनयम, 1961 (1961 का 43) की िारा 10 (46) में क",
+ "provenance": {
+  "bytes": 911850,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-04082026-275173",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/275173.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-04082026-275173-55217d2e9d08.pdf",
+  "publication_date": "04-Aug-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "55217d2e9d08eed3394656854a76895c2ddabdff6691f26f3e953e735323956a",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification section 536 (1) of the Income Tax Act, 2025 (30 of 2025) in the case of Noida Special Economic Zone Authority",
+  "url": "https://egazette.gov.in/WriteReadData/2026/275173.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification section 536 (1) of the Income Tax Act, 2025 (30 of 2025) in the case of Noida Special Economic Zone Authority. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 04-Aug-2026. 4 of 4 page(s) carry searchable text (8,735 characters). Historical reference copy: not the law in force after its consolidation date."
+}

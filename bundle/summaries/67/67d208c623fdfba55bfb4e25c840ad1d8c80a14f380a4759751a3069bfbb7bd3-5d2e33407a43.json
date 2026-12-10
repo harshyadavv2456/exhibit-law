@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7088,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-32-e7816ef0-67d208c623fd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 32 – Guidance Note Furnishing of audit report for claiming deduction under section 46 or 138 or 139 or 140 or 141 or 142 or 143 or 144 of the Act Name of form as per I.T. Rules, 1962 Form 10CCB, New Form Name of form as per I.T. Rules, 2026 32 Corresponding section of I.T. Act, 1961 35AD, 80-IA, 80-IAB, 80IAC(4), 80- IB, 80-IBA, 80-IE, 10AA Corresponding section of I.T. Act, 2025 46,138,139,1",
+ "provenance": {
+  "bytes": 323551,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-32-e7816ef0",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-32",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-32-e7816ef0-67d208c623fd.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "67d208c623fdfba55bfb4e25c840ad1d8c80a14f380a4759751a3069bfbb7bd3",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "32 New Form Audit report under section 46, 138, 139, 140(8), 141, 142, 143 and 144 of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-32"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 32 New Form Audit report under section 46, 138, 139, 140(8), 141, 142, 143 and 144 of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,088 characters). Historical reference copy: not the law in force after its consolidation date."
+}

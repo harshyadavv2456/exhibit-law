@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 140436,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 59,
+  "pages_with_text": 59,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2023/ao-intl-tax-v-nestle-sa-2023-10-19-b1806479dcfc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2023 INSC 928 1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO(S). 1420 OF 2023 ASSESSING OFFICER CIRCLE (INTERNATIONAL TAXATION) 2(2)(2) NEW DELHI …APPELLANT(S) VERSUS M/S NESTLE SA …RESPONDENT(S) WITH Civil Appeal No. 1423/2023, Civil Appeal No. 1421-1422/2023, Civil Appeal No. 1424/2023, Civil Appeal No. 1425/2018, Civil Appeal No. 1426/2023, Civil Appeal ",
+ "provenance": {
+  "bytes": 582966,
+  "collection_permission": "public_official_document",
+  "document_id": "ao-intl-tax-v-nestle-sa-2023-10-19",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2022/6394/6394_2022_8_1502_47832_Judgement_19-Oct-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Supreme Court judgment as uploaded by the Court (official copy). Check later larger-bench rulings, reviews and statutory amendments before relying on it.",
+  "path": "documents/official/case-law/2023/ao-intl-tax-v-nestle-sa-2023-10-19-b1806479dcfc.pdf",
+  "publication_date": "2023-10-19",
+  "publisher": "Supreme Court of India",
+  "sha256": "b1806479dcfc3397b2098e881ce54a85e46dfdb917937c621d7138393ea3d961",
+  "source_page_url": "https://www.sci.gov.in/judgements-judgement-date/",
+  "title": "Assessing Officer Circle (International Taxation) 2(2)(2), New Delhi v. M/s Nestle SA — Supreme Court judgment (MFN clause, s.90 notification), 2023 INSC 928",
+  "url": "https://api.sci.gov.in/supremecourt/2022/6394/6394_2022_8_1502_47832_Judgement_19-Oct-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Assessing Officer Circle (International Taxation) 2(2)(2), New Delhi v. M/s Nestle SA — Supreme Court judgment (MFN clause, s.90 notification), 2023 INSC 928. Issued by Supreme Court of India. Published 2023-10-19. 59 of 59 page(s) carry searchable text (140,436 characters). Historical reference copy: not the law in force after its consolidation date."
+}

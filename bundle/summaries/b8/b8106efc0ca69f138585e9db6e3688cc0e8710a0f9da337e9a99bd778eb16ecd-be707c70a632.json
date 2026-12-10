@@ -1,0 +1,59 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-69-central-tax-english-2018-f6dfe74f-b8106efc0ca6.pdf",
+   "target_date": "2018-09-10",
+   "target_number": "46/2018 -Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-46-central-tax-english-b1a72a01-db0bef7f1c40.pdf"
+  },
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-69-central-tax-english-2018-f6dfe74f-b8106efc0ca6.pdf",
+   "target_date": "2017-09-15",
+   "target_number": "35/2017 – Central Tax",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2161,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-12-31",
+  "kind": "Notification",
+  "note": "issued 2018-12-31",
+  "number": "69/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-69-central-tax-english-2018-f6dfe74f-b8106efc0ca6.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 69/2018 – Central Tax New Delhi, the 31st December, 2018 G.S.R.....(E).– In exercise of the powers conferred by section 168 of the Central Goods and Services Tax Act, 2017 (12 of 20",
+ "provenance": {
+  "bytes": 209160,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-69-central-tax-english-2018-f6dfe74f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-69-central-tax-english-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-69-central-tax-english-2018-f6dfe74f-b8106efc0ca6.pdf",
+  "publication_date": "2018-12-31",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b8106efc0ca69f138585e9db6e3688cc0e8710a0f9da337e9a99bd778eb16ecd",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "69/2018-Central Tax ,dt. 31-12-2018 View (205 KB) Seeks to extend the time limit for furnishing the return in FORM GSTR-3B for the newly migrated taxpayers.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-69-central-tax-english-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 69/2018-Central Tax ,dt. 31-12-2018 View (205 KB) Seeks to extend the time limit for furnishing the return in FORM GSTR-3B for the newly migrated taxpayers.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-12-31. 1 of 1 page(s) carry searchable text (2,161 characters). Registered as Notification 69/2018-Central Tax dated 2018-12-31; status: issued_instrument. It amends 46/2018 -Central Tax of 2018-09-10; supersedes 35/2017 – Central Tax of 2017-09-15. Historical reference copy: not the law in force after its consolidation date."
+}

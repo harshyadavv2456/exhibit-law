@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "run": {
+    "discovery_id": "official-release-sweep-2026-11-02T210414Z",
+    "automation_run_number": 11,
+    "checked_at_utc": "2026-11-02T21:04:14Z",
+    "previous_checkpoint_utc": "2026-11-02T20:05:29Z",
+    "main_sha_at_start": "fdcd697e0b477f98d626a472dc81de2ddccafac8",
+    "main_tree_sha_at_start": "1d0c0e103df3678a70400ecf4482fd94f5dff6f5",
+    "tree_read_status": "full_recursive_tree_verified",
+    "live_blob_shas_at_start": {
+      "queue": "e00edb8b91f80a8b396f58328adddb56eb1599b1",
+      "manifest": "4bb84578721b756fb7423a7ecbf458522030c682",
+      "source_registry": "58b9dfa48d9d9a0b290d5156569383e9f6a68a35",
+      "latest": "e4b2a0d974f11f6c370f8858f86695841be9e87a",
+      "coverage": "81f877824096c2bc1c586e3a912ee929dee9a495",
+      "backfill_plan": "1c717fa7f9ce8f53f5079f2144d10470db4eab12",
+      "workflow": "c9feda9f9987cef0f1072a9a1d782ad9b58a0c0a"
+    },
+    "publication_discovery": {
+      "new_primary_verified_tax_law_instruments": 0,
+      "new_official_listing_candidates": 0,
+      "new_guidance_candidates": 0,
+      "new_historical_candidates": 0,
+      "existing_candidates_enriched": [
+        "indiacode-income-tax-act-1961-official-text-version-status-pending"
+      ],
+      "existing_candidates_rechecked": [
+        "Delhi High Court 03-Nov-2026 combined pronouncement schedule",
+        "Delhi High Court 03-Nov-2026 supplementary pronouncement schedule",
+        "Supreme Court 03-Nov-2026 latest-information panels",
+        "CESTAT diary 87549/2018 direct case-status page",
+        "CESTAT final-order search page",
+        "CBIC Tax Information Portal latest-update listing",
+        "Income Tax Department notifications and circulars pages"
+      ],
+      "out_of_scope_or_non_substantive_items_reviewed": [
+        "Delhi High Court combined pronouncement schedule: 14 pages; no Income Tax, Commissioner of Income Tax, GST, Customs, Excise or Revenue matches",
+        "Delhi High Court supplementary pronouncement schedule: one page; W.P.(C) 13167/2025, not tax",
+        "Supreme Court oral-mentioning list for 03-Nov-2026: listing notice only; homepage Judgments and Orders panels showed no records",
+        "CBIC homepage notices were older operational advisories; no new dated tax instrument",
+        "GST Council 57th-meeting recommendations and FAQ remain nonbinding/implementation-dependent"
+      ],
+      "historical_backfill_discovery": {
+        "candidate_id": "indiacode-income-tax-act-1961-official-text-version-status-pending",
+        "action": "existing_candidate_enriched_with_alternate_official_pdf_url",
+        "official_pdf_url": "https://www.indiacode.nic.in/bitstream/123456789/2435/1/a1961-43.pdf",
+        "official_catalogue_act_id": "196143",
+        "act_number": "43 of 1961",
+        "enactment_date": "1961-09-13",
+        "enforcement_date": "1962-04-01",
+        "amendments_seen_through": "Latest positive reference located: Act 7 of 2019, s.8 (w.e.f. 2020-04-01)",
+        "exact_version_cutoff": "unknown",
+        "version_is_original_as_enacted": false,
+        "department_verification_caveat_present": true,
+        "web_text_identity_verified": true,
+        "binary_media_verified": false,
+        "terms_review_pending": true,
+        "new_pdf_bytes": 0,
+        "lfs_bytes_added": 0,
+        "primary_pdf_url": "https://www.indiacode.nic.in/bitstream/123456789/2435/1/a1961-43.pdf",
+        "previous_pdf_url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00039_196143_1524045010860&filename=a1961-43.pdf&type=actfile",
+        "primary_pdf_url_promoted_for_ingester": true,
+        "ingester_consumes_fields": [
+          "pdf_url",
+          "direct_document_url"
+        ],
+        "alternate_official_pdf_url_field_alone_is_not_consumed": true,
+        "latest_positive_amendment_reference": "Act 7 of 2019, s.8",
+        "latest_positive_amendment_effective_date": "2020-04-01"
+      }
+    },
+    "archive_delta": {
+      "new_verified_pdfs": 0,
+      "actual_lfs_bytes_uploaded": 0,
+      "new_lfs_objects": 0,
+      "manifest_modified": false,
+      "queue_modified": false,
+      "manifest_updated_at_utc": "2026-11-02T20:56:47Z",
+      "manifest_records": 2703,
+      "downloaded_records": 2702,
+      "pending_records": 1,
+      "pdf_records": 2692,
+      "downloaded_pdf_records": 2691,
+      "declared_pdf_path_bytes": 1809049686,
+      "downloaded_pdf_path_bytes": 1808227818,
+      "total_declared_bytes": 1814315486,
+      "pending_identity_record": [
+        {
+          "document_id": "egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate",
+          "title": "ADD on Titanium Dioxide — official Gazette candidate (identity pending PDF verification)",
+          "status": "pending_identity_verification",
+          "path": "documents/official/official-law/2026/egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate-0dc23928c106.pdf",
+          "bytes": 821868,
+          "sha256": "0dc23928c1062e5bedf1d42f9faa8f13b56231050b0f79cec8f314ab320b3c84"
+        }
+      ]
+    },
+    "queue": {
+      "count": 323,
+      "unique_ids": 323,
+      "duplicate_ids": 0,
+      "documents_with_pdf_url": 211,
+      "documents_without_pdf_url": 112,
+      "updated_at_utc": "2026-11-02T21:04:14Z",
+      "next_egazette_retry_window_utc": "2026-11-03T03:47:11Z–2026-11-03T03:47:31Z",
+      "alternate_official_url_added_to_candidate": "indiacode-income-tax-act-1961-official-text-version-status-pending",
+      "queue_blob_sha_after_enrichment": "b47f10f8605c9161bbd33eba89c2faf9fd080f65",
+      "primary_pdf_url_promoted_for_ingester": "indiacode-income-tax-act-1961-official-text-version-status-pending"
+    },
+    "tree_audit": {
+      "tree_sha": "1d0c0e103df3678a70400ecf4482fd94f5dff6f5",
+      "entries": 4062,
+      "truncated": false,
+      "pdf_paths": 2712,
+      "manifest_pdf_paths": 2692,
+      "manifest_pdf_paths_missing": 0,
+      "extra_pdf_paths": 20,
+      "extra_sample_fixture_pdf_paths": 20,
+      "unmanifested_non_sample_pdf_paths": 0
+    },
+    "actions_observation": {
+      "run_number": 645,
+      "run_id": 41522687174,
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/41522687174",
+      "created_at_utc": "2026-11-02T20:49:16Z",
+      "completed_at_utc": "2026-11-02T20:52:45Z",
+      "head_sha": "1ff5c051f6911fc44cb02800e194bd3d121470f7",
+      "job_id": 125542433562,
+      "download_attempts": 0,
+      "download_failures": 0,
+      "new_pdfs_verified": 0,
+      "actual_lfs_bytes_uploaded": 0,
+      "permission_skips": 253,
+      "source_cooldown_skips": 0,
+      "manual_source_cooldown_skips": 0,
+      "manual_source_cooldown_hosts": [
+        "www.incometaxindia.gov.in",
+        "www.mea.gov.in"
+      ],
+      "item_retry_cooldown_skips": 9,
+      "item_retry_cooldown_hosts": [
+        "egazette.gov.in"
+      ],
+      "priority_lfs_step": "success",
+      "post_run_pending_queue": 323,
+      "interpretation": "successful workflow execution with zero eligible download attempts; not a successful ingestion run"
+    },
+    "source_observations": {
+      "checked_at_utc": "2026-11-02T21:04:14Z",
+      "method": "official-site search/open, official PDF text extraction for court schedules, direct official CESTAT case page, authenticated GitHub tree/blob and Actions run/job/log reads",
+      "runner_side_host_probes_this_orchestration": 0,
+      "web_research_hosts_accessible": [
+        "delhihighcourt.nic.in",
+        "incometaxindia.gov.in",
+        "gstcouncil.gov.in",
+        "cbic-gst.gov.in",
+        "sci.gov.in",
+        "cestat.gov.in",
+        "indiacode.nic.in"
+      ],
+      "hosts_with_blockers": [
+        {
+          "host": "taxinformation.cbic.gov.in",
+          "status": "direct web retrieval returned HTTP 502; official search result still showed 28-Oct-2026 Notification 10/2026-Central Tax (Rate); already queued"
+        },
+        {
+          "host": "itat.gov.in",
+          "status": "direct homepage retrieval returned HTTP 400 timeout"
+        },
+        {
+          "host": "egazette.gov.in",
+          "status": "direct retrieval unavailable in web research; known runner TLS certificate-verification failure remains; nine per-item retry cooldown skips in Actions #645"
+        },
+        {
+          "host": "gstat.gov.in",
+          "status": "direct retrieval timeout; prior runner strict-TLS issuer-chain failures on four paths"
+        },
+        {
+          "host": "dgtr.gov.in",
+          "status": "prior runner three page timeouts; no new instrument verified; reproduction permission hold remains for DGTR material"
+        },
+        {
+          "host": "www.incometaxindia.gov.in",
+          "status": "runner HTTP 403 cooldown until 2026-11-03T20:15:24Z; no retry"
+        },
+        {
+          "host": "www.mea.gov.in",
+          "status": "runner HTTP 403 cooldown until 2026-11-02T23:30:05Z; no retry"
+        },
+        {
+          "host": "cestat.gov.in",
+          "status": "case-detail page accessible; Final Order Search requires CAPTCHA; no bypass"
+        }
+      ],
+      "court_integrity_observation": "Official CESTAT diary 87549/2018 page directly shows Case Status Pending; cached search-index text suggesting disposal is stale/conflicting. Do not infer that the full 86223-86232/2026 batch covers this case.",
+      "source_permission_observation": "Actions #645 skipped 253 candidates for missing/required reproduction permission. No terms or permission hold was bypassed.",
+      "indiacode_historical_candidate": {
+        "host": "indiacode.nic.in",
+        "official_pdf_url": "https://www.indiacode.nic.in/bitstream/123456789/2435/1/a1961-43.pdf",
+        "official_catalogue_act_id": "196143",
+        "pdf_text_identity": "THE INCOME-TAX ACT, 1961; ACT No. 43 OF 1961; 13th September, 1961",
+        "commencement": "1 April 1962",
+        "amendments_seen_through": "Act 13 of 2018",
+        "exact_cutoff": "unknown",
+        "caveat": "Subject to verification and confirmation by the Department.",
+        "direct_handle_page": "HTTP 400 timeout",
+        "direct_pdf_web_text": "opened and text parsed",
+        "runner_binary_tested": false,
+        "reproduction_terms": "pending",
+        "archival_status": "not archived",
+        "primary_pdf_url": "https://www.indiacode.nic.in/bitstream/123456789/2435/1/a1961-43.pdf",
+        "previous_pdf_url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00039_196143_1524045010860&filename=a1961-43.pdf&type=actfile",
+        "ingester_uses_pdf_url_or_direct_document_url": true,
+        "alternate_url_field_alone_is_not_consumed": true,
+        "collection_permission_status": "terms_review_pending"
+      }
+    },
+    "protected_notification_pointer_checks": [
+      {
+        "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+        "bytes": 421278,
+        "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+        "pointer_oid_match": true,
+        "pointer_size_match": true,
+        "payload_rehashed_this_pass": false
+      },
+      {
+        "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+        "bytes": 929515,
+        "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+        "pointer_oid_match": true,
+        "pointer_size_match": true,
+        "payload_rehashed_this_pass": false
+      },
+      {
+        "document_id": "income-tax-rules-notification-2026-rule-281a-form-173a-gazette-277288",
+        "bytes": 2070763,
+        "sha256": "58905c33fa44a71d7229746b77635216651913e52ed2d6e81283542dbc651e7b",
+        "pointer_oid_match": true,
+        "pointer_size_match": true,
+        "payload_rehashed_this_pass": false
+      }
+    ],
+    "historical_coverage": {
+      "status": "incomplete",
+      "unindexed_archived_documents": 278,
+      "tracked_lfs_objects": 2488,
+      "hash_checked_objects": 80,
+      "full_lfs_hash_audit_complete": false,
+      "subject_year_catalogues_reconciled": false,
+      "highest_priority_gaps": [
+        "Original/as-enacted Income-tax Act 1961 and complete amendment history",
+        "Income-tax Act 2025 and Income-tax Rules 1962/2026",
+        "Finance Acts, Bills and explanatory memoranda by year",
+        "Post-2017 CGST/IGST/UTGST/Compensation Acts and CBIC rules/notifications/circulars/orders",
+        "DTAA/TIEA/MoU texts and protocols, including India–USA Indian-notified PDF/terms/effective-date reconciliation",
+        "Annual forms, instructions, FAQs, schemas and validation rules",
+        "Substantive Supreme Court, High Court, ITAT, CESTAT and GSTAT judgments/orders"
+      ],
+      "indiacode_act_1961_consolidated_url_resolved": true,
+      "indiacode_act_1961_original_as_enacted_resolved": false
+    },
+    "automation": {
+      "id": "6ac9af98c9288191b95e40566b31c74b",
+      "title": "NeuroTrom Tax-Law Hourly Updates",
+      "enabled": true,
+      "recurrence": "hourly",
+      "end_date": null,
+      "current_run_id": "323f5fca-ec88-832d-8930-3cea2a97da9d",
+      "current_run_status": "in_progress"
+    },
+    "repository_writes_blocked": false,
+    "report_path": "research/reports/2026/11/03/2104Z-live-first-official-release-sweep.md",
+    "live_blob_shas_after_historical_enrichment": {
+      "queue": "b47f10f8605c9161bbd33eba89c2faf9fd080f65",
+      "manifest": "4bb84578721b756fb7423a7ecbf458522030c682"
+    }
+  },
+  "report_path": "research/reports/2026/11/03/2104Z-live-first-official-release-sweep.md",
+  "official_sources": {
+    "delhi_high_court_combined": "https://delhihighcourt.nic.in/files/2026-11/announcements/combined_pro_03.11.2026.pdf",
+    "delhi_high_court_supplementary": "https://delhihighcourt.nic.in/files/2026-11/announcements/03112026.pdf",
+    "supreme_court_home": "https://www.sci.gov.in/",
+    "gst_council_home": "https://www.gstcouncil.gov.in/",
+    "cbic_gst_home": "https://cbic-gst.gov.in/",
+    "cbic_tax_information": "https://taxinformation.cbic.gov.in/",
+    "income_tax_notifications": "https://www.incometaxindia.gov.in/notifications",
+    "cestat_diary_87549": "https://cestat.gov.in/casedetailreport/2748210875492018/mumbai",
+    "cestat_final_order_search": "https://cestat.gov.in/final-order-status",
+    "indiacode_act_catalogue": "https://www.indiacode.nic.in/handle/123456789/2435?col=123456789%2F1362&view_type=search",
+    "indiacode_act_pdf": "https://www.indiacode.nic.in/bitstream/123456789/2435/1/a1961-43.pdf"
+  }
+}

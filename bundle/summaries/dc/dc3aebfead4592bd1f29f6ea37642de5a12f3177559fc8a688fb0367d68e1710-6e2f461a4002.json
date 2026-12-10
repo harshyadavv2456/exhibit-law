@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9356,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 31,
+  "pages_with_text": 30,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "ADVISORY NO. 10/2026 – Central Excise – CE INT 01 and CE INT 02 Filing procedure Central Excise – Sealing/ De-Sealing of Machines(s) -CE INT 01 and INTO 02 Filing Procedure in the CBIC Taxpayer’s portal – Regarding ***** Attention is invited to Chewing Tobacco, Jarda Scented Tobacco and Gutkha Packing Machines (Capacity Determination and Collection of Duty) Rules, 2025 (hereinafter referred as ‘Th",
+ "provenance": {
+  "bytes": 3349619,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-dc3aebfead4592bd",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Advisory No. 10 of 2026 dated 09.06.2026 on filing procedure of CE INT 01 and CE_INT02.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d9c67a3117d5/dc3aebfead4592bd_Please_Click_here_for_Advisory.pdf",
+  "sha256": "dc3aebfead4592bd1f29f6ea37642de5a12f3177559fc8a688fb0367d68e1710",
+  "title": "Please Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/Advisory No. 10 of 2026 dated 09.06.2026 on filing procedure of CE INT 01 and CE_INT02.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Please Click here for Advisory.. 30 of 31 page(s) carry searchable text (9,356 characters)."
+}

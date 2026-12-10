@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-46-20-2018-494104307083.pdf",
+   "target_date": "2017-10-13",
+   "target_number": "35/2017 -Central Tax (Rate)",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3201,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-06-06",
+  "kind": "Circular",
+  "note": "issued 2018-06-06",
+  "number": "46/20/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-46-20-2018-494104307083.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 46/20/2018-GST F. No. 354/149/2017 –TRU Government of India Ministry of Finance Department of Revenue Tax Research Unit ****** North Block, New Delhi Dated the 6th June, 2018 To The Principal Chief Commissioner/ Principal Directors General /Chief Commissioner/ Directors General/Principal Commissioner/ Commissioner of Central Excise and Central Tax (All) / Director General of Systems M",
+ "provenance": {
+  "bytes": 84279,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-46-20-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.46.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-46-20-2018-494104307083.pdf",
+  "publication_date": "2018-06-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "49410430708367dc19bbc5d2fe5f08a74db66958cb995d8119dbce26f496c035",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 46/20/2018-GST dated 2018-06-06 — Applicable GST rate on Priority Sector Lending Certificates (PSLCs), Renewable Energy Certificates (RECs) and other similar scrips -regarding.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.46.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 46/20/2018-GST dated 2018-06-06 — Applicable GST rate on Priority Sector Lending Certificates (PSLCs), Renewable Energy Certificates (RECs) and other similar scrips -regarding.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-06-06. 2 of 2 page(s) carry searchable text (3,201 characters). Registered as Circular 46/20/2018-GST dated 2018-06-06; status: issued_instrument. It amends 35/2017 -Central Tax (Rate) of 2017-10-13. Historical reference copy: not the law in force after its consolidation date."
+}

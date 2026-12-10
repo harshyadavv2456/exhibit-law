@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 44006,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 28,
+  "pages_with_text": 28,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-1-pb-2025-2026-01-27-49098d63a578.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 28 GSTAT Single Bench Court No. 1 NAPA/1/PB/2025 DGAP .............Appellant Versus SHREE SAI KRIPA MARKETING .............Respondent Counsel for Appellant Counsel for Respondent AAMNAYA JAGGANNATH MISHRA VINEET BHATIA Hon’ble Justice (Retd.) Dr. Sanjaya Kumar Mishra, President Form GST APL-04A [See rules 113(1) & 115] Summary of the order and demand after issue of order by the GST Appel",
+ "provenance": {
+  "bytes": 1137708,
+  "category": "case-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.naa.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstat-naa-final-order-napa-1-pb-2025-2026-01-27",
+  "document_type": "Substantive GSTAT final order — anti-profiteering jurisdiction",
+  "final_url": "https://www.naa.gov.in/docs/1769599840SHREE%20SAI%20KRIPA%20MARKETING%20final%20order%20dtd.%2027.01.2026.pdf",
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-1-pb-2025-2026-01-27-49098d63a578.pdf",
+  "publication_date": "2026-01-28",
+  "sha256": "49098d63a57813d640add2ee59d2016b8268044eec727df805ce70d73b348929",
+  "title": "GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/1/PB/2025 for Shree Sai Kripa Marketing, dated 2026-01-27 (official order-body PDF unresolved)",
+  "url": "https://www.naa.gov.in/docs/1769599840SHREE%20SAI%20KRIPA%20MARKETING%20final%20order%20dtd.%2027.01.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Substantive GSTAT final order — anti-profiteering jurisdiction: GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/1/PB/2025 for Shree Sai Kripa Marketing, dated 2026-01-27 (official order-body PDF unresolved). Published 2026-01-28. 28 of 28 page(s) carry searchable text (44,006 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 722,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-28",
+  "kind": "Notification",
+  "note": "issued 2017-06-28",
+  "number": "03/2017-Union Territory Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-3-utgst-english-df39a37b-8eb65b5f2655.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part II, Section 3, Sub-section (i) of the Official Gazette of India, Extraordinary] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 3/2017 – Union Territory Tax New Delhi, the 28th June, 2017 7 Ashadha, Saka 1939 G.S.R. …..(E).— In exercise of the powers conferred by sub -section (3) of section 1 of the Union Territory Goods and Services Tax Act",
+ "provenance": {
+  "bytes": 288242,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-3-utgst-english-df39a37b",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut/notfctn-3-UTGST-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-3-utgst-english-df39a37b-8eb65b5f2655.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "8eb65b5f26554850e8b76f79882ed146a53c0d26f19b835bc976e1022bcacbc6",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax.html",
+  "title": "03/2017-Union Territory Tax,dt. 28-06-2017 View (282 KB) देखें (473 KB) Seeks to appoints the 1stday of July, 2017, as the date on which the provisions of sections 6 to 16, 18 to 20 and 23 to 26 of Union Territory Goods and Services Tax Act, 2017 (14 of 2017)shall come into force.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ut/notfctn-3-UTGST-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 03/2017-Union Territory Tax,dt. 28-06-2017 View (282 KB) देखें (473 KB) Seeks to appoints the 1stday of July, 2017, as the date on which the provisions of sections 6 to 16, 18 to 20 and 23 to 26 of Union Territory Goods and Services Tax Act, 2017 (14 of 2017)shall come into force.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-28. 1 of 1 page(s) carry searchable text (722 characters). Registered as Notification 03/2017-Union Territory Tax dated 2017-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

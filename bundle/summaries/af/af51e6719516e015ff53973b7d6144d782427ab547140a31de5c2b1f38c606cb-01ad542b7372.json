@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4263614,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2508,
+  "pages_with_text": 2508,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-20032026-271092-af51e6719516.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2022 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्ि विभाग) (क ें द्रीय प्रत्यक्ष-कर बोर्ड) अजधसूचना नई दिल्ली, 20 मार्च, 2026 सा.का.जन. 198(अ).— क ें द्रीय प्रत्यक्ष कर बोर्च, आय-कर अधिननयम, 2025 (2025 का ",
+ "provenance": {
+  "bytes": 29347728,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-20032026-271092",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/271092.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-20032026-271092-af51e6719516.pdf",
+  "publication_date": "20-Mar-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "af51e6719516e015ff53973b7d6144d782427ab547140a31de5c2b1f38c606cb",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification of the Income tax Rules, 2026",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271092.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification of the Income tax Rules, 2026. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 20-Mar-2026. 2508 of 2508 page(s) carry searchable text (4,263,614 characters). Historical reference copy: not the law in force after its consolidation date."
+}

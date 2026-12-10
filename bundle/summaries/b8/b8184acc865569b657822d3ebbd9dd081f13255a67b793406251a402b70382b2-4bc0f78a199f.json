@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1346,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/incometax-press-release-cbdt-issues-circular-on-amendment-of-tax-audit-report-18-08-2-1280-b8184acc8655.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 18th August, 2018 PRESS RELEASE CBDT issues Circular on amendment of Tax Audit Report Section 44AB of the Income-tax Act, 1961 (‘the Act’) read with rule 6G of the Income- tax Rules, 1962 (‘the Rules’) requires prescribed persons to furnish the Tax Audit Re- port alongwith the prescribed particul",
+ "provenance": {
+  "bytes": 146457,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-cbdt-issues-circular-on-amendment-of-tax-audit-report-18-08-2-128078c1",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-issues-Circular-on-amendment-of-Tax-Audit-Report-18-08-2018.pdf/6fc9964b-b280-f4e8-c1ad-4f45eb1d90f4",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2018/incometax-press-release-cbdt-issues-circular-on-amendment-of-tax-audit-report-18-08-2-1280-b8184acc8655.pdf",
+  "publication_date": "2018-08-18",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b8184acc865569b657822d3ebbd9dd081f13255a67b793406251a402b70382b2",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Press-Release-CBDT-issues-Circular-on-amendment-of-Tax-Audit-Report-18-08-2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-issues-Circular-on-amendment-of-Tax-Audit-Report-18-08-2018.pdf/6fc9964b-b280-f4e8-c1ad-4f45eb1d90f4"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-Release-CBDT-issues-Circular-on-amendment-of-Tax-Audit-Report-18-08-2018.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2018-08-18. 1 of 1 page(s) carry searchable text (1,346 characters). Historical reference copy: not the law in force after its consolidation date."
+}

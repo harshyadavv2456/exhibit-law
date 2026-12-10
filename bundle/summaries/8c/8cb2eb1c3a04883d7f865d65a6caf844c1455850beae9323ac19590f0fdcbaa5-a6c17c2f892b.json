@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2018/cbic-notification-30-2018-central-tax-english-d85d002c-2add905a2401.pdf",
+   "target_date": "2018-05-31",
+   "target_number": "25/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfn-25-2018-7ebd6da1-8cb2eb1c3a04.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1233,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-05-31",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "25/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfn-25-2018-7ebd6da1-8cb2eb1c3a04.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs Notification No. 25/2018 – Central Tax New Delhi, the 31st May, 2018 G.S.R....(E).- In exercise of the powers conferred by sub-section (6) of section 39 read with section 168 of the Central Goods and ",
+ "provenance": {
+  "bytes": 204664,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfn-25-2018-7ebd6da1",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-25-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfn-25-2018-7ebd6da1-8cb2eb1c3a04.pdf",
+  "publication_date": "2018-05-31",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "8cb2eb1c3a04883d7f865d65a6caf844c1455850beae9323ac19590f0fdcbaa5",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "25/2018-Central Tax ,dt. 31-05-2018 View (200 KB) देखें (724 KB) Notification issued for extending the due date of filing of FORM GSTR-6 for the months from July, 2017 to June, 2018.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-25-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 25/2018-Central Tax ,dt. 31-05-2018 View (200 KB) देखें (724 KB) Notification issued for extending the due date of filing of FORM GSTR-6 for the months from July, 2017 to June, 2018.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-05-31. 1 of 1 page(s) carry searchable text (1,233 characters). Registered as Notification 25/2018-Central Tax dated 2018-05-31; status: amended_by_later_instrument. Later instruments: cbic-notification-30-2018-central-tax-english-d85d002c-2add905a2401.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

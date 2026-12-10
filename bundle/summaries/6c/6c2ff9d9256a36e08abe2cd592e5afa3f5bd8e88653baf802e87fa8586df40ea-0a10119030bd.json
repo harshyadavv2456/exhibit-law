@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 299449,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 296,
+  "pages_with_text": 248,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "dsUnzh; mRikn ,oa Lkhek 'kqYd cksMZ ubZ fnYyh",
+ "provenance": {
+  "bytes": 11344430,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-6c2ff9d9256a36e0",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/faq-gst-hindi1.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/3ef421b40a76/6c2ff9d9256a36e0_document.pdf",
+  "sha256": "6c2ff9d9256a36e08abe2cd592e5afa3f5bd8e88653baf802e87fa8586df40ea",
+  "title": "जीएसटी संबंधी अक्सर पूछे जाने वाले प्रश्न (हिन्दी)",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/faq-gst-hindi1.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: जीएसटी संबंधी अक्सर पूछे जाने वाले प्रश्न (हिन्दी). 248 of 296 page(s) carry searchable text (299,449 characters)."
+}

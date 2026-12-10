@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3316,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular122016-05f213f0-4f3da7b82bdb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 12/2016 F.No.279/Misc./140/2015-ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, Dated 30'\" May, 2016 Subject: - Admissibility of claim of deduction of Bad Debt under section 36(1) (vii) read with section 36(2) of the Income-Tax Act, 1961- reg. Proposals have been received by the Central Board of Direct Taxes regarding f",
+ "provenance": {
+  "bytes": 990795,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular122016-05f213f0",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular122016.pdf/47691b54-8259-d8a2-db25-2f8212c60aeb",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular122016-05f213f0-4f3da7b82bdb.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "4f3da7b82bdbe6c0573cdeca8fc9281ef12ad60e8c2bc162ba320dfcd071c448",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular122016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular122016.pdf/47691b54-8259-d8a2-db25-2f8212c60aeb"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular122016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,316 characters). Historical reference copy: not the law in force after its consolidation date."
+}

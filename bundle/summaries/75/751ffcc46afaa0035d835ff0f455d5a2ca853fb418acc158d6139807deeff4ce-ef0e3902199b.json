@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16047,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-80-2026-s147-specified-payments-751ffcc46afa.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(ii)] [आयकर अजधजनयम, 2025 (2025 का 30) की धारा 265 में प्रिान की गई आय की जििरणी पर हस्ट्ताक्षर करने क े जलए सक्षम व्यजक्त द्वारा हस्ट्ताक्षठरत दकया िाना है]। नोट: - 1. नाम पूणड रूप से प्रिान दकया िाएगा। नोट:-2. पते में (i) िेि/क्षेत्र, (ii) फ्लैट/िरिािा/भिन, (iii) सड़क/गली/ब्लॉक/सेक्टर, (iv) जपन/ज़िप कोड, (v) डाकघर, (vi) क्षेत्र/इलाका, (vii) ज",
+ "provenance": {
+  "bytes": 431534,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-80-2026-s147-specified-payments",
+  "document_type": "notification",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/Notification-80-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 431534 bytes, SHA-256 751ffcc46afaa0035d835ff0f455d5a2ca853fb418acc158d6139807deeff4ce; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-80-2026-s147-specified-payments-751ffcc46afa.pdf",
+  "publication_date": "2026-07",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "751ffcc46afaa0035d835ff0f455d5a2ca853fb418acc158d6139807deeff4ce",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 80/2026, S.O. 3743(E) — specified payments under s.400(1) r/w s.147 IT Act 2025",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/Notification-80-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 80/2026, S.O. 3743(E) — specified payments under s.400(1) r/w s.147 IT Act 2025. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-07. 6 of 6 page(s) carry searchable text (16,047 characters)."
+}

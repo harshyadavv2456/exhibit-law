@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4545,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-advisory-no-08-sys-wzu-2026-for-roll-out-of-eccs-at-nmia-ict-dated-07-07-20-f7fda1dd-ee81deb07adc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "कार्याा लर्या, अपर महानि देशक (प्रणाली(, पश्चि मी क्षेत्र इकाई OFFICE OF THE ADDITIONAL DIRECTOR GENERAL (SYSTEMS), WZU वी सीमाशुल्क भव , बैलार्ड एस्टेट, मुंबई- 400 001. NEW CUSTOM HOUSE, BALLARD ESTATE, MUMBAI- 400 001. दूरभाष- [PHONE-1], फैक्स- 022-220825148 Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in Date: .07.2026 Advisory No. 08 /SYS/WZU/2026 To, The Pr Commissioner of C",
+ "provenance": {
+  "bytes": 290972,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-08-sys-wzu-2026-for-roll-out-of-eccs-at-nmia-ict-dated-07-07-20-f7fda1dd",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Advisory%20No.%2008%20SYS%20WZU%202026%20for%20Roll%20Out%20of%20ECCS%20at%20NMIA%20ICT%20dated%2007.07.2026.pdf",
+  "path": "documents/official/official-law/2026/cbic-advisory-no-08-sys-wzu-2026-for-roll-out-of-eccs-at-nmia-ict-dated-07-07-20-f7fda1dd-ee81deb07adc.pdf",
+  "publication_date": "2026-07-07",
+  "sha256": "ee81deb07adc434b4ea30c9e16970f16204a5875ef2a6ab8d61f5ae67e302384",
+  "title": "5 08/SYS/WZU/2026 07.07.2026 2026 Advisory for Roll-out of Express Cargo Clearance Systems (ECCS) at Navi Mumbai International Airport, Navi Mumbai - Regarding. View",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Advisory No. 08 SYS WZU 2026 for Roll Out of ECCS at NMIA ICT dated 07.07.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 5 08/SYS/WZU/2026 07.07.2026 2026 Advisory for Roll-out of Express Cargo Clearance Systems (ECCS) at Navi Mumbai International Airport, Navi Mumbai - Regarding. View. Published 2026-07-07. 3 of 4 page(s) carry searchable text (4,545 characters)."
+}

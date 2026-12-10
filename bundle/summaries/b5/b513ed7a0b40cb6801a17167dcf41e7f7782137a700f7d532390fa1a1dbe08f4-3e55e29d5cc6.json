@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11423,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2023/cbic-advisory-icegate-12102023-7997eeb5-b513ed7a0b40.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 13 Date: 12th October 2023 Category: Customs Issued by: ICEGATE Approved by: ECCS USER MANUAL ECCS REGISTRATION ON ICEGATE2.0",
+ "provenance": {
+  "bytes": 1192560,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-icegate-12102023-7997eeb5",
+  "document_type": "CBIC Customs user manual / procedural guidance",
+  "final_url": "https://courier.cbic.gov.in/advisory/2023/Advisory-ICEGATE-12102023.pdf",
+  "path": "documents/official/official-law/2023/cbic-advisory-icegate-12102023-7997eeb5-b513ed7a0b40.pdf",
+  "publication_date": "2023-10-12",
+  "sha256": "b513ed7a0b40cb6801a17167dcf41e7f7782137a700f7d532390fa1a1dbe08f4",
+  "title": "ICEGATE 2.0 User Manual — ECCS Registration",
+  "url": "https://courier.cbic.gov.in/advisory/2023/Advisory-ICEGATE-12102023.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs user manual / procedural guidance: ICEGATE 2.0 User Manual — ECCS Registration. Published 2023-10-12. 13 of 13 page(s) carry searchable text (11,423 characters)."
+}

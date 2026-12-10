@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5433,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-71-0ec7070c-2cd6b9a73080.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GUIDANCE NOTE for Form 71 Audit Report of a registered investment division of an offshore banking unit for claiming exemption under section 11 read with Schedule VI [Table: Sl. Nos. 1 to 4], or benefit of taxation at concessional rates under section 210(3) of the ITA 2025 Purpose Form 71 is the form of audit report prescribed under Rule 142 of the Income Tax Rules. A specified fund, in order to cl",
+ "provenance": {
+  "bytes": 290262,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-71-0ec7070c",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-71",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-71-0ec7070c-2cd6b9a73080.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "2cd6b9a7308068ffe6d99ee86638c68e5083591042331e6fa6ad9477e24e1500",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "71 10-IL Verification by an accountant for computation of exempt income of specified fund, attributable to the investment division of an offshore banking unit, for purposes of Schedule VI to the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-71"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 71 10-IL Verification by an accountant for computation of exempt income of specified fund, attributable to the investment division of an offshore banking unit, for purposes of Schedule VI to the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (5,433 characters). Historical reference copy: not the law in force after its consolidation date."
+}

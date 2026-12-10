@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-29T00:05:14Z",
+  "discovery_run": "2026-11-29T00:05Z",
+  "canonical_queue_updated": false,
+  "items": [
+    {
+      "document_id": "dgtr-semi-finished-ophthalmic-lenses-remand-final-findings-2026-11",
+      "title": "Final Findings in remand proceedings — anti-dumping investigation concerning imports of Semi-Finished Ophthalmic Lenses from China PR",
+      "publisher": "Directorate General of Trade Remedies, Department of Commerce, Ministry of Commerce & Industry, Government of India",
+      "document_type": "DGTR final findings in remand proceeding; trade-remedy/customs-related administrative determination",
+      "document_class": "trade-remedy-final-findings-remand",
+      "publication_date": "2026-11-20",
+      "gazette_publication_date": "2026-11-28",
+      "effective_date": "",
+      "case_ids": ["AD/AA/001/2026", "AD/AA/002/2026", "Original Case No. AD (OI)-06/2021"],
+      "dgtr_source_page": "https://www.dgtr.gov.in/en/whats-new-investigation-related?id=39-tab",
+      "dgtr_pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/NCV%20English_Semi%20Finished%20Opthalmic%20Lenses.pdf",
+      "gazette_id": "CG-DL-E-28112026-278266",
+      "gazette_listing_url": "https://egazette.gov.in/",
+      "gazette_pdf_locator_status": "not_verified; inferred direct locator was inaccessible; do not use as media source",
+      "primary_source_verified": true,
+      "identity_verified_from_official_text": true,
+      "binary_pdf_verified": false,
+      "collection_permission_status": "permission_required",
+      "permission_basis": "DGTR Website Policy section 1 requires prior permission for reproduction; direct linking is allowed",
+      "permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "archive_status": "pending_rights_and_exact_Gazette_binary_match",
+      "priority": "recent-official-release",
+      "legal_status_note": "This is a final finding in a remand proceeding, not itself an enacted tax statute or a CBIC duty notification. Preserve as a customs/trade-remedy source only after confirming Gazette attachment identity and lawful media reproduction permission. No PDF binary, byte count, SHA-256, manifest record, or LFS object is claimed."
+    }
+  ]
+}

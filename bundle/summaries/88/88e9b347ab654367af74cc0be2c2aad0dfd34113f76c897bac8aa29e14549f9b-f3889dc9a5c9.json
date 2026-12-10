@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4070,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-42-faqs-481ae9df-88e9b347ab65.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM 42– Frequently Asked Questions Application for Certificate of residence for the purposes of an agreement under section 159(1) and 159(2) of the Act Name of form as per I.T. Rules, 1962 Form 10FA Name of form as per I.T. Rules, 2026 42 Corresponding section of I.T. Act, 1961 90 and 90A Corresponding section of I.T. Act, 2025 159(1) and(2) Corresponding Rule of I.T. Rules, 1962 21AB(3) Correspo",
+ "provenance": {
+  "bytes": 94010,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-42-faqs-481ae9df",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-42-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-42-faqs-481ae9df-88e9b347ab65.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "88e9b347ab654367af74cc0be2c2aad0dfd34113f76c897bac8aa29e14549f9b",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "42 10FA Application for Certificate of residence for the purposes of an agreement under section 159(1) and 159(2) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-42-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 42 10FA Application for Certificate of residence for the purposes of an agreement under section 159(1) and 159(2) click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (4,070 characters). Historical reference copy: not the law in force after its consolidation date."
+}

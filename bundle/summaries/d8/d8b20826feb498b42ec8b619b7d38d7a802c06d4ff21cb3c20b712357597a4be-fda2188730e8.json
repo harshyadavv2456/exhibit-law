@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 131136,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 46,
+  "pages_with_text": 46,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/itr-5-validation-rules-ay2023-24-v1-0-d8b20826feb4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project ITR 5 – Validation Rules for AY 2023-24 Version 1.0 09th June 2023 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 876197,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-5-validation-rules-ay2023-24-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-06/CBDT_e-Filing_ITR%205_Validation%20Rules_V%201.0.pdf",
+  "path": "documents/official/income-tax/2023/itr-5-validation-rules-ay2023-24-v1-0-d8b20826feb4.pdf",
+  "publication_date": "2023-06-09",
+  "sha256": "d8b20826feb498b42ec8b619b7d38d7a802c06d4ff21cb3c20b712357597a4be",
+  "title": "ITR 5 – Validation Rules for AY 2023-24, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-06/CBDT_e-Filing_ITR%205_Validation%20Rules_V%201.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 5 – Validation Rules for AY 2023-24, Version 1.0. Published 2023-06-09. 46 of 46 page(s) carry searchable text (131,136 characters)."
+}

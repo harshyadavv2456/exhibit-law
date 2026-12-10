@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 362198,
+  "extraction": "indexed",
+  "method": "json schema text",
+  "pages": 124,
+  "pages_with_text": 124,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/forms/income-tax/schemas/2026/efiling-itr-2-2026-main-v1-2-4e34389cb1cb.json",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "{ \"$schema\": \"http://json-schema.org/draft-04/schema#\", \"additionalProperties\": false, \"definitions\": { \"AccruOrRecOfCG\": { \"additionalProperties\": false, \"properties\": { \"LongTermUnder12_5Per\": { \"$ref\": \"#/definitions/DateRangeType\" }, \"LongTermUnderDTAARate\": { \"$ref\": \"#/definitions/DateRangeType\" }, \"ShortTermUnder20Per\": { \"$ref\": \"#/definitions/DateRangeType\" }, \"ShortTermUnder30Per\": { \"$r",
+ "provenance": {
+  "bytes": 390622,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-itr-2-2026-main-v1-2",
+  "document_type": "form-schema",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-08/ITR-2_2026_Main_V1.2.json",
+  "is_historical_reference": false,
+  "legal_status_note": "Official e-filing technical documentation for return/form preparation (AY 2026-27 unless stated). Not law; governs portal validation/schema.",
+  "path": "documents/official/forms/income-tax/schemas/2026/efiling-itr-2-2026-main-v1-2-4e34389cb1cb.json",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department e-Filing portal (incometax.gov.in), CBDT",
+  "sha256": "4e34389cb1cb1a0d9261fc6db8594d9bdfaf761f13d4af6b84c1862510e2aeeb",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+  "title": "Official e-filing JSON schema: ITR-2_2026_Main_V1.2.json",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-08/ITR-2_2026_Main_V1.2.json"
+ },
+ "schema": 1,
+ "summary": "Form-schema: Official e-filing JSON schema: ITR-2_2026_Main_V1.2.json. Issued by Income Tax Department e-Filing portal (incometax.gov.in), CBDT. Published 2026. 124 of 124 page(s) carry searchable text (362,198 characters)."
+}

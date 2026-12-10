@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 320924,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 238,
+  "pages_with_text": 238,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/fq-gst-2018-83ae07aa2937.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CENTRAL BOARD OF EXCISE & CUSTOMS NEW DELHI FREQUENTLY ASKED QUESTIONS (FAQs) ON GOODS AND SERVICES TAX (GST) 2nd Edition: 31st March, 2017 (Updated as on 1st January, 2018)",
+ "provenance": {
+  "bytes": 2430037,
+  "collection_permission": "public_official_document",
+  "document_id": "fq-gst-2018",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/fq-gst-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/fq-gst-2018-83ae07aa2937.pdf",
+  "publication_date": "2018-01-01",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "83ae07aa2937e57efb6f4e7ac1f55d966b89eede41921c1934bd72b3379e0e88",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on GST in English as on 01-01-2018",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/fq-gst-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on GST in English as on 01-01-2018. Issued by GST Council Secretariat / CBIC. Published 2018-01-01. 238 of 238 page(s) carry searchable text (320,924 characters). Historical reference copy: not the law in force after its consolidation date."
+}

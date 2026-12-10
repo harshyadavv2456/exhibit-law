@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 838,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2022/cbic-order-authorisation-under-clause-rule-96-44fbe135-352226e6ad22.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. CBIC-20023/04/2021-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs *** New Delhi, the 21st July, 2022 Order No. 01/2022-GST Subject: Authorisation under clause (c) of sub -rule (4) of rule 96 of the Central Goods and Services Tax Rules, 2017 In exercise of powers conferred by clause (c) of sub -rule (4) of r ule 96 of the Central",
+ "provenance": {
+  "bytes": 6082,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-order-authorisation-under-clause-rule-96-44fbe135",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Order-authorisation-under-clause-rule-96.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-order-authorisation-under-clause-rule-96-44fbe135-352226e6ad22.pdf",
+  "publication_date": "2022-07-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "352226e6ad22e0e55d17d72bc0dda22be94e9b0d9702c024728640e30537e968",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Order-01/2022-GST View (6 KB) 21-07-2022 Authorisation under clause (c) of sub-rule (4) of rule 96 of the Central Goods and Services Tax Rules, 2017",
+  "url": "https://cbic-gst.gov.in/pdf/Order-authorisation-under-clause-rule-96.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Order-01/2022-GST View (6 KB) 21-07-2022 Authorisation under clause (c) of sub-rule (4) of rule 96 of the Central Goods and Services Tax Rules, 2017. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-07-21. 1 of 1 page(s) carry searchable text (838 characters). Historical reference copy: not the law in force after its consolidation date."
+}

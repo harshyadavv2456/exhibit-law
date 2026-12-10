@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4755,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-04-25",
+  "kind": "Circular",
+  "note": "issued 2024-04-25",
+  "number": "7/2024",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-7-2024-form-10a-10ab-due-date-8ac43ad445d6.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 173/25/2024-ITA-I Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes Circular No. '1 12024 New Delhi, Dated '1. S \"\"'April , 2024 Sub: Extension of due date for filing of Form No. 10AlI0AB under tbe Income-tax Act, 1961- reg . On consideration of difficulties reported by the taxpayers and other stakeholders in the electronic filing of Form No. I OAII",
+ "provenance": {
+  "bytes": 483001,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-7-2024-form-10a-10ab-due-date",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/circular-7-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 483001 bytes, SHA-256 8ac43ad445d68b738c78af08bb197dc91a6ef43bd0f6693eec5aab18af4f23df; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-7-2024-form-10a-10ab-due-date-8ac43ad445d6.pdf",
+  "publication_date": "2024-04-25",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "8ac43ad445d68b738c78af08bb197dc91a6ef43bd0f6693eec5aab18af4f23df",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 7/2024 dated 25.04.2024 — extension of due date for Form 10A/10AB",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/circular-7-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 7/2024 dated 25.04.2024 — extension of due date for Form 10A/10AB. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2024-04-25. 2 of 2 page(s) carry searchable text (4,755 characters). Registered as Circular 7/2024 dated 2024-04-25; status: issued_instrument."
+}

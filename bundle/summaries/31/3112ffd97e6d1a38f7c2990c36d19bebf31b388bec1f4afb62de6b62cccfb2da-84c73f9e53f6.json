@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1051,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-09-24",
+  "kind": "Notification",
+  "note": "issued 2021-09-24",
+  "number": "36/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-36-central-tax-hindi-2021-3c4f7a60-3112ffd97e6d.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) म� प्रकाशनाथ�] भारत सरकार िव� मंत्रालय (राज� िवभाग) के � ी य अप्र�� कर और सीमाशु� बोड� अिधसूचना सं. 36/2021-के � ी य कर नई िद�ी, 24 िसतंबर, 2021 सा.का.िन.....(अ)- के � ी य सरकार, के � ी य माल और सेवा कर अिधिनयम, 2017 (2017 का 12) की धारा 25 की उपधारा (6घ) �ारा प्रद� श��यों का प्रयोग करते �ए, प � र ष द् की िसफा�रशों पर, भारत के राजपत्र, असाधारण, भा",
+ "provenance": {
+  "bytes": 97611,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-36-central-tax-hindi-2021-3c4f7a60",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-36-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-36-central-tax-hindi-2021-3c4f7a60-3112ffd97e6d.pdf",
+  "publication_date": "2021-09-24",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "3112ffd97e6d1a38f7c2990c36d19bebf31b388bec1f4afb62de6b62cccfb2da",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "36/2021-Central Tax dated 24.09.2021 View (108 KB) View (96 KB) Seeks to amend Notification No. 03/2021 dated 23.02.2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-36-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 36/2021-Central Tax dated 24.09.2021 View (108 KB) View (96 KB) Seeks to amend Notification No. 03/2021 dated 23.02.2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-09-24. 1 of 1 page(s) carry searchable text (1,051 characters). Registered as Notification 36/2021-Central Tax dated 2021-09-24; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

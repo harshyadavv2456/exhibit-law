@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1814,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/cbic-rod2h-2019-ct-926961e4-02e429d35c2e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (ii) भें प्रकाशनाथथ] बायत सयकाय वित्त भंत्रारम (याजस्ि विबाग) [केन्द्रीम अप्रत्मक्ष कय एिं सीभाशुल्क फोडथ] आदेश सं. 02/2019-क ें रीम कय नई ददल्री, 1 पयियी, 2019 का.आ..........(अ).– केन्द्रीम भार औय सेवा कय अधधननमभ, 2017 (2017 का 12) (जिसे इस आदेश भें इसके ऩश्चात् उक्त अधधननमभ कहा गमा है) की धाया 52 की उऩधाया (4) भें मह उऩफंधधत है कक प्रत्मेक प्रचारक, ",
+ "provenance": {
+  "bytes": 329168,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-rod2h-2019-ct-926961e4",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD2h_2019_CT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-rod2h-2019-ct-926961e4-02e429d35c2e.pdf",
+  "publication_date": "2019-02-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "02e429d35c2e1522cdbc875a6a46ce9bdc2d67037b021cb1cb088d82e4a572cb",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Order No. 2/2019 - Central Tax View (62 KB) View (103 KB) 01-02-2019 Seeks to amend Removal of Difficulties Order no 4/2018-CT to extend the due date for furnishing of FORM GSTR – 8 for the months of October, 2018 to December, 2018 till 07.02.2019",
+  "url": "https://cbic-gst.gov.in/pdf/ROD2h_2019_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Order No. 2/2019 - Central Tax View (62 KB) View (103 KB) 01-02-2019 Seeks to amend Removal of Difficulties Order no 4/2018-CT to extend the due date for furnishing of FORM GSTR – 8 for the months of October, 2018 to December, 2018 till 07.02.2019. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-02-01. 1 of 1 page(s) carry searchable text (1,814 characters). Historical reference copy: not the law in force after its consolidation date."
+}

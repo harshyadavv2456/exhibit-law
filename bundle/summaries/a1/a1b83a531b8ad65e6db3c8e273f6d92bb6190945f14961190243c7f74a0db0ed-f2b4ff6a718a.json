@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1757,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-10-23",
+  "kind": "Notification",
+  "note": "issued 2026-10-23",
+  "number": "DGTR extension notice",
+  "path": "documents/official/official-law/2026/dgtr-isopropyl-alcohol-puc-pcn-extension-2026-10-23-a1b83a531b8a.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No. 6/62/2026-DGTR Government of India Department of Commerce Ministry of Commerce & Industry (Directorate General of Trade Remedies) [ADDRESS-1] To, All interested parties Case No. AD/OI/063/2026 Date: 23rd October, 2026 Subject: Extension of the timeline for filing comments on the scope of the product under consideration (PUC) and the Product Control Number (PCN) methodology by the interested ",
+ "provenance": {
+  "bytes": 116052,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-isopropyl-alcohol-puc-pcn-extension-2026-10-23",
+  "document_type": "DGTR procedural extension notice (anti-dumping investigation; not a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/IPA_Extension_PUC_PCN.pdf",
+  "path": "documents/official/official-law/2026/dgtr-isopropyl-alcohol-puc-pcn-extension-2026-10-23-a1b83a531b8a.pdf",
+  "publication_date": "2026-10-23",
+  "sha256": "a1b83a531b8ad65e6db3c8e273f6d92bb6190945f14961190243c7f74a0db0ed",
+  "title": "DGTR extension notice dated 23 October 2026 — Isopropyl Alcohol AD/OI/063/2026 — PUC/PCN comments deadline extended to 27 October 2026",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/IPA_Extension_PUC_PCN.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR procedural extension notice (anti-dumping investigation; not a duty-imposition notification): DGTR extension notice dated 23 October 2026 — Isopropyl Alcohol AD/OI/063/2026 — PUC/PCN comments deadline extended to 27 October 2026. Published 2026-10-23. 1 of 1 page(s) carry searchable text (1,757 characters). Registered as Notification DGTR extension notice dated 2026-10-23; status: issued_instrument."
+}

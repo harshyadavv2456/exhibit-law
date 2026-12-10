@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 20106,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 17/17/2017 - GST F. No. 349/169/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, Dated the 15th November, 2017 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/Sir,",
+ "provenance": {
+  "bytes": 443492,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-5749ab136936c97e",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-No-17-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/a075db2a8357/5749ab136936c97e_Circular-No-17-GST.pdf",
+  "sha256": "5749ab136936c97eb499919ced6065499c7f7917b73da1630f23dbd4465613a6",
+  "title": "Circular-No-17-GST",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-No-17-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-No-17-GST. 12 of 12 page(s) carry searchable text (20,106 characters)."
+}

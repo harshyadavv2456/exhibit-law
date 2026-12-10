@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 83423,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 38,
+  "pages_with_text": 38,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2022/northern-operating-systems-2022-05-19-980f44ae9868.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 2289-2293 OF 2021 C.C.,C.E. & S.T. – BANGALORE (ADJUDICATION) ETC. ...APPELLANT(S) VERSUS M/S NORTHERN OPERATING SYSTEMS PVT LTD. ...RESPONDENT(S) J U D G M E N T S. RAVINDRA BHAT, J. 1. The Commissioner of Central Excise and Service Tax (hereafter variously described as “the revenue” or “the appellant”) has p",
+ "provenance": {
+  "bytes": 499719,
+  "collection_permission": "public_official_document",
+  "document_id": "northern-operating-systems-2022-05-19",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2021/14156/14156_2021_2_1501_36077_Judgement_19-May-2022.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Supreme Court judgment in a service-tax secondment/employee-supply dispute; preserve as legacy indirect-tax jurisprudence and assess later GST treatment.",
+  "path": "documents/official/case-law/2022/northern-operating-systems-2022-05-19-980f44ae9868.pdf",
+  "publication_date": "2022-05-19",
+  "publisher": "Supreme Court of India",
+  "sha256": "980f44ae9868f13010c9667fb76de45535cfa10149373d0f4be5f0cbf8f274fb",
+  "source_page_url": "https://www.sci.gov.in/",
+  "title": "C.C., C.E. & S.T. — Bangalore (Adjudication) v. M/s Northern Operating Systems Pvt. Ltd.",
+  "url": "https://api.sci.gov.in/supremecourt/2021/14156/14156_2021_2_1501_36077_Judgement_19-May-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: C.C., C.E. & S.T. — Bangalore (Adjudication) v. M/s Northern Operating Systems Pvt. Ltd.. Issued by Supreme Court of India. Published 2022-05-19. 38 of 38 page(s) carry searchable text (83,423 characters)."
+}

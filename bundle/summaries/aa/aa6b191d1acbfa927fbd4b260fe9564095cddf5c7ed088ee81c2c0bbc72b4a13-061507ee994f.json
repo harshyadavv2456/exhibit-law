@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 31271,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 20,
+  "pages_with_text": 20,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-10-31",
+  "kind": "Notification",
+  "note": "issued 2025-10-31",
+  "number": "notification 18/2025 Central Tax",
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-31102025-267302-aa6b191d1acb.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7253 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्ि विभाग) (केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड) अधिसूचना नई दिल्ली, 31 अक्‍तूबर, 2025 सं. 18/2025-क ें द्रीय कर सा.का.जि. 805(अ).—‍क े न्द्रीय‍सरकार,",
+ "provenance": {
+  "bytes": 864105,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-31102025-267302",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/267302.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-31102025-267302-aa6b191d1acb.pdf",
+  "publication_date": "31-Oct-2025",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "aa6b191d1acbfa927fbd4b260fe9564095cddf5c7ed088ee81c2c0bbc72b4a13",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "notification 18/2025 Central Tax dated 31/10/2025",
+  "url": "https://egazette.gov.in/WriteReadData/2025/267302.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: notification 18/2025 Central Tax dated 31/10/2025. Issued by Ministry of Finance / GST authorities, Government of India. Published 31-Oct-2025. 20 of 20 page(s) carry searchable text (31,271 characters). Registered as Notification notification 18/2025 Central Tax dated 2025-10-31; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 35436,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 32,
+  "pages_with_text": 30,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-advance-pricing-agreement-01-05-2017-485a0eb8-d0b341057b1e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Advance Pricing Agreement (APA) Programme of India - Annual Report (2016-17) Central Board of Direct Taxes April 2017",
+ "provenance": {
+  "bytes": 1667684,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-advance-pricing-agreement-01-05-2017-485a0eb8",
+  "document_type": "guidance (international taxation)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/43010/Advance-Pricing-Agreement-01-05-2017.pdf/c295f4d7-8197-d4ff-fff1-1fe9f9b97ac7",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-advance-pricing-agreement-01-05-2017-485a0eb8-d0b341057b1e.pdf",
+  "publication_date": "2017-05-01",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d0b341057b1ea45286c6d73f304481cf303c42bb9ecde87358054521e25f35e7",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Advance-Pricing-Agreement-01-05-2017",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/43010/Advance-Pricing-Agreement-01-05-2017.pdf/c295f4d7-8197-d4ff-fff1-1fe9f9b97ac7"
+ },
+ "schema": 1,
+ "summary": "Guidance (international taxation): Advance-Pricing-Agreement-01-05-2017. Issued by Income Tax Department / CBDT, Government of India. Published 2017-05-01. 30 of 32 page(s) carry searchable text (35,436 characters). Historical reference copy: not the law in force after its consolidation date."
+}

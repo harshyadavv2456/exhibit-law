@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2054,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/cbic-instruction-01-19-20-4008be92-286a1f3880a0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "F.No. GST/INV/Arrest-caveat/18-19 Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Investigation Wing ******* Dated: 29th May, 2019 INSTRUCTION: 01/2019-20 Subject: Arrest under GST - Filing of Caveat in Hon'ble Supreme Court-reg. It has been observed that in many cases of issuance of fake invoices and availment of ITC on the basis of fa",
+ "provenance": {
+  "bytes": 658466,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-instruction-01-19-20-4008be92",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-01-19-20.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-instruction-01-19-20-4008be92-286a1f3880a0.pdf",
+  "publication_date": "2019-05-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "286a1f3880a03a122f16ff5fb883a730645849f080e0b9406c1066136a0d73a1",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "01/2019-20 View (643 KB) View (494 KB) 29-05-2019 Arrest under GST- Filing of Caveat in Hon’ble Supreme Court.",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-01-19-20.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 01/2019-20 View (643 KB) View (494 KB) 29-05-2019 Arrest under GST- Filing of Caveat in Hon’ble Supreme Court.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-05-29. 1 of 1 page(s) carry searchable text (2,054 characters). Historical reference copy: not the law in force after its consolidation date."
+}

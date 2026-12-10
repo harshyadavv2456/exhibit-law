@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3530,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-07-07",
+  "kind": "Circular",
+  "note": "issued 2017-07-07",
+  "number": "1/1/2017-IGST",
+  "path": "documents/official/gst/circulars/igst/2017/igst-circular-1-1-2017-01a83721414a.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 1/1/2017-IGST F. No. 354/119/2017 –TRU (Pt) Government of India Ministry of Finance Department of Revenue Tax Research Unit North Block, New Delhi Dated the 7th of July, 2017 To, The Principal Chief Commissioner/Chief Commissioners/ Principal Commissioner/ Commissioner of Central Tax (All) / Director General of Systems Subject: Clarification on Inter -state movement of various mode s ",
+ "provenance": {
+  "bytes": 273761,
+  "collection_permission": "public_official_document",
+  "document_id": "igst-circular-1-1-2017",
+  "document_type": "GST circular (CBIC, IGST)",
+  "final_url": "https://cbic-gst.gov.in/pdf/igst-circu-1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory IGST circular; may since be withdrawn or superseded.",
+  "path": "documents/official/gst/circulars/igst/2017/igst-circular-1-1-2017-01a83721414a.pdf",
+  "publication_date": "2017-07-07",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC)",
+  "sha256": "01a83721414a05eba5e5d0a10593f4443af33148e13694415dae10e6437ed443",
+  "source_page_url": "https://cbic-gst.gov.in/circulars-igst.html",
+  "title": "Circular No. 1/1/2017-IGST dated 07-07-2017 — Clarification on Inter-state movement of various modes of conveyance, carrying goods or passengers or for repairs and maintenance- regarding",
+  "url": "https://cbic-gst.gov.in/pdf/igst-circu-1.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, IGST): Circular No. 1/1/2017-IGST dated 07-07-2017 — Clarification on Inter-state movement of various modes of conveyance, carrying goods or passengers or for repairs and maintenance- regarding. Issued by Central Board of Indirect Taxes and Customs (CBIC). Published 2017-07-07. 2 of 2 page(s) carry searchable text (3,530 characters). Registered as Circular 1/1/2017-IGST dated 2017-07-07; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

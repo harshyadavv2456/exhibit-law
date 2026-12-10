@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2481,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-10-07",
+  "kind": "Order",
+  "note": "issued 2024-10-07",
+  "number": "CBDT Order u/s 119",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-order-s119-2024-10-07-form-10b-10bb-29343f8d9949.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No.173 / II S/2024- ITA-1 Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (ITA-I Division) North Block , New Delhi Dated : 7 October, 2024 , . 8ub:- Order under section 119 of the Incom e-tax Act, 1961- reg . Central Board of Direct Taxes ('CBDT), by Circ ular No. 02/2024 dated 05.03.2024 had allowed those trusts/instituti ons/funds , which have furni",
+ "provenance": {
+  "bytes": 169116,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-order-s119-2024-10-07-form-10b-10bb",
+  "document_type": "order-s119",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-10/Refer%20Order.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Order under s.119 (modifies Circular 2/2024). Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 169116 bytes, SHA-256 29343f8d9949872eb270215b2c45dba6932a1968cbd35e940b886cbbdebc2e67; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-order-s119-2024-10-07-form-10b-10bb-29343f8d9949.pdf",
+  "publication_date": "2024-10-07",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "29343f8d9949872eb270215b2c45dba6932a1968cbd35e940b886cbbdebc2e67",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Order u/s 119 dated 07.10.2024 — further extension for filing audit report in correct Form 10B/10BB",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-10/Refer%20Order.pdf"
+ },
+ "schema": 1,
+ "summary": "Order-s119: CBDT Order u/s 119 dated 07.10.2024 — further extension for filing audit report in correct Form 10B/10BB. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2024-10-07. 2 of 2 page(s) carry searchable text (2,481 characters). Registered as Order CBDT Order u/s 119 dated 2024-10-07; status: issued_instrument."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5235,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 64/38/2018-GST Page 1 of 3 CBEC/20/16/03/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing *** New Delhi, Dated the 14th September, 2018 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) / The Principal Directors General / Directors ",
+ "provenance": {
+  "bytes": 192532,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-0a81b4131d235ad2",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_64_38_Eway_Bill.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/ea92ebde7eaa/0a81b4131d235ad2_Circular_64_38_Eway_Bill.pdf",
+  "sha256": "0a81b4131d235ad2198543fa9f4713f2d94e125b5fd268260f165aa1875b970c",
+  "title": "Circular_64_38_Eway_Bill",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_64_38_Eway_Bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_64_38_Eway_Bill. 3 of 3 page(s) carry searchable text (5,235 characters)."
+}

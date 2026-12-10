@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 481317,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 216,
+  "pages_with_text": 216,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/finance-act-2024-related-gazette-255676-cceb7f7b03c0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "vlk/kkj.k EXTRAORDINARY Hkkx II — [k.M 2 PART II — Section 2 izkf/kdkj ls izdkf'kr PUBLISHED BY AUTHORITY lañ 8] ubZ fnYyh] eaxyokj] tqykbZ 23] [EMAIL-1] 1] 1946 ¼'kd½ No. 8] NEW DELHI, TUESDAY, JULY 23, 2024/SRAV ANA 1, 1946 (SAKA) bl Hkkx esa fHkUu i`\"B la[;k nh tkrh gS ftlls fd ;g vyx ladyu ds :i esa j[kk tk ldsA Separate paging is given to this Part in order that it may be filed as a separate ",
+ "provenance": {
+  "bytes": 2142513,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2024-related-gazette-255676",
+  "document_type": "Act / Amendment",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/255676.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Gazette containing Finance Act amendments (likely Finance (No. 2) Act, 2024 or related). Verified %PDF-1.6, 2142513 bytes, SHA-256 cceb7f7b03c03660dd6500b5aeb3dea74e80c675e670f14fcb5350bbe724340f. Confirm exact title; distinguish from Bills.",
+  "path": "documents/official/income-tax/2024/finance-act-2024-related-gazette-255676-cceb7f7b03c0.pdf",
+  "publication_date": "2024",
+  "publisher": "Ministry of Law and Justice / Gazette of India",
+  "sha256": "cceb7f7b03c03660dd6500b5aeb3dea74e80c675e670f14fcb5350bbe724340f",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Finance Act related Gazette 2024 (255676) — amendments including to Income-tax Act",
+  "url": "https://egazette.gov.in/WriteReadData/2024/255676.pdf"
+ },
+ "schema": 1,
+ "summary": "Act / Amendment: Finance Act related Gazette 2024 (255676) — amendments including to Income-tax Act. Issued by Ministry of Law and Justice / Gazette of India. Published 2024. 216 of 216 page(s) carry searchable text (481,317 characters)."
+}

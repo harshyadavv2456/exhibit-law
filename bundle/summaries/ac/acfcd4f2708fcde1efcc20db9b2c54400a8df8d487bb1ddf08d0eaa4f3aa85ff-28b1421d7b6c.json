@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2409,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-01",
+  "kind": "Notification",
+  "note": "issued 2021-06-01",
+  "number": "20/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-20-central-tax-hindi-2021-26183558-acfcd4f2708f.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग II, खंड 3, उपखंड (i) प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं 20/2021-क े न्द्रीय कर नई वदल्ली, तारीख 1 जून, 2021 सा.का.नन.....(अ).- सरकार, क ें द्रीय माल और सेवा कर अनधननयम, 2017 (2017 का 12) (निसे इसक े पश्चात् इस अनधसूचना में उक्त अनधननयम कहा गया है) की धारा 128 द्वारा प्रदत्त शक्तक्तयोों का प्र",
+ "provenance": {
+  "bytes": 510883,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-20-central-tax-hindi-2021-26183558",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-20-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-20-central-tax-hindi-2021-26183558-acfcd4f2708f.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "acfcd4f2708fcde1efcc20db9b2c54400a8df8d487bb1ddf08d0eaa4f3aa85ff",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "20/2021-Central Tax dated 01.06.2021 View (313 KB) View (520 KB) Seeks to rationalize late fee for delay in furnishing of the statement of outward supplies in FORM GSTR-1.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-20-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 20/2021-Central Tax dated 01.06.2021 View (313 KB) View (520 KB) Seeks to rationalize late fee for delay in furnishing of the statement of outward supplies in FORM GSTR-1.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-01. 2 of 2 page(s) carry searchable text (2,409 characters). Registered as Notification 20/2021-Central Tax dated 2021-06-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

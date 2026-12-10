@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-08T00:10:16Z",
+  "main_at_start": "7002d049527c1cff073b84df9344c2e4b3366ad9",
+  "main_after_code_changes": "1abe0a6c15b1b8ba6f690640f5b88b1a007720b2",
+  "sources": {
+    "income_tax_latest_news": "https://www.incometax.gov.in/iec/foportal/latest-news",
+    "cbic_home": "https://cbic-gst.gov.in/",
+    "cbic_tax_information_portal": "https://taxinformation.cbic.gov.in/",
+    "gst_council_press_releases": "https://www.gstcouncil.gov.in/press-release",
+    "dgtr_notifications": "https://setu.dgtr.gov.in/Notifications",
+    "dgtr_pentaerythritol_case": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-pentaerythritol-originating-or-0",
+    "dgtr_pentaerythritol_pdf": "https://dgtr.gov.in/sites/default/files/2026-11/Extension%20of%20Timeline_%20Pentaerythritol%20%281%29.pdf",
+    "supreme_court_latest_orders": "https://www.sci.gov.in/latest-orders/",
+    "naa_page_8": "https://www.naa.gov.in/news.php?cat=2&page=8&pagesize=30",
+    "naa_copyright_policy": "https://www.naa.gov.in/page.php?id=copyright-policy",
+    "egazette": "https://egazette.gov.in/",
+    "github_status": "https://www.githubstatus.com/"
+  },
+  "current_release_discovery": {
+    "new_enacted_tax_instruments": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "existing_candidate_pdf_urls_resolved": 1,
+    "queue_ids_added": 0,
+    "pentaerythritol": {
+      "file_no": "6/61/2026-DGTR",
+      "case_id": "AD/OI/062/2026",
+      "product": "Pentaerythritol",
+      "country": "Russian Federation",
+      "document_date": "2026-11-06",
+      "response_deadline": "2026-11-25",
+      "document_class": "trade-remedy-procedural-notice",
+      "legal_effect_note": "Questionnaire-response deadline extension only; not a duty-imposition notification.",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Extension%20of%20Timeline_%20Pentaerythritol%20%281%29.pdf",
+      "official_page_verified": true,
+      "pdf_text_reader_pages": 1,
+      "first_page_identity_text_match": true,
+      "raw_binary_downloaded": false,
+      "actual_byte_count": null,
+      "sha256": null,
+      "lfs_pointer": null,
+      "permission_status": "permission_required",
+      "archive_status": "not_archived",
+      "existing_queue_candidate": true,
+      "queue_content_reparsed_this_run": false
+    },
+    "montelukast": {
+      "case_id": "AD/OI/053/2026",
+      "setu_listing_date": "2026-11-07",
+      "linked_pdf_date": "2026-11-04",
+      "treatment": "Same existing 4-Nov document; no second publication inferred."
+    },
+    "cpvc": {
+      "case_id": "AD/AC/006/2026",
+      "document_date": "2026-11-05",
+      "response_deadline": "2026-12-02",
+      "treatment": "Already represented; no duplicate."
+    },
+    "future_dated_not_queued": [
+      {
+        "case_id": "AD/OI/063/2026",
+        "setu_date": "2026-11-12",
+        "reason": "Future-dated relative to this check."
+      }
+    ]
+  },
+  "historical_catalogue_inventory": {
+    "source": "NAA/GSTAT Principal Bench anti-profiteering final orders page 8",
+    "catalogue_last_updated": "2026-11-04",
+    "entries": 30,
+    "known_overlap_with_page_7": 1,
+    "potential_nonoverlap_records": 29,
+    "queue_records_added": 0,
+    "queue_reason": "The 2.89-MB queue JSON could not be fully retrieved for safe item-level deduplication.",
+    "rights_policy": "Accurate reproduction with prominent source acknowledgement is allowed, but third-party-copyright material is excluded and requires authorization from the relevant rights holder.",
+    "records": [
+      "NAA 08/2022 — Dreamhome Infrastructures Pvt Ltd",
+      "NAA 07/2022 — S R Lifesciences (overlap with the preceding page-7 catalogue batch)",
+      "NAA 06/2022 — Piccadilly Square Movie Complex",
+      "NAA 05/2022 — GLS Infraprojects Pvt Ltd",
+      "NAA 04/2022 — Anutone Acoustics Limited",
+      "NAA 03/2022 — Sri Rana Electronics and Home Appliances",
+      "NAA 02/2022 — Darshan Joshi v. Lodha Developers Ltd.",
+      "NAA 01/2022 — Alton India Pvt Ltd",
+      "NAA 01/2021 — Dough Makers India Pvt Ltd",
+      "NAA 99/2020 — Subwest Restaurant Pvt Ltd",
+      "NAA 98/2020 — Caroa Properties Pvt Ltd",
+      "NAA 97/2020 — Theco India Pvt Ltd",
+      "NAA 96/2020 — Lodha Developers Pvt Ltd",
+      "NAA 95/2020 — Inox Leisure Pvt Ltd",
+      "NAA 94/2020 — Excel Rasayan Pvt Ltd",
+      "NAA 93/2020 — Raj & Company Pvt Ltd",
+      "NAA 92/2020 — Dev Snacks Pvt Ltd",
+      "NAA 91/2020 — Cloudtail India Pvt Ltd",
+      "NAA 90/2020 — Win Win Appliances-reg. Pvt Ltd",
+      "NAA 89/2020 — Lifestyle International Pvt Ltd",
+      "NAA 88/2020 — Sharma Trading Company Pvt Ltd",
+      "NAA 87/2020 — Aster Infrahome Pvt Ltd",
+      "NAA 86/2020 — Caroa Properties LLP Pvt Ltd",
+      "NAA 85/2020 — Elan Pvt Ltd",
+      "NAA 84/2020 — Navkar Associates-reg Pvt Ltd",
+      "NAA 83/2020 — Fusion Buildtech-reg Pvt Ltd",
+      "NAA 82/2020 — Hungry Eyes Pvt Ltd",
+      "Corrigendum to NAA 81/2020 — Suncity Pvt Ltd",
+      "NAA 81/2020 — Suncity Pvt Ltd",
+      "NAA 80/2020 — Signature Builders Millenia 37D Pvt Ltd"
+    ]
+  },
+  "repository_snapshot": {
+    "queue_blob_sha": "c5bc50a3acc5cf7e07855eceda94a1a6a741fe33",
+    "queue_git_blob_bytes": 2893005,
+    "queue_last_parsed_count": 690,
+    "manifest_blob_sha": "e238eb461c60365066294b7d55cb9f8f06e3770e",
+    "manifest_git_blob_bytes": 5221302,
+    "manifest_last_parsed_count": 2708,
+    "manifest_last_parsed_downloaded_count": 2707,
+    "manifest_last_parsed_pending_identity_count": 1,
+    "manifest_last_parsed_declared_bytes": 1816515074,
+    "content_parse_status": "large JSON content not returned by connector; counts carried forward only because blob SHAs were unchanged"
+  },
+  "protected_lfs_pointers": [
+    {
+      "document": "Notification 121/2026",
+      "oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size": 421278,
+      "pointer_path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf"
+    },
+    {
+      "document": "Notification 141/2026",
+      "oid": "384fa9068d15d5b67abf933f3e6b3b715a8cef7a5af8ca6a8a635fbd38a77061",
+      "size": 323675,
+      "pointer_path": "documents/official/income-tax/2026/incometax-notification-no-141-2026-50653d77-384fa9068d15.pdf"
+    },
+    {
+      "document": "DGIT(Systems) Notification 3 of 2026",
+      "oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size": 929515,
+      "pointer_path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf"
+    }
+  ],
+  "actions": {
+    "scheduled_run": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42426303152",
+    "latest_ingestion_workflow_run": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42428836880",
+    "latest_run_number": 858,
+    "latest_run_conclusion": "failure",
+    "latest_job_steps": null,
+    "latest_job_log_error": "404 BlobNotFound",
+    "collector_attempts": 0,
+    "runner_source_tests": 0,
+    "public_status": "All Systems Operational; no incidents reported 7-8 November 2026"
+  },
+  "code_changes": {
+    "commits": [
+      "ef6be141d0562e48a4e8f15c3eec478f86aad4ed",
+      "d0737805a96ac117856bc53ecf5b8d34830a6426",
+      "5ec62b6622cc56671b0706d4dce2610ef69213ac",
+      "1abe0a6c15b1b8ba6f690640f5b88b1a007720b2"
+    ],
+    "tests_added": 1,
+    "tests_executed": false,
+    "test_execution_blocker": "GitHub Actions jobs failed before exposing any steps."
+  },
+  "new_verified_pdfs": 0,
+  "actual_new_lfs_bytes": 0,
+  "collector_download_attempts": 0,
+  "historical_coverage_complete": false
+}

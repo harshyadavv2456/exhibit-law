@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2086,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-circular-8-2017-clarification-on-place-of-effective-management-b30d16b4-ac5822efdb91.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No 08 of 2017 F. No. 142/11/2015-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ***** Dated 23rd February, 2017 Subject: Clarification for determination of Place of Effective Management (POEM) of a company, other than an Indian company-reg. The concept of POEM for deciding the residential status of a company, other than an Indian company, w",
+ "provenance": {
+  "bytes": 405520,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-8-2017-clarification-on-place-of-effective-management-b30d16b4",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular-8-2017-clarification-on-place-of-effective-management.pdf/03713d9f-85a7-e64c-b6e2-07103e3a0bbd",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-circular-8-2017-clarification-on-place-of-effective-management-b30d16b4-ac5822efdb91.pdf",
+  "publication_date": "2017",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ac5822efdb91b615bdd2a7032c8ec8302ce7115e44ff8577f509bfbed48e72e9",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular-8-2017-clarification-on-place-of-effective-management.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular-8-2017-clarification-on-place-of-effective-management.pdf/03713d9f-85a7-e64c-b6e2-07103e3a0bbd"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular-8-2017-clarification-on-place-of-effective-management.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2017. 1 of 1 page(s) carry searchable text (2,086 characters). Historical reference copy: not the law in force after its consolidation date."
+}

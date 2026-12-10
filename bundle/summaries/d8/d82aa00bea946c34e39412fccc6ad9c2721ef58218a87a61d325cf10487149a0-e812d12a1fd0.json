@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1973,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/gstcouncil-notification-10-2019-central-tax-d82aa00bea94.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 10/2019-Central Tax New Delhi, the 7th March, 2019 G.S.R (E).- In exercise of the powers conferred by sub-section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereafter referred to as the “sa",
+ "provenance": {
+  "bytes": 82985,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-10-2019-central-tax",
+  "document_type": "notification",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/gstcouncil-notification-10-2019-central-tax-d82aa00bea94.pdf",
+  "publication_date": "2019",
+  "publisher": "GST Council (CBIC notification)",
+  "sha256": "d82aa00bea946c34e39412fccc6ad9c2721ef58218a87a61d325cf10487149a0",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "Notification 10/2019-Central Tax: registration exemption up to ₹40 lakh for suppliers of goods",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification 10/2019-Central Tax: registration exemption up to ₹40 lakh for suppliers of goods. Issued by GST Council (CBIC notification). Published 2019. 1 of 1 page(s) carry searchable text (1,973 characters)."
+}

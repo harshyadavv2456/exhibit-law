@@ -1,0 +1,53 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2941996,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1098,
+  "pages_with_text": 1098,
+  "section_index": {
+   "code": "ITA1961",
+   "expected": 298,
+   "found": 888,
+   "headed": 739,
+   "ok": 1,
+   "path": "documents/official/income-tax/2026/income-tax-act-1961-finance-act-2026-consolidation-ecdd7ea6ef58.pdf",
+   "title": "Income-tax Act, 1961"
+  }
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-act-1961-finance-act-2026-consolidation-ecdd7ea6ef58.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "INCOME-TAX ACT, 1961* [43 OF 1961] [AS AMENDED BY FINANCE ACT, 2026] An Act to consolidate and amend the law relating to income-tax and super-tax B E it enacted by Parliament in the Twelfth Year of the Republic of India as follows : CHAPTER I PRELIMINARY Short title, extent and commencement. 1. (1) This Act may be called the Income-tax Act, 1961. (2) It extends to the whole of India. (3) Save as ",
+ "provenance": {
+  "bytes": 6212350,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-act-1961-finance-act-2026-consolidation",
+  "document_type": "Act consolidation",
+  "effective_date": "Current consolidation marked as amended by Finance Act 2026; verify section-specific commencement and subsequent amendments before use.",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_1961_as_amended_by_fa_act_2026-1-pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Income Tax Department-hosted PDF; first-page indexed text identifies INCOME-TAX ACT, 1961 [43 OF 1961] [AS AMENDED BY FINANCE ACT, 2026], 1,098 pages. This is an additional 1961-Act consolidation, not a substitute for the historical Finance Act 2025 consolidation and not the Income-tax Act, 2025. Preserve as a distinct version and verify actual bytes, PDF signature, first-page identity, byte count and SHA-256 before archiving.",
+  "path": "documents/official/income-tax/2026/income-tax-act-1961-finance-act-2026-consolidation-ecdd7ea6ef58.pdf",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ecdd7ea6ef58415848a0bca8f88854c23f52dcb830e9ce7eb42b4520f30db2fc",
+  "source_page_url": "https://www.incometaxindia.gov.in/",
+  "title": "Income-tax Act, 1961 — as amended by Finance Act, 2026 (official current consolidation; separate from the historical 2025 consolidation)",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_1961_as_amended_by_fa_act_2026-1-pdf"
+ },
+ "schema": 1,
+ "summary": "Act consolidation: Income-tax Act, 1961 — as amended by Finance Act, 2026 (official current consolidation; separate from the historical 2025 consolidation). Issued by Income Tax Department / CBDT, Government of India. Published 2026, effective Current consolidation marked as amended by Finance Act 2026; verify section-specific commencement and subsequent amendments before use.. 1098 of 1098 page(s) carry searchable text (2,941,996 characters). Section index: 888 of 298 expected provisions parsed (ITA1961)."
+}

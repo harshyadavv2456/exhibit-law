@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 65376,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 22,
+  "pages_with_text": 22,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-synthesised-text-of-india-korea-dtaa-26922ec4-1b0961f23bfa.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "SYNTHESISED TEXT OF THE MULTILATERAL CONVENTION TO IMPLEMENT TAX TREATY RELATED MEASURES TO PREVENT BASE EROSION AND PROFIT SHIFTING (MLI) AND THE AGREEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDIA AND THE GOVERNMENT OF THE REPUBLIC OF KOREA FOR THE AVOIDANCE OF DOUBLE TAXATION AND THE PREVENTION OF FISCAL EVASION WITH RESPECT TO TAXES ON INCOME General disclaimer on the Synthesised text do",
+ "provenance": {
+  "bytes": 281966,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-synthesised-text-of-india-korea-dtaa-26922ec4",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/Synthesised-Text-of-India-Korea-DTAA.pdf/6acc1d99-5fa5-ff6b-b4a2-f50e52eb7ed2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-synthesised-text-of-india-korea-dtaa-26922ec4-1b0961f23bfa.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "1b0961f23bfae932a219ac4d619a4e0c7881f0c606a45dda7f7b91c46a72da66",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "Synthesised-Text-of-India-Korea-DTAA.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/Synthesised-Text-of-India-Korea-DTAA.pdf/6acc1d99-5fa5-ff6b-b4a2-f50e52eb7ed2"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: Synthesised-Text-of-India-Korea-DTAA.pdf. Issued by Income Tax Department / CBDT, Government of India. 22 of 22 page(s) carry searchable text (65,376 characters). Historical reference copy: not the law in force after its consolidation date."
+}

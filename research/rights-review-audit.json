@@ -1,0 +1,163 @@
+{
+  "checked_at_utc": "2026-11-01T08:09:28Z",
+  "manifest_snapshot": {
+    "records": 2700,
+    "downloaded": 2699,
+    "pending": 1,
+    "pdf_records": 2689,
+    "declared_pdf_path_bytes": 1806789270,
+    "downloaded_pdf_path_bytes": 1805967402,
+    "total_declared_bytes": 1812055070
+  },
+  "queue_snapshot": {
+    "candidates": 283,
+    "blob_sha": "3ff5c3c75db1318f1dff3d81c39010846ffa7a99"
+  },
+  "sources": {
+    "dgtr": {
+      "manifest_records": 85,
+      "queue_candidates": 62,
+      "status": "prior_email_permission_required_before_reproduction",
+      "policy_url": "https://dgtr.gov.in/en/website-policy",
+      "affected_manifest_ids": [
+        "dgtr-final-findings-seamless-tubes-ssr-04-2026-2026-10-23",
+        "dgtr-final-findings-axle-trailers-ssr-02-2026-2026-10-22",
+        "dgtr-final-findings-natural-mica-pearl-pigments-ssr-15-2025-2026-10-21",
+        "dgtr-decor-paper-updated-interested-party-list-2026-10-23",
+        "dgtr-isopropyl-alcohol-puc-pcn-extension-2026-10-23",
+        "dgtr-reschedule-oh-notice-23-10-2026-2b131a8e",
+        "dgtr-ff-ncv-pet-film-29-09-2026-6d5ce859",
+        "dgtr-initiation-notification-persulphate-english-6544dc52",
+        "dgtr-initiation-notification-tdi-ssr-english-06c34f00",
+        "dgtr-is-eng-noi-a3e22ab2",
+        "dgtr-notice-oral-hearing-decor-paper-ssr-604f9696",
+        "dgtr-rescheduled-oh-notice-2-625b4d77",
+        "dgtr-uncoated-noi-eng-31a4bdaf",
+        "dgtr-updation-of-e-mail-id-acetone-d16e404c",
+        "dgtr-updation-of-e-mail-id-hexamine-13fc38bd",
+        "dgtr-updation-of-email-ids-225fb28d",
+        "dgtr-interesed-20parties-20list-20phthalic-20anhydride-ae3b7d7b",
+        "dgtr-interesed-20parties-20list-20acetone-20-281-29-9aad80b6",
+        "dgtr-interesed-20parties-20list-20cgp-20ad-20-28oi-29-023a7cc5",
+        "dgtr-interesed-20parties-20list-20cgp-20ssr-13f55733",
+        "dgtr-interested-20parties-20list-20cgp-20cvd-0133872d",
+        "dgtr-updated-20interesed-20parties-20list-20hexamine-a32af41f",
+        "dgtr-third-20extension-20of-20qr-20acetone-6a4b0e84",
+        "dgtr-second-20extension-20of-20qr-20acetone-20-d307b78b",
+        "dgtr-second-20extension-20of-20qr-20cgp-20ad-7fd8a652",
+        "dgtr-second-20extension-20of-20qr-20cgp-20cvd-616f0d46",
+        "dgtr-second-20extension-20of-20qr-20cgp-20ssr-20-71557dc5",
+        "dgtr-second-20extension-20of-20qr-20hexamine-20-28draft-20notification-29-20-281-c28dd9f1",
+        "dgtr-extension-20of-20qr-20acetone-20-20c7ce2d",
+        "dgtr-extension-20of-20qr-20cgp-20ad-f9e6741e",
+        "dgtr-extension-20of-20qr-20cgp-20cvd-cf079acd",
+        "dgtr-extension-20of-20qr-20cgp-20ssr-4be29877",
+        "dgtr-extension-20of-20qr-20hexamine-0f5337a3",
+        "dgtr-extension-20of-20qr-20pa-20oi-af178ff5",
+        "dgtr-acetone-20-20puc-pcn-20notification-e6e659f1",
+        "dgtr-calcined-20gypsum-20powder-20ad-20-20puc-pcn-20notification-2abb23b0",
+        "dgtr-calcined-20gypsum-20powder-20cvd-20-20puc-pcn-20notification-b9b800fa",
+        "dgtr-calcined-20gypsum-20powder-20ssr-20-20puc-pcn-20notification-15be13e5",
+        "dgtr-pa-20ad-20oi-20-20puc-pcn-20notification-003a09b7",
+        "dgtr-cgp-cvd-20eng-0001-20-281-29-f85381ca",
+        "dgtr-cgp-ssr-initiation-20notification-20english-bab29753",
+        "dgtr-initiation-20notification-20-english-093b8324",
+        "dgtr-pty-20english-20initiation-0d104b05",
+        "dgtr-final-20finding-20ncv-6-e6ccf70b",
+        "dgtr-list-20of-20registered-20interested-20parties-20and-20sharing-20of-20non-co-c7049354",
+        "dgtr-initiation-20notification-ssr-9f120c15",
+        "dgtr-list-20of-20registered-20interested-20parties-5-6e8bfa8d",
+        "dgtr-2nd-20extension-20of-20time-20for-20filing-20questionnaire-20responses123-def56bba",
+        "dgtr-gypsum-20extension-20letter-20-281-29-d86523fc",
+        "dgtr-initiation-20notification-4-e6712478",
+        "dgtr-reschedule-20oh-20notice-2019-10-2026-820838e6",
+        "dgtr-oh-notice-pty-c0eaadc9",
+        "dgtr-notice-20for-20extension-20of-20timeline-20decorpaper-4554c03b",
+        "dgtr-decor-20paper-20-20puc-20pcn-20notification-10a0b942",
+        "dgtr-notice-46ed8618",
+        "dgtr-issue-20of-20ds-20-285-29-6416e7b6",
+        "dgtr-eqr-20extension-9ba767ee",
+        "dgtr-decor-20paper-20ncv-20eng-175c7bf8",
+        "dgtr-list-20of-20registered-20interested-20parties-20in-20the-20anti-9b01f834",
+        "dgtr-dfa-3365773-extension-puc-pcn-clavulanic-acid-9d24709b",
+        "dgtr-updation-of-email-ids-1-e3727a9b",
+        "dgtr-initiation-clavulanic-acid-english-0f08b887",
+        "dgtr-intiation-notification-dcc-english-78108707",
+        "dgtr-decor-paper-statutory-deadline-extension-2026-10-15",
+        "dgtr-corrigendum-copper-data-cables-2026-10-21",
+        "dgtr-extension-counterbalance-forklifts-puc-pcn-comments-2026-10-21",
+        "dgtr-initiation-pentaerythritol-russian-federation-2026-09-25",
+        "dgtr-extension-6-apa-puc-pcn-ad-oi-059-2026-2026-10-16",
+        "dgtr-extension-cvd-internally-grooved-copper-tubes-cvd-oi-009-2026-2026-10-16",
+        "dgtr-extension-t-shaped-guide-rails-ad-oi-046-2026-2026-10-16",
+        "dgtr-extension-tackifier-resin-puc-pcn-ad-oi-049-2026-2026-10-16",
+        "dgtr-questionnaire-exporters-cpvc-anti-circumvention-ad-ac-006-2026-2026-10-16",
+        "dgtr-questionnaire-importers-cpvc-anti-circumvention-ad-ac-006-2026-2026-10-16",
+        "dgtr-forklift-eng-noi-046f79a5",
+        "dgtr-initiation-caprolactam-ad-oi-052-2026-2026-09-29",
+        "dgtr-corrigendum-cpvc-anti-circumvention-ad-ac-006-2026-2026-09-17",
+        "dgtr-initiation-cpvc-anti-circumvention-ad-ac-006-2026-2026-09-16",
+        "dgtr-interested-party-list-cyanuric-chloride-2026-09-29",
+        "dgtr-final-findings-insoluble-sulphur-anti-absorption-2026-09-18",
+        "dgtr-ncv-english-1-331149ca",
+        "dgtr-glycine-puc-pcn-methodology-2026-10-27-f-6-41-2026",
+        "dgtr-glycine-extension-956bd5a6",
+        "dgtr-updation-of-e-mail-id-phthalic-anhydride-oi-e876368a",
+        "dgtr-amoxycillin-eiq-extension-notification-b27db4e5",
+        "dgtr-amoxycillin-puc-pcn-notification-36d80914"
+      ]
+    },
+    "gst_council": {
+      "manifest_records": 636,
+      "queue_candidates": 9,
+      "status": "prior_email_permission_required_before_reproduction",
+      "policy_url": "https://www.gstcouncil.gov.in/copyright-policy"
+    },
+    "eccs_courier": {
+      "manifest_records": 28,
+      "queue_candidates": 10,
+      "status": "prior_email_permission_required_before_reproduction",
+      "policy_url": "https://courier.cbic.gov.in/website-policy.jsp"
+    },
+    "setu": {
+      "queue_candidates": 5,
+      "status": "terms_review_pending",
+      "policy_url": "https://setu.dgtr.gov.in/Notifications"
+    },
+    "income_tax_efiling": {
+      "manifest_records": 143,
+      "queue_candidates": 1,
+      "status": "public_reproduction_licence_subject_to_third_party_exclusion",
+      "policy_url": "https://www.incometax.gov.in/iec/foportal/using-the-portal/webSitePolicies"
+    },
+    "income_tax_india": {
+      "manifest_records": 523,
+      "queue_candidates": 48,
+      "status": "terms_review_pending",
+      "policy_url": "https://www.incometaxindia.gov.in/"
+    },
+    "cbic_gst": {
+      "manifest_records": 673,
+      "queue_candidates": 7,
+      "status": "direct_linking_allowed_reproduction_licence_not_identified",
+      "policy_url": "https://cbic-gst.gov.in/"
+    },
+    "cbic_tax_information": {
+      "queue_candidates": 53,
+      "status": "terms_review_pending_and_tls_cooldown",
+      "policy_url": "https://taxinformation.cbic.gov.in/"
+    },
+    "india_code": {
+      "queue_candidates": 2,
+      "status": "terms_review_pending",
+      "policy_url": "https://www.indiacode.nic.in/"
+    },
+    "egazette": {
+      "manifest_records": 525,
+      "queue_candidates": 14,
+      "status": "official_gazette_exception_subject_to_act_exclusion",
+      "policy_url": "https://egazette.gov.in/"
+    }
+  },
+  "note": "Metadata-only audit. Does not change downloaded status, media verification, bytes, SHA-256 or LFS pointers."
+}

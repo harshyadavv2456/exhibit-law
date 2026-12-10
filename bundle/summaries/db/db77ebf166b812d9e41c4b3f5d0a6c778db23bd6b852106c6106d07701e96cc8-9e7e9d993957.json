@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4275,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-134-135-9f0661f8-db77ebf166b8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 134 & 135 (Earlier Form No. 49B) Page 1 of 3 Form Nos. 134 & 135: Forms for allotment of TAN Form No. Applicant Type Reference Rule/Section 134 Government Rule 216, Sec. 397 135 Non-Government Rule 216, Sec. 397 Purpose: To obtain a unique Tax Deduction and Collection Account Number (TAN). Who should File: Anyone who is required to deduct or collect tax at source (TDS/TCS), file TDS/ TCS ",
+ "provenance": {
+  "bytes": 467063,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-134-135-9f0661f8",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-134-135",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-134-135-9f0661f8-db77ebf166b8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "db77ebf166b812d9e41c4b3f5d0a6c778db23bd6b852106c6106d07701e96cc8",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "134 49B(1) Form for application for allotment of Tax Deduction and Collection Account Number [TAN] under section 397 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-134-135"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 134 49B(1) Form for application for allotment of Tax Deduction and Collection Account Number [TAN] under section 397 click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,275 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1976,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-central-board-direct-taxes-signs-three-more-advance-pricing-agreements-4-1-f3482-6f7954e4dd14.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 4th January, 2017. Press Release Central Board of Direct Taxes Signs Three More Advance Pricing Agreements The Central Board of Direct Taxes (CBDT) has started the year 2017 by entering into three unilateral Advance Pricing Agreements (APAs) today. The APA Scheme was introduced in the Income -tax",
+ "provenance": {
+  "bytes": 66438,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-central-board-direct-taxes-signs-three-more-advance-pricing-agreements-4-1-f3482805",
+  "document_type": "guidance (international taxation)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Central-Board-Direct-Taxes-Signs-Three-More-Advance-Pricing-Agreements-4-1-2017.pdf/a4b2565d-dd33-d324-70dd-104bdd27bac1",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-central-board-direct-taxes-signs-three-more-advance-pricing-agreements-4-1-f3482-6f7954e4dd14.pdf",
+  "publication_date": "2017-01-04",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6f7954e4dd1450b626ceed9e3340bc932606685285d200e06d50ae6fdd42a28c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Central-Board-Direct-Taxes-Signs-Three-More-Advance-Pricing-Agreements-4-1-2017.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Central-Board-Direct-Taxes-Signs-Three-More-Advance-Pricing-Agreements-4-1-2017.pdf/a4b2565d-dd33-d324-70dd-104bdd27bac1"
+ },
+ "schema": 1,
+ "summary": "Guidance (international taxation): Central-Board-Direct-Taxes-Signs-Three-More-Advance-Pricing-Agreements-4-1-2017.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2017-01-04. 1 of 1 page(s) carry searchable text (1,976 characters). Historical reference copy: not the law in force after its consolidation date."
+}

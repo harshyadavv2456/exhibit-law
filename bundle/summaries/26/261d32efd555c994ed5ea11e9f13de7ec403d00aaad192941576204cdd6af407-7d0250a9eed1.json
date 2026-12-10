@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3572,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-13-faqs-f2afdd43-261d32efd555.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM 13- Frequently Asked Questions (FAQs) Form of Audit Report under Section 45(2) read with RULE 29 of the Income- tax Rules, 2026 Name of form as per I.T. Rules, 1962 Form 3CLA Name of form as per I.T. Rules, 2026 FORM 13 Corresponding section of I.T. Act, 1961 Section 35 Corresponding section of I.T. Act, 2025 Section 45(2) Corresponding Rule of I.T. Rules, 1962 6 Corresponding Rule of I.T. Ru",
+ "provenance": {
+  "bytes": 246841,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-13-faqs-f2afdd43",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-13-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-13-faqs-f2afdd43-261d32efd555.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "261d32efd555c994ed5ea11e9f13de7ec403d00aaad192941576204cdd6af407",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "13 3CLA Report from an accountant to be furnished under Section 45(2) relating to in-house scientific research and development facilityy click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-13-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 13 3CLA Report from an accountant to be furnished under Section 45(2) relating to in-house scientific research and development facilityy click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,572 characters). Historical reference copy: not the law in force after its consolidation date."
+}

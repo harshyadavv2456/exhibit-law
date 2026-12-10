@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17305,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-12-31",
+  "kind": "Circular",
+  "note": "issued 2018-12-31",
+  "number": "80/54/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-80-54-2018-86365407a748.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 80/54 /2018-GST F. No.354/432/2018-TRU Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi Dated 31st December, 2018 To, Principal Chief Commissioners/ Principal Directors General, Chief Commissioners/ Directors General, Principal Commissioners/ Commissioners of Central Excise & Central Tax Madam/ Sir, Subject: Clarification r",
+ "provenance": {
+  "bytes": 360568,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-80-54-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-80.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-80-54-2018-86365407a748.pdf",
+  "publication_date": "2018-12-31",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "86365407a7480523cc25104100236c23502ff05409a1dc8c18a526493ed64c97",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 80/54/2018-GST dated 2018-12-31 — Clarification regarding GST rates & classification (goods)",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-80.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 80/54/2018-GST dated 2018-12-31 — Clarification regarding GST rates & classification (goods). Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-12-31. 12 of 12 page(s) carry searchable text (17,305 characters). Registered as Circular 80/54/2018-GST dated 2018-12-31; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

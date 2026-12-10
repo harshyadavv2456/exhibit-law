@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 743,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-12-21",
+  "kind": "Notification",
+  "note": "issued 2021-12-21",
+  "number": "38/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-38-central-tax-hindi-2021-b4bdac51-b2e565ec4884.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजप+, असाधारण, भाग 2, खंड 3, उपखंड (i) म< =काशनाथA] भारत सरकार िवE मं+ालय (राजHव िवभाग) क े IJीय अ=LयM कर और सीमा शुPक बोडA अिधसूचना संUया 38/2021-क े IJीय कर नई \\दPली, तारीख 21 \\दसंबर , 2021 सा.का.िन........(अ).— क े IJीय सरकार, क े IJीय माल और सेवा कर (आठवां संशोधन) िनयम, 2021 के िनयम 1 के उ प-िनयम 2 क े अनुसरण म< संUया 35/2021-क े IJीय कर, जो संUयांक सा.का.िन. 659(अ), तारीख 24 िसतंबर",
+ "provenance": {
+  "bytes": 34783,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-38-central-tax-hindi-2021-b4bdac51",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-38-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-38-central-tax-hindi-2021-b4bdac51-b2e565ec4884.pdf",
+  "publication_date": "2021-12-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b2e565ec4884ae181a8af8c0023010478db0b7995ba423c101e6e54392717bd5",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "38/2021-Central Tax dated 21.12.2021 View (214 KB) View (339 KB) Seeks to bring sub-rule (2) and sub-rule (3), clause (i) of sub-rule (6) and sub-rule (7) of rule 2 of the CGST (Eighth Amendment) Rules, 2021 into force w.e.f. 01.01.2022.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-38-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 38/2021-Central Tax dated 21.12.2021 View (214 KB) View (339 KB) Seeks to bring sub-rule (2) and sub-rule (3), clause (i) of sub-rule (6) and sub-rule (7) of rule 2 of the CGST (Eighth Amendment) Rules, 2021 into force w.e.f. 01.01.2022.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-12-21. 1 of 1 page(s) carry searchable text (743 characters). Registered as Notification 38/2021-Central Tax dated 2021-12-21; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

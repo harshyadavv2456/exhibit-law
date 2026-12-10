@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3891,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-90-faqs-c8d25795-f87f883a7540.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 090 – Frequently Asked Questions Form 090 – Form for intimating non availability of information undersection 258(2)(a) of, Income Tax Act, 2025 Name of form as per I.T. Rules, 1962 Form 090 Name of form as per I.T. Rules, 2026 FN090 Corresponding section of I.T. Act, 1961 138(1)(b) Corresponding section of I.T. Act, 2025 258(2)(a) Corresponding Rule of I.T. Rules, 1962 113 Corresponding Rule ",
+ "provenance": {
+  "bytes": 389567,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-90-faqs-c8d25795",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-90-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-90-faqs-c8d25795-f87f883a7540.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f87f883a75406cc23cef21b47184975d8f1c4ab2630a30bcd4319d0bbe6ec370",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "90 48 Refusal to supply information under section 258(2)(a) of the Act. click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-90-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 90 48 Refusal to supply information under section 258(2)(a) of the Act. click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,891 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1661,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-08-22",
+  "kind": "Notification",
+  "note": "issued 2017-08-22",
+  "number": "22/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification22-cgst-72d754d9-a88fa1ddd3df.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 22/2017- Central Tax (Rate) New Delhi, the 22nd August, 2017 GSR......(E).- In exercise of the powers conferred by sub-section (3) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central Governm",
+ "provenance": {
+  "bytes": 259031,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification22-cgst-72d754d9",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification22-CGST.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification22-cgst-72d754d9-a88fa1ddd3df.pdf",
+  "publication_date": "2017-08-22",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "a88fa1ddd3dfc1ef6eb06d51c691aea0ac83f1eb6fe822ddf97d3812bbd916cb",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "22/2017-Central Tax (Rate) ,dt. 22-08-2017 View (253 KB) देखें (236 KB) Seeks to amend notification No. 13/2017-CT(R) to amend RCM provisions for GTA and to insert explanation for LLP.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification22-CGST.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 22/2017-Central Tax (Rate) ,dt. 22-08-2017 View (253 KB) देखें (236 KB) Seeks to amend notification No. 13/2017-CT(R) to amend RCM provisions for GTA and to insert explanation for LLP.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-08-22. 1 of 1 page(s) carry searchable text (1,661 characters). Registered as Notification 22/2017-Central Tax (Rate) dated 2017-08-22; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

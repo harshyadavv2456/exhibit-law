@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2564,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-signing-advance-pricing-agreements-06-08-2015-e3754db8-0af5e12d5071.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes PRESS RELEASE New Delhi, 6th August, 2015 Sub: Signing Advance Pricing Agreements (APAs) - regarding As a part of a major initiative to usher in certainty in taxation, the Central Board of Direct Taxes (CBDT) entered into two unilateral Advance Pri cing Agreements (APAs) on 3 August, 2015 with two Multi- Na",
+ "provenance": {
+  "bytes": 24664,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-signing-advance-pricing-agreements-06-08-2015-e3754db8",
+  "document_type": "guidance (international taxation)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Signing-Advance-Pricing-Agreements-06-08-2015.pdf/12a02b4f-e5b7-ee44-1a0b-b01e3df03f28",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-signing-advance-pricing-agreements-06-08-2015-e3754db8-0af5e12d5071.pdf",
+  "publication_date": "2015-08-06",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0af5e12d5071a68e70d9140a56c53147676e788bc882eb0ccd1255a3881b0523",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Signing-Advance-Pricing-Agreements-06-08-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Signing-Advance-Pricing-Agreements-06-08-2015.pdf/12a02b4f-e5b7-ee44-1a0b-b01e3df03f28"
+ },
+ "schema": 1,
+ "summary": "Guidance (international taxation): Signing-Advance-Pricing-Agreements-06-08-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015-08-06. 1 of 1 page(s) carry searchable text (2,564 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2693,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-113-114-faqs-830e989d-925e26dcd127.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 113 & 114– Frequently Asked Questions Statement or Correction statement and certificate of donation under section 354(1) of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 10BD 10BE Name of form as per I.T. Rules, 2026 FN 113 FN 114 Corresponding section of I.T. Act, 1961 clause (viii) and clause (ix) of sub-section (5) of section 80G or under sub- section (1A) of section 35 Cor",
+ "provenance": {
+  "bytes": 256199,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-113-114-faqs-830e989d",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-113-114-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-113-114-faqs-830e989d-925e26dcd127.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "925e26dcd127fdfca1ee61471874c8748baf676ac9afd2c4f2835fbafc0dd954",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "113 10BD Statement or Correction Statement to be filed by Donee under section 354(1) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-113-114-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 113 10BD Statement or Correction Statement to be filed by Donee under section 354(1) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,693 characters). Historical reference copy: not the law in force after its consolidation date."
+}

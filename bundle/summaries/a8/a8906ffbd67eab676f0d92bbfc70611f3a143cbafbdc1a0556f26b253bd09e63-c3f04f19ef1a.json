@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 564,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/1983/incometax-circular-354-1983-965840ac-a8906ffbd67e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular : No. 354 [F. No. 309/58/82-ED], dated 18-3-1983 1. The Madras High Court has, in the case of G.D. Narendra v. CED [1972] 85 ITR 647, held that relief under section 50 in respect of court fee paid, cannot be deni ed solely on the ground that the limitation under section 61 for rectification of esta te duty assessment has expired. Section 50 casts a statutory obligation upon the Controll e",
+ "provenance": {
+  "bytes": 6962,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-354-1983-965840ac",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR_354_1983.pdf/4378e1d3-e335-b8b2-c1b1-8623d70aeba0",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/1983/incometax-circular-354-1983-965840ac-a8906ffbd67e.pdf",
+  "publication_date": "1983",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "a8906ffbd67eab676f0d92bbfc70611f3a143cbafbdc1a0556f26b253bd09e63",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR_354_1983.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULAR_354_1983.pdf/4378e1d3-e335-b8b2-c1b1-8623d70aeba0"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CIRCULAR_354_1983.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 1983. 1 of 1 page(s) carry searchable text (564 characters). Historical reference copy: not the law in force after its consolidation date."
+}

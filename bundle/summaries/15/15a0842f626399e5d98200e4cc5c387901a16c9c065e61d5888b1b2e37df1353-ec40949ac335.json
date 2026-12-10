@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 18454,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-initiation-cpvc-anti-circumvention-ad-ac-006-2026-2026-09-16-15a0842f6263.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "INITIATION NOTIFICATION SETU Case ID: AD/AC/006/2026 DGTR, Department of Commerce, Government of India Page 1 of 7 TO BE PUBLISHED IN THE GAZETTE OF INDIA, Extraordinary, Part I, Section 1 File No. 7/29/2026-DGTR Government of India Department of Commerce Ministry of Commerce & Industry Directorate General of Trade Remedies **** IV Floor, Jeevan Tara Building, Parliament Street, New Delhi Dated: 1",
+ "provenance": {
+  "bytes": 255412,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-initiation-cpvc-anti-circumvention-ad-ac-006-2026-2026-09-16",
+  "document_type": "DGTR anti-circumvention initiation notification",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-09/Initiation_CPVC_English_0.pdf",
+  "path": "documents/official/official-law/2026/dgtr-initiation-cpvc-anti-circumvention-ad-ac-006-2026-2026-09-16-15a0842f6263.pdf",
+  "publication_date": "2026-09-16",
+  "sha256": "15a0842f626399e5d98200e4cc5c387901a16c9c065e61d5888b1b2e37df1353",
+  "title": "Initiation Notification — CPVC anti-circumvention investigation concerning exports via Malaysia, Japan and Thailand",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-09/Initiation_CPVC_English_0.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR anti-circumvention initiation notification: Initiation Notification — CPVC anti-circumvention investigation concerning exports via Malaysia, Japan and Thailand. Published 2026-09-16. 7 of 7 page(s) carry searchable text (18,454 characters)."
+}

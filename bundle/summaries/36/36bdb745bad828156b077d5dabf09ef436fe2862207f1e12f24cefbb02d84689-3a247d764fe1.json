@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5311,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-eccs-duty-refund-module-advisory-5eaa1a4f-36bdb745bad8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Date: 30th July, 2026 Advisory No. 09/SYS/WZU/2026 Subject: Pan-India Roll-out of Refund Module in Express Cargo Clearance System (ECCS) – reg. Board has decided to automate the filing and processing of refund application pertaining to Courier Imports through the Express Cargo Clearance System (“ECCS”). Accordingly, Board has issued Circular No. 34/2026-Customs dated 30.07.2026 to implement it. Ke",
+ "provenance": {
+  "bytes": 363300,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-eccs-duty-refund-module-advisory-5eaa1a4f",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/ECCS%20Duty%20Refund%20Module%20Advisory.pdf",
+  "path": "documents/official/official-law/2026/cbic-eccs-duty-refund-module-advisory-5eaa1a4f-36bdb745bad8.pdf",
+  "publication_date": "2026-07-30",
+  "sha256": "36bdb745bad828156b077d5dabf09ef436fe2862207f1e12f24cefbb02d84689",
+  "title": "3 09/SYS/WZU/2026 30.07.2026 2026 Pan-India Roll-out of Refund Module in Express Cargo Clearance System (ECCS) - reg. View",
+  "url": "https://courier.cbic.gov.in/advisory/2026/ECCS Duty Refund Module Advisory.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 3 09/SYS/WZU/2026 30.07.2026 2026 Pan-India Roll-out of Refund Module in Express Cargo Clearance System (ECCS) - reg. View. Published 2026-07-30. 3 of 3 page(s) carry searchable text (5,311 characters)."
+}

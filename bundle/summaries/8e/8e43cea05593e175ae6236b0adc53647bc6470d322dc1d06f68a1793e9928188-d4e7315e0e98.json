@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4401,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-glycine-puc-pcn-methodology-2026-10-27-f-6-41-2026-8e43cea05593.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 6/41/2026-DGTR Government of India Department of Commerce Ministry of Commerce & Industry (Directorate General of Trade Remedies) ***** 4th Floor, Jeevan Tara Building [ADDRESS-1] Date: 27th October, 2026 To, All interested parties Subject: PUC/PCN methodology in the anti-dumping investigation concerning imports of “Glycine originating in or exported from China PR”. This has reference to th",
+ "provenance": {
+  "bytes": 415937,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-glycine-puc-pcn-methodology-2026-10-27-f-6-41-2026",
+  "document_type": "Official DGTR procedural clarification on product under consideration (PUC) / product control number (PCN) methodology in an anti-dumping investigation; not a duty-imposition or final-findings instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/PUC%20PCN%20notificatiion%20Glycine%20ADD.pdf",
+  "path": "documents/official/official-law/2026/dgtr-glycine-puc-pcn-methodology-2026-10-27-f-6-41-2026-8e43cea05593.pdf",
+  "publication_date": "2026-10-27",
+  "sha256": "8e43cea05593e175ae6236b0adc53647bc6470d322dc1d06f68a1793e9928188",
+  "title": "PUC/PCN methodology clarification — anti-dumping investigation on Glycine originating in or exported from China PR (F. No. 6/41/2026-DGTR; 27 October 2026)",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/PUC%20PCN%20notificatiion%20Glycine%20ADD.pdf"
+ },
+ "schema": 1,
+ "summary": "Official DGTR procedural clarification on product under consideration (PUC) / product control number (PCN) methodology in an anti-dumping investigation; not a duty-imposition or final-findings instrument: PUC/PCN methodology clarification — anti-dumping investigation on Glycine originating in or exported from China PR (F. No. 6/41/2026-DGTR; 27 October 2026). Published 2026-10-27. 2 of 2 page(s) carry searchable text (4,401 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 463360,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 220,
+  "pages_with_text": 218,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/finance-bill-2023-as-introduced-indiabudget-2023-24-6184718c69bc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 17 OF 2023 THE FINANCE BILL, 2023 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 2855810,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-bill-2023-as-introduced-indiabudget-2023-24",
+  "document_type": "Bill",
+  "final_url": "https://www.indiabudget.gov.in/budget2023-24/doc/Finance_Bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "BILL as introduced. Not enacted law; see the corresponding enacted Finance Act.",
+  "path": "documents/official/income-tax/2023/finance-bill-2023-as-introduced-indiabudget-2023-24-6184718c69bc.pdf",
+  "publication_date": "2023",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "6184718c69bc211dd572413262a7ee6c151f6f7533ed58041f78d061b4b219f3",
+  "title": "Finance Bill, 2023 (Bill No. 17 of 2023) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2023-24/doc/Finance_Bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill: Finance Bill, 2023 (Bill No. 17 of 2023) as introduced in Lok Sabha. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2023. 218 of 220 page(s) carry searchable text (463,360 characters)."
+}

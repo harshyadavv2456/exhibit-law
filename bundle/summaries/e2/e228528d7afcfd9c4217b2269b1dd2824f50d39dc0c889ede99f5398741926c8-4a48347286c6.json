@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 32637,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/notification-97-2026-block-assessment-form-e228528d7afc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण् ड 3(i)] भारत का रािपत्र : असाधारण 17 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 24th July, 2026 G.S.R. 656(E).—In exercise of the powers conferred by section 294 read with section 533 of the Income -tax Act, 2025 (30 of 2025), the Central Board of Direct Taxes hereby makes the following rules further to amend the Income-tax R",
+ "provenance": {
+  "bytes": 1476388,
+  "collection_permission": "public_official_document",
+  "document_id": "notification-97-2026-block-assessment-form",
+  "document_type": "Notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-97-2026-pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official notification amending Income-tax Rules, 2026 relating to block assessment return form and notes.",
+  "path": "documents/official/income-tax/2026/notification-97-2026-block-assessment-form-e228528d7afc.pdf",
+  "publication_date": "2026-07-25",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "e228528d7afcfd9c4217b2269b1dd2824f50d39dc0c889ede99f5398741926c8",
+  "source_page_url": "https://www.incometaxindia.gov.in/notifications",
+  "title": "Notification No. 97/2026 — Income-tax Rules amendment for block assessment return",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-97-2026-pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification No. 97/2026 — Income-tax Rules amendment for block assessment return. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2026-07-25. 13 of 13 page(s) carry searchable text (32,637 characters)."
+}

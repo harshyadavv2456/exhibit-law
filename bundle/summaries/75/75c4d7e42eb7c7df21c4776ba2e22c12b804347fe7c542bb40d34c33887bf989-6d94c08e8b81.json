@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4448,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/forms/income-tax/schema-change-docs/2026/efiling-cbdt-e-filing-form-29b-schema-change-document-v1-5-0-75c4d7e42eb7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_Form29B_Schema_Changes V1.5 • Page | 1 Central Board of Direct Taxes, e-Filing Project Form 29B - Schema Change Document Version 1.5 31st March 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 240603,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-cbdt-e-filing-form-29b-schema-change-document-v1-5-0",
+  "document_type": "form-schema-documentation",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/CBDT_e-Filing_Form%2029B_Schema_Change_Document_V1.5_0.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official e-filing technical documentation for return/form preparation (AY 2026-27 unless stated). Not law; governs portal validation/schema.",
+  "path": "documents/official/forms/income-tax/schema-change-docs/2026/efiling-cbdt-e-filing-form-29b-schema-change-document-v1-5-0-75c4d7e42eb7.pdf",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department e-Filing portal (incometax.gov.in), CBDT",
+  "sha256": "75c4d7e42eb7c7df21c4776ba2e22c12b804347fe7c542bb40d34c33887bf989",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+  "title": "CBDT e-Filing schema change document: CBDT_e-Filing_Form_29B_Schema_Change_Document_V1.5_0.pdf",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/CBDT_e-Filing_Form%2029B_Schema_Change_Document_V1.5_0.pdf"
+ },
+ "schema": 1,
+ "summary": "Form-schema-documentation: CBDT e-Filing schema change document: CBDT_e-Filing_Form_29B_Schema_Change_Document_V1.5_0.pdf. Issued by Income Tax Department e-Filing portal (incometax.gov.in), CBDT. Published 2026. 4 of 4 page(s) carry searchable text (4,448 characters)."
+}

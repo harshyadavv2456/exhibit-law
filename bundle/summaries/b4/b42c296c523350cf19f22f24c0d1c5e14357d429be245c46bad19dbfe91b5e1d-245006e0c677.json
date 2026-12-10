@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1435,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-10-09",
+  "kind": "Notification",
+  "note": "issued 2019-10-09",
+  "number": "47/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-47-central-tax-english-2019-d4177a6e-b42c296c5233.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs Notification No. 47/2019 – Central Tax New Delhi, the 9th October, 2019 G.S.R......(E).— In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 201",
+ "provenance": {
+  "bytes": 203760,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-47-central-tax-english-2019-d4177a6e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-47-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-47-central-tax-english-2019-d4177a6e-b42c296c5233.pdf",
+  "publication_date": "2019-10-09",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b42c296c523350cf19f22f24c0d1c5e14357d429be245c46bad19dbfe91b5e1d",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "47/2019-Central Tax ,dt. 09-10-2019 View (198 KB) View (124 KB) Seeks to make filing of annual return under section 44 (1) of CGST Act for F.Y. 2017-18 and 2018-19 optional for small taxpayers whose aggregate turnover is less than Rs 2 crores and who have not filed the said return before the due date.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-47-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 47/2019-Central Tax ,dt. 09-10-2019 View (198 KB) View (124 KB) Seeks to make filing of annual return under section 44 (1) of CGST Act for F.Y. 2017-18 and 2018-19 optional for small taxpayers whose aggregate turnover is less than Rs 2 crores and who have not filed the said return before the due date.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-10-09. 1 of 1 page(s) carry searchable text (1,435 characters). Registered as Notification 47/2019-Central Tax dated 2019-10-09; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

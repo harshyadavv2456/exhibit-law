@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3944,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular25-2015-bb38eac0-b86d2aeb5291.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 25/2015 F.No.279/Mise./140/2015/ITJ Government of India Ministry of Finance Central Board of Direct Taxes New Delhi, 31\" December, 2015 Subject: provisions of the Income Tax Act, 1961 but tax levied under MAT provisions u/s Penalty u/s 271(1)(c) wherein additions/disallowances made under normal 115JB/115JC, for cases prior to A.Y. 2016-17-reg.- Section 115JB of the Act is a special pr",
+ "provenance": {
+  "bytes": 2302333,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular25-2015-bb38eac0",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular25_2015.pdf/a011ea11-c6a6-45e9-ec22-6ade08c6a1b0",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular25-2015-bb38eac0-b86d2aeb5291.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b86d2aeb52917d76bbd1f5ebf76f0e3e735bea34bf1e65177d4647b5f3fc8f78",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular25_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular25_2015.pdf/a011ea11-c6a6-45e9-ec22-6ade08c6a1b0"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular25_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,944 characters). Historical reference copy: not the law in force after its consolidation date."
+}

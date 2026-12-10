@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 158696,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 78,
+  "pages_with_text": 77,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/memorandum-explaining-finance-bill-2025-2025-26-7b8a4661e97f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MEMORANDUM EXPLAINING THE PROVISIONS IN THE FINANCE BILL, 2025 (Clauses referred to are clauses in the Bill) ºÉiªÉàÉä´É VÉªÉiÉä GOVERNMENT OF INDIA",
+ "provenance": {
+  "bytes": 3392830,
+  "collection_permission": "public_official_document",
+  "document_id": "memorandum-explaining-finance-bill-2025-2025-26",
+  "document_type": "Memorandum explaining Finance Bill provisions",
+  "final_url": "https://www.indiabudget.gov.in/budget2025-26/doc/memo.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory memorandum for the Bill as introduced; not law. Provisions may have changed at enactment.",
+  "path": "documents/official/income-tax/2025/memorandum-explaining-finance-bill-2025-2025-26-7b8a4661e97f.pdf",
+  "publication_date": "2025",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "7b8a4661e97fb9ff42c860419749ca7176fc1ea52fd26ba72c25b34b9ba0fcdd",
+  "title": "Memorandum explaining the provisions in the Finance Bill, 2025",
+  "url": "https://www.indiabudget.gov.in/budget2025-26/doc/memo.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions: Memorandum explaining the provisions in the Finance Bill, 2025. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2025. 77 of 78 page(s) carry searchable text (158,696 characters)."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 26003,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 11,
+  "pages_with_text": 11,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 11 Circular No. 26/26/2017-GST F. No. 349/164/2017/-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, Dated the 29th December , 2017 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/ Director Generals (All) Sub",
+ "provenance": {
+  "bytes": 391786,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-7c2acd1e26a8b0ff",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/26of2017-Circular.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/f4556f9c1599/7c2acd1e26a8b0ff_26of2017-Circular.pdf",
+  "sha256": "7c2acd1e26a8b0ffa6f0fc9c523893887b5fc27031980db1e2243446291bf8d5",
+  "title": "26of2017-Circular",
+  "url": "https://cbic-gst.gov.in/pdf/26of2017-Circular.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: 26of2017-Circular. 11 of 11 page(s) carry searchable text (26,003 characters)."
+}

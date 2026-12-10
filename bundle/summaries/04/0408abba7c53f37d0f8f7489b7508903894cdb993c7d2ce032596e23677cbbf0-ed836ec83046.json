@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3517,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 68/42/2018-GST 1 F. No. 354/360/2018-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** Room No. 146G, North Block, New Delhi, 5th October 2018 To, The Principal Chief Commissioner s/Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Notific",
+ "provenance": {
+  "bytes": 293113,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-0408abba7c53f37d",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-No-68.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/13b57644df95/0408abba7c53f37d_Circular-No-68.pdf",
+  "sha256": "0408abba7c53f37d0f8f7489b7508903894cdb993c7d2ce032596e23677cbbf0",
+  "title": "Circular-No-68",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-No-68.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-No-68. 2 of 2 page(s) carry searchable text (3,517 characters)."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1033,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-updation-of-email-ids-1-e3727a9b-7f01a2326620.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 06/10/2026-DGTR Government of India Ministry of Commerce & Industry Directorate General of Trade Remedies Department of Commerce 4th Floor, Jeevan Tara Building, 5, Parliament Street, New Delhi Dated: 22nd October 2026 To, All Interested Parties, Subject: Updation of E-mail ID for future communication with the Designated Authority in the Anti -dumping investigation concerning imports of “Ca",
+ "provenance": {
+  "bytes": 162368,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-updation-of-email-ids-1-e3727a9b",
+  "document_type": "DGTR procedural notice updating case contact details; not a duty-imposition notification",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/Updation%20of%20Email%20IDs%20(1).pdf",
+  "path": "documents/official/official-law/2026/dgtr-updation-of-email-ids-1-e3727a9b-7f01a2326620.pdf",
+  "publication_date": "2026-10-22",
+  "sha256": "7f01a23266204c5cf45707cd0dd82e0fb36fc4b4231e3696faceb4405e2c3bc6",
+  "title": "22 Oct 2026 Anti-dumping investigation concerning imports of “Calcined Gypsum Powder” Originating in or exported from Egypt. Updation of E-mail ID Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Download Updation of Email IDs (1).pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/Updation of Email IDs (1).pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR procedural notice updating case contact details; not a duty-imposition notification: 22 Oct 2026 Anti-dumping investigation concerning imports of “Calcined Gypsum Powder” Originating in or exported from Egypt. Updation of E-mail ID Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Download Updation of Email IDs (1).pdf. Published 2026-10-22. 1 of 1 page(s) carry searchable text (1,033 characters)."
+}

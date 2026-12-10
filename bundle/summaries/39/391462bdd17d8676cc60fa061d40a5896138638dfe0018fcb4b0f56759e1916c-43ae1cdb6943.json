@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2112,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular18-2015-cef829ca-391462bdd17d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": ", , CIRCULAR NO. 18/2015 F.N 0.2 79/Misc./140/20 IS/IT J Govern ment of India Ministry of Finance Directorate of Income-tax Legal & Research ****** New Delhi , 2nd November, 2015 Subject: Interest from Non-SLR securities of Banks - reg. It has been brought to the notice of the Board that in the case of Banks, field officers are taking a view that, \"expenses relatable to investment in non-SLR secur",
+ "provenance": {
+  "bytes": 473979,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular18-2015-cef829ca",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular18_2015.pdf/efa0e682-d288-a958-c662-dda310160f39",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular18-2015-cef829ca-391462bdd17d.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "391462bdd17d8676cc60fa061d40a5896138638dfe0018fcb4b0f56759e1916c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular18_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular18_2015.pdf/efa0e682-d288-a958-c662-dda310160f39"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular18_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (2,112 characters). Historical reference copy: not the law in force after its consolidation date."
+}

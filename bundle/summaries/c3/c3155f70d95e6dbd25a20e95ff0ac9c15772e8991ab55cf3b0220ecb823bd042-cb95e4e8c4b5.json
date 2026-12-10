@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3112,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-notification-136-2026-ndb-maharajah-inr-bonds-c3155f70d95e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8012 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 19 अक् तूबर, 2026 आयकर का.आ. 5694(अ).— आयकर अजधजनयम, 2025 (2025 का 30 ) (एतजममन् पश्चात आयक",
+ "provenance": {
+  "bytes": 1145150,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "income-tax-notification-136-2026-ndb-maharajah-inr-bonds",
+  "document_type": "CBDT notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277283.pdf",
+  "path": "documents/official/income-tax/2026/income-tax-notification-136-2026-ndb-maharajah-inr-bonds-c3155f70d95e.pdf",
+  "publication_date": "2026-10-19",
+  "sha256": "c3155f70d95e6dbd25a20e95ff0ac9c15772e8991ab55cf3b0220ecb823bd042",
+  "title": "CBDT Notification No. 136/2026, S.O. 5694(E) — No deduction of tax at source on interest payable under the New Development Bank Maharajah INR Bond Programme",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277283.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: CBDT Notification No. 136/2026, S.O. 5694(E) — No deduction of tax at source on interest payable under the New Development Bank Maharajah INR Bond Programme. Published 2026-10-19. 2 of 2 page(s) carry searchable text (3,112 characters)."
+}

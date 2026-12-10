@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2644,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-43-70e13b3a-79d462e8cc84.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM 43 – CERTIFICATE OF RESIDENCE FOR THE PURPOSES OF SECTION 159 OF THE ACT Name of form as per I.T. Rules, 1962 Form 10FB Name of form as per I.T. Rules, 2026 43 Corresponding section of I.T. Act, 1961 90 and 90A Corresponding section of I.T. Act, 2025 159(1) and (2) Corresponding Rule of I.T. Rules, 1962 21AB (4) Corresponding Rule of I.T. Rules, 2026 75(4) A. PURPOSE Form 43 is the tax reside",
+ "provenance": {
+  "bytes": 131410,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-43-70e13b3a",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-43",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-43-70e13b3a-79d462e8cc84.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "79d462e8cc84d3d873df61dde3b12d32b27c13661a8f344fca42e232466bdeb3",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "43 10FB Certificate of residence for the purposes of section 159 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-43"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 43 10FB Certificate of residence for the purposes of section 159 click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,644 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 27776,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 15,
+  "pages_with_text": 15,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-03-07",
+  "kind": "Notification",
+  "note": "issued 2018-03-07",
+  "number": "12/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-ntfn-12-2018-ce1ee04f-7a0643ee59aa.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Excise and Customs Notification No.12/2018 – Central Tax New Delhi, the 7 th March, 2018 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Centr",
+ "provenance": {
+  "bytes": 718125,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-ntfn-12-2018-ce1ee04f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-12-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-ntfn-12-2018-ce1ee04f-7a0643ee59aa.pdf",
+  "publication_date": "2018-03-07",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "7a0643ee59aac25889a196cb1fed7dd0c16388e65eab9f5358f53371b68f3410",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "12/2018-Central Tax ,dt. 07-03-2018 View (702 KB) देखें (1326 KB) Second Amendment (2018) to CGST Rules",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-12-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 12/2018-Central Tax ,dt. 07-03-2018 View (702 KB) देखें (1326 KB) Second Amendment (2018) to CGST Rules. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-03-07. 15 of 15 page(s) carry searchable text (27,776 characters). Registered as Notification 12/2018-Central Tax dated 2018-03-07; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5176,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-21-8ce5e81f-d19a1847d0d8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note on Form 21 Form 21 is an Income-tax notification form issued for an approved Agricultural Extension Project under Section 47(1)(a) of the Income-tax Act, 2025, in accordance with Rule 37. This Form is issued by the Central Board of Direct Taxes (CBDT) to formally notify an approved agricultural extension project in the Official Gazette. Purpose of Form 21 The primary purpose of Form ",
+ "provenance": {
+  "bytes": 285982,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-21-8ce5e81f",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-21",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-21-8ce5e81f-d19a1847d0d8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d19a1847d0d8b8355714db9e1eb0208439bd93c92b214ae2c7d14ff73827aea2",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "21 3CP Form for notification of agricultural extension project under section 47(1)(a) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-21"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 21 3CP Form for notification of agricultural extension project under section 47(1)(a) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (5,176 characters). Historical reference copy: not the law in force after its consolidation date."
+}

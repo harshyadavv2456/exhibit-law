@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 30376,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 23,
+  "pages_with_text": 23,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/calcutta-hc-adg-dri-v-credence-international-apo-45-2026-apot-159-2026-2026-10-15-27a68eb9e06e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: High Court",
+ "opening_text": "From No. J(2) In The High Court at Calcutta An Appeal from its Constitutional Writ Jurisdiction Original Side Reserved On : 14.10.2026 Pronounced On :15.10.2026 Justice Rajarshi Bharadwaj & APO 45 of 2026 With GA 1of 2026 Additional Director General, Directorate of Revenue Intelligence, Kolkata - Vs - M/s. Credence International & Ors. With APOT 159 of 2026 With GA 2 of 2026",
+ "provenance": {
+  "bytes": 682117,
+  "category": "case-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.naccustoms.gov.in (reviewed 2026-12-10)",
+  "document_id": "calcutta-hc-adg-dri-v-credence-international-apo-45-2026-apot-159-2026-2026-10-15",
+  "document_type": "High Court judgment/order — Division Bench; Customs Act section 144 sampling and FSS Act interface",
+  "final_url": "https://www.naccustoms.gov.in/uploads/annexureC/nac_1/2026/10/a3a1c130a53d6d3754ecf0af7e0a1c0f.pdf",
+  "path": "documents/official/case-law/2026/calcutta-hc-adg-dri-v-credence-international-apo-45-2026-apot-159-2026-2026-10-15-27a68eb9e06e.pdf",
+  "publication_date": "2026-10-28",
+  "sha256": "27a68eb9e06efb798d2fcb440a86bf719070842f7084a6a991e741bff394ada5",
+  "title": "Additional Director General, DRI, Kolkata v. M/s Credence International & Ors. — Calcutta High Court Division Bench order (APO 45/2026; APOT 159/2026; 15-Oct-2026)",
+  "url": "https://www.naccustoms.gov.in/uploads/annexureC/nac_1/2026/10/a3a1c130a53d6d3754ecf0af7e0a1c0f.pdf"
+ },
+ "schema": 1,
+ "summary": "High Court judgment/order — Division Bench; Customs Act section 144 sampling and FSS Act interface: Additional Director General, DRI, Kolkata v. M/s Credence International & Ors. — Calcutta High Court Division Bench order (APO 45/2026; APOT 159/2026; 15-Oct-2026). Published 2026-10-28. 23 of 23 page(s) carry searchable text (30,376 characters)."
+}

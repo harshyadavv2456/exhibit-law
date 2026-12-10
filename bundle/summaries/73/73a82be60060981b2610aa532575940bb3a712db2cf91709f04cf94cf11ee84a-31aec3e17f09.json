@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2586,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/corrigenda/income-tax/2026/cbdt-corrigendum-58-2026-gsr-263e-itr-2-73a82be60060.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] (iv) पृष्ठ संख्या 50 पर, अनुसूची-112क में, स्ट्तंभ (1ख) को हटा दिया िाएगा; (v) पृष्ठ संख्या 51 पर, अनुसूची-115कघ(1)(ख)(iii) परंतुक में, स्ट्तंभ (1ख) को हटाया िा सकता है; (vi) पृष्ठ संख्या 53 पर, अनुसूची ओएस में , पंजि 2(घ) में, \"घxx\" िब्िों क े स्ट्र्ान पर \"घxxi\" िब्ि प्रजतस्ट्र्ाजपत दकए िाएंगे; (vii) पृष्ठ संख्या 55 पर, अनुसूची ओएस में, प",
+ "provenance": {
+  "bytes": 243184,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-corrigendum-58-2026-gsr-263e-itr-2",
+  "document_type": "corrigendum",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.58_2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Corrigendum; distinct from the notified ITR form. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 243184 bytes, SHA-256 73a82be60060981b2610aa532575940bb3a712db2cf91709f04cf94cf11ee84a; committed via Git LFS.",
+  "path": "documents/official/corrigenda/income-tax/2026/cbdt-corrigendum-58-2026-gsr-263e-itr-2-73a82be60060.pdf",
+  "publication_date": "2026-04-10",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "73a82be60060981b2610aa532575940bb3a712db2cf91709f04cf94cf11ee84a",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Corrigendum Notification No. 58/2026, G.S.R. 263(E) — corrigendum to G.S.R. 227(E) (ITR-2 AY 2026-27)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.58_2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigendum: CBDT Corrigendum Notification No. 58/2026, G.S.R. 263(E) — corrigendum to G.S.R. 227(E) (ITR-2 AY 2026-27). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-04-10. 1 of 1 page(s) carry searchable text (2,586 characters)."
+}

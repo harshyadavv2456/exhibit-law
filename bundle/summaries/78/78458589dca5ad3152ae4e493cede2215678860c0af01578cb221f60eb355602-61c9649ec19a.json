@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 397203,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 188,
+  "pages_with_text": 184,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/finance-bill-2025-as-introduced-indiabudget-2025-26-78458589dca5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 14 OF 2025 THE FINANCE BILL, 2025 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 1904925,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-bill-2025-as-introduced-indiabudget-2025-26",
+  "document_type": "Bill",
+  "final_url": "https://www.indiabudget.gov.in/budget2025-26/doc/Finance_Bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "BILL as introduced. Not enacted law; see the corresponding enacted Finance Act.",
+  "path": "documents/official/income-tax/2025/finance-bill-2025-as-introduced-indiabudget-2025-26-78458589dca5.pdf",
+  "publication_date": "2025",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "78458589dca5ad3152ae4e493cede2215678860c0af01578cb221f60eb355602",
+  "title": "Finance Bill, 2025 (Bill No. 14 of 2025) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2025-26/doc/Finance_Bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill: Finance Bill, 2025 (Bill No. 14 of 2025) as introduced in Lok Sabha. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2025. 184 of 188 page(s) carry searchable text (397,203 characters)."
+}

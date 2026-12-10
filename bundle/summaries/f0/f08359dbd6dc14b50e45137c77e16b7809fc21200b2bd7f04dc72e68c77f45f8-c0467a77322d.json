@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/circulars/2017/cgst-circular-8-08-2017-f08359dbd6dc.pdf",
+   "target_date": "2017-07-07",
+   "target_number": "16/2017 – Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-16-central-tax-english-013881f0-6484684e0183.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10058,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-04",
+  "kind": "Circular",
+  "note": "issued 2017-10-04",
+  "number": "8/08/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-8-08-2017-f08359dbd6dc.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Circular No. 8/8/2017-GST F. No. 349/74/2017-GST (Pt.) Vol.-II Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, Dated the 4th October, 2017 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/Director Generals (All",
+ "provenance": {
+  "bytes": 522395,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-8-08-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/final_master_circular_lut_bond_04102017.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-8-08-2017-f08359dbd6dc.pdf",
+  "publication_date": "2017-10-04",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "f08359dbd6dc14b50e45137c77e16b7809fc21200b2bd7f04dc72e68c77f45f8",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 8/08/2017-GST dated 2017-10-04 — Clarification on issues related to furnishing of Bond/LUT for exports.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/final_master_circular_lut_bond_04102017.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 8/08/2017-GST dated 2017-10-04 — Clarification on issues related to furnishing of Bond/LUT for exports.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-10-04. 5 of 5 page(s) carry searchable text (10,058 characters). Registered as Circular 8/08/2017-GST dated 2017-10-04; status: issued_instrument. It supersedes 16/2017 – Central Tax of 2017-07-07. Historical reference copy: not the law in force after its consolidation date."
+}

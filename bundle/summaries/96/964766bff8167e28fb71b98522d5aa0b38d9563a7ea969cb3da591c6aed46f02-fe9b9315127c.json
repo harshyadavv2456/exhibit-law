@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 135954,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 91,
+  "pages_with_text": 91,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2024/safari-retreats-merits-judgment-2024-10-03-964766bff816.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2024 INSC 756 Civil Appeal No.2948 of 2023 etc. Page 1 of 91 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE/ORIGINAL JURISDICTION CIVIL APPEAL NO. 2948 OF 2023 Chief Commissioner of Central Goods and Service Tax & Ors. … Appellants versus M/s Safari Retreats Private Ltd. & Ors. … Respondents with WRIT PETITION (CIVIL) NOS. 804 of 2022 & 1030 of 2022 CIVIL APPEAL NO. 2949 OF 2023 WRIT PET",
+ "provenance": {
+  "bytes": 670637,
+  "collection_permission": "public_official_document",
+  "document_id": "safari-retreats-merits-judgment-2024-10-03",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2019/37367/37367_2019_6_1501_56233_Judgement_03-Oct-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Supreme Court merits judgment; issues include clauses (c) and (d) of section 17(5) CGST Act. Must be read with the 20 May 2025 review order separately archived and subsequent statutory amendments.",
+  "path": "documents/official/case-law/2024/safari-retreats-merits-judgment-2024-10-03-964766bff816.pdf",
+  "publication_date": "2024-10-03",
+  "publisher": "Supreme Court of India",
+  "sha256": "964766bff8167e28fb71b98522d5aa0b38d9563a7ea969cb3da591c6aed46f02",
+  "source_page_url": "https://api.sci.gov.in/supremecourt/2019/37367/37367_2019_6_1501_56233_Judgement_03-Oct-2024.pdf",
+  "title": "Chief Commissioner of Central Goods and Service Tax & Ors. v. M/s Safari Retreats Pvt. Ltd. — Supreme Court merits judgment (2024 INSC 756)",
+  "url": "https://api.sci.gov.in/supremecourt/2019/37367/37367_2019_6_1501_56233_Judgement_03-Oct-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Chief Commissioner of Central Goods and Service Tax & Ors. v. M/s Safari Retreats Pvt. Ltd. — Supreme Court merits judgment (2024 INSC 756). Issued by Supreme Court of India. Published 2024-10-03. 91 of 91 page(s) carry searchable text (135,954 characters)."
+}

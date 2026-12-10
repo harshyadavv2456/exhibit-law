@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3301,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular24-2015-10b701ba-745aa952bcc2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 24/2015 F.No.279/Misc./140/2015/ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 31s December, 2015 Subject: Recording of satisfaction note under section 158BD/153C of the Act - reg.- The issue of recording of satisfaction for the purposes of section 158BD/153C has been subject matter of litigation. 2. | The Hon'ble Supr",
+ "provenance": {
+  "bytes": 2350903,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular24-2015-10b701ba",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular24_2015.pdf/03fe0b40-640e-361a-d18d-6521e2925cac",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular24-2015-10b701ba-745aa952bcc2.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "745aa952bcc25b4ae41cb1e923c0dc9242c01a267a8a3ab6b7b5b7f76f479650",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular24_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular24_2015.pdf/03fe0b40-640e-361a-d18d-6521e2925cac"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular24_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,301 characters). Historical reference copy: not the law in force after its consolidation date."
+}

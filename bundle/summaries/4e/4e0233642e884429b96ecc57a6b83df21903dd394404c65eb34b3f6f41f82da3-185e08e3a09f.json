@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 15176,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/guides-faqs/income-tax/2024/efiling-guide-crs-fatca-foreign-assets-2024-4e0233642e88.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Enhancing Tax Transparency on Foreign Assets & Income: Understanding CRS & FATCA A. Purpose of CRS and FATCA In this globalized economy, tax transparency and compliance has become paramount to ensure that taxpayers disclose their global income and assets accurately. The Common Reporting Standard (CRS) and the Foreign Account Tax Compliance Act (FATCA) are international frameworks designed to comba",
+ "provenance": {
+  "bytes": 462742,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-guide-crs-fatca-foreign-assets-2024",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-11/Enhancing%20Tax%20Transparency%20on%20Foreign%20Assets%20and%20Income.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory guidance; not law. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 462742 bytes, SHA-256 4e0233642e884429b96ecc57a6b83df21903dd394404c65eb34b3f6f41f82da3; committed via Git LFS.",
+  "path": "documents/official/guides-faqs/income-tax/2024/efiling-guide-crs-fatca-foreign-assets-2024-4e0233642e88.pdf",
+  "publication_date": "2024-11-13",
+  "publisher": "Income Tax Department e-Filing portal",
+  "sha256": "4e0233642e884429b96ecc57a6b83df21903dd394404c65eb34b3f6f41f82da3",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "Enhancing Tax Transparency on Foreign Assets & Income: Understanding CRS & FATCA (e-Filing portal guidance, Nov 2024)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-11/Enhancing%20Tax%20Transparency%20on%20Foreign%20Assets%20and%20Income.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Enhancing Tax Transparency on Foreign Assets & Income: Understanding CRS & FATCA (e-Filing portal guidance, Nov 2024). Issued by Income Tax Department e-Filing portal. Published 2024-11-13. 6 of 6 page(s) carry searchable text (15,176 characters)."
+}

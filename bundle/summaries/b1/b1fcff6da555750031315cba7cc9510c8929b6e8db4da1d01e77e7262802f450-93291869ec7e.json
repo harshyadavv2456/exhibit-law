@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 90636,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 58,
+  "pages_with_text": 58,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/sc-2023-insc-1053-cit-v-jindal-steel-power-b1fcff6da555.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2023 INSC 1053 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO.13771 OF 2015 COMMISSIONER OF INCOME TAX APPELLANT(S) VERSUS M/S JINDAL STEEL & POWER LIMITED THROUGH ITS MANAGING DIRECTOR RESPONDENT(S) WITH CIVIL APPEAL NO.13773 OF 2015 CIVIL APPEAL NO.5524 OF 2017 CIVIL APPEAL NO.7425 OF 2019 CIVIL APPEAL NO. OF 2023 (ARISING FROM SLP (CIVIL) NO.15564 OF 2020)",
+ "provenance": {
+  "bytes": 385033,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2023-insc-1053-cit-v-jindal-steel-power",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2009/12634/12634_2009_13_1501_48814_Judgement_06-Dec-2023.pdf",
+  "path": "documents/official/income-tax/2023/sc-2023-insc-1053-cit-v-jindal-steel-power-b1fcff6da555.pdf",
+  "publication_date": "2023-12-06",
+  "sha256": "b1fcff6da555750031315cba7cc9510c8929b6e8db4da1d01e77e7262802f450",
+  "title": "Commissioner of Income Tax v. M/s Jindal Steel & Power Ltd. (2023 INSC 1053), Civil Appeal No. 13771 of 2015",
+  "url": "https://api.sci.gov.in/supremecourt/2009/12634/12634_2009_13_1501_48814_Judgement_06-Dec-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Commissioner of Income Tax v. M/s Jindal Steel & Power Ltd. (2023 INSC 1053), Civil Appeal No. 13771 of 2015. Published 2023-12-06. 58 of 58 page(s) carry searchable text (90,636 characters)."
+}

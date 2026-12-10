@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 212178,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 100,
+  "pages_with_text": 97,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/memorandum-explaining-finance-bill-2026-78f81425565e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FINANCE BILL, 2026 P ROVISIONS RELATING TO DIRECT TAXES I ntroduction T he provisions of Finance Bill, 2026 (hereinafter referred to as “the Bill”), relating to direct taxes seek to amend the I ncome-tax Act, 2025 (‘the Act’), the Income -tax Act, 1961, The Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 and the Finance (No. 2) Act, 2004. W ith a view to achievi",
+ "provenance": {
+  "bytes": 3124134,
+  "collection_permission": "public_official_document",
+  "document_id": "memorandum-explaining-finance-bill-2026",
+  "document_type": "Memorandum explaining Finance Bill provisions",
+  "final_url": "https://www.indiabudget.gov.in/doc/memo.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory memorandum; not law.",
+  "path": "documents/official/income-tax/2026/memorandum-explaining-finance-bill-2026-78f81425565e.pdf",
+  "publication_date": "2026",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "78f81425565e23b16424b113d6a91e13292d912a8d55b75c5387f195159f3416",
+  "title": "Memorandum explaining the provisions in the Finance Bill, 2026",
+  "url": "https://www.indiabudget.gov.in/doc/memo.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions: Memorandum explaining the provisions in the Finance Bill, 2026. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2026. 97 of 100 page(s) carry searchable text (212,178 characters)."
+}

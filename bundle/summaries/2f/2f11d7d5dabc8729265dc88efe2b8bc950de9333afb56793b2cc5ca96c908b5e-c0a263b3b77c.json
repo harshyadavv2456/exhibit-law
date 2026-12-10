@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 15399,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2025/sci-vaibhav-goel-v-dcit-2025-03-20-2f11d7d5dabc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2025 INSC 375 Civil Appeal No.49 of 2022 Page 1 of 12 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 49 OF 2022 Vaibhav Goel & Anr. … Appellants versus Deputy Commissioner of Income Tax & Anr. ... Respondents J U D G M E N T ABHAY S. OKA, J. FACTUAL DETAILS 1. This appeal under Section 62 of Insolvency and Bankruptcy Code, 2016 (for short, ‘the IB Code’) tak",
+ "provenance": {
+  "bytes": 288237,
+  "collection_permission": "public_official_document",
+  "document_id": "sci-vaibhav-goel-v-dcit-2025-03-20",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2021/30897/30897_2021_4_1502_60246_Judgement_20-Mar-2025.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official SCI merits judgment on resolution plan binding on income-tax demands. 2025 INSC 375.",
+  "path": "documents/official/case-law/2025/sci-vaibhav-goel-v-dcit-2025-03-20-2f11d7d5dabc.pdf",
+  "publication_date": "2025-03-20",
+  "publisher": "Supreme Court of India",
+  "sha256": "2f11d7d5dabc8729265dc88efe2b8bc950de9333afb56793b2cc5ca96c908b5e",
+  "source_page_url": "https://www.sci.gov.in/",
+  "title": "Vaibhav Goel & Anr. v. Deputy Commissioner of Income Tax & Anr. — Supreme Court judgment",
+  "url": "https://api.sci.gov.in/supremecourt/2021/30897/30897_2021_4_1502_60246_Judgement_20-Mar-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Vaibhav Goel & Anr. v. Deputy Commissioner of Income Tax & Anr. — Supreme Court judgment. Issued by Supreme Court of India. Published 2025-03-20. 12 of 12 page(s) carry searchable text (15,399 characters)."
+}

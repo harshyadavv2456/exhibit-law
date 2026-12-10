@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-08T10:31:47Z",
+  "check_window_start_utc": "2026-11-08T09:32:58Z",
+  "check_window_end_utc": "2026-11-08T10:31:47Z",
+  "observation_type": "official-source web checks; not GitHub Actions runner reachability tests",
+  "new_official_tax_publications_in_window": 0,
+  "new_substantive_tax_judgment_bodies_in_window": 0,
+  "source_hosts": {
+    "www.incometax.gov.in": {
+      "status": "accessible_web",
+      "latest_items": "Notification 141/2026 (published 06-Nov; dated 04-Nov), Notification 139/2026 (published 03-Nov; dated 30-Oct), and 27-Oct Seventh Amendment Rules proposal; all represented or explicitly labelled proposal",
+      "runner_tested": false,
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    "taxinformation.cbic.gov.in": {
+      "status": "search_index_accessible_direct_open_timeout",
+      "latest_items": "28-Oct-2026 Notification 09/2026-Central Tax (Rate), 10/2026-Central Tax (Rate) and corresponding Integrated/UT series; candidates already queued",
+      "runner_tested": false,
+      "url": "https://taxinformation.cbic.gov.in/"
+    },
+    "gstcouncil.gov.in": {
+      "status": "accessible_web",
+      "latest_items": "57th GST Council meeting press release and FAQs for 08-Oct-2026; recommendations nonbinding until implemented",
+      "runner_tested": false,
+      "url": "https://gstcouncil.gov.in/what-s-new"
+    },
+    "sci.gov.in": {
+      "status": "accessible_web",
+      "latest_items": "Three 06-Nov orders uploaded 08-Nov are non-tax; Arjun Flour Mills judgment dated 04-Nov already queued, official viewer returns HTML loading shell without direct PDF",
+      "runner_tested": false,
+      "url": "https://www.sci.gov.in/"
+    },
+    "egazette.gov.in": {
+      "status": "direct_web_timeout_prior_runner_tls_failure",
+      "blocker": "Direct web open timed out; previously recorded GitHub Actions SSL: CERTIFICATE_VERIFY_FAILED. TLS verification remains enabled.",
+      "runner_tested": false,
+      "url": "https://egazette.gov.in/"
+    },
+    "itat.gov.in": {
+      "status": "direct_web_timeout",
+      "blocker": "06-Nov pronouncement/cause-list leads surfaced but no individual judgment body resolved; no CAPTCHA or access-control bypass",
+      "runner_tested": false,
+      "url": "https://itat.gov.in/judicial/notice_board"
+    },
+    "cestat.gov.in": {
+      "status": "captcha_gated",
+      "blocker": "No CAPTCHA bypass attempted",
+      "runner_tested": false
+    },
+    "gstat.gov.in": {
+      "status": "prior_runner_tls_chain_failure",
+      "blocker": "Previously recorded strict-TLS certificate-chain failure; no fresh runner test",
+      "runner_tested": false
+    },
+    "upload.indiacode.nic.in": {
+      "status": "previous_web_text_only",
+      "blocker": "Exact Circular 01/2011 and Circular 03/2014 texts previously resolved from official host; raw binary and terms review remain pending",
+      "runner_tested": false
+    }
+  },
+  "high_value_case_already_queued": {
+    "document_id": "sc-judgment-diary-71852-1994-2026-11-04",
+    "title": "Arjun Flour Mills v. State of Odisha Finance Department Secretary",
+    "case_number": "C.A. No. 8763/1994",
+    "diary_number": "71852/1994",
+    "decision_date": "2026-11-04",
+    "official_listing_url": "https://www.sci.gov.in/view-pdf/?diary_no=718521994&from=latest_judgements_order&order_date=2026-11-04&type=j",
+    "official_pdf_binary_verified": false,
+    "legal_classification": "pending official judgment PDF; secondary digest not used as archive or final classification evidence"
+  },
+  "historical_queue_delta": {
+    "previous_queue_sha": "c338dfded336a934357ed41ee59192ea9ae956ac",
+    "current_queue_sha": "3e7829e1dcdb8e42a3471d53833ec96b58b3173c",
+    "previous_records": 874,
+    "current_records": 885,
+    "added_records": 11,
+    "added_family": "DGTR historical procedural questionnaires, proformas, checklist and trade notice",
+    "all_added_records_permission_required": true,
+    "no_media_downloaded": true,
+    "current_updated_at_utc": "2026-11-08T09:32:58.494Z",
+    "content_commit_utc": "2026-11-08T10:04:03Z",
+    "timestamp_stale": true
+  },
+  "live_state": {
+    "main_sha_at_check": "b38702de1df9726d73c221cf4b74d80fd90684c7",
+    "recursive_tree_entries": 4245,
+    "tree_truncated": false,
+    "queue_records": 885,
+    "queue_unique_ids": 885,
+    "queue_duplicate_ids": 0,
+    "queue_direct_pdf_url_count": 336,
+    "queue_candidate_pdf_url_count": 58,
+    "queue_candidate_only_pdf_url_count": 53,
+    "queue_without_any_pdf_url_count": 496,
+    "manifest_blob_sha": "68234aa4eaa1efd5788f6c3ee53cd10062244682",
+    "manifest_records": 2708,
+    "manifest_downloaded_status": 2707,
+    "manifest_pending_identity": 1,
+    "manifest_pdf_records": 2697,
+    "manifest_total_declared_bytes": 1816515074,
+    "manifest_pdf_declared_bytes": 1811249274,
+    "manifest_updated_at_utc": "2026-11-08T05:25:05Z",
+    "manifest_last_collector_summary": {
+      "time_utc": "2026-11-08T05:25:05Z",
+      "attempted_entries": 7,
+      "failures_this_run": 7,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "permission_skips": 725,
+      "item_retry_cooldown_skips": 8,
+      "item_retry_cooldown_hosts": [
+        "egazette.gov.in"
+      ]
+    },
+    "manifest_pdf_tree_crosswalk": {
+      "manifest_pdf_paths": 2697,
+      "present_in_tree": 2697,
+      "missing_from_tree": 0,
+      "pointer_sized_paths": 2430,
+      "ordinary_git_pdf_blobs": 267
+    },
+    "finance_act_2025_duplicate_pointer_alias": {
+      "canonical_path": "documents/official/income-tax/2025/finance-act-2025-enacted-gazette-6eb45d58a185.pdf",
+      "alias_path": "documents/official/income-tax/2025/finance-act-2025-official-gazette-6eb45d58a185.pdf",
+      "shared_git_blob_sha": "e1b85b5c72efbdaf1e4b712d7c3dc548a39066c8",
+      "lfs_oid": "6eb45d58a1859b5a25ab3d4ce9a56726121662d76b2ce3ee3b87b66274d42dd6",
+      "lfs_size_bytes": 1280178,
+      "canonical_manifest_media_verification": "verified",
+      "canonical_manifest_first_page_identity": "Finance Act, 2025 (Act No. 7 of 2025), enacted Gazette Act",
+      "canonical_manifest_pdf_signature": "%PDF-",
+      "alias_is_new_media": false
+    },
+    "protected_lfs_pointers": {
+      "notification_121_2026": {
+        "oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+        "size_bytes": 421278,
+        "pointer_matches_manifest": true,
+        "requeued": false
+      },
+      "dgit_systems_notification_3_2026": {
+        "oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+        "size_bytes": 929515,
+        "pointer_matches_manifest": true,
+        "requeued": false
+      }
+    }
+  },
+  "actions": {
+    "workflow": "ingest-official-pdfs.yml",
+    "run_number": 873,
+    "run_id": 42467808545,
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42467808545",
+    "attempt": 2,
+    "conclusion": "failure_before_steps",
+    "steps": 0,
+    "log_error": "404 BlobNotFound",
+    "collector_executed": false,
+    "collector_attempts_this_run": 0,
+    "collector_failures_this_run": 0,
+    "latest_observed_scheduled_run": {
+      "run_number": 868,
+      "run_id": 42453820525,
+      "created_at_utc": "2026-11-08T06:12:58Z",
+      "conclusion": "failure"
+    },
+    "workflow_yaml_cron": "21 * * * * UTC",
+    "enabled_state_exposed": false
+  },
+  "archive_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_uploaded": 0
+  },
+  "source_registry_note": "This addendum is the current source observation record; the main source-registry.json is updated separately only after a successful contents-API write."
+}

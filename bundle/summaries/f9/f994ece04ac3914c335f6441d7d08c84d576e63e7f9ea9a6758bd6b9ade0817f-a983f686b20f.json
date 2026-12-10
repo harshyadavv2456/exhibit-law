@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6151,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 70/44/2018 -GST F. No. CBEC/20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 26th October, 2018 To, The Principal Chief Commissioners/ Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All)/ The Principal Directors General / Directors General (All",
+ "provenance": {
+  "bytes": 358870,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f994ece04ac3914c",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-70-44-REFUND-CIRCULAR-VERSION2-Amended.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d670714c9d5d/f994ece04ac3914c_Circular-70-44-REFUND-CIRCULAR-VERSION2-Amended.pdf",
+  "sha256": "f994ece04ac3914c335f6441d7d08c84d576e63e7f9ea9a6758bd6b9ade0817f",
+  "title": "Circular-70-44-REFUND-CIRCULAR-VERSION2-Amended",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-70-44-REFUND-CIRCULAR-VERSION2-Amended.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-70-44-REFUND-CIRCULAR-VERSION2-Amended. 3 of 3 page(s) carry searchable text (6,151 characters)."
+}

@@ -1,0 +1,190 @@
+{
+  "checked_at_utc": "2026-11-25T11:12:44Z",
+  "previous_checkpoint_utc": "2026-11-25T08:35:00Z",
+  "official_release_delta": {
+    "new_in_scope_publications_confirmed": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_bytes_added": 0,
+    "queue_ids_added": 0,
+    "manifest_records_added": 0
+  },
+  "source_observations": [
+    {
+      "host": "www.incometax.gov.in",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "status": "readable in web research",
+      "latest_visible_statutory_cards": [
+        {
+          "notification": "141/2026",
+          "date": "2026-11-04",
+          "posted": "2026-11-06"
+        },
+        {
+          "notification": "139/2026",
+          "date": "2026-10-30",
+          "posted": "2026-11-03"
+        }
+      ],
+      "note": "No later dated statutory card surfaced. The 27-Oct card labels Notification 137/2026 proposed, but the official linked notification is final and already archived."
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "url": "https://taxinformation.cbic.gov.in/",
+      "status": "index readable in web research",
+      "latest_visible_update": "10/2026-Central Tax (Rate)",
+      "publication_date": "2026-10-28",
+      "runner_probe": "not performed"
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "url": "https://gstcouncil.gov.in/press-release",
+      "status": "press-release index readable",
+      "latest_visible_release": "57th Meeting recommendations",
+      "publication_date": "2026-10-08",
+      "legal_status": "recommendations nonbinding until implemented"
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "url": "https://gstcouncil.gov.in/faq",
+      "status": "FAQ index readable; official 47-page FAQ PDF opened",
+      "pdf_url": "https://gstcouncil.gov.in/sites/default/files/2026-10/faqs_on_recommendations_made_in_57th_gst_council_meeting_0.pdf",
+      "publication_date": "not verified; 08-Oct is meeting date only",
+      "legal_status": "explanatory/nonbinding unless implemented",
+      "queue_status": "already queued"
+    },
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/",
+      "status": "home/listing timed out in web reader",
+      "runner_tls_probe": "not performed; prior certificate verification issue remains",
+      "tls_verification_disabled": false
+    },
+    {
+      "host": "egazette.gov.in",
+      "status": "three direct official Gazette PDFs opened and text-identity matched in web research",
+      "runner_tls_probe": "not performed",
+      "items": [
+        {
+          "document": "CBDT Notification 142/2026, S.O. 6239(E)",
+          "gazette_id": "CG-DL-E-16112026-277953",
+          "pdf_url": "https://egazette.gov.in/WriteReadData/2026/277953.pdf",
+          "text_identity_match": true,
+          "raw_binary_verified_by_collector": false
+        },
+        {
+          "document": "CBDT Notification 143/2026, S.O. 6240(E)",
+          "gazette_id": "CG-DL-E-16112026-277952",
+          "pdf_url": "https://egazette.gov.in/WriteReadData/2026/277952.pdf",
+          "text_identity_match": true,
+          "raw_binary_verified_by_collector": false
+        },
+        {
+          "document": "CBDT Notification 144/2026-CBDT, S.O. 6241(E)",
+          "gazette_id": "CG-DL-E-16112026-277951",
+          "pdf_url": "https://egazette.gov.in/WriteReadData/2026/277951.pdf",
+          "text_identity_match": true,
+          "raw_binary_verified_by_collector": false
+        }
+      ],
+      "note": "Existing queue items; rights holds remain. Web text extraction is not a %PDF binary, first-page collector validation, final URL, byte/hash or LFS verification."
+    },
+    {
+      "host": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/latest-orders/",
+      "status": "search index shows 25-Nov upload activity; dynamic page reader returned no records",
+      "latest_surfaced_upload_ist": "2026-11-25 14:32:24",
+      "new_substantive_tax_judgment_body_verified": false
+    },
+    {
+      "host": "itat.gov.in",
+      "url": "https://itat.gov.in/",
+      "status": "homepage readable; 25-Nov revised cause lists/notices surfaced; no new merits judgment verified"
+    }
+  ],
+  "queue_state": {
+    "documents": 1038,
+    "unique_ids": 1038,
+    "duplicates": 0,
+    "blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "last_stored_update_utc": "2026-11-23T11:39:52Z"
+  },
+  "manifest_state": {
+    "records": 2716,
+    "unique_ids": 2714,
+    "duplicate_records": 2,
+    "downloaded_status": 2715,
+    "pending_identity_verification": 1,
+    "attempts": 2559,
+    "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "last_updated_utc": "2026-11-21T09:35:15Z",
+    "declared_downloaded_bytes_all_records": 1819847426,
+    "declared_downloaded_bytes_unique_records": 1819348738
+  },
+  "write_observation": {
+    "queue_metadata_update_attempted": true,
+    "attempts": 2,
+    "result": "HTTP/2 body-read transport error",
+    "subsequent_live_read_confirmed_no_change": true,
+    "main_sha_before_report": "19f224a324ad928a25180d7e0e433a64d1d6fa63",
+    "safety_denial": false
+  },
+  "collector_actions": {
+    "workflow_cron": "21 * * * * UTC",
+    "workflow_yaml_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "actions_run_list_or_dispatch_available": false,
+    "attempts_and_failures": "unknown",
+    "latest_run": {
+      "run_number": 1016,
+      "run_id": 45546210699,
+      "event": "schedule",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/45546210699",
+      "head_sha": "8c088e55002c8f131a58b2bb5a67b9aac6fb28ed",
+      "attempts": [
+        {
+          "attempt": 1,
+          "job_id": 138976345838,
+          "conclusion": "failure",
+          "runner_id": 0,
+          "steps": [],
+          "started_at_utc": "2026-11-25T04:21:25Z",
+          "completed_at_utc": "2026-11-25T04:21:27Z"
+        },
+        {
+          "attempt": 2,
+          "job_id": 139069776416,
+          "conclusion": "failure",
+          "runner_id": 0,
+          "steps": null,
+          "started_at_utc": "2026-11-25T08:15:46Z",
+          "completed_at_utc": "2026-11-25T08:15:52Z",
+          "logs": "404 BlobNotFound"
+        },
+        {
+          "attempt": 3,
+          "job_id": 139168797832,
+          "conclusion": "failure",
+          "runner_id": 0,
+          "steps": [],
+          "completed_at_utc": "2026-11-25T11:21:25Z",
+          "logs": "not available"
+        },
+        {
+          "attempt": 4,
+          "job_id": 139168958990,
+          "conclusion": "failure",
+          "runner_id": 0,
+          "steps": [],
+          "completed_at_utc": "2026-11-25T11:21:40Z",
+          "logs": "not available; no runner assigned"
+        }
+      ],
+      "exact_failure_reason": "Four attempts failed before runner assignment; platform cause not exposed",
+      "collector_job_attempts": 0,
+      "new_pdfs": 0,
+      "lfs_bytes": 0,
+      "attempt": 4,
+      "conclusion": "failure",
+      "updated_at_utc": "2026-11-25T11:21:40Z"
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-10T06:11:43Z",
+  "checkpoint_local": "2026-11-10 11:41 IST",
+  "report_path": "research/reports/2026/11/10/20261110T0611Z-live-first-release-actions-retry.md",
+  "repository": "harshyadavv2456/NeuroTrom-legal",
+  "branch": "main",
+  "main_sha_at_run_start": "c63ea476cb9863bed6d4f2f984db072ffeefd997",
+  "tree_read_status": "not_freshly_read",
+  "tree_read_note": "The connected private-repository reader rejected the recursive Git-tree endpoint. Live main commit and individual file/blob contents were read; no current tree SHA or entry count is asserted.",
+  "live_blob_shas_at_run_start": {
+    "research/download-queue.json": "c89183f92378465941f4a1c06f30a94702bfab88",
+    "research/download-manifest.json": "6692c48142d847d2a7ae62c8c7e61f4fa43440fe",
+    "research/source-registry.json": "ec84b1d4cbc90617ccb690099646ed13edce3351",
+    "research/COVERAGE.md": "792241a88d5701e04a5404cf2b6e5d66b5b5f15a",
+    "research/backfill-plan.md": "e5c5e7f844dd5e4f9863eec93b0f167aa2d6dd7d",
+    "research/LATEST.md": "f6433354f5df5dd4e0b8f127636beaff32b9b6a4",
+    ".github/workflows/ingest-official-pdfs.yml": "61c0968cde5001f7bba0e2ddeae02926a46642f3"
+  },
+  "queue": {
+    "count": 888,
+    "unique_ids": 888,
+    "duplicates": 0,
+    "direct_pdf_urls": 338,
+    "candidate_pdf_url_records": 58,
+    "candidate_only": 53,
+    "neither_direct_nor_candidate_url": 497,
+    "recent_priority_records": 143,
+    "blob_sha": "c89183f92378465941f4a1c06f30a94702bfab88"
+  },
+  "manifest": {
+    "records": 2708,
+    "downloaded": 2707,
+    "pending_identity_verification": 1,
+    "pdf_path_records": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_path_declared_bytes": 1811249274,
+    "structured_media_verified_records": 33,
+    "structured_media_verified_bytes": 36369157,
+    "blob_sha": "6692c48142d847d2a7ae62c8c7e61f4fa43440fe",
+    "last_run_summary": {
+      "time_utc": "2026-11-10T05:21:44Z",
+      "attempted_entries": 0,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "failures_this_run": 0,
+      "permission_skips": 764,
+      "item_retry_cooldown_skips": 15,
+      "item_retry_cooldown_hosts": [
+        "egazette.gov.in",
+        "www.naa.gov.in"
+      ],
+      "manual_source_cooldown_hosts": [
+        "www.incometaxindia.gov.in"
+      ],
+      "active_source_cooldown_until_utc": "2026-11-10T18:38:49Z",
+      "active_source_cooldown_reason": "11 HTTP 403 failures in a prior headless document API sweep"
+    }
+  },
+  "discovery": {
+    "new_unrepresented_official_releases": 0,
+    "new_queue_ids": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "historical_candidates_added": 0,
+    "new_historical_pdf_urls_resolved": 0,
+    "findings": [
+      {
+        "host": "incometax.gov.in",
+        "status": "web_page_responded",
+        "finding": "Latest dated updates remain 06-Nov-2026 Notification 141/2026 and 03-Nov-2026 Notification 139/2026; both already represented. FADS FAQ/Form 3 manual are already queued as undated HTML guidance."
+      },
+      {
+        "host": "taxinformation.cbic.gov.in",
+        "status": "search_index_responded_direct_open_timed_out",
+        "finding": "Latest dated entries surfaced are 28-Oct-2026; already represented."
+      },
+      {
+        "host": "cbic-gst.gov.in",
+        "status": "web_search_result_responded",
+        "finding": "HSNS Notification 03/2026 and older HSNS items; already represented."
+      },
+      {
+        "host": "gstcouncil.gov.in",
+        "status": "web_page_responded",
+        "finding": "Latest press-release listing remains 08-Oct-2026 57th GST Council recommendations; already represented and nonbinding pending implementation."
+      },
+      {
+        "host": "setu.dgtr.gov.in",
+        "status": "web_page_responded",
+        "finding": "09-Nov AD/OI/054/2026 Clavulanic Acid extension already queued; 12-Nov AD/OI/063/2026 future-dated and excluded; 08-Nov rows already queued. Reproduction permission remains required."
+      },
+      {
+        "host": "sci.gov.in",
+        "status": "web_page_responded",
+        "finding": "Latest-orders page shows 06-Nov orders uploaded 08-Nov; no new substantive tax decision body surfaced."
+      },
+      {
+        "host": "itat.gov.in",
+        "status": "search_result_responded",
+        "finding": "09-Nov pronouncement lists/cause lists only; no new substantive decision body."
+      },
+      {
+        "host": "egazette.gov.in",
+        "status": "direct_open_timed_out",
+        "finding": "Search-index rows surfaced 04-Nov and 06-Nov non-tax notices; no tax-specific 10-Nov item verified."
+      }
+    ]
+  },
+  "runner_observations": {
+    "status": "not_tested",
+    "reason": "Latest Actions job failed before visible steps; no runner-side source probes or collector attempts ran.",
+    "last_recorded_blockers_not_retested": [
+      "egazette.gov.in: strict TLS certificate verification failure",
+      "taxinformation.cbic.gov.in: issuer-chain/502 issue",
+      "gstat.gov.in: TLS handshake failure",
+      "cestat.gov.in: CAPTCHA-gated; no bypass",
+      "www.incometaxindia.gov.in: HTTP 403 cooldown through 2026-11-10T18:38:49Z"
+    ]
+  },
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "workflow_blob_sha": "61c0968cde5001f7bba0e2ddeae02926a46642f3",
+    "cron_utc": "21 * * * *",
+    "discovery_precedes_ingestion": true,
+    "run_number": 912,
+    "run_id": 42648849248,
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42648849248",
+    "latest_job_id": 129664875544,
+    "conclusion": "failure",
+    "visible_steps": 0,
+    "logs_error": "404 BlobNotFound",
+    "collector_attempts": 0,
+    "downloader_failures": 0,
+    "actual_lfs_bytes_added": 0
+  },
+  "protected_pointer_checks": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded",
+      "actual_byte_count": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "live_pointer_oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "live_pointer_size": 421278,
+      "manifest_structured_verification": "verified",
+      "payload_freshly_downloaded": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded",
+      "actual_byte_count": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "live_pointer_oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "live_pointer_size": 929515,
+      "manifest_structured_verification": "verified",
+      "payload_freshly_downloaded": false
+    }
+  ],
+  "unmanifested_pointer": {
+    "path": "documents/official/income-tax/2025/finance-act-2025-official-gazette-6eb45d58a185.pdf",
+    "oid": "6eb45d58a1859b5a25ab3d4ce9a56726121662d76b2ce3ee3b87b66274d42dd6",
+    "declared_size": 1280178,
+    "manifest_record_present": false,
+    "archive_grade_verification": false,
+    "archive_status": "pointer_only_not_archived"
+  },
+  "historical_gaps": [
+    "original as-enacted Income-tax Act 1961 and amendment/commencement history",
+    "Income-tax Act 2025 authoritative version and commencement history",
+    "Finance Acts 2009-2014 enacted texts and separate Bills/memoranda",
+    "complete Income-tax Rules 1962/2026 and amending notifications/corrigenda",
+    "original GST Acts and post-2017 amendments; CBIC Rules/notifications/circulars/orders",
+    "DTAA/TIEA/MoU treaty texts and protocols",
+    "substantive SC/HC/ITAT/CESTAT/GSTAT judgment/order bodies",
+    "full LFS payload/signature/first-page/hash audit and authorized migration of ordinary-Git PDFs"
+  ],
+  "repository_writes_blocked": false,
+  "notes": "No TLS, CAPTCHA, copyright/permission or first-page identity control was bypassed. No queue or manifest write was made because no new candidate or verified media delta was found."
+}

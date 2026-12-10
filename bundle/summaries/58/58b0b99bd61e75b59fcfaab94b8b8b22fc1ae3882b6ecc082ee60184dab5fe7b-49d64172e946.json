@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 707,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-12-21",
+  "kind": "Notification",
+  "note": "issued 2021-12-21",
+  "number": "39/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-39-central-tax-english-2021-be97853b-58b0b99bd61e.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub- section (ii)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 39/2021 – Central Tax New Delhi, the 21st December, 2021 S.O. .....(E).— In exercise of the powers conferred by clause (b) of sub-section (2) of section 1 of the Finance Act, 2021",
+ "provenance": {
+  "bytes": 77623,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-39-central-tax-english-2021-be97853b",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-39-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-39-central-tax-english-2021-be97853b-58b0b99bd61e.pdf",
+  "publication_date": "2021-12-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "58b0b99bd61e75b59fcfaab94b8b8b22fc1ae3882b6ecc082ee60184dab5fe7b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "39/2021-Central Tax dated 21.12.2021 View (195 KB) View (305 KB) Seeks to notify 01.01.2022 as the date on which provisions of section 108, 109 and 113 to 122 of the Finance Act, 2021 shall come into force.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-39-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 39/2021-Central Tax dated 21.12.2021 View (195 KB) View (305 KB) Seeks to notify 01.01.2022 as the date on which provisions of section 108, 109 and 113 to 122 of the Finance Act, 2021 shall come into force.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-12-21. 1 of 1 page(s) carry searchable text (707 characters). Registered as Notification 39/2021-Central Tax dated 2021-12-21; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

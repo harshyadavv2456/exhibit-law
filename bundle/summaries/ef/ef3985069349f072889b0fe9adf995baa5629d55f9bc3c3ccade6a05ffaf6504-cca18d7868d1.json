@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3267,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circularno26-2016-9189603f-ef3985069349.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No. 275/26/2016-IT (B) | Circular No 26 / 2016 Government bf bndiz/ MinitryofFinaelarala North Block, New Delhi 4\" July, 2016 Subject: Applicability of Section 197A(1D) and Section 10(15)(viii) of the Income-tax Act, 1961 to interest paid by IFSC Banking Units (IBUs) - Clarification regarding Section 197A of the Income-tax Act, 1961 provides the circumstances in which deduction of tax at source ",
+ "provenance": {
+  "bytes": 371316,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circularno26-2016-9189603f",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CircularNo26_2016.pdf/9b679263-aea6-df19-30ad-67e49b886a67",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circularno26-2016-9189603f-ef3985069349.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ef3985069349f072889b0fe9adf995baa5629d55f9bc3c3ccade6a05ffaf6504",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CircularNo26_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CircularNo26_2016.pdf/9b679263-aea6-df19-30ad-67e49b886a67"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CircularNo26_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,267 characters). Historical reference copy: not the law in force after its consolidation date."
+}

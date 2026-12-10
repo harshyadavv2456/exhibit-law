@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3184,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 2/1/2017-IGST F. No. 354/173/2017-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** North Block, New Delhi 27th September 2017 To, The Principal Chief Commissioners/Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Clarification on supply ",
+ "provenance": {
+  "bytes": 160871,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-cb9ac20d05db20ca",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-antrix.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/98b49d065e7f/cb9ac20d05db20ca_circular-antrix.pdf",
+  "sha256": "cb9ac20d05db20cab0f2de6b704447d041df73478f7baf3e6d851858c6d4b40d",
+  "title": "circular-antrix",
+  "url": "https://cbic-gst.gov.in/pdf/circular-antrix.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: circular-antrix. 2 of 2 page(s) carry searchable text (3,184 characters)."
+}

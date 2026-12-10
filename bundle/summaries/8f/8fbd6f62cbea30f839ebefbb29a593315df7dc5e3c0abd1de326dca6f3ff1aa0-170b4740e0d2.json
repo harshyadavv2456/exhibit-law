@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1883,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "File No: DGSYS/APP/CZU/RGMO/1/2025-ACES/GST O/o-ADG-DGS-ZU-CHENNAI-Part(1) Date: 29.01.2026 ADVISORY NO. 02 /2026 – HSNS CESS - ACCOUNTING HEAD FOR PAYMENT Sub: HSNS Cess - Accounting Head for Payment – Regarding. ***** Kind reference is invited to the levy of “ The Health Security se National Security Cess (HSNS Cess)”, under The Health Security se National Security Cess Act,2025 in respect of no",
+ "provenance": {
+  "bytes": 335108,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-8fbd6f62cbea30f8",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Advisory022026.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/28c82032d3f2/8fbd6f62cbea30f8_Advisory022026.pdf",
+  "sha256": "8fbd6f62cbea30f839ebefbb29a593315df7dc5e3c0abd1de326dca6f3ff1aa0",
+  "title": "Advisory022026",
+  "url": "https://cbic-gst.gov.in/pdf/Advisory022026.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Advisory022026. 2 of 2 page(s) carry searchable text (1,883 characters)."
+}

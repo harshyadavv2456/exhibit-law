@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 722219,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 302,
+  "pages_with_text": 302,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-01022024-251673-4355c0c88ea5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "623 GI/2024 (1) रिज᭭ᮝी सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—ख᭛ ड 3—उप-ख᭛ ड (i) PART II—Section 3—Sub-section (i) ᮧािधकार से ᮧकािशत PUBLISHED BY AUTHORITY िवᱫ मंᮢालय (राज᭭व िवभाग) (क े᭠ᮤीय ᮧ᭜यᭃ कर बोडᭅ) अिधसूचना नई ᳰद᭨ली, 31 जनवरी, 2024 सा.का.िन. 83(अ).— क े᭠ᮤीय ᮧ᭜यᭃ कर बोड ᭅ, आयकर अिधिनयम, 1961 (1961 का 43) क ᳱ धारा 139 क े साथ पᳯठत धारा ",
+ "provenance": {
+  "bytes": 7021368,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-01022024-251673",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/251673.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-01022024-251673-4355c0c88ea5.pdf",
+  "publication_date": "01-Feb-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "4355c0c88ea5b521835f420935da9e1af395ebc800cd43f2287b51f8ce17ed2b",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Changes in the Income tax Return Forms 2, 3 and 5 as per the amendments in the provisions of the Income tax Act, 1961 and in the Income tax Rules, 1962 in consequence of the Finance Act, 2023",
+  "url": "https://egazette.gov.in/WriteReadData/2024/251673.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Changes in the Income tax Return Forms 2, 3 and 5 as per the amendments in the provisions of the Income tax Act, 1961 and in the Income tax Rules, 1962 in consequence of the Finance Act, 2023. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 01-Feb-2024. 302 of 302 page(s) carry searchable text (722,219 characters). Historical reference copy: not the law in force after its consolidation date."
+}

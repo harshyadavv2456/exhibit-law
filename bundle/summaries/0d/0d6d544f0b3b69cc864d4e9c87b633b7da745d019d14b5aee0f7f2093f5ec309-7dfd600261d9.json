@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6432,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/egazette-live-cgdle16112026277959-candidate-0d6d544f0b3b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8726 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 16 निम् बर, 2026 सं. 57/2026-क े न्द्रीय उत्पाि िुल्क सा.का.जन. 993(अ).— क ें रीय उत्पाि िुल्क अजधजनयम, 1944 (1944 का 1) की ",
+ "provenance": {
+  "bytes": 620552,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-live-cgdle16112026277959-candidate",
+  "document_type": "Two binding Central Excise notifications in one Official Gazette PDF; raw-binary validation pending",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277959.pdf",
+  "path": "documents/official/official-law/2026/egazette-live-cgdle16112026277959-candidate-0d6d544f0b3b.pdf",
+  "publication_date": "2026-11-16",
+  "sha256": "0d6d544f0b3b69cc864d4e9c87b633b7da745d019d14b5aee0f7f2093f5ec309",
+  "title": "Gazette CG-DL-E-16112026-277959 — Notifications 57/2026 and 58/2026-Central Excise (official PDF text identity verified; raw binary pending)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277959.pdf"
+ },
+ "schema": 1,
+ "summary": "Two binding Central Excise notifications in one Official Gazette PDF; raw-binary validation pending: Gazette CG-DL-E-16112026-277959 — Notifications 57/2026 and 58/2026-Central Excise (official PDF text identity verified; raw binary pending). Published 2026-11-16. 3 of 3 page(s) carry searchable text (6,432 characters)."
+}

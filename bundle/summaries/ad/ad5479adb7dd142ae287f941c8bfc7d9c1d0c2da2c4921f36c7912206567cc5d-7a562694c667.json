@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8084,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 100/19/2019-GST 1 F. No. 354/27/2019-TRU Government of India Ministry of Finance Department of Revenue Tax Research Unit **** North Block, New Delhi, Dated the 30th April, 2019 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: GST applicab",
+ "provenance": {
+  "bytes": 283117,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-ad5479adb7dd142a",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-100.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/6de4359261a5/ad5479adb7dd142a_circular-cgst-100.pdf",
+  "sha256": "ad5479adb7dd142ae287f941c8bfc7d9c1d0c2da2c4921f36c7912206567cc5d",
+  "title": "circular-cgst-100",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-100.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: circular-cgst-100. 3 of 3 page(s) carry searchable text (8,084 characters)."
+}

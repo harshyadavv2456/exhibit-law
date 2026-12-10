@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "shard_id": "2026-12-01T0139IST-egazette-30nov-candidate-reconciliation",
+  "created_at_utc": "2026-11-30T20:09:38Z",
+  "created_by": "NeuroTrom live-first official tax-law discovery",
+  "merge_on_main": false,
+  "canonical_queue_updated": false,
+  "purpose": "Persist metadata for two 30-Nov-2026 Ministry of Finance eGazette entries surfaced in the immediately preceding check and revalidated against the official eGazette listing in this run. These were already published before this run; they are not counted as newly published since the previous check. No legal classification or instrument number is inferred from catalogue titles.",
+  "source_checkpoint": {
+    "main_sha_at_run_start": "348a5abdaa252fbc4b53a70e22b154590a8ebbda",
+    "queue_blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "manifest_blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "source_registry_blob_sha": "7b164880eb5a55d87ef77d8dd49fad4a789867f4",
+    "queue_full_content_readable": false,
+    "manifest_full_content_readable": false,
+    "canonical_queue_membership": "unknown; exact identifiers were not found by repository code search, but the unindexed large canonical JSON could not be parsed",
+    "main_tree_sha": "not exposed by the available authenticated GitHub read connector"
+  },
+  "discovery_delta": {
+    "newly_published_since_previous_check": 0,
+    "previously_reported_official_gazette_candidates_revalidated": 2,
+    "new_verified_pdf_binaries": 0,
+    "new_manifest_records": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "signed_judgment_bodies_verified": 0
+  },
+  "official_source": {
+    "authority": "Department of Publication, Government of India — eGazette",
+    "listing_url": "https://egazette.gov.in/",
+    "observed_publication_date": "2026-11-30",
+    "access_note": "Official eGazette listing entries were returned by the search reader. Direct page opening was disabled by the reader; no direct binary PDF URL or final redirect URL was resolved. No runner-side request was made in this run.",
+    "classification_rule": "Catalogue title and Gazette ID establish an official listing candidate only. They do not establish the instrument number, legal effect, commencement date, or signed first-page identity."
+  },
+  "candidates": [
+    {
+      "document_id": "egazette-cg-dl-e-30112026-278301",
+      "gazette_id": "CG-DL-E-30112026-278301",
+      "catalogue_title": "Glufosinate rescission notification and antidumping notification (official listing title is truncated)",
+      "ministry": "Ministry of Finance",
+      "publication_date": "2026-11-30",
+      "instrument_number": null,
+      "legal_subject": "pending signed instrument identity",
+      "legal_document_type": "unclassified official Gazette candidate",
+      "effective_date": null,
+      "official_listing_url": "https://egazette.gov.in/",
+      "direct_pdf_url": null,
+      "final_url": null,
+      "pdf_signature_verified": false,
+      "first_page_parsed_and_identity_matched": false,
+      "byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "media_status": "pending_official_binary_and_identity_verification",
+      "archived": false,
+      "canonical_queue_membership": "unknown"
+    },
+    {
+      "document_id": "egazette-cg-dl-e-30112026-278319",
+      "gazette_id": "CG-DL-E-30112026-278319",
+      "catalogue_title": "Tariff Value Notification",
+      "ministry": "Ministry of Finance",
+      "publication_date": "2026-11-30",
+      "instrument_number": null,
+      "legal_subject": "pending signed instrument identity",
+      "legal_document_type": "unclassified official Gazette candidate",
+      "effective_date": null,
+      "official_listing_url": "https://egazette.gov.in/",
+      "direct_pdf_url": null,
+      "final_url": null,
+      "pdf_signature_verified": false,
+      "first_page_parsed_and_identity_matched": false,
+      "byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "media_status": "pending_official_binary_and_identity_verification",
+      "archived": false,
+      "canonical_queue_membership": "unknown"
+    }
+  ],
+  "source_checks": {
+    "eGazette": "Official listing surfaced both IDs and 30-Nov-2026 publication date; direct page opening disabled in web reader; direct PDF/final URL not resolved; runner TLS status not re-tested.",
+    "income_tax_department": "Official e-Filing FAQ/help pages readable; notifications index open returned 403; no new dated tax instrument after previous check confirmed.",
+    "cbic_tax_information_portal": "Official search result visible with latest-updates index showing 28-Oct-2026; direct portal open timed out.",
+    "gst_council": "Official homepage readable; newest listed 57th-meeting press release and FAQ remain earlier material; no 1-Dec update.",
+    "supreme_court": "Official homepage/latest-orders page readable; 30-Nov tax/revenue candidates are already staged in 20261130T2110IST shard; no new tax case listing after that checkpoint.",
+    "itat": "Official search results expose 30-Nov pronouncement/cause-list entries; no substantive signed order body verified; direct page open timed out."
+  },
+  "limitations": [
+    "The canonical queue and manifest are multi-megabyte JSON blobs; the authenticated GitHub fetch_file wrapper returned empty content in both UTF-8 and base64 modes.",
+    "This shard is not the canonical queue and the workflow is not proven to consume addenda automatically.",
+    "No actual PDF binary, %PDF- signature, first-page identity, final URL, byte count, SHA-256, or LFS payload was obtained for either Gazette entry.",
+    "No third-party mirror was used as official evidence."
+  ]
+}

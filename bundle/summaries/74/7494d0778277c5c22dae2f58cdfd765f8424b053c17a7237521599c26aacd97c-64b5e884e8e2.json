@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1653,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-advisory-no-01-sys-wzu-2026-2026-01-30-eccs-budget-updation-7494d0778277.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Date:30.01.2026 ADVISORY NO: 01/SYS/WZU/2026 Sub: Union Budget Updation for FY 2026-27 in ECCS System-reg. Please refer to ICES Advisory 05/2026 dated 30 th January,2026 regarding updation of changes vide Budget 2026-27 in System. The Union Budget 2026-27 is expected to be presented in the Parliament on 01.02.2026. Consequent to the same, the exercise of updation of Customs Notification and Tariff",
+ "provenance": {
+  "bytes": 278805,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-01-sys-wzu-2026-2026-01-30-eccs-budget-updation",
+  "document_type": "Official CBIC ECCS operational advisory; administrative guidance, not a statutory notification or circular",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Budget%20Advisory_01_2026_30.01.2026.pdf",
+  "path": "documents/official/official-law/2026/cbic-advisory-no-01-sys-wzu-2026-2026-01-30-eccs-budget-updation-7494d0778277.pdf",
+  "publication_date": "2026-01-30",
+  "sha256": "7494d0778277c5c22dae2f58cdfd765f8424b053c17a7237521599c26aacd97c",
+  "title": "Advisory No. 01/SYS/WZU/2026 — Union Budget Updation for FY 2026-27 in ECCS System",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Budget%20Advisory_01_2026_30.01.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Official CBIC ECCS operational advisory; administrative guidance, not a statutory notification or circular: Advisory No. 01/SYS/WZU/2026 — Union Budget Updation for FY 2026-27 in ECCS System. Published 2026-01-30. 1 of 1 page(s) carry searchable text (1,653 characters)."
+}

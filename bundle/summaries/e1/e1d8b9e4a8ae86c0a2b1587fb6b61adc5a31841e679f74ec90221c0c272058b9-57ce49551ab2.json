@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 893,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-28",
+  "kind": "Notification",
+  "note": "issued 2017-10-28",
+  "number": "53/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-53-2017-ct-7b9e0040-e1d8b9e4a8ae.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 53/2017 – Central Tax New Delhi, the 28th October, 2017 G.S.R. (E):- In pursuance of section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017) and sub-rule (3) of rule 45 of th",
+ "provenance": {
+  "bytes": 347687,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-53-2017-ct-7b9e0040",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/53_2017_CT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-53-2017-ct-7b9e0040-e1d8b9e4a8ae.pdf",
+  "publication_date": "2017-10-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e1d8b9e4a8ae86c0a2b1587fb6b61adc5a31841e679f74ec90221c0c272058b9",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "53/2017-Central Tax ,dt. 28-10-2017 View (340 KB) देखें (510 KB) Seeks to extend the due date for submission of details in FORM GST-ITC-04",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/53_2017_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 53/2017-Central Tax ,dt. 28-10-2017 View (340 KB) देखें (510 KB) Seeks to extend the due date for submission of details in FORM GST-ITC-04. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-28. 1 of 1 page(s) carry searchable text (893 characters). Registered as Notification 53/2017-Central Tax dated 2017-10-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

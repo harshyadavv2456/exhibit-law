@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2502,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2014/incometax-hncircular16-2014-14399a9f-f9f435c00c96.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "सीबीडीटी के दिन ांक 12/3/2008 के परिपत्र सांख्य 3/2008 के सांबांध में स्पष्टीकिण - के सांबांध में। परिपत्र सांख्य 16/2014 [एफ.सां.142/14/2007-टीपीएल(भ ग)], दिन ांक 17-11-2014 आयकर अधिधियम, 1961 के अध्याय XIX-A में आयकर धिपटाि आयोग (ITSC) द्वारा मामलों के धिपटाि से संबंधित प्राविाि हैं। उक्त अध्याय में धिधहत प्राविािों को धवत्त अधिधियम, 2007 द्वारा संशोधित धकया गया और एक संशोधित धिपटाि योजिा लागू क",
+ "provenance": {
+  "bytes": 110697,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular16-2014-14399a9f",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular16-2014.pdf/cdbba38c-630b-e651-8a50-8173a643dc34",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2014/incometax-hncircular16-2014-14399a9f-f9f435c00c96.pdf",
+  "publication_date": "2014",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f9f435c00c963ebcca05ef2fbb9c63b8625c597be713ad7fe2be1b028856885d",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HnCircular16-2014.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular16-2014.pdf/cdbba38c-630b-e651-8a50-8173a643dc34"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: HnCircular16-2014.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2014. 1 of 1 page(s) carry searchable text (2,502 characters). Historical reference copy: not the law in force after its consolidation date."
+}

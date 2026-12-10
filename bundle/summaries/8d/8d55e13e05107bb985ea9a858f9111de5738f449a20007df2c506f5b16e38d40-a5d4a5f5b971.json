@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 865,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs New Delhi, the 28th March, 2018 Order No. 1 /2018 – Central Tax Subject: Extension of date for submitting the statement in FORM GST TRAN-2 under rule 117(4)(b)(iii) of the Central Goods and Service Tax Rules, 2017 In exercise of the powers conferred by sub-clause (iii) of clause (b) of sub-rule (4) of",
+ "provenance": {
+  "bytes": 200407,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-8d55e13e05107bb9",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Order_01_2018.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/8539efe897da/8d55e13e05107bb9_Order_01_2018.pdf",
+  "sha256": "8d55e13e05107bb985ea9a858f9111de5738f449a20007df2c506f5b16e38d40",
+  "title": "Order_01_2018",
+  "url": "https://cbic-gst.gov.in/pdf/Order_01_2018.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: Order_01_2018. 1 of 1 page(s) carry searchable text (865 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5629,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-23-869fd14a-9227c53cf000.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note on Form 23 Form 23 is an Income-tax notification form issued for an approved Skill Development Project under Section 47(1)(b) of the Income-tax Act, 2025, in accordance with Rule 39 and Rule 40. This Form is issued by the Central Board of Direct Taxes (CBDT) to formally notify an approved skill development project in the Official Gazette. Purpose of Form 23 The primary purpose of For",
+ "provenance": {
+  "bytes": 287143,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-23-869fd14a",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-23",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-23-869fd14a-9227c53cf000.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "9227c53cf0003be7917857e5c29bda12d17e54364149557d697bc14f71267079",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "23 3CR Form for notification of skill development project under section 47(1)(b) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-23"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 23 3CR Form for notification of skill development project under section 47(1)(b) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (5,629 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13256,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 47,
+  "pages_with_text": 47,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/undated/cbic-hsns-declaration-filing-procedure-4df4b5d6-35a77257a299.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "ADVISORY No. 04/2026 – Procedure for filing HSNS Declaration in Form HSNS DEC-01 Sub: HSNS Cess - HSNS Declaration Filing Procedure in the CBIC Taxpayer’s portal – Regarding. ***** Attention is invited to The Health Security se National Security Cess (HSNS Cess) Act, 2025 notified on 16.12.2025 and introduced with effect from 01.02.2026. 2. The HSNS Cess Application functionalities are developed a",
+ "provenance": {
+  "bytes": 5301169,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-hsns-declaration-filing-procedure-4df4b5d6",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/HSNS_Declaration_filing_procedure.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/undated/cbic-hsns-declaration-filing-procedure-4df4b5d6-35a77257a299.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "35a77257a2999e6835aa1441dfe7367cb82499db8b94673b297b8e9806be4fa1",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/HSNS_Declaration_filing_procedure.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Click here for Advisory.. Issued by Central Board of Indirect Taxes and Customs, Government of India. 47 of 47 page(s) carry searchable text (13,256 characters). Historical reference copy: not the law in force after its consolidation date."
+}

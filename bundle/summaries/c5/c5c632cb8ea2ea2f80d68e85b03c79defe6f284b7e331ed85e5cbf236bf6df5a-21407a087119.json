@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2495,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-circular-19-2016-a344d5e2-c5c632cb8ea2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.19/2O16 F.No I87 / 10 / 20 16.ITA.I Government of India Ministry of Finance Department of Revenue - Central Board of Direct Taxes(Income-Taxl New Delhi, the 25tt' May,2016 Income Declaration Scheme, 2016, introduced vide Finance Act, 2016 (28 of 2Ol6J, provides an opportunity to persons who have not paid full taxes in the past to come forward and declare their undisclosed income. Rule ",
+ "provenance": {
+  "bytes": 379346,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-19-2016-a344d5e2",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_19_2016.pdf/5759c5f2-45d5-8835-fe41-78951e0aaf4f",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-circular-19-2016-a344d5e2-c5c632cb8ea2.pdf",
+  "publication_date": "2016",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "c5c632cb8ea2ea2f80d68e85b03c79defe6f284b7e331ed85e5cbf236bf6df5a",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_19_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_19_2016.pdf/5759c5f2-45d5-8835-fe41-78951e0aaf4f"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_19_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016. 1 of 1 page(s) carry searchable text (2,495 characters). Historical reference copy: not the law in force after its consolidation date."
+}

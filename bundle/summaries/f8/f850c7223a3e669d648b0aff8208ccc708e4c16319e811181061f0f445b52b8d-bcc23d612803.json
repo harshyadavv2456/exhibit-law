@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3947,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-136-faqs-307e2589-f850c7223a3e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 136 (Application for allotment of AIN) Page 1 of 2 Form No. 136 – Frequently Asked Questions Application for allotment of Accounts Office Identification Number (AIN) Name of form as per I.T. Rules, 1962 - Name of form as per I.T. Rules, 2026 136 Corresponding section of I.T. Act, 1961 - Corresponding section of I.T. Act, 2025 - Corresponding Rule of I.T. Rules, 1962 - Corresponding Rule o",
+ "provenance": {
+  "bytes": 224639,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-136-faqs-307e2589",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-136-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-136-faqs-307e2589-f850c7223a3e.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f850c7223a3e669d648b0aff8208ccc708e4c16319e811181061f0f445b52b8d",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "136 New Form Application for allotment of Accounts Office Identification Number (AIN) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-136-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 136 New Form Application for allotment of Accounts Office Identification Number (AIN) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,947 characters). Historical reference copy: not the law in force after its consolidation date."
+}

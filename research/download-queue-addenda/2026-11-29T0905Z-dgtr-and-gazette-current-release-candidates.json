@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "shard_id": "2026-11-29T0905Z-dgtr-and-gazette-current-release-candidates",
+  "created_at_utc": "2026-11-29T09:05:00Z",
+  "created_by": "NeuroTrom live-first tax-law discovery",
+  "merge_on_main": false,
+  "canonical_queue_updated": false,
+  "purpose": "Metadata-only discovery shard created after a large canonical download-queue update request failed at the transport layer. The live queue was re-fetched and confirmed unchanged (1,038 records, blob SHA b9a1c4519618373d9d3a99e660603f16ebf1cdde). This shard is not represented as merged into the canonical queue. The scheduled workflow's official DGTR/eGazette discovery must merge these candidates idempotently. No PDF media is archived.",
+  "source_check": {
+    "checked_at_utc": "2026-11-29T09:05:00Z",
+    "official_sources": [
+      "https://www.dgtr.gov.in/en",
+      "https://egazette.gov.in/"
+    ],
+    "dgtr_pdf_text_sources": [
+      "https://dgtr.gov.in/sites/default/files/2026-11/Letter%20regarding%20further%20extension%20of%20time%20for%20QR%20filing%20TDI.pdf",
+      "https://dgtr.gov.in/sites/default/files/2026-11/Online%20meeting%20on%20scope%20of%20PUC%20and%20PCN%20methodology-Notification-Prepone.pdf",
+      "https://dgtr.gov.in/sites/default/files/2026-11/Notice%20Alu%20Extrus%20PUC%20PCN.pdf",
+      "https://dgtr.gov.in/sites/default/files/2026-11/Online%20meeting%20on%20scope%20of%20PUC%20and%20PCN%20methodology.pdf",
+      "https://dgtr.gov.in/sites/default/files/2026-11/Second%20Extension%20_EQR_Plain%20Copper.pdf"
+    ],
+    "dgtr_first_page_identity_text_parsed": true,
+    "dgtr_reproduction_policy": "https://dgtr.gov.in/en/website-policy",
+    "dgtr_reproduction_permission_required": true,
+    "gazette_listing_ids": [
+      "CG-DL-E-27112026-278237",
+      "CG-DL-E-27112026-278238"
+    ],
+    "gazette_exact_pdf_urls_verified": 0,
+    "note": "Five DGTR procedural notices dated 26–27 Nov are new since the previous checkpoint. Gazette IDs 278237 and 278238 were already surfaced in the previous checkpoint; live canonical-queue inspection showed they were absent, so their metadata is re-staged here rather than counted as new publications."
+  },
+  "new_documents": [
+    {
+      "document_id": "dgtr-tidi-questionnaire-extension-2026-11-27-fno-7-24-2026",
+      "title": "Further extension of time for filing questionnaire responses — Toluene Di-Isocyanate (TDI) sunset review",
+      "authority": "DGTR, Department of Commerce, Ministry of Commerce & Industry",
+      "document_type": "procedural trade-remedy notice",
+      "document_class": "trade-remedy-procedural-notice",
+      "publication_date": "2026-11-27",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Letter%20regarding%20further%20extension%20of%20time%20for%20QR%20filing%20TDI.pdf",
+      "identity_groups": [
+        [
+          "7/24/2026-DGTR"
+        ],
+        [
+          "Toluene Di-Isocyanate (TDI)"
+        ],
+        [
+          "4th December 2026"
+        ]
+      ],
+      "official_pdf_text_first_page_parsed": true,
+      "deadline": "2026-12-04",
+      "legal_effect": "procedural extension; not duty imposition",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "archive_status": "pending_permission_and_raw_binary_validation"
+    },
+    {
+      "document_id": "dgtr-clavulanic-acid-preponed-puc-pcn-meeting-2026-11-27-ad-oi-054-2026",
+      "title": "Preponement of online meeting on scope of PUC and PCN methodology — Clavulanic Acid investigation",
+      "authority": "DGTR, Department of Commerce, Ministry of Commerce & Industry",
+      "document_type": "procedural trade-remedy notice",
+      "document_class": "trade-remedy-procedural-notice",
+      "publication_date": "2026-11-27",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Online%20meeting%20on%20scope%20of%20PUC%20and%20PCN%20methodology-Notification-Prepone.pdf",
+      "identity_groups": [
+        [
+          "6/51/2026-DGTR"
+        ],
+        [
+          "AD/OI/054/2026"
+        ],
+        [
+          "30th November, 2026"
+        ]
+      ],
+      "official_pdf_text_first_page_parsed": true,
+      "meeting": "2026-11-30 16:00 IST",
+      "legal_effect": "procedural meeting rescheduling",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "archive_status": "pending_permission_and_raw_binary_validation"
+    },
+    {
+      "document_id": "dgtr-aluminium-extrusion-puc-pcn-comment-extension-2026-11-26-fno-6-67-2026",
+      "title": "Extension of time for filing comments on PUC/PCN methodology — Aluminium Extrusion Profiles investigation",
+      "authority": "DGTR, Department of Commerce, Ministry of Commerce & Industry",
+      "document_type": "procedural trade-remedy notice",
+      "document_class": "trade-remedy-procedural-notice",
+      "publication_date": "2026-11-26",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Notice%20Alu%20Extrus%20PUC%20PCN.pdf",
+      "identity_groups": [
+        [
+          "6/67/2026-DGTR"
+        ],
+        [
+          "Aluminium Extrusion Profiles"
+        ],
+        [
+          "06.12.2026"
+        ]
+      ],
+      "official_pdf_text_first_page_parsed": true,
+      "deadline": "2026-12-06",
+      "legal_effect": "procedural extension",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "archive_status": "pending_permission_and_raw_binary_validation"
+    },
+    {
+      "document_id": "dgtr-clavulanic-acid-puc-pcn-meeting-notice-2026-11-26-ad-oi-054-2026",
+      "title": "Online meeting on scope of PUC and PCN methodology — Clavulanic Acid investigation (original notice; superseded schedule)",
+      "authority": "DGTR, Department of Commerce, Ministry of Commerce & Industry",
+      "document_type": "procedural trade-remedy notice",
+      "document_class": "trade-remedy-procedural-notice",
+      "publication_date": "2026-11-26",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Online%20meeting%20on%20scope%20of%20PUC%20and%20PCN%20methodology.pdf",
+      "identity_groups": [
+        [
+          "6/51/2026-DGTR"
+        ],
+        [
+          "AD/OI/054/2026"
+        ],
+        [
+          "1st December"
+        ]
+      ],
+      "official_pdf_text_first_page_parsed": true,
+      "original_meeting": "2026-12-01 11:00 IST",
+      "superseded_by": "dgtr-clavulanic-acid-preponed-puc-pcn-meeting-2026-11-27-ad-oi-054-2026",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "archive_status": "pending_permission_and_raw_binary_validation"
+    },
+    {
+      "document_id": "dgtr-plain-copper-tubes-cvd-ssr-questionnaire-extension-2026-11-26-cvd-ssr-001-2026",
+      "title": "Second extension for filing questionnaire responses — Plain Copper Tubes and Pipes countervailing-duty sunset review",
+      "authority": "DGTR, Department of Commerce, Ministry of Commerce & Industry",
+      "document_type": "procedural trade-remedy notice",
+      "document_class": "trade-remedy-procedural-notice",
+      "publication_date": "2026-11-26",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Second%20Extension%20_EQR_Plain%20Copper.pdf",
+      "identity_groups": [
+        [
+          "7/27/2026-DGTR"
+        ],
+        [
+          "CVD (SSR) 001/2026"
+        ],
+        [
+          "Plain Copper Tubes and Pipes"
+        ],
+        [
+          "06.12.2026"
+        ]
+      ],
+      "official_pdf_text_first_page_parsed": true,
+      "deadline": "2026-12-06",
+      "legal_effect": "procedural extension",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "archive_status": "pending_permission_and_raw_binary_validation"
+    },
+    {
+      "document_id": "gazette-cg-dl-e-27112026-278237-income-tax-ninth-amendment-rules-candidate",
+      "title": "Gazette listing candidate: Income-tax (Ninth Amendment) Rules, 2026 — CG-DL-E-27112026-278237",
+      "authority": "Ministry of Finance, Department of Revenue",
+      "document_type": "official Gazette listing candidate; instrument text unverified",
+      "document_class": "unclassified-gazette-candidate",
+      "publication_date": "2026-11-27",
+      "gazette_id": "CG-DL-E-27112026-278237",
+      "official_listing_url": "https://egazette.gov.in/",
+      "pdf_url": "",
+      "document_identity_verified": false,
+      "legal_classification_from_title": false,
+      "archive_status": "pending_exact_official_pdf_and_first_page_identity",
+      "discovery_status": "previously_surfaced_in_prior_checkpoint; re-staged because canonical_queue_membership_not_found"
+    },
+    {
+      "document_id": "gazette-cg-dl-e-27112026-278238-common-adjudication-authority-candidate",
+      "title": "Gazette listing candidate: Appointment of Common Adjudication Authority — CG-DL-E-27112026-278238",
+      "authority": "Ministry of Finance, Department of Revenue",
+      "document_type": "official Gazette listing candidate; instrument number and text unverified",
+      "document_class": "unclassified-gazette-candidate",
+      "publication_date": "2026-11-27",
+      "gazette_id": "CG-DL-E-27112026-278238",
+      "official_listing_url": "https://egazette.gov.in/",
+      "pdf_url": "",
+      "document_identity_verified": false,
+      "legal_classification_from_title": false,
+      "archive_status": "pending_exact_official_pdf_and_first_page_identity",
+      "discovery_status": "previously_surfaced_in_prior_checkpoint; re-staged because canonical_queue_membership_not_found"
+    }
+  ],
+  "new_verified_pdfs": 0,
+  "actual_lfs_bytes_uploaded": 0,
+  "manifest_records_added": 0,
+  "note": "These are discovery/queue metadata only. DGTR PDFs were parsed through official-host web PDF text extraction, not downloaded as raw binaries in this run. The eGazette entries are index-only. No document is marked archived.",
+  "new_release_count": 5,
+  "rechecked_existing_candidate_count": 2
+}

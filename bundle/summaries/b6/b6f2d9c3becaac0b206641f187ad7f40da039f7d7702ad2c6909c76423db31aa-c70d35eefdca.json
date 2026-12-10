@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 20031,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-105-38694887-b6f2d9c3beca.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 10 Form No. 105 – Application for registration or approval Purpose: Form No. 105 is a common application form for,- (i) any non-profit organisation seeking regular registration under section 332(3) (Table: Sl. Nos. 2 to 7) of the Income-tax Act, 2025 (the Act) for claiming benefits applicable to registered non-profit organisations under the Act, or (ii) any registered non-profit organisa",
+ "provenance": {
+  "bytes": 675144,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-105-38694887",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-105",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-105-38694887-b6f2d9c3beca.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b6f2d9c3becaac0b206641f187ad7f40da039f7d7702ad2c6909c76423db31aa",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "105 10AB Application for registration of non-profit organisation under section 332 or approval under section 354 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-105"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 105 10AB Application for registration of non-profit organisation under section 332 or approval under section 354 click here click here. Issued by Income Tax Department / CBDT, Government of India. 10 of 10 page(s) carry searchable text (20,031 characters). Historical reference copy: not the law in force after its consolidation date."
+}

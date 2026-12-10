@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 135452,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 53,
+  "pages_with_text": 53,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2021/dgtr-decor-20paper-20ncv-20eng-175c7bf8-25696fb555d6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be oublished in Part-I Section I of the Gazette oflndia Extraordinarv F. No.6/38/2020-DGTR Government of India Ministry of Commerce & Industry Department of Co[lmerce Directorote General of Trade Remedies 4th Floor, Jeevan Tara f,uilding' [ADDRESS-1] Dated: 28d Septernber, 2021 NOTItrIICATION FINAL FINDINGS Case No. AI) oD - 33/2020 Subject: Anti-dumping investigation concerning imports of *Dec",
+ "provenance": {
+  "bytes": 3548923,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-decor-20paper-20ncv-20eng-175c7bf8",
+  "document_type": "DGTR final finding/recommendation (not itself a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2024-08/DECOR%20PAPER%20NCV%20ENG.pdf",
+  "path": "documents/official/official-law/2021/dgtr-decor-20paper-20ncv-20eng-175c7bf8-25696fb555d6.pdf",
+  "publication_date": "2021-09-28",
+  "sha256": "25696fb555d6d5a8b29802d9d34cf1cf0b9ec370cb1a26c289e32c8994c18263",
+  "title": "11 Final Findings Download (3.38 MB) 28/09/2021 08/06/2021 11 Final Findings Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (3.38 MB) DECOR%20PAPER%20NCV%20ENG.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2024-08/DECOR%20PAPER%20NCV%20ENG.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR final finding/recommendation (not itself a duty-imposition notification): 11 Final Findings Download (3.38 MB) 28/09/2021 08/06/2021 11 Final Findings Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (3.38 MB) DECOR%20PAPER%20NCV%20ENG.pdf. Published 2021-09-28. 53 of 53 page(s) carry searchable text (135,452 characters)."
+}

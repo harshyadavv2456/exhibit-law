@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2800,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-27",
+  "kind": "Notification",
+  "note": "issued 2017-06-27",
+  "number": "08/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-8-central-tax-english-48dba5f3-44984fe1ecb3.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN PART II, SECTION 3, SUB -SECTION (i) OF THE GAZETTE OF INDIA, EXTRAORDINARY] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 8/2017-Central Tax New Delhi, the 27th June, 2017 G.S.R. (E).- In exercise of the powers conferred under the proviso to sub-section (1) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereinafte",
+ "provenance": {
+  "bytes": 125964,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-8-central-tax-english-48dba5f3",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-8-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-8-central-tax-english-48dba5f3-44984fe1ecb3.pdf",
+  "publication_date": "2017-06-27",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "44984fe1ecb354e6b901f8306d793beff2be3ac579244254729185505c96c95e",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "08/2017-Central Tax,dt. 27-06-2017 View (123 KB) देखें (837 KB) Seeks to to notify the turnover limit for Composition Levy for CGST",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-8-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 08/2017-Central Tax,dt. 27-06-2017 View (123 KB) देखें (837 KB) Seeks to to notify the turnover limit for Composition Levy for CGST. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-27. 2 of 2 page(s) carry searchable text (2,800 characters). Registered as Notification 08/2017-Central Tax dated 2017-06-27; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

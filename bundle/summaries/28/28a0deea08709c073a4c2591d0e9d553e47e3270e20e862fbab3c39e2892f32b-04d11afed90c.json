@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3870,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-3-2020-60a7c2e2-28a0deea0870.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 3/2020 [F. NO. 197/55/2018-ITA-I], DATED 3-1-2020 Under the provisions of Section 11 of the Income-tax Act, 1961 (hereafter 'Act') the primary condition for grant of exemption to trust or institution in respect of income derived from property held under such trust or institution is that the income derive d from property held under trust or institution should be applied during the prev",
+ "provenance": {
+  "bytes": 11634,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-3-2020-60a7c2e2",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_3_2020.pdf/3697e032-ea30-c633-a6ac-e45ebbe7b337",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-3-2020-60a7c2e2-28a0deea0870.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "28a0deea08709c073a4c2591d0e9d553e47e3270e20e862fbab3c39e2892f32b",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_3_2020.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_3_2020.pdf/3697e032-ea30-c633-a6ac-e45ebbe7b337"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_3_2020.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (3,870 characters). Historical reference copy: not the law in force after its consolidation date."
+}

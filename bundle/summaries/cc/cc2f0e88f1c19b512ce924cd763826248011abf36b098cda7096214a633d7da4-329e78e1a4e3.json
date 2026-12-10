@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11117,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-07-16",
+  "kind": "Notification",
+  "note": "issued 2026-07-16",
+  "number": "88/2026, S.O. 3926(E)",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-88-2026-india-sri-lanka-protocol-cc2f0e88f1c1.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5456 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 16 िुलाई, 2026 (आयकर) का.आ. 3926(अ).— िबदक, आय पर करों के संबंध में िोहरे कराधान से बचने और रािकोषीय अपिंचन की रोकथाम के ज",
+ "provenance": {
+  "bytes": 645357,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-88-2026-india-sri-lanka-protocol",
+  "document_type": "notification-dtaa",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274570.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 645357 bytes, SHA-256 cc2f0e88f1c19b512ce924cd763826248011abf36b098cda7096214a633d7da4; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-88-2026-india-sri-lanka-protocol-cc2f0e88f1c1.pdf",
+  "publication_date": "2026-07-16",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "cc2f0e88f1c19b512ce924cd763826248011abf36b098cda7096214a633d7da4",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 88/2026, S.O. 3926(E) dated 16.07.2026 — Protocol amending India–Sri Lanka DTAA (Gazette CG-DL-E-16072026-274570)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274570.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-dtaa: CBDT Notification No. 88/2026, S.O. 3926(E) dated 16.07.2026 — Protocol amending India–Sri Lanka DTAA (Gazette CG-DL-E-16072026-274570). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2026-07-16. 5 of 5 page(s) carry searchable text (11,117 characters). Registered as Notification 88/2026, S.O. 3926(E) dated 2026-07-16; status: issued_instrument."
+}

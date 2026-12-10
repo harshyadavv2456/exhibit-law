@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13089,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/incometax-circular-no-5-2024-594ecb63-41a0572d6f71.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 5/2024 F. No. 279/Misc.14212007-ITJ (Pt.) Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi the 15th March, 2024 Subject: Circular u/s 268A of the Income-tax Act, 1961 for filing of appeals by the Department before Income Tax Appellate Tribunal, High Courts and SLPs/appeals before Supreme Court-measures for reducing litigation-Reg. R",
+ "provenance": {
+  "bytes": 566641,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-5-2024-594ecb63",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-No-5-2024.pdf/57902996-0574-5113-a9d9-82332af68d29",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/incometax-circular-no-5-2024-594ecb63-41a0572d6f71.pdf",
+  "publication_date": "2024",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "41a0572d6f713793d9858309ae8a3104916add49fa8008d93018b3ab83c99a04",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=comprehensive agreement)",
+  "title": "Circular-No-5-2024.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-No-5-2024.pdf/57902996-0574-5113-a9d9-82332af68d29"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular-No-5-2024.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2024. 5 of 5 page(s) carry searchable text (13,089 characters). Historical reference copy: not the law in force after its consolidation date."
+}

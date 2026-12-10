@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9814,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-09-20",
+  "kind": "Circular",
+  "note": "issued 2021-09-20",
+  "number": "161/17/2021-GST",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-161-17-2021-42392634dbbe.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 161/17/2021-GST 1 F. No. CBIC-20001/8/2021–GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ****** New Delhi, dated the 20th September, 2021 To The Pr. Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors General (",
+ "provenance": {
+  "bytes": 142329,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-161-17-2021",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20161_14_2021_gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-161-17-2021-42392634dbbe.pdf",
+  "publication_date": "2021-09-20",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "42392634dbbeb1df9146400d4d21beb994abf9e2ee8a12b16209bc0fcaefc2cb",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 161/17/2021-GST dated 2021-09-20 — Clarification relating to export of services-condition (v) of section 2(6) of the IGST Act 2017",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20161_14_2021_gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 161/17/2021-GST dated 2021-09-20 — Clarification relating to export of services-condition (v) of section 2(6) of the IGST Act 2017. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2021-09-20. 5 of 5 page(s) carry searchable text (9,814 characters). Registered as Circular 161/17/2021-GST dated 2021-09-20; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 768,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-28",
+  "kind": "Notification",
+  "note": "issued 2017-06-28",
+  "number": "02/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-corrigendum-2-cgst-2017-english-c12b883c-cbbd209fa744.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN PART II, SECTION 3, SUB -SECTION (i) OF THE GAZETTE OF INDIA, EXTRAORDINARY] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Corrigendum New Delhi, the 27th July, 2017 G.S.R. (E). - In the notification of the Government of India, in the Ministry of Finance (Department of Revenue), No.2/2017-Central Tax (Rate), dated the 28th June, 2017, published in the Gazette ",
+ "provenance": {
+  "bytes": 254814,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-corrigendum-2-cgst-2017-english-c12b883c",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/corrigendum-2-CGST-2017-English.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-corrigendum-2-cgst-2017-english-c12b883c-cbbd209fa744.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "cbbd209fa744dec465bf02fc36378a152411b30aa0f86fc05b13c0aa5f656e73",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "02/2017-Central Tax (Rate),dt. 28-06-2017 View (375 KB) Corrigendum (100 KB) Corrigendum (249 KB) dated 27-07-2017 देखें (856 KB) Corrigendum (100 KB) Corrigendum (234 KB) dated 27-07-2017 CGST exempt goods notified under section 11 (1)",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/corrigendum-2-CGST-2017-English.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 02/2017-Central Tax (Rate),dt. 28-06-2017 View (375 KB) Corrigendum (100 KB) Corrigendum (249 KB) dated 27-07-2017 देखें (856 KB) Corrigendum (100 KB) Corrigendum (234 KB) dated 27-07-2017 CGST exempt goods notified under section 11 (1). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-28. 1 of 1 page(s) carry searchable text (768 characters). Registered as Notification 02/2017-Central Tax (Rate) dated 2017-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

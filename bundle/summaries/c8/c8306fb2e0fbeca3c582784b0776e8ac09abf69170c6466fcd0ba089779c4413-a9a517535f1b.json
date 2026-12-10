@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 38994,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 18,
+  "pages_with_text": 18,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-12-26",
+  "kind": "Notification",
+  "note": "issued 2022-12-26",
+  "number": "26/2022 - Central Tax",
+  "path": "documents/official/gst/2022/cbic-ct26-2022-4039c743-c8306fb2e0fb.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 26/2022 – Central Tax New Delhi, the 26th December, 2022 G.S.R... (E). –In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 201",
+ "provenance": {
+  "bytes": 332106,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-ct26-2022-4039c743",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/ct26-2022.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-ct26-2022-4039c743-c8306fb2e0fb.pdf",
+  "publication_date": "2022-12-26",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c8306fb2e0fbeca3c582784b0776e8ac09abf69170c6466fcd0ba089779c4413",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "26/2022 - Central Tax dated 26.12.2022 View (325 KB) View (481 KB) Seeks to make fifth amendment (2022) to CGST Rules",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/ct26-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 26/2022 - Central Tax dated 26.12.2022 View (325 KB) View (481 KB) Seeks to make fifth amendment (2022) to CGST Rules. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-12-26. 18 of 18 page(s) carry searchable text (38,994 characters). Registered as Notification 26/2022 - Central Tax dated 2022-12-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

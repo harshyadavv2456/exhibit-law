@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2023/cgst-circular-197-09-2023-c77c2064c652.pdf",
+   "target_date": "2021-12-29",
+   "target_number": "40/2021- Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-40-central-tax-hindi-2021-29473318-c05c2e8b7c2b.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 15567,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-12-29",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "40/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-40-central-tax-hindi-2021-29473318-c05c2e8b7c2b.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (i) भें प्रकाशनाथथ] बायत सयकाय वित् त भंत्रारम (याजस् ि विबाग) केन्‍द रीम अप्रत् मऺ कय औय सीभा शुल् क फरडथ अधधसूचना 40/2021 केन्‍द रीम कय नई ददल् री, 29 , 2021 सा.का.नन.....(अ).- क े न्‍द रीम सयकाय , केन रीम भार य से ा कय अनधननमभ , 2017 (2017 का 12) की धाया 164 द् ाया प्रदत् त क्‍त तमक का प्रम क कयते ह , ऩरयषद् की ससपारयक ऩय क े न्‍द रीम भार य से ा कय",
+ "provenance": {
+  "bytes": 320492,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-40-central-tax-hindi-2021-29473318",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-40-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-40-central-tax-hindi-2021-29473318-c05c2e8b7c2b.pdf",
+  "publication_date": "2021-12-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c05c2e8b7c2b2eeb85db8c3e0c1a179d1430033064d301bccbad967dbe2000e3",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "40/2021-Central Tax dated 29.12.2021 View (261 KB) View (313 KB) Seeks to make amendments (Tenth Amendment, 2021) to the CGST Rules, 2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-40-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 40/2021-Central Tax dated 29.12.2021 View (261 KB) View (313 KB) Seeks to make amendments (Tenth Amendment, 2021) to the CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-12-29. 13 of 13 page(s) carry searchable text (15,567 characters). Registered as Notification 40/2021-Central Tax dated 2021-12-29; status: amended_by_later_instrument. Later instruments: cgst-circular-197-09-2023-c77c2064c652.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11599,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 69/43/2018-GST F. No. CBEC/20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 26th October, 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/Directors General (All) Madam/",
+ "provenance": {
+  "bytes": 348646,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-b2f23bf238111db9",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-69-43-SOP-CANCELLATION.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/cff3f63bcfae/b2f23bf238111db9_Circular-69-43-SOP-CANCELLATION.pdf",
+  "sha256": "b2f23bf238111db9242df897bef15a44948ce5725aecd276d175dbc969e75093",
+  "title": "Circular-69-43-SOP-CANCELLATION",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-69-43-SOP-CANCELLATION.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-69-43-SOP-CANCELLATION. 5 of 5 page(s) carry searchable text (11,599 characters)."
+}

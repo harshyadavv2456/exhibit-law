@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3101,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-188-d4b1e3d2-7148f48e9b91.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "RC-07 Form 188 NOTE ON THE INTRODUCTION OF NEW FORM FOR APPROVAL OF GRATIAUITY FUND / SUPERANNUATION FUND ( Amendment in Rule 95 and Rule 109 of the Income-tax Rules) 1. Purpose This new Form has been introduced to streamline and standardise the process for seeking approval of a Gratuity Fund or Superannuation Fund under Part B of Schedule XI. Previously, the application particulars were embedded ",
+ "provenance": {
+  "bytes": 538867,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-188-d4b1e3d2",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-188",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-188-d4b1e3d2-7148f48e9b91.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7148f48e9b9189fa75677fe2fd12e7a371a6a793d990357d7e47ff38a49c674d",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "188 New Form Application for approval of superannuation fund or gratuity fund click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-188"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 188 New Form Application for approval of superannuation fund or gratuity fund click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,101 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3360,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgft-public-notice-34-2026-27-raw-sugar-trq-surrender-277371-663c711c8742.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8087 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग I—खण् ड 1 PART I—Section 1 प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वाजणज्य एवं उद्योग मंत्रालय (वाजणज्य जवभाग) (जवदेि व्यापार महाजिदेिालय) सावविजिक सूचिा िई ददल्ली, 19 अक् तूबर, 2026 सं. 34 /2026-27 जवषय: 10 लाख मीट्ररक टि कच् ची चीिी के आयात के जलए आवंट्रटत अप्रयुक्त टीआरक",
+ "provenance": {
+  "bytes": 536075,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgft-public-notice-34-2026-27-raw-sugar-trq-surrender-277371",
+  "document_type": "DGFT public notice extending TRQ surrender timeline",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277371.pdf",
+  "path": "documents/official/official-law/2026/dgft-public-notice-34-2026-27-raw-sugar-trq-surrender-277371-663c711c8742.pdf",
+  "publication_date": "2026-10-23",
+  "sha256": "663c711c87429134631e38fdff08e87d151a86857d7b076fb3a65ee3e8d84113",
+  "title": "DGFT Public Notice No. 34/2026-27 — surrender deadline for unused raw-sugar TRQ extended to 15 November 2026 (customs-adjacent)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277371.pdf"
+ },
+ "schema": 1,
+ "summary": "DGFT public notice extending TRQ surrender timeline: DGFT Public Notice No. 34/2026-27 — surrender deadline for unused raw-sugar TRQ extended to 15 November 2026 (customs-adjacent). Published 2026-10-23. 2 of 2 page(s) carry searchable text (3,360 characters)."
+}

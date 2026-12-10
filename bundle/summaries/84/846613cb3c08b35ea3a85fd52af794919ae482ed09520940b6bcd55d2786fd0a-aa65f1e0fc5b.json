@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2017/cbic-notification31-igst-rate-bd1eb896-33daec53da2b.pdf",
+   "target_date": "2017-09-21",
+   "target_number": "25/2017 - Integrated Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notification25-igst-rate-3c56200d-846613cb3c08.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1666,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-09-21",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "25/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification25-igst-rate-3c56200d-846613cb3c08.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 25/2017-Integrated Tax (Rate) New Delhi, the 21st September, 2017 G.S.R.....(E).- In exercise of the powers conferred by sub -section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017), the Cen",
+ "provenance": {
+  "bytes": 261006,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification25-igst-rate-3c56200d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification25-IGST-rate.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification25-igst-rate-3c56200d-846613cb3c08.pdf",
+  "publication_date": "2017-09-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "846613cb3c08b35ea3a85fd52af794919ae482ed09520940b6bcd55d2786fd0a",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "25/2017-Integrated Tax (Rate) ,dt. 21-09-2017 View (261 KB) देखें (622 KB) Seeks to amend notification No. 09/2017-IT(R) to exempt right to admission to the events organised under FIFA U-17 World Cup 2017.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification25-IGST-rate.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 25/2017-Integrated Tax (Rate) ,dt. 21-09-2017 View (261 KB) देखें (622 KB) Seeks to amend notification No. 09/2017-IT(R) to exempt right to admission to the events organised under FIFA U-17 World Cup 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-09-21. 1 of 1 page(s) carry searchable text (1,666 characters). Registered as Notification 25/2017-Integrated Tax (Rate) dated 2017-09-21; status: amended_by_later_instrument. Later instruments: cbic-notification31-igst-rate-bd1eb896-33daec53da2b.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

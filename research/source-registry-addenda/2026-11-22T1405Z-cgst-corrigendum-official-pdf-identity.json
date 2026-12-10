@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "record_type": "source-registry-addendum",
+  "checked_at_utc": "2026-11-22T14:05:00Z",
+  "checkpoint_local": "2026-11-22 19:35:00 IST",
+  "workstream": "new official Indian tax-law publication discovery first; historical backfill secondary",
+  "previous_official_source_checkpoint_utc": "2026-11-22T04:12:00Z",
+  "repository": {
+    "full_name": "harshyadavv2456/NeuroTrom-legal",
+    "branch": "main",
+    "head_commit": "3c478e44a57c920c61b7144946e0193be99bc8de",
+    "recursive_tree_freshly_retrieved": false,
+    "latest_committed_tree_snapshot": {
+      "checked_at_utc": "2026-11-22T04:12:00Z",
+      "tree_entries": 4460,
+      "pdf_paths": 2726,
+      "lfs_pointer_sized_pdf_paths": 2459,
+      "ordinary_git_pdf_blobs": 267
+    },
+    "blob_shas": {
+      "research/download-queue.json": "5182bb000bbb5fd08c61481227bd74959fdf5817",
+      "research/download-manifest.json": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+      "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60"
+    },
+    "queue_and_manifest_blobs_unchanged_since_0412Z": true
+  },
+  "queue_snapshot": {
+    "blob_sha": "5182bb000bbb5fd08c61481227bd74959fdf5817",
+    "blob_bytes": 4512039,
+    "records": 1022,
+    "unique_document_ids": 1022,
+    "duplicate_document_ids": 0,
+    "integrity_audit_utc": "2026-11-21T09:34:44Z",
+    "full_content_retrieved_this_run": false,
+    "current_candidate_membership_reparsed": false,
+    "note": "The connected authenticated file reader returned no content for the 4.51 MB queue JSON. Counts are from the latest committed queue-integrity audit; the prior repository notes identify Gazette 278035 as an existing metadata-only candidate. No direct queue mutation is claimed."
+  },
+  "manifest_snapshot": {
+    "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "blob_bytes": 5310878,
+    "full_content_retrieved_this_run": false,
+    "last_fully_parsed_snapshot_utc": "2026-11-21T06:19:10Z",
+    "records": 2716,
+    "unique_document_ids": 2714,
+    "duplicate_document_ids": 2,
+    "downloaded_status_records": 2715,
+    "pending_identity_verification_records": 1,
+    "declared_total_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "current_last_run_summary": {
+      "time_utc": "2026-11-21T09:35:15Z",
+      "queued_entries": 1022,
+      "attempted_entries": 0,
+      "remaining_queue_entries": 1022,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "failures_this_run": 0
+    },
+    "count_basis": "Last fully parsed snapshot and persisted summary only; no current manifest parse or archive-wide LFS payload rehash."
+  },
+  "release_discovery": {
+    "newly_published_in_scope_since_previous_checkpoint": 0,
+    "new_statutory_tax_instruments_verified": 0,
+    "late_discovered_existing_candidates_with_new_official_pdf_text_identity": 1,
+    "new_queue_candidates_added_confirmed": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "document_retrieval_or_validation_failures": 0,
+    "note": "Gazette 278035 was already recorded as a metadata-only candidate in prior repository notes. This check newly resolved its exact official PDF URL and parsed its official PDF text, but did not obtain raw bytes or mutate the live queue."
+  },
+  "gazette_candidate": {
+    "document_id": "egazette-cg-dl-e-18112026-278035",
+    "gazette_id": "CG-DL-E-18112026-278035",
+    "title": "Corrigenda to CGST Amendment rules 2026 dated 26 October 2026",
+    "publisher": "Ministry of Finance, Department of Revenue, Central Board of Indirect Taxes and Customs (GST Policy Wing), Government of India",
+    "document_type": "CGST (Amendment) Rules, 2026 corrigendum",
+    "document_class": "official-corrigendum",
+    "category": "gst",
+    "publication_date": "2026-11-18",
+    "publication_date_verified": true,
+    "issue_date": "2026-11-18",
+    "effective_date": null,
+    "instrument_number": "G.S.R. 1001(E)",
+    "parent_instrument": "Central Goods and Services Tax (Amendment) Rules, 2026, G.S.R. 919(E), dated 26-Oct-2026, Issue No. 846",
+    "source_page_url": "https://egazette.gov.in/",
+    "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278035.pdf",
+    "official_pdf_text_identity_verified": true,
+    "raw_pdf_binary_verified": false,
+    "pdf_signature_verified": false,
+    "binary_first_page_verified": false,
+    "final_url_verified_by_runner": false,
+    "actual_byte_count": null,
+    "sha256": null,
+    "lfs_pointer_verified": false,
+    "collection_permission": "terms_review_pending",
+    "collection_permission_note": "eGazette About Us states Gazette documents are publicly accessible free of cost but that the Controller of Publications retains copyright and warns that infringement is an offence. No explicit redistribution licence for this PDF was identified. Keep the media gate closed pending rights review.",
+    "legal_status_note": "Formal corrigendum to the printed English and Hindi texts of the CGST (Amendment) Rules, 2026. The official PDF identifies G.S.R. 919(E) dated 26-Oct-2026 as the parent instrument and G.S.R. 1001(E) dated 18-Nov-2026 as the corrigendum. No separate commencement/effective date is stated. Preserve with the parent Rules; do not treat as a substantive amendment.",
+    "identity_terms": [
+      "CG-DL-E-18112026-278035",
+      "G.S.R. 1001(E)",
+      "Central Goods and Services Tax (Amendment) Rules, 2026",
+      "CORRIGENDA"
+    ],
+    "notable_correction": "The English text inserts provisos concerning revalidation of FORM GST RFD-06 and FORM GST RFD-05 refund orders; the PDF also contains multiple cross-reference, numbering and wording corrections.",
+    "source_resolution_status": "official_pdf_url_resolved_binary_pending_terms_review",
+    "recheck_reason": "Runner must fetch the exact official PDF with strict TLS, confirm %PDF- signature, final URL, binary first-page identity, actual byte count and SHA-256, and verify lawful reproduction permission before archival."
+  },
+  "source_host_checks": [
+    {
+      "host": "egazette.gov.in",
+      "observed_from": "web reader",
+      "status": "official PDF text endpoint for /WriteReadData/2026/278035.pdf responded and text was parsed; homepage/listing opens timed out or returned 502",
+      "runner_test": "not run; prior runner SSL: CERTIFICATE_VERIFY_FAILED remains unresolved"
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "observed_from": "web reader",
+      "status": "Latest News page responded; latest dated statutory entries remain Notification 141/2026 posted 06-Nov and 139/2026 posted 03-Nov; FADS HTML guidance already represented",
+      "runner_test": "not run"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "observed_from": "web reader/search",
+      "status": "search surface still showed 10/2026-Central Tax (Rate), dated 28-Oct; direct open timed out or returned 502",
+      "runner_test": "not run"
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "observed_from": "web reader",
+      "status": "press-release catalogue responded; latest substantive material remains 57th-meeting recommendations dated 08-Oct, nonbinding until implemented",
+      "runner_test": "not run"
+    },
+    {
+      "host": "www.sci.gov.in",
+      "observed_from": "web reader",
+      "status": "Latest Orders index responded; same eight tax/revenue-related listings uploaded 21-Nov as previous checkpoint; individual viewer routes remain HTML shells",
+      "runner_test": "not run"
+    },
+    {
+      "host": "itat.gov.in",
+      "observed_from": "web reader",
+      "status": "What's New page responded; latest visible items are WebEx details and cause/pronouncement lists, not signed individual tax orders",
+      "runner_test": "not run"
+    },
+    {
+      "host": "cestat.gov.in",
+      "observed_from": "web reader",
+      "status": "final-order search page responded as a form; substantive order retrieval remains CAPTCHA-gated",
+      "runner_test": "not run"
+    }
+  ],
+  "actions": {
+    "latest_independently_inspected_run_number": 998,
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44961767377",
+    "job_id": 137116409366,
+    "conclusion": "failure",
+    "steps": 0,
+    "log_retrieval_error": "404 BlobNotFound",
+    "note": "The connected GitHub tools do not expose a repository-wide workflow-run listing for this private repository; later run IDs/conclusions were not independently enumerated."
+  },
+  "protected_notifications": {
+    "notification_121_2026": "last parsed manifest marks downloaded; not requeued; payload not rehashed",
+    "dgit_systems_notification_3_2026": "last parsed manifest marks downloaded; not requeued; payload not rehashed"
+  },
+  "historical_gaps": [
+    "Original/as-enacted Income-tax Act 1961 and amendment/commencement/savings chain",
+    "Original Income-tax Rules 1962 including S.O. 969(E) and amendment/corrigendum chain",
+    "Annual Finance Acts, Bills and memoranda, especially unresolved 2009-2014 coverage",
+    "Income-tax Act 2025 and Income-tax Rules 2026 commencement, transition and version history",
+    "Post-2017 CGST/IGST/UTGST and Compensation Acts, Rules and CBIC instruments",
+    "DTAA/TIEA/MoU texts and protocols with signature, entry-into-force and effective dates",
+    "Substantive signed SC/HC/ITAT/CESTAT/GSTAT judgments and orders",
+    "21 unmatched LFS pointers, unmanifested Finance Act 2025 pointer, pending Titanium Dioxide 277401 and 278 unindexed PDFs"
+  ],
+  "coverage_complete": false
+}

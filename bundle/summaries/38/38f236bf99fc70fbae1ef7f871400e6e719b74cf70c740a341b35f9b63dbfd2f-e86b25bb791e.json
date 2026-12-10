@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10987,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "issued 2017-10-13",
+  "number": "39/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-39-igst-rate-english-fa92db33-38f236bf99fc.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 39/2017-Integrated Tax (Rate) New Delhi, the 13th October, 2017 G.S.R......(E).- In exercise of the powers conferred by sub -section (1) of section 5, sub -section (1) of section 6 and clause (iii) and clause (iv) of sectio",
+ "provenance": {
+  "bytes": 185616,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-39-igst-rate-english-fa92db33",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-39-igst-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-39-igst-rate-english-fa92db33-38f236bf99fc.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "38f236bf99fc70fbae1ef7f871400e6e719b74cf70c740a341b35f9b63dbfd2f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "39/2017-Integrated Tax (Rate) ,dt. 13-10-2017 View (181 KB) देखें (371 KB) Seeks to amend notification No. 8/2017-Integrated Tax (Rate).",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-39-igst-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 39/2017-Integrated Tax (Rate) ,dt. 13-10-2017 View (181 KB) देखें (371 KB) Seeks to amend notification No. 8/2017-Integrated Tax (Rate).. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 5 of 5 page(s) carry searchable text (10,987 characters). Registered as Notification 39/2017-Integrated Tax (Rate) dated 2017-10-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

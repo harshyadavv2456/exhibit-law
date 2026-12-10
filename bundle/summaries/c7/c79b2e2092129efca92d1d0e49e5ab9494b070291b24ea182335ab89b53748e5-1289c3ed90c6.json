@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8363,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/egazette-267309-tariff-value-notification-under-section-14-of-customs-act-c79b2e209212.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7256 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्ि विभाग) (क ें द्रीय अप्रत्यक्ष कर एिं सीमा शुल्क बोर्ड) अधिसूचना नई दिल्ली, 31 अक्‍तूबर, 2025‍ सं. 72/2025-सीमा शुल्क (गै.टै.) का.आ. 4949(अ).— सीमा‍शुल्",
+ "provenance": {
+  "bytes": 715303,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-31102025-267309",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/267309.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (ii), CG-DL-E-31102025-267309, issued 31-Oct-2025. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/gst/2025/egazette-267309-tariff-value-notification-under-section-14-of-customs-act-c79b2e209212.pdf",
+  "publication_date": "31-Oct-2025",
+  "publisher": "GST Policy Wing CBIC, Government of India (Gazette of India)",
+  "sha256": "c79b2e2092129efca92d1d0e49e5ab9494b070291b24ea182335ab89b53748e5",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Tariff value Notification under Section 14 of Customs Act",
+  "url": "https://egazette.gov.in/WriteReadData/2025/267309.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Tariff value Notification under Section 14 of Customs Act. Issued by GST Policy Wing CBIC, Government of India (Gazette of India). Published 31-Oct-2025. 5 of 5 page(s) carry searchable text (8,363 characters). Historical reference copy: not the law in force after its consolidation date."
+}

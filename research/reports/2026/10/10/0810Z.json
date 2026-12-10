@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "project": "NeuroTrom Reference Library",
+  "run_id": "2026-10-10T08:10Z",
+  "started_at_utc": "2026-10-10T08:10:38Z",
+  "completed_at_utc": "2026-10-10T08:15:00Z",
+  "scope": [
+    "Income-tax Act 2025 and Rules 2026 / legacy transition",
+    "CBDT circulars, notifications, forms and guidance",
+    "GST Council recommendations and implementing instruments",
+    "Supreme Court, High Court, ITAT, CESTAT/GSTAT decisions",
+    "Official Gazette and source-index monitoring"
+  ],
+  "archive_snapshot": {
+    "verified_downloaded_pdf_count": 22,
+    "total_bytes": 42554475,
+    "total_mib": 40.58,
+    "latest_ingestion_utc": "2026-10-10T08:12:47Z",
+    "new_files_latest_ingestion": 1,
+    "bytes_latest_ingestion": 163827,
+    "failures_latest_ingestion": 0,
+    "manifest_path": "research/download-manifest.json"
+  },
+  "findings": [
+    {
+      "id": "tola-amendment-bill-2026-faq",
+      "kind": "official_explanatory_faq",
+      "publisher": "Income Tax Department / CBDT",
+      "publication_date": "2026 (exact date not displayed)",
+      "effective_date": null,
+      "source_page_url": "https://www.incometaxindia.gov.in/Pages/tax-services.aspx",
+      "pdf_url": "https://www.incometaxindia.gov.in/documents/81799/15520974/FAQs-TOLA-2026%2B%281%29.pdf/e77ad21b-77b1-e373-5870-f39d9cd04c8e",
+      "status": "archived_verified",
+      "path": "documents/official/income-tax/2026/tola-amendment-bill-2026-faq-efd38e54f2d0.pdf",
+      "bytes": 163827,
+      "sha256": "efd38e54f2d026662ca4ba9322e0fcd7e0f4f2459e43a9829370f5cef4c8c253",
+      "downloaded_at_utc": "2026-10-10T08:12:47Z",
+      "confidence": "high for archive integrity; medium for bill chronology; low for unverified detailed propositions",
+      "legal_status_note": "Official FAQ about a Bill; Parliament's passage is reported by PRS, but the final enacted Act number/assent publication was not verified in an official primary text in this run. Do not treat FAQ as legislation."
+    },
+    {
+      "id": "itat-practice-note-efiling-2026-09-30",
+      "kind": "tribunal_procedural_guidance_metadata_only",
+      "publisher": "Income Tax Appellate Tribunal",
+      "publication_date": "2026-09-30",
+      "upload_date": "2026-10-07",
+      "source_page_url": "https://itat.gov.in/page/whatsnew",
+      "related_help_url": "https://itat.gov.in/efiling/help",
+      "status": "discovered_metadata_only_pending_direct_pdf_verification",
+      "path": null,
+      "bytes": null,
+      "sha256": null,
+      "confidence": "high for title/upload date; low for operative details",
+      "legal_status_note": "Secondary reporting says mandatory e-filing from 2026-10-01; official Practice Note PDF not retrieved, so effective date, scope and exceptions remain unverified."
+    },
+    {
+      "id": "gstcouncil-57th-meeting-implementation-tracking",
+      "kind": "official_recommendations_and_faq_follow_up",
+      "publisher": "GST Council",
+      "publication_date": "2026-10-08",
+      "source_page_url": "https://www.gstcouncil.gov.in/what-s-new",
+      "status": "no_new_implementing_instrument_verified",
+      "confidence": "high for listing, not a finding that no instruments exist",
+      "legal_status_note": "Recommendations/FAQs already archived. No new implementing CBIC/Gazette instrument was verified in this run."
+    }
+  ],
+  "archived_documents": [
+    {
+      "document_id": "tola-amendment-bill-2026-faq",
+      "path": "documents/official/income-tax/2026/tola-amendment-bill-2026-faq-efd38e54f2d0.pdf",
+      "bytes": 163827,
+      "sha256": "efd38e54f2d026662ca4ba9322e0fcd7e0f4f2459e43a9829370f5cef4c8c253",
+      "status": "downloaded"
+    }
+  ],
+  "failures_and_deferred": [
+    {
+      "document_id": "income-tax-act-1961-finance-act-2025",
+      "url": "https://incometaxindia.gov.in/Documents/income-tax-act-1961-as-amended-by-finance-act-2025.pdf",
+      "status": "http_error_404",
+      "deferred": true,
+      "action": "retain record; do not retry until a verified replacement official direct PDF URL is found"
+    },
+    {
+      "document_id": "union-of-india-v-mohit-minerals-2022-05-19",
+      "url": "https://webapi.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf",
+      "status": "network_error_URLError",
+      "deferred": false,
+      "action": "alternate official api.sci.gov.in PDF is already archived"
+    }
+  ],
+  "source_areas_not_fully_searchable": [
+    {
+      "area": "ITAT Practice Note",
+      "limitation": "official listing/help pages timed out on direct retrieval; no direct PDF URL verified"
+    },
+    {
+      "area": "e-Gazette",
+      "limitation": "session-backed recent uploads page timed out on direct open; no enacted Act PDF verified"
+    },
+    {
+      "area": "CBIC/GST notifications",
+      "limitation": "index freshness and direct-page access did not establish exhaustive current coverage"
+    },
+    {
+      "area": "High Courts, ITAT, CESTAT/GSTAT",
+      "limitation": "no new substantive order with verified official direct PDF identified in this run"
+    }
+  ],
+  "next_actions": [
+    "Retrieve and verify ITAT e-filing Practice Note and physical-submission discontinuation instruction.",
+    "Locate Gazette-published final enacted Taxation and Other Laws (Amendment) Act 2026 and commencement provisions.",
+    "Find replacement official direct PDF for Income-tax Act 1961 as amended by Finance Act 2025.",
+    "Trace GST Council 57th-meeting proposals to implementing instruments and effective dates.",
+    "Expand High Court, ITAT, CESTAT and GSTAT case-law coverage."
+  ],
+  "coverage_statement": "Growing corpus only; not exhaustive."
+}

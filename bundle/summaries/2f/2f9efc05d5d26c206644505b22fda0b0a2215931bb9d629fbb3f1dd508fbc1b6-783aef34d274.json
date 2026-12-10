@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1210,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-circular-23-23-corrigendum-circular-c3ccd6ba-2f9efc05d5d2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 1 Corrigendum to Circular No. 23/23/2017-GST F.No. 349/58/2017-GST Government of India Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 4th September, 2018 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors General (All)",
+ "provenance": {
+  "bytes": 187456,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circular-23-23-corrigendum-circular-c3ccd6ba",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_23-23_Corrigendum_Circular.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-circular-23-23-corrigendum-circular-c3ccd6ba-2f9efc05d5d2.pdf",
+  "publication_date": "2017",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "2f9efc05d5d26c206644505b22fda0b0a2215931bb9d629fbb3f1dd508fbc1b6",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "23/23/2017-GST View (276 KB) Corrigendum (383 KB) 21-12-2017 Issues in respect of maintenance of books of accounts relating to additional place of business by a principal or an auctioneer for te purpose of auction of tea coffee rubber etc.",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_23-23_Corrigendum_Circular.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 23/23/2017-GST View (276 KB) Corrigendum (383 KB) 21-12-2017 Issues in respect of maintenance of books of accounts relating to additional place of business by a principal or an auctioneer for te purpose of auction of tea coffee rubber etc.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017. 1 of 1 page(s) carry searchable text (1,210 characters). Historical reference copy: not the law in force after its consolidation date."
+}

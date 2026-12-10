@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3447,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-05-01",
+  "kind": "Notification",
+  "note": "issued 2021-05-01",
+  "number": "14/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-14-central-tax-english-2021-7de412c6-33b3f35fb739.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 14/2021 – Central Tax New Delhi, the 1st May, 2021 G.S.R.....(E).– In exercise of the powers conferred by section 168A of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 302492,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-14-central-tax-english-2021-7de412c6",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-14-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-14-central-tax-english-2021-7de412c6-33b3f35fb739.pdf",
+  "publication_date": "2021-05-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "33b3f35fb739d9dd31fc894d2198b22b36c72f5653595aea6574646030d63f2f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "14/2021-Central Tax dated 01.05.2021 View (296 KB) View (178 KB) Seeks to extend specified compliances falling between 15.04.2021 to 30.05.2021 till 31.05.2021 in exercise of powers under section 168A of CGST Act.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-14-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 14/2021-Central Tax dated 01.05.2021 View (296 KB) View (178 KB) Seeks to extend specified compliances falling between 15.04.2021 to 30.05.2021 till 31.05.2021 in exercise of powers under section 168A of CGST Act.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-05-01. 2 of 2 page(s) carry searchable text (3,447 characters). Registered as Notification 14/2021-Central Tax dated 2021-05-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

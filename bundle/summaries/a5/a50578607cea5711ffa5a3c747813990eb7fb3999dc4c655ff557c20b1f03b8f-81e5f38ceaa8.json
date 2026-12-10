@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1572,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-notice-20for-20extension-20of-20timeline-20decorpaper-4554c03b-a50578607cea.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "File No. 7/13/2026 - DGTR Government of India Department of Commerce Ministry of Commerce & Industry (Directorate General of Trade Remedies) 4th Floor, Jeevan Tara Building, [ADDRESS-1] Dated:7 th August, 2026 To All Interested Parties Subject: Extension of the timeline for ﬁling the questionnaire response in the case of sunset review of the anti-dumping investigation concerning imports of Decor P",
+ "provenance": {
+  "bytes": 20528,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-notice-20for-20extension-20of-20timeline-20decorpaper-4554c03b",
+  "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-08/Notice%20for%20extension%20of%20timeline%20DecorPaper.pdf",
+  "path": "documents/official/official-law/2026/dgtr-notice-20for-20extension-20of-20timeline-20decorpaper-4554c03b-a50578607cea.pdf",
+  "publication_date": "2026-08-07",
+  "sha256": "a50578607cea5711ffa5a3c747813990eb7fb3999dc4c655ff557c20b1f03b8f",
+  "title": "28 Extension of timeline for filing QR Download (20.05 KB) 07/08/2026 30/07/2026 28 Extension of timeline for filing QR Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (20.05 KB) Notice%20for%20extension%20of%20timeline%20DecorPaper.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-08/Notice%20for%20extension%20of%20timeline%20DecorPaper.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR procedural extension notice (not a duty-imposition notification): 28 Extension of timeline for filing QR Download (20.05 KB) 07/08/2026 30/07/2026 28 Extension of timeline for filing QR Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (20.05 KB) Notice%20for%20extension%20of%20timeline%20DecorPaper.pdf. Published 2026-08-07. 1 of 1 page(s) carry searchable text (1,572 characters)."
+}

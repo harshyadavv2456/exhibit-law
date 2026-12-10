@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6261,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 102/21/2019-जीएसटी Page 1 of 5 F. No. CBEC – 20/16/04/2018 – GST भारत सरकार वित्त मंत्रालय राजस्ि विभाग कें द्रीय अप्रत्यक्ष कर एिं सीमाशुल्क बोर्ड जी एस टी पॉललसी विंग **** नई दिल्ली, दिनांक 28 जून 2019 सेवा में, प्रधान मुख्य आयुक्त /मुख्य आयुक्त /प्रधान आयुक्त / आयुक्त कें द्रीय कर (सभी) प्रधान महाननिेशक/ महाननदेशक (सभी) महोदया/महोदय, विषय: अनतररक्त/ िंर्ात्मक ब्याज पर जी एस टी की प",
+ "provenance": {
+  "bytes": 146390,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-6c4b4f5a3a6a1a57",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-102-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/abddef04b30e/6c4b4f5a3a6a1a57_15_KB.pdf",
+  "sha256": "6c4b4f5a3a6a1a57c6d497706645f19f6b059d37e63f684b47eae718f716dc9c",
+  "title": "देखें (15 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-102-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (15 KB). 5 of 5 page(s) carry searchable text (6,261 characters)."
+}

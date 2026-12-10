@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2139,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-clarification-circular21-2015-522847dc-34425cd7c0f8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "08 Mar 16 14:39 | p.2 Government of India Ministry of Finance Central Board of Direct Taxes F.No.279/Misc./M-142/2007-ITJ (Part) | New Delhi, 8'h March, 2016 All Pr. Chief Commissioners of Income-Tax All Directors General of Income-Tax Madam/ Sir, Subject: Clarification on applicability of Circular 21 of 2015-reg.- The monetary limits for filing appeals before the Income Tax Appellate Tribunals an",
+ "provenance": {
+  "bytes": 385440,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-clarification-circular21-2015-522847dc",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Clarification_circular21_2015.pdf/771c8167-508c-52e4-1282-c522a24ca0ba",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-clarification-circular21-2015-522847dc-34425cd7c0f8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "34425cd7c0f8626fde286794d2b2c3b5e7665186801d6051995bf5ce14f69434",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Clarification_circular21_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Clarification_circular21_2015.pdf/771c8167-508c-52e4-1282-c522a24ca0ba"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Clarification_circular21_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (2,139 characters). Historical reference copy: not the law in force after its consolidation date."
+}

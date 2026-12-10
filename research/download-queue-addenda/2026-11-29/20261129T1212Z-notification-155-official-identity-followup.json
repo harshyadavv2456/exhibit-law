@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "shard_id": "2026-11-29T1742IST-official-identity-followup-notification-155",
+  "created_at_utc": "2026-11-29T12:12:00Z",
+  "created_by": "NeuroTrom live-first tax-law discovery",
+  "merge_on_main": false,
+  "canonical_queue_updated": false,
+  "purpose": "Follow-up identity evidence for the Gazette candidate 278237 already staged in the 09:05Z shard. The exact official eGazette PDF URL and instrument identity are now confirmed from official Gazette PDF text. This does not claim raw binary download, hash, LFS upload, or archival. Canonical queue/manifest full JSON was unavailable through the authorized connector, so queue membership and idempotent merge were not asserted.",
+  "source_check": {
+    "checked_at_utc": "2026-11-29T12:12:00Z",
+    "official_source": "https://egazette.gov.in/WriteReadData/2026/278237.pdf",
+    "official_source_domain": "egazette.gov.in",
+    "identity_evidence": "Official Gazette PDF text extraction returned first-page identity: Ministry of Finance, Department of Revenue, CBDT; Notification New Delhi 27-Nov-2026; G.S.R. 1011(E); Income-tax (Ninth Amendment) Rules, 2026.",
+    "binary_downloaded": false,
+    "pdf_signature_verified": false,
+    "first_page_parsed_from_local_binary": false,
+    "byte_count": null,
+    "sha256": null,
+    "lfs_oid": null,
+    "reproduction_terms_reviewed": false
+  },
+  "new_documents": [
+    {
+      "document_id": "income-tax-notification-155-2026-gsr-1011e",
+      "title": "Income-tax (Ninth Amendment) Rules, 2026 — Notification No. 155/2026",
+      "authority": "Central Board of Direct Taxes, Ministry of Finance, Department of Revenue, Government of India",
+      "document_type": "statutory rules amendment",
+      "document_class": "income-tax-rules-amendment",
+      "publication_date": "2026-11-27",
+      "notification_number": "155/2026",
+      "gazette_id": "CG-DL-E-27112026-278237",
+      "gazette_number": "G.S.R. 1011(E)",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278237.pdf",
+      "alternate_official_pdf_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-155-2026-pdf",
+      "legal_basis": "Section 533 read with section 11 and Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025",
+      "changes": [
+        "Inserts Rule 288A in the Income-tax Rules, 2026",
+        "Adds Form No. 180A in Appendix III for annual information furnished by New Development Bank to claim the specified exemption"
+      ],
+      "commencement": "On publication in the Official Gazette; publication date identified as 2026-11-27",
+      "official_pdf_text_identity_verified": true,
+      "media_verification_status": "pending_raw_binary_signature_local_first_page_size_sha256_lfs_validation",
+      "archive_status": "not_archived"
+    }
+  ],
+  "new_verified_pdfs": 0,
+  "actual_lfs_bytes_uploaded": 0,
+  "manifest_records_added": 0
+}

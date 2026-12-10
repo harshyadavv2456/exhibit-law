@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7457,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-notification45-2015-266bc81d-14dcb2c966a0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MINISTRY OF FINANCE (Department of Revenue) NOTIFICATION • New Delhi, the 22nd May, 2015 S.O.1371(E).—Whereas, a Protocol amending the Convention between the Republic of India and the Kingdom of Denmark for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital, and the Protocol on provisions on clarification of the Convention which wer",
+ "provenance": {
+  "bytes": 2190671,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-notification45-2015-266bc81d",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification45_2015.pdf/412a707c-88d2-0689-465a-843dcb769858",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-notification45-2015-266bc81d-14dcb2c966a0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "14dcb2c966a044cfebabb029fd9fc75950b183c46ac270bdb35686a331690fea",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "notification45_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification45_2015.pdf/412a707c-88d2-0689-465a-843dcb769858"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: notification45_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (7,457 characters). Historical reference copy: not the law in force after its consolidation date."
+}

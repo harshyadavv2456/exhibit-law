@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6573,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-99-faqs-8f1b59e0-adab5d5b752e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 99 – Frequently Asked Questions (FAQ) Appeal to the Joint commissioner of Income-tax (Appeals) or the Commissioner of Income-tax (Appeals) Name of form as per I.T. Rules, 1962 Form 35 Name of form as per I.T. Rules, 2026 99 Corresponding section of I.T. Act, 1961 249 Corresponding section of I.T. Act, 2025 358 Corresponding Rule of I.T. Rules, 1962 45 Corresponding Rule of I.T. Rules, 2026 16",
+ "provenance": {
+  "bytes": 382834,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-99-faqs-8f1b59e0",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-99-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-99-faqs-8f1b59e0-adab5d5b752e.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "adab5d5b752eddcbddb10639d368e0c557bc3be61d314086e5281ce22d598ac9",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "99 35 Appeal to the Joint commissioner of Income-tax (Appeals) or the Commissioner of Income-tax (Appeals) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-99-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 99 35 Appeal to the Joint commissioner of Income-tax (Appeals) or the Commissioner of Income-tax (Appeals) click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (6,573 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7969,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 21,
+  "pages_with_text": 21,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Understanding Goods and Services Tax",
+ "provenance": {
+  "bytes": 528256,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-c5128f0b3a82438c",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ovw-short.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c9b46f443d25/c5128f0b3a82438c_document.pdf",
+  "sha256": "c5128f0b3a82438c522751e58f954d7ec735cfc3e7787bdd63e61c3bdf195e59",
+  "title": "संक्षिप्त मार्गदर्शिका",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ovw-short.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: संक्षिप्त मार्गदर्शिका. 21 of 21 page(s) carry searchable text (7,969 characters)."
+}

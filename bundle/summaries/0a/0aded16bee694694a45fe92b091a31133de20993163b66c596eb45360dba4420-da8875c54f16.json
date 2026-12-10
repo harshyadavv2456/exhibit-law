@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1533,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (ii)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Removal of Difficulty Order No. 3/2019-Central Tax New Delhi, the 8th March, 2019 S.O.(E). --- Whereas, clause (c ) of sub-section ( 3) of section 31 the Central Goods and Services Tax Act, 2017 (1",
+ "provenance": {
+  "bytes": 116331,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-0aded16bee694694",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD3_2019_CT.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/a2847c755da8/0aded16bee694694_ROD3_2019_CT.pdf",
+  "sha256": "0aded16bee694694a45fe92b091a31133de20993163b66c596eb45360dba4420",
+  "title": "ROD3_2019_CT",
+  "url": "https://cbic-gst.gov.in/pdf/ROD3_2019_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD3_2019_CT. 1 of 1 page(s) carry searchable text (1,533 characters)."
+}

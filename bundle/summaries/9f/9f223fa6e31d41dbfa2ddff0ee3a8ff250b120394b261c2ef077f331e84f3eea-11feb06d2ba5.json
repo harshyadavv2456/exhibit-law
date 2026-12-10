@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 956,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-order-11-cmp-03-b6375e1b-9f223fa6e31d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 349/58/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs *** New Delhi, the 21st December, 2017 Order No. 11/2017-GST Subject: Extension of time limit for intimation of details of stock held on the date preceding the date from which the option for composition levy is exercised in FORM GST CMP-03 In exercise of the powers conferred by ",
+ "provenance": {
+  "bytes": 347162,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-order-11-cmp-03-b6375e1b",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Order_11_CMP_03.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-order-11-cmp-03-b6375e1b-9f223fa6e31d.pdf",
+  "publication_date": "2017-12-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9f223fa6e31d41dbfa2ddff0ee3a8ff250b120394b261c2ef077f331e84f3eea",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Order-11/2017-GST View (340 KB) 21-12-2017 Extension of time limit for intimation of details of stock held on the date preceding the date from which the option for composition levy is exercised in FORM GST CMP-03",
+  "url": "https://cbic-gst.gov.in/pdf/Order_11_CMP_03.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Order-11/2017-GST View (340 KB) 21-12-2017 Extension of time limit for intimation of details of stock held on the date preceding the date from which the option for composition levy is exercised in FORM GST CMP-03. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-12-21. 1 of 1 page(s) carry searchable text (956 characters). Historical reference copy: not the law in force after its consolidation date."
+}

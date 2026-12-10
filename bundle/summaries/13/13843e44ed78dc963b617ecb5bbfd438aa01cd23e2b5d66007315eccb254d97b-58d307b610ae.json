@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1183,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 112/31/2019-जीएसटी मिमसल सं. सीबीईसी- 20/06/03/2019-जीएसटी भाित सिकाि वित्त िंत्रालय िाजस्ि विभाग क ें द्रीय अप्रत्यक्ष कि औि सीिा शुल्क बोर्ड (जीएसटी पॉमलसी विंग) **** नई दिल्ली, दिनांक 3 अक्टूबि, 2019 सेिा िें, प्रधान िुख्य आयुक्त / िुख्य आयुक्त/प्रधान आयुक्त/ आयुक्त केन्द्द्रीय कि (सभी) प्रधान िहाननिेशक/िहाननिेशक (सभी) िहोिय/िहोिया, विषय: परिपत्र सं. 105/24/2019-जीएसटी दिन ंक 28.06.",
+ "provenance": {
+  "bytes": 111879,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-13843e44ed78dc96",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-112-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/2206614c9357/13843e44ed78dc96_110_KB.pdf",
+  "sha256": "13843e44ed78dc963b617ecb5bbfd438aa01cd23e2b5d66007315eccb254d97b",
+  "title": "देखें (110 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-112-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (110 KB). 1 of 1 page(s) carry searchable text (1,183 characters)."
+}

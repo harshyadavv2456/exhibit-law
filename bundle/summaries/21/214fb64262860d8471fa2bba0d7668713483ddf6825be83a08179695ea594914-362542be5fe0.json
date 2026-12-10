@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8567,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/egazette-273926-tariff-value-notification-214fb6426286.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4831 GI/2026 (1) रजिस्ट्रीसं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय अप्रत्यक्ष कर एिं सीमा िुल्क बोडड) अजधसूचना नई दिल्ली, 29 िून, 2026 सं. 59/2026-सीमा िुल्क (गै.टै.) का.आ. 3501(अ).— सीमा िुल्क अजधज",
+ "provenance": {
+  "bytes": 618956,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-29062026-273926",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/273926.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (ii), CG-DL-E-29062026-273926, issued 29-Jun-2026. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/gst/2026/egazette-273926-tariff-value-notification-214fb6426286.pdf",
+  "publication_date": "29-Jun-2026",
+  "publisher": "GST Policy Wing CBIC, Government of India (Gazette of India)",
+  "sha256": "214fb64262860d8471fa2bba0d7668713483ddf6825be83a08179695ea594914",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Tariff value notification",
+  "url": "https://egazette.gov.in/WriteReadData/2026/273926.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Tariff value notification. Issued by GST Policy Wing CBIC, Government of India (Gazette of India). Published 29-Jun-2026. 5 of 5 page(s) carry searchable text (8,567 characters). Historical reference copy: not the law in force after its consolidation date."
+}

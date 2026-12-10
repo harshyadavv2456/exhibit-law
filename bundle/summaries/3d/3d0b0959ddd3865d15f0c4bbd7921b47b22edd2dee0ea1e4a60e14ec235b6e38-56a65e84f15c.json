@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5527,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-09-04",
+  "kind": "Circular",
+  "note": "issued 2018-09-04",
+  "number": "61/35/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-61-35-2018-3d0b0959ddd3.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 61/35 /2018 - GST Page 1 of 2 CBEC - 20/13/01/2018 - GST Government of India Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, D ated the 4 th September , 2018 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Co mmissioners of Central Tax (All) The Principal Director s General / Director s General (All) ",
+ "provenance": {
+  "bytes": 108721,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-61-35-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.61.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-61-35-2018-3d0b0959ddd3.pdf",
+  "publication_date": "2018-09-04",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "3d0b0959ddd3865d15f0c4bbd7921b47b22edd2dee0ea1e4a60e14ec235b6e38",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 61/35/2018-GST dated 2018-09-04 — E-way bill in case of storing of goods in godown of transporter.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.61.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 61/35/2018-GST dated 2018-09-04 — E-way bill in case of storing of goods in godown of transporter.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-09-04. 2 of 2 page(s) carry searchable text (5,527 characters). Registered as Circular 61/35/2018-GST dated 2018-09-04; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

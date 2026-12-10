@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 15615,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-09022025-260864-d745be36c496.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "979 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अधिसूचना नई दिल्ली, 7 फरिरी, 2025 सं. 14/2025 सा.का.जि. 125(अ).—क े न्द्रीय प्रत्यक्ष कर बोडड, आय कर अजधजियम, 196",
+ "provenance": {
+  "bytes": 1911710,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-09022025-260864",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/260864.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-09022025-260864-d745be36c496.pdf",
+  "publication_date": "09-Feb-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "d745be36c496b552e55ccdb84dc6f985dbab789f9aeb70800065f17b564e31d7",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification under section 285 of the Income tax Act 1961 for liaison office statement",
+  "url": "https://egazette.gov.in/WriteReadData/2025/260864.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification under section 285 of the Income tax Act 1961 for liaison office statement. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 09-Feb-2025. 10 of 10 page(s) carry searchable text (15,615 characters). Historical reference copy: not the law in force after its consolidation date."
+}

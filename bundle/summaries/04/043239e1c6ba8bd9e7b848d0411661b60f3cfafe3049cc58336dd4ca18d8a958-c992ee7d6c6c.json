@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 89830,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 60,
+  "pages_with_text": 60,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/sc-2025-insc-155-vinubhai-dobaria-043239e1c6ba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2025 INSC 155 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 1977 OF 2025 (ARISING OUT OF SPECIAL LEAVE PETITION (C) NO. 20519 OF 2024) VINUBHAI MOHANLAL DOBARIA …APPELLANT VERSUS CHIEF COMMISSIONER OF INCOME TAX & ANR. …RESPONDENTS J U D G M E N T",
+ "provenance": {
+  "bytes": 489442,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2025-insc-155-vinubhai-dobaria",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2019/39570/39570_2019_13_1501_59231_Judgement_07-Feb-2025.pdf",
+  "path": "documents/official/income-tax/2025/sc-2025-insc-155-vinubhai-dobaria-043239e1c6ba.pdf",
+  "publication_date": "2025-02-07",
+  "sha256": "043239e1c6ba8bd9e7b848d0411661b60f3cfafe3049cc58336dd4ca18d8a958",
+  "title": "Vinubhai Mohanlal Dobaria v. Chief Commissioner of Income Tax, 2025 INSC 155",
+  "url": "https://api.sci.gov.in/supremecourt/2019/39570/39570_2019_13_1501_59231_Judgement_07-Feb-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Vinubhai Mohanlal Dobaria v. Chief Commissioner of Income Tax, 2025 INSC 155. Published 2025-02-07. 60 of 60 page(s) carry searchable text (89,830 characters)."
+}

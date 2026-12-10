@@ -1,0 +1,63 @@
+{
+  "run_checked_at": "2026-11-30T12:45:04+05:30",
+  "kind": "metadata-only official publication discovery; not archive ingestion",
+  "priority": "new official releases",
+  "candidates": [
+    {
+      "id": "CG-DL-E-25112026-278173",
+      "instrument": "Notification No. 08/2026–Central Tax, G.S.R. 1006(E)",
+      "title": "Central Goods and Services Tax (Second Amendment) Rules, 2026",
+      "issuing_authority": "CBIC, Ministry of Finance, Department of Revenue",
+      "publication_date": "2026-11-25",
+      "effective_date": "2026-12-01",
+      "legal_status": "rule amendment made under CGST Act 2017 section 164; not yet in force at check time",
+      "subject": "GST / CGST Rules 2017",
+      "identified_changes": "Substitutes CGST Rules 2017 rule 20(5) and (6), concerning electronic cancellation when returns and dues are complete, and referral to proper officer when requirements are unmet.",
+      "official_source_url": "https://egazette.gov.in/WriteReadData/2026/278173.pdf",
+      "official_source_resolution": "Official Gazette URL resolved from the original-source link on the Gazette index. Direct official PDF fetch timed out; runner TLS/download status not tested this run.",
+      "corroboration_url": "https://egazette.servantsofknowledge.in/details/in.gazette.central.e.2026-11-25.278173/",
+      "corroboration_note": "Third-party text index, used only to identify instrument and effective date; not treated as archived official media.",
+      "media_status": "pending_official_binary",
+      "pdf_signature_verified": false,
+      "first_page_parsed_and_identity_matched": false,
+      "byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "archived": false
+    },
+    {
+      "id": "CG-DL-E-25112026-278172",
+      "instrument": "Corrigendum G.S.R. 1005(E), dated 2026-11-25",
+      "title": "Corrigendum to Notification No. 05/2026–Central Tax (CGST Amendment Rules, 2026)",
+      "issuing_authority": "CBIC, Ministry of Finance, Department of Revenue",
+      "publication_date": "2026-11-25",
+      "effective_date": "Not separately specified; correction to English text of G.S.R. 919(E) dated 2026-10-26",
+      "legal_status": "corrigendum; do not classify as a new substantive rule",
+      "subject": "GST / CGST Rules 2017",
+      "identified_change": "Secondary text index reports correction on Gazette page 118, line 11: '10A.' to read '10A; or'. Exact official PDF first-page/text validation pending.",
+      "official_source_url": "https://egazette.gov.in/WriteReadData/2026/278172.pdf",
+      "official_source_resolution": "Official Gazette URL derived from the original-source convention; direct official PDF was not successfully fetched/parsed in this run.",
+      "corroboration_url": "https://gazettetracker.com/g/CG-DL-E-25112026-278172",
+      "corroboration_note": "Third-party index used only as a discovery lead; not source of archived media or final legal verification.",
+      "media_status": "pending_official_binary_and_identity_check",
+      "pdf_signature_verified": false,
+      "first_page_parsed_and_identity_matched": false,
+      "byte_count": null,
+      "sha256": null,
+      "lfs_oid": null,
+      "archived": false
+    }
+  ],
+  "run_result": {
+    "distinct_new_publication_candidates_discovered": 2,
+    "verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "canonical_queue_or_manifest_changed": false,
+    "historical_catalogue_families_reconciled": 0
+  },
+  "limitations": [
+    "Large canonical queue and manifest fetches returned empty bodies despite known live blob SHAs, preventing safe idempotent merge or full metrics reconciliation.",
+    "The eGazette official PDF endpoint timed out; TLS was not disabled.",
+    "No repository media write was attempted; no PDF is represented as archived."
+  ]
+}

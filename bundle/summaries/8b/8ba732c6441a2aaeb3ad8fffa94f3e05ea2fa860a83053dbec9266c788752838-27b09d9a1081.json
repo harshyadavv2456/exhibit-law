@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3857,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 [To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (ii)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Order No. 09 /2019-Central Tax New Delhi, the 03rd December, 2019 S.O.(E).––WHEREAS, sub-section (1) of section 112 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (hereaf",
+ "provenance": {
+  "bytes": 119535,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-8ba732c6441a2aae",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/RoD-GST-Appellate-Tribunal-ENG.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/69ff34107403/8ba732c6441a2aae_RoD-GST-Appellate-Tribunal-ENG.pdf",
+  "sha256": "8ba732c6441a2aaeb3ad8fffa94f3e05ea2fa860a83053dbec9266c788752838",
+  "title": "RoD-GST-Appellate-Tribunal-ENG",
+  "url": "https://cbic-gst.gov.in/pdf/RoD-GST-Appellate-Tribunal-ENG.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: RoD-GST-Appellate-Tribunal-ENG. 2 of 2 page(s) carry searchable text (3,857 characters)."
+}

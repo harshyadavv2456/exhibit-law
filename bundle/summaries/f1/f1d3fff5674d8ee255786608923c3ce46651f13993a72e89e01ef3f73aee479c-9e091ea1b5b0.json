@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 358369,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 103,
+  "pages_with_text": 103,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/acts/gst/2017/cgst-act-2017-as-enacted-gazette-f1d3fff5674d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "THE CENTRAL GOODS AND SERVICES TAX ACT, 2017 NO. 12 OF 2017 [12th April, 2017.] An Act to make a provision for levy and collection of tax on intra-State supply of goods or services or both by the Central Government and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Sixty-eighth Year of the Republic of India as follows:— CHAPTER I PRELIMINARY 1. (1) This A",
+ "provenance": {
+  "bytes": 1435047,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-act-2017-as-enacted-gazette",
+  "document_type": "Enacted Act",
+  "final_url": "https://cbic-gst.gov.in/aces/Documents/CGST-bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Original enacted Act text as published in Gazette (file named -bill on CBIC but content is the assented Act). Not consolidated; later amendments not included.",
+  "path": "documents/official/acts/gst/2017/cgst-act-2017-as-enacted-gazette-f1d3fff5674d.pdf",
+  "publication_date": "2017",
+  "publisher": "CBIC / Ministry of Law and Justice (Legislative Department)",
+  "sha256": "f1d3fff5674d8ee255786608923c3ce46651f13993a72e89e01ef3f73aee479c",
+  "source_page_url": "https://cbic-gst.gov.in/gst-acts.html",
+  "title": "Central Goods and Services Tax Act, 2017 (Act No. 12 of 2017) (as enacted, Gazette text)",
+  "url": "https://cbic-gst.gov.in/aces/Documents/CGST-bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Act: Central Goods and Services Tax Act, 2017 (Act No. 12 of 2017) (as enacted, Gazette text). Issued by CBIC / Ministry of Law and Justice (Legislative Department). Published 2017. 103 of 103 page(s) carry searchable text (358,369 characters)."
+}

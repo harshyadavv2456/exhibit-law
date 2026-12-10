@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3795,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-11-f1d241b3-458692eeda47.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Proposed FORM 11 is the statutory application and agreement framework governing approval of in-house research and development (R&D) facilities maintained by companies under section 45(2) of the Income-tax Act, 2025. The form facilitates cooperation between the company and the Department of Scientific and Industrial Research (DSIR) and establishes the compliance architecture for in-house R&D incent",
+ "provenance": {
+  "bytes": 159071,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-11-f1d241b3",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-11",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-11-f1d241b3-458692eeda47.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "458692eeda471c51adf8981b076b607226acfedfda08add9c071b22e70c278e1",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "11 3CK Application for entering into an agreement with the Department of Scientific and Industrial research for cooperation in In-house research development facility click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-11"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 11 3CK Application for entering into an agreement with the Department of Scientific and Industrial research for cooperation in In-house research development facility click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,795 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2931,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "issued 2017-10-13",
+  "number": "37/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-37-cgst-rate-english-4ef36cc3-8ee044241650.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 37/2017-Central Tax (Rate) New Delhi, the 13th October, 2017 G.S.R. (E).- In exercise of the powers conferred by sub -section (1) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central Governmen",
+ "provenance": {
+  "bytes": 192074,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-37-cgst-rate-english-4ef36cc3",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/notfctn-37-CGST-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-37-cgst-rate-english-4ef36cc3-8ee044241650.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "8ee0442416504d9a7d22945c5a49020007223393b5f7d19758e571318490bb79",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "37/2017-Central Tax (Rate) ,dt. 13-10-2017 View (188 KB) देखें (396 KB) Seeks to prescribe Central Tax rate on the leasing of motor vehicles.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/notfctn-37-CGST-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 37/2017-Central Tax (Rate) ,dt. 13-10-2017 View (188 KB) देखें (396 KB) Seeks to prescribe Central Tax rate on the leasing of motor vehicles.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 2 of 2 page(s) carry searchable text (2,931 characters). Registered as Notification 37/2017-Central Tax (Rate) dated 2017-10-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

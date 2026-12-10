@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 21277,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-276301-income-tax-fourth-amendment-rules-2026-09b64aad6376.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7134 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 17 जसतम् बर, 2026 आयकर सा.का.जन. 822(अ).— आयकर अजधजनयम, 2025 (2025 का 30) की धारा 262, 273, ",
+ "provenance": {
+  "bytes": 757955,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-17092026-276301",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/276301.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-17092026-276301, issued 17-Sep-2026. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2026/egazette-276301-income-tax-fourth-amendment-rules-2026-09b64aad6376.pdf",
+  "publication_date": "17-Sep-2026",
+  "publisher": "Central Board of Direct Taxes, Government of India (Gazette of India)",
+  "sha256": "09b64aad63763adab1cb2bf00e9fad7641227260ba32ea18df467f4b1cea4b63",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Income tax (Fourth Amendment) Rules, 2026",
+  "url": "https://egazette.gov.in/WriteReadData/2026/276301.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Income tax (Fourth Amendment) Rules, 2026. Issued by Central Board of Direct Taxes, Government of India (Gazette of India). Published 17-Sep-2026. 12 of 12 page(s) carry searchable text (21,277 characters). Historical reference copy: not the law in force after its consolidation date."
+}

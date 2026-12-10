@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-11-21T02:16:47Z",
+  "checkpoint_local": "2026-11-21 07:46:47 IST",
+  "workstream": "live-first official Indian tax-law discovery; historical backfill secondary",
+  "previous_checkpoint_utc": "2026-11-20T22:04:31Z",
+  "repository": {
+    "full_name": "harshyadavv2456/NeuroTrom-legal",
+    "branch": "main",
+    "observed_head_commit": "c6cc9002c29adbc3acf8b5a851743b40620a518a",
+    "blob_shas": {
+      "research/download-queue.json": "a49133babaed99e7837a475bb12c6c19bb29dd9c",
+      "research/download-manifest.json": "66e9d68372efdd89abf30183679bfa7c59648fb8",
+      "research/LATEST.md": "b48588f2713fadb8d13364da718ec23e35599d57",
+      ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+      "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf": "3bc7db17bcd420a878545d2899ceeaee2df54d09"
+    },
+    "recursive_tree": {
+      "status": "not_retrievable_with_available_authenticated_GitHub_connector_actions",
+      "note": "The recursive tree fetch was rejected for this private repository. Current file blobs were fetched directly; no current tree count or tree SHA is claimed."
+    }
+  },
+  "queue_snapshot": {
+    "updated_at_utc": "2026-11-20T14:52:35Z",
+    "records": 1018,
+    "unique_document_ids": 1018,
+    "duplicate_document_ids": 0,
+    "direct_pdf_url_count": 373,
+    "candidate_pdf_url_count": 103,
+    "candidate_only_pdf_url_count": 98,
+    "no_pdf_url_count": 547,
+    "blob_sha": "a49133babaed99e7837a475bb12c6c19bb29dd9c",
+    "live_fetch_note": "Current fetch returned blank content for this oversized JSON file; blob SHA matches last parsed snapshot. No queue write was attempted."
+  },
+  "manifest_snapshot": {
+    "updated_at_utc": "2026-11-20T14:53:26Z",
+    "records": 2716,
+    "unique_document_ids": 2714,
+    "duplicate_document_ids": [
+      "tree-5a319ea84870e380",
+      "tree-62e34ef5e8c82fcd"
+    ],
+    "downloaded_status_records": 2715,
+    "pending_identity_verification_records": 1,
+    "declared_total_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "blob_sha": "66e9d68372efdd89abf30183679bfa7c59648fb8",
+    "last_run_summary": {
+      "time_utc": "2026-11-20T14:53:26Z",
+      "freshness": "stale; not current-run metrics"
+    },
+    "live_fetch_note": "Current fetch returned blank content for this oversized JSON file; blob SHA matches last parsed snapshot. No manifest write was made."
+  },
+  "release_discovery": {
+    "window_start_utc": "2026-11-20T22:04:31Z",
+    "window_end_utc": "2026-11-21T02:16:47Z",
+    "new_official_releases_verified": 0,
+    "new_candidates_added": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "collector_failures": 0,
+    "findings": [
+      {
+        "publisher": "Income Tax Department / CBDT",
+        "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+        "result": "Official latest-news surface responded; latest dated statutory entries remain Notification 141/2026 dated 04-Nov (posted 06-Nov) and Notification 139/2026 dated 30-Oct (posted 03-Nov). No later dated statutory item surfaced."
+      },
+      {
+        "publisher": "Department of Publication / eGazette",
+        "url": "https://egazette.gov.in/",
+        "result": "Official search results show 20-Nov entries 278085 (CBIC customs Section 7 subject) and 278098 (Ministry of Finance customs-duty exemption subject). Both were already documented before this checkpoint; no 21-Nov tax row was found.",
+        "direct_pdf_status": "Official direct PDF opens for 278085 and 278098 were inaccessible through the web reader. No binary or first-page validation obtained. Known Actions runner TLS certificate failure remains unresolved."
+      },
+      {
+        "publisher": "CBIC Tax Information Portal",
+        "url": "https://taxinformation.cbic.gov.in/",
+        "result": "Official homepage/search surface responded; latest dated updates shown were 28-Oct-2026 Central Tax (Rate), Integrated Tax (Rate) and UTGST (Rate) notifications, plus related 09/2026 Central Tax (Rate).",
+        "direct_pdf_status": "Candidate official portal paths for claimed 37/2026-Customs and 48/2026-Customs were surfaced only by a third-party lead and could not be opened or independently identity-matched. They were not queued."
+      },
+      {
+        "publisher": "CBIC",
+        "url": "https://cbic-gst.gov.in/",
+        "result": "Official homepage responded; visible What's New entries were 03/2026, 02/2026 and 01/2026 HSNS CESS notifications, Advisory 09/2026 and HSNS Act 35 of 2025. No new post-checkpoint publication date verified."
+      },
+      {
+        "publisher": "Supreme Court of India",
+        "url": "https://www.sci.gov.in/latest-orders/",
+        "result": "Official latest-orders page responded; tax/revenue listings observed were already surfaced before the previous checkpoint. No new substantive order body was verified."
+      },
+      {
+        "publisher": "Income Tax Appellate Tribunal",
+        "url": "https://itat.gov.in/",
+        "result": "Official homepage responded with 20-Nov pronouncement/cause lists. No signed individual order body was verified; direct notice-board retrieval timed out."
+      },
+      {
+        "publisher": "Goods and Services Tax Council",
+        "url": "https://gstcouncil.gov.in/gst-council-newsletter",
+        "result": "Official newsletter and archive surfaces responded; latest newsletter listed was 85th edition April 2026 and latest identified recommendations were from the 57th meeting on 08-Oct-2026. Recommendations remain nonbinding until implemented."
+      }
+    ],
+    "unverified_third_party_leads": [
+      {
+        "gazette_id": "CG-DL-E-20112026-278096",
+        "source": "https://gazettetracker.com/g/CG-DL-E-20112026-278096",
+        "claimed_instrument": "CBDT Notification 149/2026, S.O. 6323(E), Telangana Building & Other Construction Workers Welfare Board",
+        "status": "third-party discovery lead only; no official listing or official PDF independently verified; not queued or archived"
+      },
+      {
+        "gazette_id": "CG-DL-E-20112026-278090",
+        "source": "https://gazettetracker.com/g/CG-DL-E-20112026-278090",
+        "claimed_instrument": "CBDT Notification 150/2026, S.O. 6324(E), Telangana Building & Other Construction Workers Welfare Board",
+        "status": "third-party discovery lead only; no official listing or official PDF independently verified; not queued or archived"
+      },
+      {
+        "claimed_instruments": [
+          "Notification 37/2026-Customs",
+          "Circular 48/2026-Customs"
+        ],
+        "third_party_source": "https://www.corplawupdates.in/updates/cbic-dia-diamond-import-duty-exemption",
+        "candidate_official_urls": [
+          "https://taxinformation.cbic.gov.in/view-pdf/1010834/ENG/Notifications",
+          "https://taxinformation.cbic.gov.in/view-pdf/1003360/ENG/Circulars"
+        ],
+        "status": "third-party-derived lead only; official endpoints could not be opened or identity-matched in this check; not queued, not classified and not archived"
+      }
+    ],
+    "classification_note": "Third-party content was used only as a discovery lead and kept separate from the official archive. No third-party PDF or text was archived or used to classify an official candidate."
+  },
+  "protected_records": {
+    "notification_121_2026": {
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "pointer_oid_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "pointer_size_bytes": 421278,
+      "manifest_status_from_last_parsed_unchanged_blob": "downloaded",
+      "requeued": false,
+      "payload_rematerialized_this_run": false
+    },
+    "notification_3_2026": {
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "pointer_oid_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "pointer_size_bytes": 929515,
+      "manifest_status_from_last_parsed_unchanged_blob": "downloaded",
+      "requeued": false,
+      "payload_rematerialized_this_run": false
+    }
+  },
+  "actions": {
+    "inspected_run_number": 989,
+    "run_id": 44818428884,
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44818428884",
+    "latest_inspected_job_id": 136656087018,
+    "latest_inspected_job_conclusion": "failure",
+    "latest_inspected_job_steps": [],
+    "log_retrieval": "404 BlobNotFound",
+    "runner_allocated": false,
+    "collector_started": false,
+    "runner_host_tests": "none",
+    "note": "The connected GitHub API actions did not expose a repository-wide workflow-run listing. Run #989 is the latest directly inspected run; no assertion is made about any later run."
+  },
+  "workflow": {
+    "path": ".github/workflows/ingest-official-pdfs.yml",
+    "blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "cron": "21 * * * *",
+    "order": "live eGazette discovery, official portal discovery, Supreme Court discovery, Gazette backfill, metadata reconciliation, priority LFS verification, then PDF ingestion",
+    "tls": "strict verification retained; no TLS bypass used",
+    "schedule_changed": false
+  },
+  "historical_backfill": {
+    "status": "incomplete",
+    "coverage_and_backfill_docs_changed": false,
+    "high_value_gaps": [
+      "Original/as-enacted Income-tax Act 1961 and amendment/commencement/savings history",
+      "Original Income-tax Rules 1962, S.O. 969(E), amendments and corrigenda",
+      "Year-wise Finance Acts, Bills and memoranda, especially 2011-2014",
+      "Income-tax Act 2025 and Income-tax Rules 2026 versions, commencement/transition provisions, amendments, forms and schemas",
+      "Post-2017 CGST/IGST/UTGST/Compensation Acts, Rules and CBIC instruments",
+      "Treaty texts/protocols and entry-into-force/effective-date histories",
+      "Substantive signed SC/HC/ITAT/CESTAT/GSTAT judgments and orders",
+      "21 unmatched LFS pointer paths and archive-wide payload re-hash",
+      "278 unindexed archived documents"
+    ]
+  },
+  "run_disposition": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "collector_failures": 0,
+    "repository_media_writes": 0,
+    "queue_write": "not attempted; oversized queue content was blank in the connector, so a safe idempotent update could not be prepared",
+    "manifest_write": "not attempted",
+    "notes": "No collector ran; the latest directly inspected Actions job failed before steps. No completeness claim."
+  }
+}

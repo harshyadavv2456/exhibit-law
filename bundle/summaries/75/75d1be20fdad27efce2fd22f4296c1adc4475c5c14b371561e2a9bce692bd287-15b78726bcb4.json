@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17739,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/guides-faqs/income-tax/2025/efiling-faqs-section-80g-nudge-2025-75d1be20fdad.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FAQs on Sec+on 80G FAQs related to Section 80G – NUDGE CAMPAIGN 1. What is Section 80G of the Income Tax Act, 1961? Section 80G provides for a deduction in computing the total income of an assessee in respect of donations to certain funds, charitable institutions, etc. A broad structure of this section is given below: Sub-section Clause Sub- clause (1) explains how much deduction can one claims. I",
+ "provenance": {
+  "bytes": 322709,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-faqs-section-80g-nudge-2025",
+  "document_type": "faq",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-12/FAQs_80G_Section_mentioned_(final)_to_upload.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official FAQ; not law. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 322709 bytes, SHA-256 75d1be20fdad27efce2fd22f4296c1adc4475c5c14b371561e2a9bce692bd287; committed via Git LFS.",
+  "path": "documents/official/guides-faqs/income-tax/2025/efiling-faqs-section-80g-nudge-2025-75d1be20fdad.pdf",
+  "publication_date": "2025-12-18",
+  "publisher": "Income Tax Department e-Filing portal",
+  "sha256": "75d1be20fdad27efce2fd22f4296c1adc4475c5c14b371561e2a9bce692bd287",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "FAQs on Section 80G (Nudge campaign) — e-Filing portal, Dec 2025",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-12/FAQs_80G_Section_mentioned_(final)_to_upload.pdf"
+ },
+ "schema": 1,
+ "summary": "Faq: FAQs on Section 80G (Nudge campaign) — e-Filing portal, Dec 2025. Issued by Income Tax Department e-Filing portal. Published 2025-12-18. 7 of 7 page(s) carry searchable text (17,739 characters)."
+}

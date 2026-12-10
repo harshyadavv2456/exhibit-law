@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1369,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "{891/202122 PaoI# 17 3701}a, 2022 89 29 We may note that personal liberty is an important aspect of our constitutional mandate. The occasion to arrest an accused during investigation arises when custodial investigation becomes necessary or it is a heinous crime or where there is a possibility of influencing the witnesses or accused may abscond. Merely because an arrest can be made because it is la",
+ "provenance": {
+  "bytes": 5042357,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-2382af3d0cd0fbbb",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/02-instruction-arrest-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d163b63d8ff7/2382af3d0cd0fbbb_02-instruction-arrest-hindi.pdf",
+  "sha256": "2382af3d0cd0fbbb88848d04ebbda9cf8e2bea95d4d9a357fc724e84ed416495",
+  "title": "02-instruction-arrest-hindi",
+  "url": "https://cbic-gst.gov.in/pdf/02-instruction-arrest-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: 02-instruction-arrest-hindi. 7 of 9 page(s) carry searchable text (1,369 characters)."
+}

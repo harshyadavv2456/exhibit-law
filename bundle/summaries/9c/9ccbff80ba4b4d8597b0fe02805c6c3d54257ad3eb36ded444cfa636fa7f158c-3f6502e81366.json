@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 717,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-12-26",
+  "kind": "Notification",
+  "note": "issued 2022-12-26",
+  "number": "27/2022-Central Tax",
+  "path": "documents/official/gst/2022/cbic-central-tax-notification-27-2022-9ccbff80ba4b.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 27/2022- Central Tax New Delhi, the 26th December, 2022 G.S.R. ……(E).— In pursuance of the powers conferred by sub-rule (4B) of rule 8 of the Central Goods and Services Tax Rules, 2",
+ "provenance": {
+  "bytes": 77144,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-central-tax-notification-27-2022",
+  "document_type": "GST notification",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/ct27-2022.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official CBIC-hosted notification PDF. Verify the operative provisions and subsequent amendments before applying it as current law.",
+  "path": "documents/official/gst/2022/cbic-central-tax-notification-27-2022-9ccbff80ba4b.pdf",
+  "publication_date": "2022-12-26",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9ccbff80ba4b4d8597b0fe02805c6c3d54257ad3eb36ded444cfa636fa7f158c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "Notification No. 27/2022-Central Tax dated 26 December 2022",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/ct27-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification: Notification No. 27/2022-Central Tax dated 26 December 2022. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-12-26. 1 of 1 page(s) carry searchable text (717 characters). Registered as Notification 27/2022-Central Tax dated 2022-12-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

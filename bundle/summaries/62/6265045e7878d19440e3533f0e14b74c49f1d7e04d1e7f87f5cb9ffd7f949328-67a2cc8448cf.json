@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7929,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2023-07-17",
+  "kind": "Circular",
+  "note": "issued 2023-07-17",
+  "number": "199/11/2023-GST",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-199-11-2023-6265045e7878.pdf",
+  "status": "issued_instrument",
+  "year": 2023
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 4 Circular No. 199/11/2023-GST F. No. CBIC-20001/5/2023-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, Dated the 17th July, 2023 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors Ge",
+ "provenance": {
+  "bytes": 596360,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-199-11-2023",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-199.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-199-11-2023-6265045e7878.pdf",
+  "publication_date": "2023-07-17",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "6265045e7878d19440e3533f0e14b74c49f1d7e04d1e7f87f5cb9ffd7f949328",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 199/11/2023-GST dated 2023-07-17 — Clarification regarding taxability of services provided by an office of an organisation in one State to the office of that organisation in another State, both being distinct persons",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-199.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 199/11/2023-GST dated 2023-07-17 — Clarification regarding taxability of services provided by an office of an organisation in one State to the office of that organisation in another State, both being distinct persons. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2023-07-17. 4 of 4 page(s) carry searchable text (7,929 characters). Registered as Circular 199/11/2023-GST dated 2023-07-17; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

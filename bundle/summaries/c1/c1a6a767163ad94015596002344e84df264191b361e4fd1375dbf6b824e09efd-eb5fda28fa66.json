@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3769,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-137-faqs-fe01d2fa-c1a6a767163a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 137 (Earlier Form No. 24G) Page 1 of 3 Form No. 137 – Frequently Asked Questions TDS/TCS Book Adjustment Statement Name of form as per I.T. Rules, 1962 24G Name of form as per I.T. Rules, 2026 137 Corresponding section of I.T. Act, 1961 200(2A) / 206C(3A) Corresponding section of I.T. Act, 2025 397(3)(e) Corresponding Rule of I.T. Rules, 1962 30/37CA Corresponding Rule of I.T. Rules, 2026",
+ "provenance": {
+  "bytes": 398008,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-137-faqs-fe01d2fa",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-137-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-137-faqs-fe01d2fa-c1a6a767163a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "c1a6a767163ad94015596002344e84df264191b361e4fd1375dbf6b824e09efd",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "137 24G TDS/TCS Book Adjustment Statement click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-137-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 137 24G TDS/TCS Book Adjustment Statement click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,769 characters). Historical reference copy: not the law in force after its consolidation date."
+}

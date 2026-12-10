@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 276335,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 83,
+  "pages_with_text": 83,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/undated/thc-finance-act-2015-no-20-of-2015-33e73c90d8c3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: High Court",
+ "opening_text": "THE FINANCE ACT, 2015 NO. 20 OF 2015 [14th May, 2015.] An Act to give effect to the financial proposals of the Central Government for the financial year 2015-2016. BE it enacted by Parliament in the Sixty-sixth Year of the Republic of India as follows:— CHAPTER I PRELIMINARY 1. (1) This Act may be called the Finance Act, 2015. (2) Save as otherwise provided in this Act, sections 2 to 81 shall be d",
+ "provenance": {
+  "bytes": 616306,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host thc.nic.in (reviewed 2026-12-10)",
+  "document_id": "thc-finance-act-2015-no-20-of-2015",
+  "document_type": "enacted Act (Gazette of India Extraordinary, Part II Section 1)",
+  "final_url": "https://thc.nic.in/Central%20Governmental%20Acts/Finance%20Act,%202015.pdf",
+  "path": "documents/official/income-tax/undated/thc-finance-act-2015-no-20-of-2015-33e73c90d8c3.pdf",
+  "sha256": "33e73c90d8c3502d1793b03594814fae385ccc0627321714b0d4c64085f7ca99",
+  "title": "The Finance Act, 2015 (No. 20 of 2015) — enacted Gazette copy (thc.nic.in)",
+  "url": "https://thc.nic.in/Central%20Governmental%20Acts/Finance%20Act,%202015.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Act (Gazette of India Extraordinary, Part II Section 1): The Finance Act, 2015 (No. 20 of 2015) — enacted Gazette copy (thc.nic.in). 83 of 83 page(s) carry searchable text (276,335 characters)."
+}

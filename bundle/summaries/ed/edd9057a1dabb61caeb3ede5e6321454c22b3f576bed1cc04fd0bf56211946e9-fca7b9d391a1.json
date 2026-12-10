@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 151073,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 89,
+  "pages_with_text": 89,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/itr-6-validation-rules-ay2024-25-v1-0-edd9057a1dab.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_ITR 6_Validation Rules for AY 2024-25 V 1.0 Confidential Page 1 Central Board of Direct Taxes, e - Filing Project ITR 6 – Validation Rules for AY 202 $ 4 - 2 5 Version 1. 0 01 st April 202 4 Directorate of Income Tax (Systems) E - 2 , A.R.A. Centre, Ground Floor Jhandewalan Extension New Delhi – 110055",
+ "provenance": {
+  "bytes": 1081257,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-6-validation-rules-ay2024-25-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/CBDT__e-Filing_ITR%206_Validation%20Rules_AY%202024-25_V1.0.pdf",
+  "path": "documents/official/income-tax/2024/itr-6-validation-rules-ay2024-25-v1-0-edd9057a1dab.pdf",
+  "publication_date": "2024-04-01",
+  "sha256": "edd9057a1dabb61caeb3ede5e6321454c22b3f576bed1cc04fd0bf56211946e9",
+  "title": "ITR 6 – Validation Rules for AY 2024-25, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/CBDT__e-Filing_ITR%206_Validation%20Rules_AY%202024-25_V1.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 6 – Validation Rules for AY 2024-25, Version 1.0. Published 2024-04-01. 89 of 89 page(s) carry searchable text (151,073 characters)."
+}

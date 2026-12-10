@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8926,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2021/gstcouncil-notification-30-2021-central-tax-d8558679c9de.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 30/2021 – Central Tax New Delhi, the 30th July, 2021 G.S.R……(E).- In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), th",
+ "provenance": {
+  "bytes": 240079,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-30-2021-central-tax",
+  "document_type": "notification",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-30-central-tax-english-2021.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/gstcouncil-notification-30-2021-central-tax-d8558679c9de.pdf",
+  "publication_date": "2021",
+  "publisher": "CBIC / GST Council",
+  "sha256": "d8558679c9de28ef872802653cdce5ddbe78dd8e3ea0ebdf8981f86d541b3ab7",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "Notification 30/2021-Central Tax (rule 80(3) self-certified GSTR-9C)",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-30-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification 30/2021-Central Tax (rule 80(3) self-certified GSTR-9C). Issued by CBIC / GST Council. Published 2021. 5 of 5 page(s) carry searchable text (8,926 characters)."
+}

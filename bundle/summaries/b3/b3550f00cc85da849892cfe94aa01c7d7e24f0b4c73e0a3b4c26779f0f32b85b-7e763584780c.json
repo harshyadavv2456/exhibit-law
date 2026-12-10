@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 19476,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/sectoral-booklets-export-b3550f00cc85.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "@CBEC_India @askGST_GoI cbecindia Follow us on: Directorate General of Taxpayer Services CENTRAL BOARD OF EXCISE & CUSTOMS www.cbec.gov.in SECTORAL SERIES EXPORTS GST",
+ "provenance": {
+  "bytes": 2230622,
+  "collection_permission": "public_official_document",
+  "document_id": "sectoral-booklets-export",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-booklets-export.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/sectoral-booklets-export-b3550f00cc85.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "b3550f00cc85da849892cfe94aa01c7d7e24f0b4c73e0a3b4c26779f0f32b85b",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on Sectoral series Exports",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-booklets-export.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on Sectoral series Exports. Issued by GST Council Secretariat / CBIC. 8 of 8 page(s) carry searchable text (19,476 characters). Historical reference copy: not the law in force after its consolidation date."
+}

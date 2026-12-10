@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2017/cbic-notfctn-47-cgst-rate-english-eb1edf2d-3b93b1127337.pdf",
+   "target_date": "2017-10-13",
+   "target_number": "32/2017 - Central Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-32-cgst-rate-english-9d4da81f-ed78ada9b349.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5178,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "32/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-32-cgst-rate-english-9d4da81f-ed78ada9b349.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 32/2017- Central Tax (Rate) New Delhi, the 13th October, 2017 G.S.R......(E).- In exercise of the powers conferred by sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central G",
+ "provenance": {
+  "bytes": 282157,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-32-cgst-rate-english-9d4da81f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/notfctn-32-CGST-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-32-cgst-rate-english-9d4da81f-ed78ada9b349.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "ed78ada9b349f7f3e2fb6b693361f59aea221ba07bc47f6a993fbc74a6f83e9c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "32/2017-Central Tax (Rate) ,dt. 13-10-2017 View (307 KB) Seeks to amend notification No. 12/2017-CT(R).",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/notfctn-32-CGST-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 32/2017-Central Tax (Rate) ,dt. 13-10-2017 View (307 KB) Seeks to amend notification No. 12/2017-CT(R).. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 3 of 3 page(s) carry searchable text (5,178 characters). Registered as Notification 32/2017-Central Tax (Rate) dated 2017-10-13; status: amended_by_later_instrument. Later instruments: cbic-notfctn-47-cgst-rate-english-eb1edf2d-3b93b1127337.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 249908,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 62,
+  "pages_with_text": 62,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/indiabudget-budget2016-2017-ub2016-17-memo-mem1-d5f01d545731.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FINANCE BILL, 2016 PROVISIONS RELATING TO DIRECT TAXES Introduction The provisions of Finance Bill, 2016 relating to direct taxes seeks to amend the Income-tax Act, 1961 ('the Act') , the Finance (No.2) Act, 2004, Finance Act, 2013 and Finance Act 2015, in order to provide for – A. Rates of Income-tax B. Additional Resource Mobilisation C. Widening of Tax Base and Anti-Abuse Measures D. Measures t",
+ "provenance": {
+  "bytes": 437060,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2016-2017-ub2016-17-memo-mem1",
+  "document_type": "Memorandum explaining Finance Bill provisions (explanatory, not law)",
+  "final_url": "https://www.indiabudget.gov.in/budget2016-2017/ub2016-17/memo/mem1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Explanatory/ancillary budget document; not a statutory instrument.",
+  "path": "documents/official/income-tax/2016/indiabudget-budget2016-2017-ub2016-17-memo-mem1-d5f01d545731.pdf",
+  "publication_date": "2016",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "d5f01d54573160c6f17d0cef866474a997ff5e38debb4cfd0f36be0dda57ce2e",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2016-2017/memo.asp",
+  "title": "Memorandum explaining the provisions in the Finance Bill, 2016",
+  "url": "https://www.indiabudget.gov.in/budget2016-2017/ub2016-17/memo/mem1.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions (explanatory, not law): Memorandum explaining the provisions in the Finance Bill, 2016. Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2016. 62 of 62 page(s) carry searchable text (249,908 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13963,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-02-09",
+  "kind": "Circular",
+  "note": "issued 2019-02-09",
+  "number": "106/25/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-106-25-2019-42576b0602ec.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 106/25/2019-GST Page 1 of 8 CBEC-20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 29th June, 2019 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Chief Commissioners / Chief Commiss",
+ "provenance": {
+  "bytes": 420980,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-106-25-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-106.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-106-25-2019-42576b0602ec.pdf",
+  "publication_date": "2019-02-09",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "42576b0602ecee4844093673432093b1e2856682afb9427bedc7bfd2ff3ae8ac",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 106/25/2019-GST dated 2019-02-09 — Refund of taxes paid on inward supply of indigenous goods by retail outlets established at departure area of the international airport beyond immigration counters when supplied to outgoing interna",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-106.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 106/25/2019-GST dated 2019-02-09 — Refund of taxes paid on inward supply of indigenous goods by retail outlets established at departure area of the international airport beyond immigration counters when supplied to outgoing interna. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-02-09. 8 of 8 page(s) carry searchable text (13,963 characters). Registered as Circular 106/25/2019-GST dated 2019-02-09; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

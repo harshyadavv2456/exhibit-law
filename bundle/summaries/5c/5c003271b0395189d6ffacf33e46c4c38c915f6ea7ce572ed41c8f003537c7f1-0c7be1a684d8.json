@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 23368,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-forklift-eng-noi-046f79a5-5c003271b039.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part-I Section I of the Gazette of India Extraordinary F. No. 6/60/2026-DGTR Government of India Ministry of Commerce & Industry Directorate General of Trade Remedies (DGTR) [ADDRESS-1] Dated: 30th September, 2026 INITIATION NOTIFICATION SETU Case ID- AD/OI/061/2026 Subject: Anti-dumping investigation concerning imports of “ Certain Counterbalance Forklifts” originating in or ex",
+ "provenance": {
+  "bytes": 234701,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-forklift-eng-noi-046f79a5",
+  "document_type": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/Forklift%20Eng%20NOI.pdf",
+  "path": "documents/official/official-law/2026/dgtr-forklift-eng-noi-046f79a5-5c003271b039.pdf",
+  "publication_date": "2026-09-30",
+  "sha256": "5c003271b0395189d6ffacf33e46c4c38c915f6ea7ce572ed41c8f003537c7f1",
+  "title": "30 Sep 2026 Initiation of Anti-dumping investigation concerning imports of “Certain Counterbalance Forklifts” originating in or exported from China PR and Japan Initiation Notification Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Download Forklift Eng NOI.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/Forklift Eng NOI.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument: 30 Sep 2026 Initiation of Anti-dumping investigation concerning imports of “Certain Counterbalance Forklifts” originating in or exported from China PR and Japan Initiation Notification Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Download Forklift Eng NOI.pdf. Published 2026-09-30. 9 of 9 page(s) carry searchable text (23,368 characters)."
+}

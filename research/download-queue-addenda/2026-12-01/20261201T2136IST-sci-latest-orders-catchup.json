@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "shard_id": "2026-12-01T2136IST-sci-latest-orders-catchup",
+  "created_at_utc": "2026-12-01T16:06:33Z",
+  "created_by": "NeuroTrom live-first official tax-law discovery",
+  "merge_on_main": false,
+  "canonical_queue_updated": false,
+  "purpose": "Metadata-only catch-up of tax/revenue docket entries surfaced on the official Supreme Court Latest Orders page. The latest page shows these entries uploaded on 1-Dec-2026 between 16:27 and 17:18 IST, which is earlier than the prior 20:00 IST checkpoint. They are therefore not counted as newly published since that checkpoint. Case-list presence is not proof of substantive disposition or a verified order PDF.",
+  "source_checkpoint": {
+    "main_sha_at_run_start": "615e59e75ce077dd6a059d47e969267c2eeb20b4",
+    "main_tree_sha": "7c0393e853103f60b820e9cd49c03f7c81c9b1f0",
+    "queue_blob_sha": "fddcf7b1264a0afbcbb2eb38f8d716461878479b",
+    "manifest_blob_sha": "112f004e24afe797c43fa0ffde008b11fba70928",
+    "source_registry_blob_sha": "7b164880eb5a55d87ef77d8dd49fad4a789867f4",
+    "queue_full_content_readable": false,
+    "manifest_full_content_readable": false,
+    "canonical_queue_membership": "unknown; queue JSON body unavailable through authorized connector"
+  },
+  "discovery_delta": {
+    "newly_published_tax_instruments_since_20_00_IST": 0,
+    "new_verified_pdf_binaries": 0,
+    "new_manifest_records": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "newly_confirmed_tax_case_docket_entries_in_this_pass": 6,
+    "docket_publication_time_relative_to_prior_checkpoint": "all observed 1-Dec upload timestamps precede 20:00 IST",
+    "signed_substantive_judgment_bodies_verified": 0,
+    "canonical_queue_insertions": 0,
+    "official_weekly_gazette_issues_newly_surfaced": 2,
+    "weekly_gazette_tax_content_confirmed": 0,
+    "weekly_gazette_full_pdf_content_scanned": 0
+  },
+  "official_source": {
+    "authority": "Supreme Court of India",
+    "latest_orders_url": "https://www.sci.gov.in/latest-orders/",
+    "observation_date": "2026-12-01",
+    "note": "Official listing names and upload timestamps observed. No direct order PDF URL/final URL, binary, first-page identity, byte count or SHA-256 was validated in this pass."
+  },
+  "candidates": [
+    {
+      "document_id": "sci-tax-order-diary-28515-2026-manoj-kumar-agarwal",
+      "title": "Assistant Commissioner of Income Tax v. Manoj Kumar Agarwal",
+      "case_identifier": "Diary No. 28515/2026",
+      "order_date": "2026-11-26",
+      "listing_upload_timestamp_ist": "2026-12-01 17:11:56",
+      "source_type": "latest-orders listing",
+      "status": "metadata_only; disposition and PDF unverified"
+    },
+    {
+      "document_id": "sci-tax-order-diary-1275-2025-someshwar-darshan-coop",
+      "title": "Deputy Director of Income Tax v. Someshwar Darshan Co-operative Housing Society Ltd.",
+      "case_identifier": "Diary No. 1275/2025",
+      "order_date": "2026-11-27",
+      "listing_upload_timestamp_ist": "2026-12-01 17:15:35",
+      "source_type": "latest-orders listing",
+      "status": "metadata_only; disposition and PDF unverified"
+    },
+    {
+      "document_id": "sci-tax-slp-c-23138-2026-narayan-rao-hebri",
+      "title": "Narayan Rao Hebri v. Assistant Commissioner of Income Tax",
+      "case_identifier": "SLP(C) No. 23138/2026; Diary No. 30618/2026",
+      "order_date": null,
+      "listing_upload_timestamp_ist": "2026-12-01 17:18:34",
+      "source_type": "latest-orders listing",
+      "status": "metadata_only; disposition and PDF unverified"
+    },
+    {
+      "document_id": "sci-tax-ca-3266-2016-punjabi-coop",
+      "title": "Commissioner of Income Tax-2 v. Punjabi Co-operative House Building Society Ltd. Secretary",
+      "case_identifier": "C.A. No. 3266/2016; Diary No. 1977/2016",
+      "order_date": null,
+      "listing_upload_timestamp_ist": "2026-12-01 16:58:44",
+      "source_type": "latest-orders listing",
+      "status": "metadata_only; disposition and PDF unverified"
+    },
+    {
+      "document_id": "sci-tax-diary-25123-2024-sunil-kumar-sharma",
+      "title": "Deputy Commissioner of Income Tax Circle 1(4) v. Sunil Kumar Sharma",
+      "case_identifier": "Diary No. 25123/2024",
+      "order_date": null,
+      "listing_upload_timestamp_ist": "2026-12-01 16:27:13",
+      "source_type": "latest-orders listing",
+      "status": "metadata_only; disposition and PDF unverified"
+    },
+    {
+      "document_id": "sci-tax-diary-38052-2025-kokan-vaibhav",
+      "title": "Income Tax Officer Ward 30(1)(1), Mumbai v. Kokan Vaibhav Sahakari Patpedhi Maryadit",
+      "case_identifier": "Diary No. 38052/2025",
+      "order_date": "2026-11-27",
+      "listing_upload_timestamp_ist": "2026-12-01 16:27:27",
+      "source_type": "latest-orders listing",
+      "status": "metadata_only; disposition and PDF unverified"
+    }
+  ],
+  "limitations": [
+    "These case entries were already present before the previous 20:00 IST checkpoint; this is catch-up indexing, not a newly-published delta.",
+    "The canonical queue and manifest are multi-megabyte JSON and returned empty bodies; queue membership cannot be reconciled.",
+    "No case was marked archived or classified by merits based solely on the listing.",
+    "No third-party mirror was used.",
+    "The 1-Dec official weekly Gazette issues 278336 and 278337 are multi-subject publications; their full contents were not inspected, so a tax item inside either issue cannot be ruled out."
+  ],
+  "official_gazette_followup": {
+    "authority": "Department of Publication, Government of India — eGazette",
+    "listing_url": "https://egazette.gov.in/",
+    "publication_date": "2026-12-01",
+    "candidate_issues": [
+      {
+        "gazette_id": "CG-DL-W-01122026-278336",
+        "document_id": "egazette-weekly-cg-dl-w-01122026-278336",
+        "category": "official weekly Gazette issue; multiple ministries/subjects",
+        "content_scan_status": "pending; direct PDF inaccessible through current web reader",
+        "official_listing_url": "https://egazette.gov.in/",
+        "direct_pdf_url": null,
+        "instrument_identity": null,
+        "classification": "unclassified; tax content not established",
+        "archived": false
+      },
+      {
+        "gazette_id": "CG-DL-W-01122026-278337",
+        "document_id": "egazette-weekly-cg-dl-w-01122026-278337",
+        "category": "official weekly Gazette issue; multiple ministries/subjects",
+        "content_scan_status": "pending; direct PDF inaccessible through current web reader",
+        "official_listing_url": "https://egazette.gov.in/",
+        "direct_pdf_url": null,
+        "instrument_identity": null,
+        "classification": "unclassified; tax content not established",
+        "archived": false
+      }
+    ],
+    "note": "These newly surfaced 1-Dec weekly issues are not counted as tax publications. Because the full issue PDFs could not be inspected, the earlier zero-confirmed-tax-publication result is provisional for their contents; scan the issues through an authorized strict-TLS runner or another verified official access path."
+  }
+}

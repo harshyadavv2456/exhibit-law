@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7227,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 25/25/2017-GST F. No. 275/22/2017-CX.8A Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, dated 21st December, 2017 To, Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/Commissioner of Central Tax (All) Principal Director Generals/Director Generals (All) Sub: Manual filing of applicatio",
+ "provenance": {
+  "bytes": 221898,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-88bad253470d7466",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_25_Advance_Ruling.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/f86811366fd6/88bad253470d7466_Circular_25_Advance_Ruling.pdf",
+  "sha256": "88bad253470d74665948d2614b55b41eaa1021e6cf2c45265a7790e055be730b",
+  "title": "Circular_25_Advance_Ruling",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_25_Advance_Ruling.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_25_Advance_Ruling. 3 of 3 page(s) carry searchable text (7,227 characters)."
+}

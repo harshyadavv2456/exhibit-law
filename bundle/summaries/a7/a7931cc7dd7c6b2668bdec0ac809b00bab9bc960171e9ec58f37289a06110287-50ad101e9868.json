@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6299,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र संo.96/15/2019–जीएसटी फा. संo.सीबीईसी-20/16/04/2018-जीएसटी भाित सिकाि वित्त मत्रांलय िाजस्ि विभाग केन् दीय अप्रत् यक्ष कि औि सीमा शुल् क बोर्ड जीएसटी नीतत स् कंध ***** नई ददल्ली, ददनांक 28 मार्ड, 2019 सेिा में, प्रधान मुख् य आयुक् त / मुख् य आयुक् त / प्रधान आयुक् त / केन् रीय कि आयुक् त(सभी) प्रधान महातनदेशक / महातनदेशक (सभी) महोदया/महोदय, विषय: एकमात्र मालिक की मृत्यु के मामिे में इनपुट ",
+ "provenance": {
+  "bytes": 141308,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-a7931cc7dd7c6b26",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-96-in-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/0950005655a3/a7931cc7dd7c6b26_138_KB.pdf",
+  "sha256": "a7931cc7dd7c6b2668bdec0ac809b00bab9bc960171e9ec58f37289a06110287",
+  "title": "देखें (138 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-96-in-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (138 KB). 4 of 4 page(s) carry searchable text (6,299 characters)."
+}

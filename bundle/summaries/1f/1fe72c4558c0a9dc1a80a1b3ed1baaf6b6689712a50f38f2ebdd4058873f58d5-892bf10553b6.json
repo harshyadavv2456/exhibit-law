@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9074,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-comprehensive-note-on-form-79-bb421a3d-1fe72c4558c0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note on Form 79 – Statement of Income Paid or Credited by Investment Fund Name of form as per I.T. Rules, 1962 Form 64D Name of form as per I.T. Rules, 2026 Form 79 Corresponding section of I.T. Act, 1961 115UB Corresponding section of I.T. Act, 2025 224 Corresponding Rule of I.T. Rules, 1962 12CB Corresponding Rule of I.T. Rules, 2026 145 Purpose Form 79 is a consolidated annual statemen",
+ "provenance": {
+  "bytes": 224859,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-comprehensive-note-on-form-79-bb421a3d",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/comprehensive-note-on-form-79",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-comprehensive-note-on-form-79-bb421a3d-1fe72c4558c0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "1fe72c4558c0a9dc1a80a1b3ed1baaf6b6689712a50f38f2ebdd4058873f58d5",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "79 64D Statement of income paid or credited by investment fund to be furnished under section 224 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/comprehensive-note-on-form-79"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 79 64D Statement of income paid or credited by investment fund to be furnished under section 224 click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (9,074 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1275,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/gstcouncil-notification-13-2017-central-tax-c160b1029ec6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB - SECTION (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 13 /2017 – Central Tax New Delhi, the 28 th June, 2017 7 Ashadha, 1939 Saka G.S.R. …..(E). — In exercise of the powers conferred by sub - section s (1) and (3) of section 50, sub - section ",
+ "provenance": {
+  "bytes": 82087,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-13-2017-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-04/notfctn-13-central-tax-english.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/gstcouncil-notification-13-2017-central-tax-c160b1029ec6.pdf",
+  "publication_date": "2017",
+  "publisher": "CBIC / GST Council Secretariat",
+  "sha256": "c160b1029ec69fbbae2bc048f12831ccb561832e4ae59c6256e0d82df85a1bd7",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "Notification No. 13/2017-Central Tax — rates of interest under sections 50, 54 and 56",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-04/notfctn-13-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 13/2017-Central Tax — rates of interest under sections 50, 54 and 56. Issued by CBIC / GST Council Secretariat. Published 2017. 1 of 1 page(s) carry searchable text (1,275 characters)."
+}

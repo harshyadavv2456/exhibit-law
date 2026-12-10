@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3368,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-08-09",
+  "kind": "Circular",
+  "note": "issued 2018-08-09",
+  "number": "54/28/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-54-28-2018-cb19935e6021.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 54/28/2018-GST F. No. 354/255/2018-TRU (Part-2) Government of India Ministry of Finance Department of Revenue (Tax Research Unit) North Block, New Delhi Dated, 9th August, 2018 To Principal Chief Commissioners/Principal Directors General, Chief Commissioners/Directors General, Principal Commissioners/Commissioners, All under CBIC. Madam/Sir, Subject: Classification of fertilizers supp",
+ "provenance": {
+  "bytes": 121294,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-54-28-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.54.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-54-28-2018-cb19935e6021.pdf",
+  "publication_date": "2018-08-09",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "cb19935e6021ea3744868b53ba06b9b8e7be6f4507e15f86282c7fa9db852462",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 54/28/2018-GST dated 2018-08-09 — Circular No. 54/28/2018-GST dated 09.08.2018 i.r.o. classification of fertilizers supplied for use in the manufacture of other fertilizers at 5 % GST rate.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.54.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 54/28/2018-GST dated 2018-08-09 — Circular No. 54/28/2018-GST dated 09.08.2018 i.r.o. classification of fertilizers supplied for use in the manufacture of other fertilizers at 5 % GST rate.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-08-09. 2 of 2 page(s) carry searchable text (3,368 characters). Registered as Circular 54/28/2018-GST dated 2018-08-09; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

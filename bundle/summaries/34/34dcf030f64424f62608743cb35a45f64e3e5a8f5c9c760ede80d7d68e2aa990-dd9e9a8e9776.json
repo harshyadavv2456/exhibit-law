@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1739,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-08-24",
+  "kind": "Notification",
+  "note": "issued 2018-08-24",
+  "number": "37/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notification-37-2018-central-tax-english-411765c3-34dcf030f644.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 37/2018 – Central Tax New Delhi, the 24 th August, 2018 G.S.R…(E).– In exercise of the powers conferred by the second proviso to sub-section (1) of section 37 read with section 168 ",
+ "provenance": {
+  "bytes": 267850,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-37-2018-central-tax-english-411765c3",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-37-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notification-37-2018-central-tax-english-411765c3-34dcf030f644.pdf",
+  "publication_date": "2018-08-24",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "34dcf030f64424f62608743cb35a45f64e3e5a8f5c9c760ede80d7d68e2aa990",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "37/2018-Central Tax ,dt. 24-08-2018 View (262 KB) देखें (374 KB) Seeks to prescribe the due dates for furnishing of FORM GSTR-1 for those taxpayers with aggregate turnover of more than Rs. 1.5 crores for the months of July, 2018 and August, 2018",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-37-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 37/2018-Central Tax ,dt. 24-08-2018 View (262 KB) देखें (374 KB) Seeks to prescribe the due dates for furnishing of FORM GSTR-1 for those taxpayers with aggregate turnover of more than Rs. 1.5 crores for the months of July, 2018 and August, 2018. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-08-24. 1 of 1 page(s) carry searchable text (1,739 characters). Registered as Notification 37/2018-Central Tax dated 2018-08-24; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

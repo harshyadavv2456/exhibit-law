@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-11-22T14:43:16Z",
+  "access_method": "official-source web inspection plus authenticated GitHub live tree/blob parsing; no Actions runner steps executed",
+  "new_in_scope_releases_since_previous_checkpoint": 0,
+  "new_verified_pdf_binaries": 0,
+  "actual_lfs_payload_bytes_added": 0,
+  "collector_attempts": 0,
+  "document_retrieval_failures": 0,
+  "web_accessible_official_hosts": [
+    "www.incometax.gov.in/iec/foportal/latest-news — responded; latest dated statutory item remains Notification 141/2026 posted 06-Nov, preceded by 139/2026 posted 03-Nov; 27-Oct Seventh Amendment Rules item is a proposal",
+    "cbic-gst.gov.in — responded; What's New includes Notification 03/2026-HSNS Cess, which is dated 20-May-2026 and already marked downloaded in the manifest",
+    "taxinformation.cbic.gov.in — search/index surface shows latest notification batch dated 28-Oct-2026; direct page open timed out in this check",
+    "egazette.gov.in — official listing shows Ministry of Finance Tariff Value Notification Gazette ID CG-DL-E-19112026-278058 dated 19-Nov; direct PDF attempts for 278035 and 278064 returned 502/timeout",
+    "www.sci.gov.in — search index shows tax/revenue order listings dated 20-Nov and uploaded 21-Nov; direct page open timed out",
+    "itat.gov.in — What's New search result shows 21-Nov WebEx and 20-Nov pronouncement/cause lists; no signed individual decision verified",
+    "gstat.gov.in — public E-Journal announcement covers decisions through 31-Aug-2026; orders listing currently returns no records",
+    "cestat.gov.in — official homepage surfaced, last updated 14-Oct-2026",
+    "www.mea.gov.in/treaty.htm — official treaty database surfaced; page last updated 10-Mar-2025"
+  ],
+  "runner_side_tested_hosts": [],
+  "runner_side_blocker": "GitHub Actions jobs terminated before their first step; job logs are missing (404 BlobNotFound). No runner-side network tests were possible.",
+  "source_blockers": {
+    "egazette": "Direct PDF 278035 returned 502 and 278064 timed out through the web reader. Earlier runner-side SSL: CERTIFICATE_VERIFY_FAILED remains untested this checkpoint. Keep candidates pending; do not weaken TLS.",
+    "cbic_tax_information": "Official search surface returned the 28-Oct notification batch, but direct page open timed out; no runner test.",
+    "supreme_court": "Latest-order search surface returned listings; direct page open timed out and no substantive order PDF was verified.",
+    "itat": "What's New search surface returned notices/lists, but direct page open timed out; no signed decision body was verified.",
+    "github_actions": "Scheduled run #999 attempt 5 and push run #1003 attempt 2 both failed before first step; each job has zero steps and log retrieval returns 404 BlobNotFound."
+  },
+  "archive_snapshot": {
+    "main_sha_before_checkpoint": "a13e30620fb44d5036a99ab4e75ccb77c11ebf62",
+    "tree_entries": 4463,
+    "pdf_paths": 2726,
+    "pointer_sized_pdf_entries": 2459,
+    "ordinary_git_pdf_blobs": 267,
+    "queue_blob_sha": "5182bb000bbb5fd08c61481227bd74959fdf5817",
+    "queue_bytes": 4512039,
+    "queue_count": 1022,
+    "queue_unique_ids": 1022,
+    "queue_updated_at_utc": "2026-11-21T09:34:44Z",
+    "manifest_blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "manifest_bytes": 5310878,
+    "manifest_count": 2716,
+    "manifest_unique_ids": 2714,
+    "manifest_duplicate_ids": [
+      "tree-5a319ea84870e380",
+      "tree-62e34ef5e8c82fcd"
+    ],
+    "manifest_downloaded_count": 2715,
+    "manifest_pending_count": 1,
+    "manifest_declared_bytes": 1820669294,
+    "manifest_downloaded_declared_bytes": 1819847426,
+    "manifest_pending_declared_bytes": 821868,
+    "manifest_updated_at_utc": "2026-11-21T09:35:15Z",
+    "pending_identity_document_id": "egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate"
+  },
+  "protected_documents": {
+    "notification_121_2026": {
+      "status": "downloaded",
+      "bytes": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "live_pointer_oid_matches": true,
+      "live_pointer_size_matches": true,
+      "payload_rehashed_this_checkpoint": false
+    },
+    "dgit_systems_notification_3_2026": {
+      "status": "downloaded",
+      "bytes": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "live_pointer_oid_matches": true,
+      "live_pointer_size_matches": true,
+      "payload_rehashed_this_checkpoint": false
+    }
+  },
+  "actions": {
+    "scheduled_run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44996193190",
+    "scheduled_run_number": 999,
+    "scheduled_run_attempt": 5,
+    "scheduled_job_id": 137244574045,
+    "scheduled_job_steps": 0,
+    "push_run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/45033030141",
+    "push_run_number": 1003,
+    "push_run_attempt": 2,
+    "push_job_id": 137243632731,
+    "push_job_steps": 0,
+    "log_error": "404 BlobNotFound",
+    "workflow_cron": "21 * * * *"
+  },
+  "report_path": "research/reports/2026/11/22/20261122T1443Z-official-release-sweep-live-state-and-actions-prestep-failure.md",
+  "coverage_complete": false
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 301457,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 223,
+  "pages_with_text": 223,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/nacen-faq-on-gst-2nd-edition-2017-7f91b89e12e0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CENTRAL BOARD OF EXCISE & CUSTOMS NEW DELHI FREQUENTLY ASKED QUESTIONS (FAQs) ON GOODS AND SERVICES TAX (GST) 2nd Edition. 31st March, 2017",
+ "provenance": {
+  "bytes": 2380678,
+  "collection_permission": "public_official_document",
+  "document_id": "nacen-faq-on-gst-2nd-edition-2017",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://cbic-gst.gov.in/aces/Documents/faq-on-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/nacen-faq-on-gst-2nd-edition-2017-7f91b89e12e0.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "7f91b89e12e025ff51d97520e2cf24473a515c7ada785ca349b7a3f350945e9e",
+  "source_page_url": "https://cbic-gst.gov.in/faq.html",
+  "title": "Frequently Asked Questions on GST — 2nd edition, 31 March 2017 (CBEC/NACEN)",
+  "url": "https://cbic-gst.gov.in/aces/Documents/faq-on-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): Frequently Asked Questions on GST — 2nd edition, 31 March 2017 (CBEC/NACEN). Issued by GST Council Secretariat / CBIC. 223 of 223 page(s) carry searchable text (301,457 characters). Historical reference copy: not the law in force after its consolidation date."
+}

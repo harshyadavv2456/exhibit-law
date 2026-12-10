@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1606,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-27",
+  "kind": "Circular",
+  "note": "issued 2017-10-27",
+  "number": "13/13/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-13-13-2017-4953b30ee7f6.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.13/13/2017-GST F. No. 354/129/2017-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** North Block, New Delhi 27th October 2017 To, The Principal Chief Commissioner s/Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Clarification on Unstitch",
+ "provenance": {
+  "bytes": 146610,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-13-13-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-13-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-13-13-2017-4953b30ee7f6.pdf",
+  "publication_date": "2017-10-27",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "4953b30ee7f667e5d216fa8944f454ef7e1a852d6cf01a72041128422dea5123",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 13/13/2017-GST dated 2017-10-27 — Clarification of classification of cut pieces of fabric under GST.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-13-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 13/13/2017-GST dated 2017-10-27 — Clarification of classification of cut pieces of fabric under GST.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-10-27. 1 of 1 page(s) carry searchable text (1,606 characters). Registered as Circular 13/13/2017-GST dated 2017-10-27; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

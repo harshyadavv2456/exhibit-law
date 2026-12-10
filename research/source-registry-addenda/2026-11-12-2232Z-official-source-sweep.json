@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-12T22:32:00Z",
+  "main_sha_before_research_documentation": "e5b931da80e291b018bd7702f6d0fc48a398b57c",
+  "blob_shas_at_check": {
+    "research/download-queue.json": "b92669f9334499567094daf06c28c5c07992cf59",
+    "research/download-manifest.json": "0a700728ff960c9a01cf588f87920d1514e6f691",
+    "research/source-registry.json": "6f6de09419ed7735ab53edbf018a416b391e7c84",
+    "research/COVERAGE.md_before_update": "ad856f3d5ea7ec301114955fa7865d94d6e4b557",
+    "research/backfill-plan.md": "cfd88ba57e395d44cfb53a9eddf45738743f7300",
+    "research/LATEST.md_before_update": "0b277b9593730959ae8f4bed085e111ec6b5cc9d",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "scripts/ingest_official_pdfs.py": "0bea4f6a245ffe4257df69cff4cd38361c2d3a5d",
+    "eval/results/integrity.json": "e73a15e7e1da8bf8f767f5de47d4384bf4d27dda"
+  },
+  "read_limitations": {
+    "git_tree": "Main commit and directory listings were fetched, but the connected GitHub tools expose no recursive Git-tree read action.",
+    "queue_and_manifest": "Current blob SHAs were fetched. Large queue/manifest bodies were returned empty; counts are based on the live integrity snapshot and commit diffs, not a fresh full JSON parse.",
+    "runner_probes": "Actions run #937 attempt 4 failed before visible steps; no current-runner host probes occurred. Web retrieval observations are not runner reachability evidence."
+  },
+  "queue": {
+    "blob_sha": "b92669f9334499567094daf06c28c5c07992cf59",
+    "records": 902,
+    "unique_ids": 902,
+    "duplicate_ids": 0,
+    "direct_pdf_url_count": 352,
+    "without_direct_pdf_url_count": 550,
+    "candidate_only_pdf_url_count": 53,
+    "without_any_pdf_url_count": 497,
+    "checked_at_utc": "2026-11-12T22:27:10Z",
+    "pages_checked": 50,
+    "new_candidates_queued": 0,
+    "existing_metadata_candidates_enriched": 1,
+    "attempted_entries": 0,
+    "remaining_queue_entries": 902
+  },
+  "manifest": {
+    "blob_sha": "0a700728ff960c9a01cf588f87920d1514e6f691",
+    "records": 2713,
+    "total_declared_bytes_calculated": 1819848171,
+    "pdf_path_declared_bytes_calculated": 1814582371,
+    "integrity_snapshot": {
+      "manifest_documents": 2713,
+      "on_disk": 2448,
+      "hash_checked": 2713,
+      "full_hash": true,
+      "pending_manifest_files_on_disk": 1,
+      "pending_manifest_paths_sample": [
+        "documents/official/official-law/2026/egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate-0dc23928c106.pdf"
+      ]
+    },
+    "lfs": {
+      "tracked": 2505,
+      "pointer_only_documents": 0
+    },
+    "index": {
+      "indexed": 2440,
+      "not_indexed": 278,
+      "stale": 0
+    },
+    "note": "Byte totals are prior full-inventory totals plus six verified record sizes; not a new full manifest parse."
+  },
+  "archive_delta": {
+    "current_pass": {
+      "new_verified_pdfs": 0,
+      "actual_lfs_payload_bytes_added": 0,
+      "attempted_entries": 0,
+      "failures": 0
+    },
+    "since_previous_checkpoint_historical_backfill": {
+      "verified_pdfs": 6,
+      "actual_lfs_payload_bytes_added": 3333097,
+      "attempted_entries": 15,
+      "failures": 9,
+      "failure_breakdown": {
+        "gazette_first_page_identity_mismatch": 8,
+        "naa_non_pdf_response": 1
+      },
+      "verified_document_ids": [
+        "gstat-naa-final-order-napa-105-pb-2025-2026-02-03",
+        "gstat-naa-final-order-napa-99-pb-2025-2026-02-03",
+        "gstat-naa-final-order-napa-136-pb-2025-2026-01-29",
+        "gstat-naa-final-order-napa-1-pb-2025-2026-01-27",
+        "gstat-naa-final-order-napa-125-pb-2025-2026-01-22",
+        "gstat-naa-final-order-napa-137-pb-2025-2026-01-14"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "host": "www.incometax.gov.in",
+      "status": "official e-Filing page opened",
+      "observation": "Latest dated statutory updates remain Notification 141/2026 (4-Nov; listed 6-Nov), Notification 139/2026 (30-Oct; listed 3-Nov); Seventh Amendment Rules entry dated 27-Oct is a proposal.",
+      "runner_reachability": "not tested in current run"
+    },
+    {
+      "host": "www.incometaxindia.gov.in",
+      "status": "manual cooldown active",
+      "observation": "11 HTTP 403 failures; cooldown until 2026-11-13T20:19:55Z.",
+      "runner_reachability": "historical runner/API failures; do not retry during cooldown"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "status": "search index responded; direct open timed out",
+      "observation": "Latest visible indexed entry is 10/2026-Central Tax (Rate), dated 28-Oct-2026.",
+      "runner_reachability": "not tested in current run"
+    },
+    {
+      "host": "www.gstcouncil.gov.in",
+      "status": "official press-release page opened",
+      "observation": "Latest visible release remains 57th GST Council recommendations dated 08-Oct-2026; recommendations nonbinding until implemented.",
+      "runner_reachability": "not tested in current run"
+    },
+    {
+      "host": "gstat.gov.in",
+      "status": "search index responded; direct opens timed out",
+      "observation": "12-Nov BharatKosh circular and bench-reconstitution index entries already known; date discrepancy remains unresolved.",
+      "runner_reachability": "not tested in current run"
+    },
+    {
+      "host": "dgtr.gov.in",
+      "status": "official homepage opened",
+      "observation": "Four latest visible procedural items are dated 12-Nov and already queued; no 13-Nov item found.",
+      "runner_reachability": "not tested in current run"
+    },
+    {
+      "host": "www.sci.gov.in",
+      "status": "official homepage opened",
+      "observation": "Latest visible judgment upload is 06-Nov-2026; no new tax judgment identified.",
+      "runner_reachability": "not tested in current run"
+    },
+    {
+      "host": "itat.gov.in",
+      "status": "search index responded; direct detail open timed out",
+      "observation": "11-Nov pronouncement lists and 13-Nov Cuttack cause list; no signed substantive order body identified.",
+      "runner_reachability": "not tested in current run"
+    },
+    {
+      "host": "www.naa.gov.in",
+      "status": "official PDFs retrieved in prior successful runner ingestion",
+      "observation": "Six NAPA final-order PDFs verified; separate NAPA/110 Bollineni URL returned non-PDF content.",
+      "runner_reachability": "worked for six PDF downloads in 2026-11-12T20:20Z ingestion"
+    },
+    {
+      "host": "egazette.gov.in",
+      "status": "direct web open timed out; prior runner retrieval reached PDF responses",
+      "observation": "Eight prior runner attempts failed first-page identity; historical TLS certificate-verification failures remain intermittent.",
+      "runner_reachability": "worked for PDF retrieval in 2026-11-12T20:20Z attempts; no current runner probe"
+    }
+  ],
+  "actions": {
+    "run_number": 937,
+    "run_id": 43304737949,
+    "job_id": 131540421067,
+    "attempt": 4,
+    "conclusion": "failure before visible steps",
+    "steps_exposed": 0,
+    "logs": "404 BlobNotFound",
+    "collector_executed": false,
+    "runner_cause": "not exposed by available Actions metadata",
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43304737949"
+  },
+  "protected_records": {
+    "notification_121_2026": {
+      "status": "downloaded per last manifest-referencing report; current pointer matches",
+      "bytes": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f"
+    },
+    "dgit_systems_notification_3_2026": {
+      "status": "downloaded per last manifest-referencing report; current pointer matches",
+      "bytes": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15"
+    }
+  },
+  "coverage_status": "incomplete; no subject/year catalogue family is complete",
+  "full_report": "research/reports/2026/11/12/20261112T2232Z-live-first-official-release-sweep-actions-937.md"
+}

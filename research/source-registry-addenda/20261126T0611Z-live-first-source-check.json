@@ -1,0 +1,72 @@
+{
+  "checked_at_ist": "2026-11-26T11:41:19+05:30",
+  "checked_at_utc": "2026-11-26T06:11:19Z",
+  "repository": "harshyadavv2456/NeuroTrom-legal",
+  "official_hosts": {
+    "egazette.gov.in": {
+      "listing_reachable_via_search": true,
+      "direct_pdf_retrieval_via_reader": false,
+      "runner_probe": "not performed",
+      "known_runner_issue": "prior documented SSL: CERTIFICATE_VERIFY_FAILED; TLS verification remains enabled"
+    },
+    "incometax.gov.in": {
+      "latest_news_page_reachable": true,
+      "latest_dated_statutory_cards_seen": "Notification 141/2026 (dated 2026-11-04; posted 2026-11-06) and Notification 139/2026 (dated 2026-10-30; posted 2026-11-03)",
+      "runner_probe": "not performed"
+    },
+    "taxinformation.cbic.gov.in": {
+      "portal_reachable": true,
+      "latest_visible_update": "10/2026-Central Tax (Rate), 2026-10-28",
+      "runner_probe": "not performed"
+    },
+    "gstcouncil.gov.in": {
+      "press_release_index_reachable": true,
+      "latest_visible_release": "57th Meeting recommendations, 2026-10-08; nonbinding until implemented",
+      "runner_probe": "not performed"
+    },
+    "itat.gov.in": {
+      "index_reachable": true,
+      "visible_current_items": "cause/pronouncement/revised lists for 2026-11-25/26; no signed merits decision body verified",
+      "runner_probe": "not performed"
+    }
+  },
+  "candidate_observations": [
+    {
+      "gazette_id": "CG-DL-E-25112026-278173",
+      "official_listing_date": "2026-11-25",
+      "official_listing_title": "Notification no 08 by 2026 dated 25 November ...",
+      "secondary_identity_lead": "Notification 08/2026-Central Tax, G.S.R. 1006(E), CGST (Second Amendment) Rules, 2026; reported effective 2026-12-01",
+      "official_pdf_identity_verified": false,
+      "queue_mutation_confirmed": false,
+      "archived": false
+    },
+    {
+      "gazette_id": "CG-DL-E-25112026-278172",
+      "official_listing_date": "2026-11-25",
+      "official_listing_title": "Corrigenda to notification 5 2026 dated 26 October ...",
+      "secondary_identity_lead": "G.S.R. 1005(E), corrigendum to CGST (Amendment) Rules, 2026 / Notification 05/2026-Central Tax",
+      "official_pdf_identity_verified": false,
+      "queue_mutation_confirmed": false,
+      "archived": false
+    },
+    {
+      "gazette_id": "CG-DL-E-25112026-278168",
+      "official_listing_date": "not independently matched",
+      "secondary_identity_lead": "Income-tax (Removal of Difficulties) Order, 2026 / S.O. 6385(E), AY 2026-27 transfer-pricing tolerance",
+      "official_pdf_identity_verified": false,
+      "queue_mutation_confirmed": false,
+      "archived": false
+    }
+  ],
+  "media_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_added": 0,
+    "collector_attempts": 0,
+    "collector_failures": 0
+  },
+  "limitations": [
+    "Large queue and manifest fetches returned empty content bodies; their blobs could not be parsed or safely mutated.",
+    "Web-reader host observations are not GitHub Actions runner connectivity tests.",
+    "No binary PDF signature, first-page identity, final URL, byte count, SHA-256, LFS payload, or rights/terms verification occurred for these new candidates."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8812,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/undated/incometax-notification-no-156-2026-c47234f3-e5ba6efa7e73.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण् ड 3(i)] भारत का रािपत्र : असाधारण 5 आय को छोड़कर क ु ल आय ₹15 लाख से अजधक है [धारा 6(13)(ग)]। 3. अजनिासी उन मामलों से जभन्न, िो सूची संख्या 1 और 2 में उजल्लजखत हैं। 9 5. भाग ख (क्रम संख्या 13) क े संबंध में, जनम्नजलजखत जििरण उपाबंध क े रूप में प्रिान दकए िाएंगे, अथाडत् :— उपाबंध जिजिजष्टयां क-1 इकाई को प्रिान की गई सेिाओं क े संबंध में करार की प्रजत या दकसी अन्य िस्ट्तािे़ि की प्रजत। क",
+ "provenance": {
+  "bytes": 335061,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "incometax-notification-no-156-2026-c47234f3",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf",
+  "path": "documents/official/income-tax/undated/incometax-notification-no-156-2026-c47234f3-e5ba6efa7e73.pdf",
+  "sha256": "e5ba6efa7e73802ce860fd24fd4a27be402a2bb2ae0a2d808e292578df3db4f8",
+  "title": "Click here",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: Click here. 5 of 5 page(s) carry searchable text (8,812 characters)."
+}

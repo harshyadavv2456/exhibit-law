@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8745,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-88-faqs-514b9cb8-a0135fd9be27.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 088 – Frequently Asked Questions Form 088 – Application for Information under Section 258(2)(a) of Income Tax Act, 2025 Name of form as per I.T. Rules, 1962 Form 46 Name of form as per I.T. Rules, 2026 Form 088 Corresponding section of I.T. Act, 1961 138(1)(b) Corresponding section of I.T. Act, 2025 258(2)(a) Corresponding Rule of I.T. Rules, 1962 113 Corresponding Rule of I.T. Rules, 2026 15",
+ "provenance": {
+  "bytes": 480909,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-88-faqs-514b9cb8",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-88-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-88-faqs-514b9cb8-a0135fd9be27.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "a0135fd9be275106587dd49631fed592f659b832a0ac03dc775b8dc145e2a0e7",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "88 46 Application for information under section 258(2)(a) of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-88-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 88 46 Application for information under section 258(2)(a) of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 6 of 6 page(s) carry searchable text (8,745 characters). Historical reference copy: not the law in force after its consolidation date."
+}

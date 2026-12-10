@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3553,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/circulars/income-tax/2026/cbdt-circular-6-2026-form-10ab-condonation-cc4238745db8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO.[)§ /2026 F.NO. 300176/3/2026-1TA-I Government of India / HRd DR Ministry of Finance /v Department of Revenue / I[SI¥d fqum Central Board of Direct Taxes BaIT UTe] P &S Sub: Condonation of delay in filing Form No. 10AB electronically for approval under clause (ii) of the first proviso to section 80G(5) of the Income-tax Act, 1961 — reg. Section 80G of the Income-tax Act, 1961 (\"the Act",
+ "provenance": {
+  "bytes": 3204618,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-6-2026-form-10ab-condonation",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/Circular-No-06-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 3204618 bytes, SHA-256 cc4238745db8f4ec56fb8a97c8ed6cb9287a6609adca5b602a1829fcbe8b0072; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2026/cbdt-circular-6-2026-form-10ab-condonation-cc4238745db8.pdf",
+  "publication_date": "2026-07",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "cc4238745db8f4ec56fb8a97c8ed6cb9287a6609adca5b602a1829fcbe8b0072",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 06/2026 — condonation of delay in filing Form 10AB (s.80G(5))",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/Circular-No-06-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 06/2026 — condonation of delay in filing Form 10AB (s.80G(5)). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-07. 2 of 2 page(s) carry searchable text (3,553 characters)."
+}

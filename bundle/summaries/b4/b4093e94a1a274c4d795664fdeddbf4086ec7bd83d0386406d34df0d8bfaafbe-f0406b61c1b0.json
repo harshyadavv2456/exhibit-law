@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1572,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-17",
+  "kind": "Circular",
+  "note": "issued 2021-06-17",
+  "number": "154/10/2021-GST",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-154-10-2021-b4093e94a1a2.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.154/10/2021-GST CBIC-190354/36/2021-TRU Section-CBEC Government of India Ministry of Finance Department of Revenue **** North Block, New Delhi, Dated the 17th June, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Sub: GST on service supplied ",
+ "provenance": {
+  "bytes": 406334,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-154-10-2021",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_154.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-154-10-2021-b4093e94a1a2.pdf",
+  "publication_date": "2021-06-17",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "b4093e94a1a274c4d795664fdeddbf4086ec7bd83d0386406d34df0d8bfaafbe",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 154/10/2021-GST dated 2021-06-17 — GST on service supplied by State Govt. to their undertakings or PSUs by way of guaranteeing loans taken by them",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_154.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 154/10/2021-GST dated 2021-06-17 — GST on service supplied by State Govt. to their undertakings or PSUs by way of guaranteeing loans taken by them. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2021-06-17. 1 of 1 page(s) carry searchable text (1,572 characters). Registered as Circular 154/10/2021-GST dated 2021-06-17; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5003,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/itr6-schema-change-ay2023-24-v1-3-6af7e1d93c0f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project AY 2023-24 - ITR 6 - Schema Change Document Version 1.3 16th October 2025 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1] Page 1",
+ "provenance": {
+  "bytes": 237378,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr6-schema-change-ay2023-24-v1.3",
+  "document_type": "form-schema-documentation",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-10/ITR%206_Schema%20change%20document_AY2023-24_V1.3_1.pdf",
+  "path": "documents/official/income-tax/2025/itr6-schema-change-ay2023-24-v1-3-6af7e1d93c0f.pdf",
+  "publication_date": "2025-10-16",
+  "sha256": "6af7e1d93c0f57bdfefd4ba7361b7e704ccc703fb00c7b43dd3e73892d53d5c6",
+  "title": "ITR-6 Schema Change Document AY 2023-24 V1.3",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-10/ITR%206_Schema%20change%20document_AY2023-24_V1.3_1.pdf"
+ },
+ "schema": 1,
+ "summary": "Form-schema-documentation: ITR-6 Schema Change Document AY 2023-24 V1.3. Published 2025-10-16. 6 of 6 page(s) carry searchable text (5,003 characters)."
+}

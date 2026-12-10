@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2586,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/1985/incometax-circular-430-1985-7c9ce10a-5e0ef9bacdaf.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular : No. 430 [F. No. 225/101/85-IT(A-II)], dated 6-9-1985 1. The Act and the Scheme framed thereunder have been amended from time to time to provide for liability for making compulsory deposits up to and including the financial year 1984-85. Under the Act, the compulsory deposit made or recovered in a fi nancial year is repayabl e in five equal annual instalments commencing from the expiry o",
+ "provenance": {
+  "bytes": 39086,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-430-1985-7c9ce10a",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_430_1985.pdf/c9520be7-50ca-2e80-0525-29ab3de71e9b",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/1985/incometax-circular-430-1985-7c9ce10a-5e0ef9bacdaf.pdf",
+  "publication_date": "1985",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "5e0ef9bacdaf65b04004e563c8bd0d08c6d953a2f1c54a594160cad6d5bff418",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_430_1985.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_430_1985.pdf/c9520be7-50ca-2e80-0525-29ab3de71e9b"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_430_1985.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 1985. 1 of 1 page(s) carry searchable text (2,586 characters). Historical reference copy: not the law in force after its consolidation date."
+}

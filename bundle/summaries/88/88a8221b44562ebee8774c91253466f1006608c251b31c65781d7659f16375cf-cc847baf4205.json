@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17244,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-initiation-20notification-20-english-093b8324-88a8221b4456.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part-1 Section I of the Gazette of India Extraordinary F. No. 6/04/2026 - DGTR Government of India Ministry of Commerce and Industry Directorate General of Trade Remedies) 4th Floor, Jeevan Tara Building, [ADDRESS-1] Date: 11\" March, 2026 INITIATION NOTIFICATION Case No. AD(OI) - 04/2026 Subject: | Initiation of anti-dumping investigation concerning imports of \"Phthalic Anhydrid",
+ "provenance": {
+  "bytes": 2819902,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-initiation-20notification-20-english-093b8324",
+  "document_type": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-03/Initiation%20Notification%20-English.pdf",
+  "path": "documents/official/official-law/2026/dgtr-initiation-20notification-20-english-093b8324-88a8221b4456.pdf",
+  "publication_date": "2026-03-11",
+  "sha256": "88a8221b44562ebee8774c91253466f1006608c251b31c65781d7659f16375cf",
+  "title": "1 Initiation Notification Download (2.69 MB) 11/03/2026 6/04/2026-DGTR Product : Phthalic Anhydride Country : Taiwan S.no Timeline for completion of investigation Details Publish Date 1 Initiation Notification Anti-dumping investigation concerning imports of “Phthalic Anhydride” from Taiwan. | Directorate General of Trade Remedies, MOCI, GOI Download (2.69 MB) Initiation%20Notification%20-English.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-03/Initiation%20Notification%20-English.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument: 1 Initiation Notification Download (2.69 MB) 11/03/2026 6/04/2026-DGTR Product : Phthalic Anhydride Country : Taiwan S.no Timeline for completion of investigation Details Publish Date 1 Initiation Notification Anti-dumping investigation concerning imports of “Phthalic Anhydride” from Taiwan. | Directorate General of Trade Remedies, MOCI, GOI Download (2.69 MB) Initiation%20Notification%20-English.pdf. Published 2026-03-11. 7 of 7 page(s) carry searchable text (17,244 characters)."
+}

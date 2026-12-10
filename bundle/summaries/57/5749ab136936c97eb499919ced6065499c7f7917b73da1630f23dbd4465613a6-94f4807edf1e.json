@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/circulars/2019/cgst-circular-125-44-2019-5fb6c309471c.pdf",
+   "target_date": "2017-11-15",
+   "target_number": "17/17/2017-GST",
+   "target_path": "documents/official/gst/circulars/2017/cgst-circular-17-17-2017-5749ab136936.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 20106,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-15",
+  "kind": "Circular",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "17/17/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-17-17-2017-5749ab136936.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 17/17/2017 - GST F. No. 349/169/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, Dated the 15th November, 2017 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/Sir,",
+ "provenance": {
+  "bytes": 443492,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-17-17-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._2017-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-17-17-2017-5749ab136936.pdf",
+  "publication_date": "2017-11-15",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "5749ab136936c97eb499919ced6065499c7f7917b73da1630f23dbd4465613a6",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 17/17/2017-GST dated 2017-11-15 — Manual filing and processing of refund claims in respect of zero-rated supplies. Rescinded vide Circular No. 125/44/2019 - GST dated 18.11.2019.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._2017-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 17/17/2017-GST dated 2017-11-15 — Manual filing and processing of refund claims in respect of zero-rated supplies. Rescinded vide Circular No. 125/44/2019 - GST dated 18.11.2019.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-11-15. 12 of 12 page(s) carry searchable text (20,106 characters). Registered as Circular 17/17/2017-GST dated 2017-11-15; status: amended_by_later_instrument. Later instruments: cgst-circular-125-44-2019-5fb6c309471c.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

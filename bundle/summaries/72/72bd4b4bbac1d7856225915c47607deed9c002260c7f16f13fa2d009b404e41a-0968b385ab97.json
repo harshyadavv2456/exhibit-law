@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 200782,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 103,
+  "pages_with_text": 103,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "ECOMMITTEE SUPREME COURT OF INDIA POLICY AND ACTION PLAN DOCUMENT PHASE II OF THE ECOURTS PROJECT (as approved on 8th January, 2014) INDEX 1. Introduction 1 2. Implementation Model 10 3. Institutional Structure 23 4. Infrastructure Model 30 5. System and Application Software for Judicial Processes 46 6. Scanning, Digitization and Digital Preservation of Case Records 53 7. Video-Conferencing for Co",
+ "provenance": {
+  "bytes": 794879,
+  "category": "judiciary-admin",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host ecourts.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-72bd4b4bbac1d785",
+  "document_type": "guidance",
+  "final_url": "https://ecourts.gov.in/ecourts2.0/static/docs/PolicyActionPlanDocument-PhaseII-approved-08012014-indexed_Sign.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/ecourts_judgments/72bd4b4bbac1d7856225915c47607deed9c002260c7f16f13fa2d009b404e41a.pdf",
+  "sha256": "72bd4b4bbac1d7856225915c47607deed9c002260c7f16f13fa2d009b404e41a",
+  "title": "ECOMMITTEE SUPREME COURT OF INDIA POLICY AND ACTION PLAN DOCUMENT PHASE II OF THE ECOURTS PROJECT (as approved on 8th Ja",
+  "url": "https://ecourts.gov.in/ecourts2.0/static/docs/PolicyActionPlanDocument-PhaseII-approved-08012014-indexed_Sign.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ECOMMITTEE SUPREME COURT OF INDIA POLICY AND ACTION PLAN DOCUMENT PHASE II OF THE ECOURTS PROJECT (as approved on 8th Ja. 103 of 103 page(s) carry searchable text (200,782 characters)."
+}

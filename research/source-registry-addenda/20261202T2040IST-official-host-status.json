@@ -1,0 +1,60 @@
+{
+  "checked_at_ist": "2026-12-02T20:40:00+05:30",
+  "checked_at_utc": "2026-12-02T15:10:00Z",
+  "sources": [
+    {
+      "host": "egazette.gov.in",
+      "source": "https://egazette.gov.in/",
+      "check_type": "current web listing",
+      "status": "listing_reachable",
+      "details": "Recent extraordinary listings show tax-relevant Ministry of Finance items dated 1-Dec-2026. Direct PDFs for 278347/278344/278345/278349/278352/278355 not binary-verified in this check. Existing runner attempts for other Gazette candidates returned PDF content but failed required first-page identity groups; item cooldown active. Historical SSL certificate failures remain unresolved; TLS not bypassed."
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "source": "https://www.incometax.gov.in/iec/foportal/",
+      "check_type": "collector commit evidence",
+      "status": "one_pdf_verified_one_identity_failure",
+      "details": "Notification 153/2026 fetched using strict TLS, PDF signature and first-page identity verified, 219317 bytes, SHA-256 9cd6529b7e3b0c6a79bba2a27672f94d1039225b60699ceea6f2d1733c503aad. Notification 155/2026 direct candidate failed first-page identity check; 1-Dec corrigendum candidate may declare it null and void, pending official PDF validation."
+    },
+    {
+      "host": "www.incometaxindia.gov.in",
+      "source": "https://www.incometaxindia.gov.in/",
+      "check_type": "manifest cooldown record",
+      "status": "manual_cooldown",
+      "cooldown_until_utc": "2026-12-03T09:31:16Z",
+      "details": "Prior headless document API sweep recorded 11 HTTP 403 failures; respect cooldown."
+    },
+    {
+      "host": "www.mca.gov.in",
+      "source": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "check_type": "manifest attempt",
+      "status": "http_403",
+      "cooldown_until_utc": "2026-12-03T09:32:12Z",
+      "details": "HTTP 403 Forbidden; respect source cooldown."
+    },
+    {
+      "host": "www.sci.gov.in",
+      "source": "https://www.sci.gov.in/latest-orders/",
+      "check_type": "current web listing plus manifest cooldown",
+      "status": "listing_reachable_pdf_unresolved",
+      "details": "Latest Orders listing surfaced Suncraft GST order uploaded 2-Dec; signed PDF/body not resolved. Existing collector item retry cooldowns apply; one prior sci-get-pdf URL returned non-PDF content."
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "source": "https://taxinformation.cbic.gov.in/",
+      "check_type": "current web listing",
+      "status": "portal_reachable_web_no_newer_dated_entry",
+      "details": "Latest dated portal entry visible remains 28-Oct-2026; no runner binary probe this check."
+    },
+    {
+      "host": "www.naa.gov.in",
+      "source": "https://www.naa.gov.in/docs/1768563259BOLLINENI%20DEVELOPERS%20signed.pdf",
+      "check_type": "manifest attempt",
+      "status": "not_pdf",
+      "details": "Response lacked PDF signature/content type for this specific URL."
+    }
+  ],
+  "no_tls_bypass": true,
+  "no_lfs_payload_uploaded_in_this_check": true,
+  "report": "research/reports/2026/12/02/20261202T2040IST-live-first-tax-law-report.md"
+}

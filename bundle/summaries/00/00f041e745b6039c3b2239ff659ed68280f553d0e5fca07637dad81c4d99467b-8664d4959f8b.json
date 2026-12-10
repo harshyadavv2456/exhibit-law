@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6032,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/delhi-high-court-adit-buildwell-wpc-2728-2024-2026-10-29-00f041e745b6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: High Court",
+ "opening_text": "W.P.(C) 2728/2024 Page 1 of 4 $~46 * IN THE HIGH COURT OF DELHI AT NEW DELHI % Date of decision: 29.10.2026 # CNR No. DLHC010085442024 + W.P.(C) 2728/2024 & CM APPL. 11120/2024 ADIT BUILDWELL PVT. LTD .....Petitioner Through: Mr. Puneet Rai & Ms. Srishti Sharma, Advs. versus COMMISSIONER OF CENTRAL GOODS AND SERVICE TAX, SOUTH COMMISSIONERATE NEW DELHI & ANR. .....Respondents Through: Mr. Aditya S",
+ "provenance": {
+  "bytes": 616972,
+  "category": "case-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host delhihighcourt.nic.in (reviewed 2026-12-10)",
+  "document_id": "delhi-high-court-adit-buildwell-wpc-2728-2024-2026-10-29",
+  "document_type": "Delhi High Court GST judgment candidate — official PDF text and first-page identity resolved; raw binary pending",
+  "final_url": "https://delhihighcourt.nic.in/app/showFileJudgment/75929102026CW27282024_143954.pdf",
+  "path": "documents/official/case-law/2026/delhi-high-court-adit-buildwell-wpc-2728-2024-2026-10-29-00f041e745b6.pdf",
+  "publication_date": "2026-10-29",
+  "sha256": "00f041e745b6039c3b2239ff659ed68280f553d0e5fca07637dad81c4d99467b",
+  "title": "ADIT Buildwell Pvt. Ltd. v. Commissioner of Central Goods and Service Tax, South Commissionerate, New Delhi — W.P.(C) 2728/2024 (Delhi High Court, 29 October 2026)",
+  "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75929102026CW27282024_143954.pdf"
+ },
+ "schema": 1,
+ "summary": "Delhi High Court GST judgment candidate — official PDF text and first-page identity resolved; raw binary pending: ADIT Buildwell Pvt. Ltd. v. Commissioner of Central Goods and Service Tax, South Commissionerate, New Delhi — W.P.(C) 2728/2024 (Delhi High Court, 29 October 2026). Published 2026-10-29. 4 of 4 page(s) carry searchable text (6,032 characters)."
+}

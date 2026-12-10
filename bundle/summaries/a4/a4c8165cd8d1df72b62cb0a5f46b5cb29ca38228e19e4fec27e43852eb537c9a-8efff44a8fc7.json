@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3763,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-04-02",
+  "kind": "Notification",
+  "note": "issued 2026-04-02",
+  "number": "56/2026, S.O. 1715(E)",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-56-2026-india-japan-mou-collection-assistance-a4c8165cd8d1.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2415 GI/2026 (1) रजजस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (राजस्ट्ि जिभाग) अजधसूचना नई ददल्ली, 2 अप्रैल, 2026 (आयकर) का.आ. 1715(अ).—जबदक आय पर कर के संबंध में दोहरे कराधान से बचाि और राज जित्तीय अपिंचन के जनिारण के जल",
+ "provenance": {
+  "bytes": 1508998,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-56-2026-india-japan-mou-collection-assistance",
+  "document_type": "notification-dtaa",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/271537.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1508998 bytes, SHA-256 a4c8165cd8d1df72b62cb0a5f46b5cb29ca38228e19e4fec27e43852eb537c9a; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-56-2026-india-japan-mou-collection-assistance-a4c8165cd8d1.pdf",
+  "publication_date": "2026-04-02",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "a4c8165cd8d1df72b62cb0a5f46b5cb29ca38228e19e4fec27e43852eb537c9a",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 56/2026, S.O. 1715(E) dated 02.04.2026 — India–Japan MoU for assistance in collection of taxes (Art. 26A DTAA) (Gazette CG-DL-E-02042026-271537)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271537.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-dtaa: CBDT Notification No. 56/2026, S.O. 1715(E) dated 02.04.2026 — India–Japan MoU for assistance in collection of taxes (Art. 26A DTAA) (Gazette CG-DL-E-02042026-271537). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2026-04-02. 2 of 2 page(s) carry searchable text (3,763 characters). Registered as Notification 56/2026, S.O. 1715(E) dated 2026-04-02; status: issued_instrument."
+}

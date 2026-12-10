@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-12-08T11:25:00Z",
+  "source": "manual_priority_addendum",
+  "merge_on_main": false,
+  "candidates": [
+    {
+      "document_id": "companies-act-2013-act-no-18-of-2013-indiacode-bitstream",
+      "title": "The Companies Act, 2013 (Act No. 18 of 2013)",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "source_host": "indiacode.nic.in",
+      "document_type": "act",
+      "act_code": "COA2013",
+      "priority": "high",
+      "notes": "Official India Code consolidated text. MCA.gov.in returns 403 on automated requests (bot protection). Do not mark archived until PDF signature, first-page identity, byte size and SHA-256 are verified by the collector. India Code terms_review_pending; standalone Acts need separate Copyright Act s.52(1)(q)(ii) assessment."
+    }
+  ]
+}

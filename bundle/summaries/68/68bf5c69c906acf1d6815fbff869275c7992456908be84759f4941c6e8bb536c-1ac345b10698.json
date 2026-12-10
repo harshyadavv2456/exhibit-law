@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 53190,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 14,
+  "pages_with_text": 14,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-03-30",
+  "kind": "Notification",
+  "note": "issued 2026-03-30",
+  "number": "39/2026, S.O. 1647(E)",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-39-2026-india-brazil-protocol-68bf5c69c906.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण् ड 3(ii)] भारत का राजपत्र : ऄसाधारण 17 MINISTRY OF FINANCE (Department of Revenue) NOTIFICATION New Delhi, the 30th March, 2026 (Income-Tax) S.O. 1647(E).—Whereas, the Protocol, amending the Convention and the Protocol between the Government of the Republic of India and the Government of the Federative Republic of Brazil for the avoidance of double taxation and the prevention of fiscal ",
+ "provenance": {
+  "bytes": 662405,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-39-2026-india-brazil-protocol",
+  "document_type": "CBDT treaty-implementation notification under section 90(1) of the Income-tax Act, 1961",
+  "effective_date": "2026-04-01",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.39_2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Notification No. 39/2026, S.O. 1647(E), dated 30 March 2026, gives effect in India to the Protocol signed at Brasilia on 24 August 2022. The Protocol entered into force on 18 October 2025. Article 22(2)(a) provides that its provisions have effect in India for income arising in any previous year on or after 1 April immediately following the calendar year in which the Protocol enters into force (1 April 2026).",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-39-2026-india-brazil-protocol-68bf5c69c906.pdf",
+  "publication_date": "2026-03-30",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "68bf5c69c906acf1d6815fbff869275c7992456908be84759f4941c6e8bb536c",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 39/2026, S.O. 1647(E), dated 30 March 2026 — India–Brazil DTAA Amending Protocol",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.39_2026.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT treaty-implementation notification under section 90(1) of the Income-tax Act, 1961: CBDT Notification No. 39/2026, S.O. 1647(E), dated 30 March 2026 — India–Brazil DTAA Amending Protocol. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-03-30, effective 2026-04-01. 14 of 14 page(s) carry searchable text (53,190 characters). Registered as Notification 39/2026, S.O. 1647(E) dated 2026-03-30; status: issued_instrument."
+}

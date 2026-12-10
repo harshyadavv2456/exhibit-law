@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2151,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-hncircular24-2015-494c34b1-a539b4a4fcb2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "उक्त अधिनियम की िारा 158बीडी/153सी के अंतर्गत संतुष्टि िोि की ररकॉर्डिंर् पररपत्र संख्या 24/2015 [एफ.सं.279/विविि/140/2015/आईिीजे], दििांक 31-12-2015 धारा 158खघ/153ग के प्रयोजनों के लिए संतुष्टि दजज करने का मुद्दा मुकदमेबाजी का विषय रहा है। 2. माननीय सिोच्च न्यायािय ने मेससज किकत्ता ननििेयसज के मामिे में लसविि अपीि संख्या 3958/2014 ददनांक 12-3-2014 [2014] 43 taxmann.com 446 ( SC) (एनजेआरएस में 201",
+ "provenance": {
+  "bytes": 88380,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular24-2015-494c34b1",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular24-2015.pdf/52868693-b91b-3bb1-8b11-7aeeb098f626",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-hncircular24-2015-494c34b1-a539b4a4fcb2.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "a539b4a4fcb2d63343d169e989bcb0700d641b83a8d5f0fbff5d046698edba40",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HnCircular24-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular24-2015.pdf/52868693-b91b-3bb1-8b11-7aeeb098f626"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: HnCircular24-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 2 of 2 page(s) carry searchable text (2,151 characters). Historical reference copy: not the law in force after its consolidation date."
+}

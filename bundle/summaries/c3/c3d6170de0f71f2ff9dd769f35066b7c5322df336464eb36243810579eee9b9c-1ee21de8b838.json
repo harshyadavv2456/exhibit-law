@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2022/cbic-nn-02-2022-english-0340bbe2-c3d6170de0f7.pdf",
+   "target_date": "2021-01-12",
+   "target_number": "02/2021 – Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-02-central-tax-hindi-2021-c5092a34-993a1ce9d3a9.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2967,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-03-11",
+  "kind": "Notification",
+  "note": "issued 2022-03-11",
+  "number": "02/2022-Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-02-2022-english-0340bbe2-c3d6170de0f7.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 02/2022-Central Tax New Delhi, the 11th March, 2022 G.S.R.....(E).– In exercise of the powers under section 3 read with section 5 of the Central Goods and Services Tax Act, 2017 (12",
+ "provenance": {
+  "bytes": 217826,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-02-2022-english-0340bbe2",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-02-2022-English.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-02-2022-english-0340bbe2-c3d6170de0f7.pdf",
+  "publication_date": "2022-03-11",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c3d6170de0f71f2ff9dd769f35066b7c5322df336464eb36243810579eee9b9c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "02/2022-Central Tax dated 11.03.2022 View (213 KB) View (641 KB) Appointment of Common Adjudicating authority for adjudicating the show cause notices issued by DGGI under GST.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-02-2022-English.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 02/2022-Central Tax dated 11.03.2022 View (213 KB) View (641 KB) Appointment of Common Adjudicating authority for adjudicating the show cause notices issued by DGGI under GST.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-03-11. 2 of 2 page(s) carry searchable text (2,967 characters). Registered as Notification 02/2022-Central Tax dated 2022-03-11; status: issued_instrument. It amends 02/2021 – Central Tax of 2021-01-12. Historical reference copy: not the law in force after its consolidation date."
+}

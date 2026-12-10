@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1894,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-10-15",
+  "kind": "Notification",
+  "note": "issued 2020-10-15",
+  "number": "78/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-nn-78-2020-eng-0d9f1d76-9288e8420ee9.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 78/2020 – Central Tax New Delhi, the 15th October, 2020 G.S.R.....(E).—In exercise of the powers conferred by the first proviso to rule 46 of the Central Goods and Services Tax Rul",
+ "provenance": {
+  "bytes": 286978,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-78-2020-eng-0d9f1d76",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-nn-78-2020-eng-0d9f1d76-9288e8420ee9.pdf",
+  "publication_date": "2020-10-15",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9288e8420ee91fbf08d98147e62b1a825fec634c3ed416af1604378893e84157",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "78/2020-Central Tax dated 15.10.2020 View (281 KB) View (183 KB) Seeks to notify the number of HSN digits required on tax invoice",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 78/2020-Central Tax dated 15.10.2020 View (281 KB) View (183 KB) Seeks to notify the number of HSN digits required on tax invoice. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-10-15. 2 of 2 page(s) carry searchable text (1,894 characters). Registered as Notification 78/2020-Central Tax dated 2020-10-15; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

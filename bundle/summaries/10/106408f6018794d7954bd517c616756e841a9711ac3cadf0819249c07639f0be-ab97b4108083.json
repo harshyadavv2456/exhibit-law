@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-24-central-tax-english-2020-ee2110a7-106408f60187.pdf",
+   "target_date": "2019-11-14",
+   "target_number": "52/2019 – Central Tax",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1944,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-03-23",
+  "kind": "Notification",
+  "note": "issued 2020-03-23",
+  "number": "24/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-24-central-tax-english-2020-ee2110a7-106408f60187.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 24 /2020 – Central Tax New Delhi, the 23rd March, 2020 G.S.R.....(E).–In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017",
+ "provenance": {
+  "bytes": 209491,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-24-central-tax-english-2020-ee2110a7",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-24-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-24-central-tax-english-2020-ee2110a7-106408f60187.pdf",
+  "publication_date": "2020-03-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "106408f6018794d7954bd517c616756e841a9711ac3cadf0819249c07639f0be",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "24/2020-Central Tax, dt. 23-03-2020 View (334 KB) View (92 KB) Seeks to extend due date for furnishing FORM GSTR-1 for registered persons whose principal place of business is in the erstwhile State of Jammu and Kashmir, for the quarter July-September, 2019 till 24th March,2020.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-24-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 24/2020-Central Tax, dt. 23-03-2020 View (334 KB) View (92 KB) Seeks to extend due date for furnishing FORM GSTR-1 for registered persons whose principal place of business is in the erstwhile State of Jammu and Kashmir, for the quarter July-September, 2019 till 24th March,2020.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-03-23. 1 of 1 page(s) carry searchable text (1,944 characters). Registered as Notification 24/2020-Central Tax dated 2020-03-23; status: issued_instrument. It amends 52/2019 – Central Tax of 2019-11-14. Historical reference copy: not the law in force after its consolidation date."
+}

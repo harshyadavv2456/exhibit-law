@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 494050,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 167,
+  "pages_with_text": 167,
+  "section_index": {
+   "code": "CGSTR",
+   "expected": 162,
+   "found": 142,
+   "headed": 127,
+   "ok": 1,
+   "path": "documents/official/rules/gst/2021/cgst-rules-2017-part-a-rules-consolidated-2021-06-01-5c9739664b2a.pdf",
+   "title": "Central Goods and Services Tax Rules, 2017"
+  }
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/rules/gst/2021/cgst-rules-2017-part-a-rules-consolidated-2021-06-01-5c9739664b2a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Goods and Services Tax (CGST) Rules, 2017 Part – A (Rules) Notified vide Notification No. 3/2017 -Central Tax (Dated 19 th June 2017) and further as amended by Notification No. 7/2017-Central Tax (Dated 27 th June 2017), Notification No. 10/2017 -Central Tax (Dated 28th June 2017), Notification No. 15/2017-Central Tax (Dated 1 st July 2017), Notification No. 17/2017 -Central Tax (Dated 27 ",
+ "provenance": {
+  "bytes": 1764179,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-rules-2017-part-a-rules-consolidated-2021-06-01",
+  "document_type": "rules-consolidation",
+  "final_url": "https://cbic-gst.gov.in/pdf/01062021-CGST-Rules-2017-Part-A-Rules.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official CBIC consolidated compilation as amended up to 01.06.2021. NOT the latest consolidation; later amendments (2021-2026) must be read from subsequent Central Tax notifications. Not itself a Gazette notification. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1764179 bytes, SHA-256 5c9739664b2a304ae54e1a824fdb4ad1a44ec1bf60b0db26b0edc72268f43735; committed via Git LFS.",
+  "path": "documents/official/rules/gst/2021/cgst-rules-2017-part-a-rules-consolidated-2021-06-01-5c9739664b2a.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "CBIC (cbic-gst.gov.in)",
+  "sha256": "5c9739664b2a304ae54e1a824fdb4ad1a44ec1bf60b0db26b0edc72268f43735",
+  "source_page_url": "https://www.gstcouncil.gov.in/CGST-Rules",
+  "title": "CGST Rules, 2017 — Part A (Rules), CBIC consolidated text as amended up to 01.06.2021",
+  "url": "https://cbic-gst.gov.in/pdf/01062021-CGST-Rules-2017-Part-A-Rules.pdf"
+ },
+ "schema": 1,
+ "summary": "Rules-consolidation: CGST Rules, 2017 — Part A (Rules), CBIC consolidated text as amended up to 01.06.2021. Issued by CBIC (cbic-gst.gov.in). Published 2021-06-01. 167 of 167 page(s) carry searchable text (494,050 characters). Section index: 142 of 162 expected provisions parsed (CGSTR)."
+}

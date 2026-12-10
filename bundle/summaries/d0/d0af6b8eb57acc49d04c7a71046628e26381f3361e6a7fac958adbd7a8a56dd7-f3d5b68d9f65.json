@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 715,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-21",
+  "kind": "Notification",
+  "note": "issued 2017-06-21",
+  "number": "01/2017-Union Territory Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-1-utgst-english-29749aa4-d0af6b8eb57a.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) NOTIFICATION No.1/2017 – UNION TERRITORY TAX New Delhi, the 21st June, 2017 31 Jyaistha, 1939 Saka (G.S.R. …..(E) – In exercise of the powers conferred by sub -section (3) of section 1 of the Union Territory Goods and Services Tax Act, 2017 (",
+ "provenance": {
+  "bytes": 251178,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-1-utgst-english-29749aa4",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut/notfctn-1-UTGST-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-1-utgst-english-29749aa4-d0af6b8eb57a.pdf",
+  "publication_date": "2017",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d0af6b8eb57acc49d04c7a71046628e26381f3361e6a7fac958adbd7a8a56dd7",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax.html",
+  "title": "01/2017-Union Territory Tax, dated 21st June, 2017 View (241 KB) देखें (1181 KB) -",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ut/notfctn-1-UTGST-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 01/2017-Union Territory Tax, dated 21st June, 2017 View (241 KB) देखें (1181 KB) -. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017. 1 of 1 page(s) carry searchable text (715 characters). Registered as Notification 01/2017-Union Territory Tax dated 2017-06-21; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

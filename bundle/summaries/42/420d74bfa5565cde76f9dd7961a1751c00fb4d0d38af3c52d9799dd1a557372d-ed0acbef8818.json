@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 81775,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 48,
+  "pages_with_text": 48,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-notification-114-2026-fads-rules-420d74bfa556.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6286 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 14 अगस्ट् त, 2026 आय-कर सा.का.जन. 732(अ).— क ें द्रीय सरकार, जित्त अजधजनयम, 2026 (2026 का 4) ",
+ "provenance": {
+  "bytes": 1128161,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-notification-114-2026-fads-rules",
+  "document_type": "Notification / Rules",
+  "effective_date": "2026-08-16",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-08/Notification%20114.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Gazette notification G.S.R. 732(E), dated 14 August 2026, notifying the Foreign Assets of Small Taxpayers Disclosure Scheme Rules, 2026; rules came into force 16 August 2026. The scheme is under Chapter IV of the Finance Act, 2026; declaration deadline is 31 December 2026 per official Income Tax Department FAQ. Rules and scheme should be read with the Finance Act and official guidance.",
+  "path": "documents/official/income-tax/2026/income-tax-notification-114-2026-fads-rules-420d74bfa556.pdf",
+  "publication_date": "2026-08-14",
+  "publisher": "Central Board of Direct Taxes, Department of Revenue, Ministry of Finance, Government of India",
+  "sha256": "420d74bfa5565cde76f9dd7961a1751c00fb4d0d38af3c52d9799dd1a557372d",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news/11933",
+  "title": "Notification No. 114/2026 (G.S.R. 732(E)) — Foreign Assets of Small Taxpayers Disclosure Scheme Rules, 2026",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-08/Notification%20114.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification / Rules: Notification No. 114/2026 (G.S.R. 732(E)) — Foreign Assets of Small Taxpayers Disclosure Scheme Rules, 2026. Issued by Central Board of Direct Taxes, Department of Revenue, Ministry of Finance, Government of India. Published 2026-08-14, effective 2026-08-16. 48 of 48 page(s) carry searchable text (81,775 characters)."
+}

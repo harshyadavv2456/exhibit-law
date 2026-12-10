@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16560,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-10-15",
+  "kind": "Circular",
+  "note": "issued 2024-10-15",
+  "number": "237/31/2024-GST",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-237-31-2024-301871185f05.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 6 Circular No. 237/31/2024-GST F. No. CBIC-20001/6/2024-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, dated the 15th October, 2024 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors ",
+ "provenance": {
+  "bytes": 225808,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-237-31-2024",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-10/circular-no-237-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-237-31-2024-301871185f05.pdf",
+  "publication_date": "2024-10-15",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "301871185f05525f485d88e3e988aa9faff7bb2c399fe2986c99eb373660b4f4",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 237/31/2024-GST dated 2024-10-15 — Clarifying the issues regarding implementation of provisions of sub-section (5) and sub-section (6) in section 16 of CGST Act,2017.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-10/circular-no-237-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 237/31/2024-GST dated 2024-10-15 — Clarifying the issues regarding implementation of provisions of sub-section (5) and sub-section (6) in section 16 of CGST Act,2017.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2024-10-15. 6 of 6 page(s) carry searchable text (16,560 characters). Registered as Circular 237/31/2024-GST dated 2024-10-15; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

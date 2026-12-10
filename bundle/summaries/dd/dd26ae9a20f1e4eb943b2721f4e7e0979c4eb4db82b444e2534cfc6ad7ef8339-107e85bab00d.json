@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1612,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-07-13",
+  "kind": "Notification",
+  "note": "issued 2022-07-13",
+  "number": "15/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-15-2022-ct-eng-5dd75cb7-dd26ae9a20f1.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 15/2022-Central Tax New Delhi, the 13th July, 2022 G.S.R (E). - In exercise of the powers conferred by sub -section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central Government, on the",
+ "provenance": {
+  "bytes": 105660,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-15-2022-ct-eng-5dd75cb7",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/15-2022-ct-eng.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-15-2022-ct-eng-5dd75cb7-dd26ae9a20f1.pdf",
+  "publication_date": "2022-07-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "dd26ae9a20f1e4eb943b2721f4e7e0979c4eb4db82b444e2534cfc6ad7ef8339",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "15/2022- Central Tax, dated 13.07.2022 View (104 KB) View (93 KB) Seeks to amend notification No. 10/2019- Central Tax",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/15-2022-ct-eng.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 15/2022- Central Tax, dated 13.07.2022 View (104 KB) View (93 KB) Seeks to amend notification No. 10/2019- Central Tax. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-07-13. 1 of 1 page(s) carry searchable text (1,612 characters). Registered as Notification 15/2022- Central Tax dated 2022-07-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

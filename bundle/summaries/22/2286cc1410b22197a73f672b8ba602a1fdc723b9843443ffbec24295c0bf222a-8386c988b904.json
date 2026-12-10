@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1189,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2020/cbic-nn-english-ordinance-date-extension-51e8357f-2286cc1410b2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Par t II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs NOTIFICATION New Delhi, the 27th June, 2020 G.S.R. (E). - In exercise of the powers conferred by section 6 of the Taxation and Other Laws (Relaxation of Certain Provisions) Ordinance, 2020 (2 of 2",
+ "provenance": {
+  "bytes": 7728,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-english-ordinance-date-extension-51e8357f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ordinance/NN_English_Ordinance_date%20extension.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-nn-english-ordinance-date-extension-51e8357f-2286cc1410b2.pdf",
+  "publication_date": "2020-03-20",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "2286cc1410b22197a73f672b8ba602a1fdc723b9843443ffbec24295c0bf222a",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Seeks to issue notification under \"The Taxation And Other Laws (Relaxation Of Certain Provisions) Ordinance, 2020\" to extend due date of compliance under Central Excise Act, Customs Act, Customs Tariff Act and Finance Act, 1994 which falls during the period from \"20.03.2020 to 29.09.2020\" till 30.09.2020 English देखें",
+  "url": "https://cbic-gst.gov.in/pdf/ordinance/NN_English_Ordinance_date extension.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Seeks to issue notification under \"The Taxation And Other Laws (Relaxation Of Certain Provisions) Ordinance, 2020\" to extend due date of compliance under Central Excise Act, Customs Act, Customs Tariff Act and Finance Act, 1994 which falls during the period from \"20.03.2020 to 29.09.2020\" till 30.09.2020 English देखें. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-03-20. 1 of 1 page(s) carry searchable text (1,189 characters). Historical reference copy: not the law in force after its consolidation date."
+}

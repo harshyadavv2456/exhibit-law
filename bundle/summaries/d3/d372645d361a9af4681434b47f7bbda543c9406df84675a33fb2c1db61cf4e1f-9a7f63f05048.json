@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-48-central-tax-english-3401828d-8a6ce88f47f9.pdf",
+   "target_date": "2018-09-04",
+   "target_number": "39/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notification-39-2018-central-tax-english-c837d608-d372645d361a.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 41034,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 23,
+  "pages_with_text": 23,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-09-04",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "39/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notification-39-2018-central-tax-english-c837d608-d372645d361a.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs Notification No. 39/2018 – Central Tax New Delhi, the 4th September, 2018 G.S.R……(E).- In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 532899,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-39-2018-central-tax-english-c837d608",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-39-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notification-39-2018-central-tax-english-c837d608-d372645d361a.pdf",
+  "publication_date": "2018-09-04",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d372645d361a9af4681434b47f7bbda543c9406df84675a33fb2c1db61cf4e1f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "39/2018-Central Tax ,dt. 04-09-2018 View (521 KB) देखें (688 KB) Seeks to make amendments (Eighth Amendment, 2018) to the CGST Rules, 2017",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-39-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 39/2018-Central Tax ,dt. 04-09-2018 View (521 KB) देखें (688 KB) Seeks to make amendments (Eighth Amendment, 2018) to the CGST Rules, 2017. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-09-04. 23 of 23 page(s) carry searchable text (41,034 characters). Registered as Notification 39/2018-Central Tax dated 2018-09-04; status: amended_by_later_instrument. Later instruments: cbic-notfctn-48-central-tax-english-3401828d-8a6ce88f47f9.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

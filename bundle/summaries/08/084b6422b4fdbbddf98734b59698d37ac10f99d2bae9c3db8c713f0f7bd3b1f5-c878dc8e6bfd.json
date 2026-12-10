@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 35917,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 16,
+  "pages_with_text": 16,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faq-real-estate-sector-084b6422b4fd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 F. No. 354/32/2019-TRU Government of India Ministry of Finance Department of Revenue (Tax Research Unit) Dated the 7th May, 2019, New Delhi Subject: FAQs on real estate- reg. A number of issues have been raised regarding the new GST rate structure notified for real estate sector effective from 01 -04-2019. A compilation of Frequently Asked Questions (FAQs) is presented below. The answers to the ",
+ "provenance": {
+  "bytes": 374197,
+  "collection_permission": "public_official_document",
+  "document_id": "faq-real-estate-sector",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faq-real-estate-sector.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faq-real-estate-sector-084b6422b4fd.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "084b6422b4fdbbddf98734b59698d37ac10f99d2bae9c3db8c713f0f7bd3b1f5",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQ on Real estate sector",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faq-real-estate-sector.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQ on Real estate sector. Issued by GST Council Secretariat / CBIC. 16 of 16 page(s) carry searchable text (35,917 characters). Historical reference copy: not the law in force after its consolidation date."
+}

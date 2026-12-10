@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_check_id": "2026-11-25-1911Z-live-first-source-check",
+  "checked_at_utc": "2026-11-25T19:11:38Z",
+  "main_at_start": "a49b3606324727cf0a1f62c013fde47c7cecd2b5",
+  "official_sources": [
+    {
+      "host": "egazette.gov.in",
+      "status": "official recent-extraordinary listing searchable via web index",
+      "verified_items": [
+        "CG-DL-E-25112026-278172",
+        "CG-DL-E-25112026-278173"
+      ],
+      "listing_url": "https://egazette.gov.in/",
+      "binary_download_tested": false,
+      "runner_tls_tested": false,
+      "notes": "Listing metadata establishes publication date 25-Nov-2026 and Gazette IDs. No exact PDF binary or first-page identity validated in this pass."
+    }
+  ],
+  "secondary_sources": [
+    {
+      "host": "gazettetracker.com",
+      "status": "secondary transcription/index",
+      "items": [
+        "G.S.R. 1005(E) / Gazette 278172",
+        "G.S.R. 1006(E) / Gazette 278173",
+        "reported S.O. 6385(E) / Gazette 278168"
+      ],
+      "notes": "Used only for discovery and text leads. Not used as official archive source; official PDF identity remains pending."
+    }
+  ],
+  "host_checks": {
+    "runner_side_tested": false,
+    "verified_runner_working_hosts": [],
+    "verified_runner_failed_hosts": [],
+    "note": "No GitHub Actions runner-side host/TLS probe was possible in this run. Do not infer runner availability from web search indexing."
+  },
+  "media": {
+    "new_pdf_binaries_verified": 0,
+    "actual_lfs_bytes_added": 0,
+    "sha256_verified": 0,
+    "note": "No media transfer performed; no archive claim."
+  }
+}

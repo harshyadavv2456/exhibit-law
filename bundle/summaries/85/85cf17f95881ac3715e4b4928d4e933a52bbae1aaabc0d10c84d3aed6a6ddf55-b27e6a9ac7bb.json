@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 52252,
+  "extraction": "indexed",
+  "method": "json schema text",
+  "pages": 18,
+  "pages_with_text": 18,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/forms/income-tax/schemas/2026/efiling-schema-29b-85cf17f95881.json",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "{ \"$schema\": \"http://json-schema.org/draft-04/schema#\", \"additionalProperties\": false, \"definitions\": { \"CreationInfo\": { \"additionalProperties\": false, \"description\": \"This element will be used by third party vendors and intermediaries to give details of their software or JSON creation.\", \"properties\": { \"IntermediaryCity\": { \"allOf\": [ { \"$ref\": \"#/definitions/nonEmptyString\" } ], \"default\": \"De",
+ "provenance": {
+  "bytes": 68878,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-schema-29b",
+  "document_type": "form-schema",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/schema_29B.json",
+  "is_historical_reference": false,
+  "legal_status_note": "Official e-filing technical documentation for return/form preparation (AY 2026-27 unless stated). Not law; governs portal validation/schema.",
+  "path": "documents/official/forms/income-tax/schemas/2026/efiling-schema-29b-85cf17f95881.json",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department e-Filing portal (incometax.gov.in), CBDT",
+  "sha256": "85cf17f95881ac3715e4b4928d4e933a52bbae1aaabc0d10c84d3aed6a6ddf55",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+  "title": "Official e-filing JSON schema: schema_29B.json",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/schema_29B.json"
+ },
+ "schema": 1,
+ "summary": "Form-schema: Official e-filing JSON schema: schema_29B.json. Issued by Income Tax Department e-Filing portal (incometax.gov.in), CBDT. Published 2026. 18 of 18 page(s) carry searchable text (52,252 characters)."
+}

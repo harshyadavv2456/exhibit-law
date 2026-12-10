@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14928,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "TPT. Pİ. GST/INV/Instructions/2021-22 GST-Investigation Wing Ра-ІФ 17 3РТR, 2022 INSTRUCTION No. 02/2022-23 [GST - Investigation] SUBJECT: GUIDELINES FOR ARREST AND BAIL IN RELATION TO OFFENCES PUNISHABLE UNDER THE CGST ACT, 2017 - REG. Hon'ble Supreme Court of India in its judgment dated 16th August, 2021 in Criminal Appeal No. 838 of 2021, arising out of SLP (Crl.) No. 5442/2021, has observed as",
+ "provenance": {
+  "bytes": 2826923,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f892bedb71a8971c",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instructuon-No-02-2022-23-INV.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c364d3000d21/f892bedb71a8971c_Instructuon-No-02-2022-23-INV.pdf",
+  "sha256": "f892bedb71a8971c6a0733801e17ca3224354c1cd36244068055a8a34ac030b7",
+  "title": "Instructuon-No-02-2022-23-INV",
+  "url": "https://cbic-gst.gov.in/pdf/Instructuon-No-02-2022-23-INV.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instructuon-No-02-2022-23-INV. 8 of 8 page(s) carry searchable text (14,928 characters)."
+}

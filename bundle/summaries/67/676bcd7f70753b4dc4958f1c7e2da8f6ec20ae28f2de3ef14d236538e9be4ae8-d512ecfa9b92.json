@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 42611,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 34,
+  "pages_with_text": 34,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/finance-act-2025-official-highlights-reference-676bcd7f7075.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "KEY HIGHLIGHTS OF FINANCE Act, 2025 Note: The contents of this document are for information purposes only, to enable the public to have quick and easy access to key information, and do not purport to be legal documents. Viewers are advised to verify the content from the original Finance Act, 2025 (Visit https://incometaxindia.gov.in/Pages/acts/finance-acts.aspx for Finance Act, 2025) Source: Finan",
+ "provenance": {
+  "bytes": 674207,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2025-official-highlights-reference",
+  "document_type": "Official explanatory summary",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/14614766/Highlights-to-Finance-Act-2025.pdf/da0e29ac-e70f-f705-824e-a8efe2460a55",
+  "is_historical_reference": true,
+  "legal_status_note": "Official Income Tax Department explanatory highlights only. Not enacted legislation and not a substitute for the Gazette-published Finance Act, 2025.",
+  "path": "documents/official/income-tax/2025/finance-act-2025-official-highlights-reference-676bcd7f7075.pdf",
+  "publication_date": "2025",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "676bcd7f70753b4dc4958f1c7e2da8f6ec20ae28f2de3ef14d236538e9be4ae8",
+  "source_page_url": "https://www.incometaxindia.gov.in/Pages/acts/finance-acts.aspx",
+  "title": "Highlights to Finance Act, 2025 (official explanatory summary; not the Act itself)",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/14614766/Highlights-to-Finance-Act-2025.pdf/da0e29ac-e70f-f705-824e-a8efe2460a55"
+ },
+ "schema": 1,
+ "summary": "Official explanatory summary: Highlights to Finance Act, 2025 (official explanatory summary; not the Act itself). Issued by Income Tax Department / CBDT, Government of India. Published 2025. 34 of 34 page(s) carry searchable text (42,611 characters). Historical reference copy: not the law in force after its consolidation date."
+}

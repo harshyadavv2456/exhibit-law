@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1928,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Instruction No. 01/2021-22 [GST-INV] F.No. GST/IV/Instruction/01/2021-22 Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes & Customs (GST Investigation - Wing) ******* New Delhi, the 26\" April, 2021 To The Principal Director General/ Director General DGGI The Principal Chief Commissioners / Chief Commissioners of Central Tax (All) Sir/ Madam, CGST field ",
+ "provenance": {
+  "bytes": 394796,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-d8a315fb9b6e49e2",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-01-21-22.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/a039b6ece005/d8a315fb9b6e49e2_Instruction-01-21-22.pdf",
+  "sha256": "d8a315fb9b6e49e231dee0a27903768c0a2cce42b71b9bcb3d38b20a4c12945d",
+  "title": "Instruction-01-21-22",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-01-21-22.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instruction-01-21-22. 1 of 1 page(s) carry searchable text (1,928 characters)."
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-11-12T09:02:55Z",
+  "main_sha_at_start": "a0718868956e9a7d56b65d06a82d147ddc6171ae",
+  "queue_blob_sha": "fae597e22f363f7a21edbdbeda401bc82eb7ccd0",
+  "manifest_blob_sha": "25952f1bc1d8ca6cfaeb590795743ac8985f7f59",
+  "scope": "live-first official release discovery; metadata-only where PDF identity or reproduction permission is unresolved",
+  "findings": [
+    {
+      "authority": "Directorate General of Trade Remedies / SETU",
+      "case_id": "AD/OI/063/2026",
+      "product": "Isopropyl Alcohol",
+      "title": "Letter regarding clarification of PUCPCN and extension of time for QR filing-IPA",
+      "listing_publication_date": "2026-11-12",
+      "source_url": "https://setu.dgtr.gov.in/Notifications",
+      "official_listing_verified": true,
+      "case_detail_url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-isopropyl-alcohol-european-union",
+      "case_detail_latest_linked_item_date": "2026-11-06",
+      "direct_pdf_url": "",
+      "media_status": "metadata_only",
+      "first_page_identity_verified": false,
+      "reproduction_permission_status": "terms_review_pending",
+      "legal_status_note": "Procedural questionnaire/PUC-PCN extension only; not a duty-imposition notification.",
+      "source_resolution_note": "SETU listing displays 12-Nov-2026, while the official case-detail page still shows only the 06-Nov-2026 letter. No exact direct PDF URL or first-page identity was verified."
+    },
+    {
+      "authority": "Directorate General of Trade Remedies",
+      "candidate_id": "dgtr-letter-regarding-clarification-of-pucpcn-and-extension-of-time-for-qr-filin-482b1f12",
+      "claimed_product": "Toluene DiIsocyanate (TDI)",
+      "claimed_publication_date": "2026-11-12",
+      "source_url": "https://www.dgtr.gov.in/en",
+      "official_source_page_checked": true,
+      "corroborating_listing_entry_found": false,
+      "tdi_case_detail_url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-toluene-diisocyanate-tdi",
+      "tdi_case_detail_latest_linked_item_date": "2026-09-30",
+      "media_status": "pending_permission_and_identity_review",
+      "reproduction_permission_status": "permission_required",
+      "source_resolution_note": "Current DGTR homepage's visible 11-Nov notices do not show this TDI title; TDI case detail lists the 30-Sep initiation as its latest item. Do not treat the queued candidate as a corroborated new publication without exact official listing/PDF identity."
+    }
+  ],
+  "negative_checks": [
+    {
+      "authority": "Income Tax e-Filing",
+      "latest_dated_entry": "2026-11-06 Notification 141/2026",
+      "result": "No newer dated statutory entry found; Notification 139/2026 and 141/2026 already represented."
+    },
+    {
+      "authority": "CBIC-GST",
+      "latest_visible": "HSNS Notifications 01–03/2026; Advisory 09/2026",
+      "result": "No newer dated binding instrument confirmed; Tax Information Portal direct retrieval timed out."
+    },
+    {
+      "authority": "GST Council",
+      "latest_press_release": "2026-10-08 recommendations of 57th meeting",
+      "result": "No newer substantive press release; recommendations remain nonbinding until implemented."
+    },
+    {
+      "authority": "Supreme Court of India",
+      "latest_visible_judgments": "2026-11-06",
+      "result": "No new tax-relevant substantive order body identified."
+    },
+    {
+      "authority": "ITAT",
+      "latest_visible": "2026-11-11 pronouncement lists",
+      "result": "Lists only; no individual signed order body verified."
+    },
+    {
+      "authority": "CESTAT",
+      "result": "Daily/final order detail forms are CAPTCHA-gated; no bypass attempted."
+    },
+    {
+      "authority": "GSTAT",
+      "result": "Direct orders/What's New endpoints inaccessible or timed out."
+    },
+    {
+      "authority": "eGazette",
+      "result": "Direct directory retrieval disabled; prior GitHub Actions strict-TLS certificate failure remains unresolved."
+    }
+  ],
+  "media_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0
+  },
+  "queue_delta": {
+    "new_live_queue_items_added_by_this_pass": 0,
+    "queue_count_from_live_metadata": 905,
+    "queue_blob_sha": "fae597e22f363f7a21edbdbeda401bc82eb7ccd0"
+  },
+  "actions": {
+    "latest_observed_run": 934,
+    "run_id": 43150991795,
+    "conclusion": "failure",
+    "steps_exposed": 0,
+    "log_error": "404 BlobNotFound",
+    "collector_execution_evidenced": false
+  },
+  "limitations": [
+    "Full queue JSON exceeded connector content-fetch limit; queue counters were taken from live manifest/commit metadata.",
+    "No GitHub Actions runner-side source probes executed in this pass.",
+    "No fresh LFS payload materialization or rehash performed."
+  ]
+}

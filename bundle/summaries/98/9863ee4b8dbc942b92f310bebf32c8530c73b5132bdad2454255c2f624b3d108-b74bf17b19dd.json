@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 19785,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-01-28",
+  "kind": "Circular",
+  "note": "issued 2025-01-28",
+  "number": "245/02/2025-GST",
+  "path": "documents/official/gst/circulars/2025/cgst-circular-245-02-2025-9863ee4b8dbc.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 8 Circular No. 245/02/2025-GST F. No. CBIC-190354/2/2025-TO(TRU-II)-CBEC Government of India Ministry of Finance Department of Revenue (Tax Research Unit) North Block, New Delhi Dated the 28th of January, 2025 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) / The Principal Director Generals/ Director Generals (All) M",
+ "provenance": {
+  "bytes": 221244,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-245-02-2025",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2025-01/cir-245022025-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2025/cgst-circular-245-02-2025-9863ee4b8dbc.pdf",
+  "publication_date": "2025-01-28",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "9863ee4b8dbc942b92f310bebf32c8530c73b5132bdad2454255c2f624b3d108",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 245/02/2025-GST dated 2025-01-28 — Clarifications regarding applicability of GST on certain services.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2025-01/cir-245022025-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 245/02/2025-GST dated 2025-01-28 — Clarifications regarding applicability of GST on certain services.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2025-01-28. 8 of 8 page(s) carry searchable text (19,785 characters). Registered as Circular 245/02/2025-GST dated 2025-01-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

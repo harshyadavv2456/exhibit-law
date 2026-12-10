@@ -1,0 +1,60 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-50-central-tax-english-2020-1916be24-9b41f1ebfab3.pdf",
+   "target_date": "2020-06-19",
+   "target_number": "48/2020 - Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-48-central-tax-english-2020-d59e4cb8-dd8b29ae8218.pdf"
+  }
+ ],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-48-central-tax-english-2020-d59e4cb8-dd8b29ae8218.pdf",
+   "target_date": "2020-05-05",
+   "target_number": "38/2020 - Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-38-central-tax-english-2020-e1360670-decf00ba7670.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2129,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-06-19",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "48/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-48-central-tax-english-2020-d59e4cb8-dd8b29ae8218.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 48 /2020 – Central Tax New Delhi, the 19th June, 2020 G.S.R…(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), ",
+ "provenance": {
+  "bytes": 208500,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-48-central-tax-english-2020-d59e4cb8",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-48-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-48-central-tax-english-2020-d59e4cb8-dd8b29ae8218.pdf",
+  "publication_date": "2020-06-19",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "dd8b29ae821845eb5893559e8ef0f5bb68696fa651ebfa4b6d384a78960c7523",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "48/2020-Central Tax, dt. 19-06-2020 View (204 KB) View (493 KB) seeks to make sixth amendment (2020) to CGST Rules.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-48-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 48/2020-Central Tax, dt. 19-06-2020 View (204 KB) View (493 KB) seeks to make sixth amendment (2020) to CGST Rules.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-06-19. 2 of 2 page(s) carry searchable text (2,129 characters). Registered as Notification 48/2020-Central Tax dated 2020-06-19; status: amended_by_later_instrument. It amends 38/2020 - Central Tax of 2020-05-05. Later instruments: cbic-notfctn-50-central-tax-english-2020-1916be24-9b41f1ebfab3.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10821,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Consumer Welfare Fund made available to Board under Rule 97(7A) of the CGST Rules, 2017 (Management & Administration) Central Board of Indirect Taxes & Customs (CBIC), Department of Revenue, Ministry of Finance, Government of India",
+ "provenance": {
+  "bytes": 120203,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9267ac98dcf33804",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Guidelines-CWF-provided-Board-rule-977A-CGST-Rules-2017.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d939c192f067/9267ac98dcf33804_Guidelines-CWF-provided-Board-rule-977A-CGST-Rules-2017.pdf",
+  "sha256": "9267ac98dcf338044b6e24f3970c76cc0705183bade71411b913bfb6c1d1f39b",
+  "title": "Guidelines-CWF-provided-Board-rule-977A-CGST-Rules-2017",
+  "url": "https://cbic-gst.gov.in/pdf/Guidelines-CWF-provided-Board-rule-977A-CGST-Rules-2017.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Guidelines-CWF-provided-Board-rule-977A-CGST-Rules-2017. 8 of 8 page(s) carry searchable text (10,821 characters)."
+}

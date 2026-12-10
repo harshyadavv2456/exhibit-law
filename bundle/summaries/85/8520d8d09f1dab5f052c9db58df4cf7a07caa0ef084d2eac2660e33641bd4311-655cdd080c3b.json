@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 71399,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 48,
+  "pages_with_text": 48,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/sc-2024-insc-53-mangalam-publications-v-cit-kottayam-8520d8d09f1d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2024 INSC 53 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NOS. 8580-8582 OF 2011 M/S MANGALAM PUBLICATIONS, KOTTAYAM APPELLANT(S) VERSUS COMMISSIONER OF INCOME TAX, KOTTAYAM RESPONDENT(S) WITH CIVIL APPEAL NOS. 8599-8603 OF 2011 CIVIL APPEAL NO. 8604 OF 2011 CIVIL APPEAL NOS. 8593-8598 OF 2011 CIVIL APPEAL NOS. 8583-8587 OF 2011 CIVIL APPEAL NOS. 8588-8592 OF ",
+ "provenance": {
+  "bytes": 393145,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2024-insc-53-mangalam-publications-v-cit-kottayam",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2010/25389/25389_2010_7_1501_49749_Judgement_23-Jan-2024.pdf",
+  "path": "documents/official/income-tax/2024/sc-2024-insc-53-mangalam-publications-v-cit-kottayam-8520d8d09f1d.pdf",
+  "publication_date": "2024-01-23",
+  "sha256": "8520d8d09f1dab5f052c9db58df4cf7a07caa0ef084d2eac2660e33641bd4311",
+  "title": "M/s Mangalam Publications, Kottayam v. Commissioner of Income Tax, Kottayam (2024 INSC 53), Civil Appeal Nos. 8580-8582 of 2011",
+  "url": "https://api.sci.gov.in/supremecourt/2010/25389/25389_2010_7_1501_49749_Judgement_23-Jan-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: M/s Mangalam Publications, Kottayam v. Commissioner of Income Tax, Kottayam (2024 INSC 53), Civil Appeal Nos. 8580-8582 of 2011. Published 2024-01-23. 48 of 48 page(s) carry searchable text (71,399 characters)."
+}

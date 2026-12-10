@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 130316,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 60,
+  "pages_with_text": 60,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-hsns-notification-01-2026-gsr-2e-principal-rules-d0ff3beedd8b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "11 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 1 िनिरी, 2026 संख्या 01/2026- एचएसएनएस उपकर सा.का.जन. 02(अ).— क े न्द्र सरकार, स्ट्िास्ट््य सुरक्षा से राष्ट्रीय सुरक्षा उपकर ",
+ "provenance": {
+  "bytes": 1412598,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-hsns-notification-01-2026-gsr-2e-principal-rules",
+  "document_type": "CBIC notification making the principal Health Security se National Security Cess Rules, 2026",
+  "final_url": "https://cbic-gst.gov.in/pdf/Notification%20No%2001_2026%20-%20HSNS%20CESS.pdf",
+  "path": "documents/official/gst/2026/cbic-hsns-notification-01-2026-gsr-2e-principal-rules-d0ff3beedd8b.pdf",
+  "publication_date": "2026-01-01",
+  "sha256": "d0ff3beedd8bcdb94340489a19dc9385b01774ca18a5b546c8c58ae0a13e4b3a",
+  "title": "Notification No. 01/2026-HSNS Cess — principal Health Security se National Security Cess Rules, 2026",
+  "url": "https://cbic-gst.gov.in/pdf/Notification%20No%2001_2026%20-%20HSNS%20CESS.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC notification making the principal Health Security se National Security Cess Rules, 2026: Notification No. 01/2026-HSNS Cess — principal Health Security se National Security Cess Rules, 2026. Published 2026-01-01. 60 of 60 page(s) carry searchable text (130,316 characters)."
+}

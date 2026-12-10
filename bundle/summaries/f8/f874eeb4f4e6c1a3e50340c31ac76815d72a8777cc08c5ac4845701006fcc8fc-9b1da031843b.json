@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 101437,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 65,
+  "pages_with_text": 63,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/budget-speech-2026-27-f874eeb4f4e6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GOVERNMENT OF INDIA BUDGET 2026-2027 SPEECH OF NIRMALA SITHARAMAN MINISTER OF FINANCE February 1, 2026",
+ "provenance": {
+  "bytes": 678384,
+  "collection_permission": "public_official_document",
+  "document_id": "budget-speech-2026-27",
+  "document_type": "Budget speech",
+  "final_url": "https://www.indiabudget.gov.in/doc/Budget_Speech.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Explanatory policy statement; not law.",
+  "path": "documents/official/income-tax/2026/budget-speech-2026-27-f874eeb4f4e6.pdf",
+  "publication_date": "2026",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "f874eeb4f4e6c1a3e50340c31ac76815d72a8777cc08c5ac4845701006fcc8fc",
+  "title": "Budget Speech 2026-27",
+  "url": "https://www.indiabudget.gov.in/doc/Budget_Speech.pdf"
+ },
+ "schema": 1,
+ "summary": "Budget speech: Budget Speech 2026-27. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2026. 63 of 65 page(s) carry searchable text (101,437 characters)."
+}

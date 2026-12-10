@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8116,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "- Page no. 1 of 3 - Circular No. 157/13/2021-GST File No: CBIC-20006/10/2021 Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 20th July, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/ Director Ge",
+ "provenance": {
+  "bytes": 370966,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-b13067fe2d93ad4a",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/157-13-2021-GST-Circular.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/b535c985caa8/b13067fe2d93ad4a_157-13-2021-GST-Circular.pdf",
+  "sha256": "b13067fe2d93ad4a90a690fdbbc00caa4ce24ea1df916b6da2cd5433f93a6f83",
+  "title": "157-13-2021-GST-Circular",
+  "url": "https://cbic-gst.gov.in/pdf/157-13-2021-GST-Circular.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: 157-13-2021-GST-Circular. 3 of 3 page(s) carry searchable text (8,116 characters)."
+}

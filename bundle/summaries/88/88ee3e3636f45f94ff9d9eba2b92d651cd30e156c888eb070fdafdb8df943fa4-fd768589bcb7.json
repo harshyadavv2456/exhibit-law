@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1635,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "issued 2017-10-13",
+  "number": "38/2017-Union Territory tax(rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-38-ugst-rate-english-9eba8c5a-88ee3e3636f4.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 38 /2017 – Union Territory Tax (Rate) New Delhi, the 13 th October, 2017 G.S.R. (E). - In exercise of the powers conferred by sub - section ( 1 ) of section 8 of the Union Territory Goods a",
+ "provenance": {
+  "bytes": 70384,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-38-ugst-rate-english-9eba8c5a",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-38-ugst-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-38-ugst-rate-english-9eba8c5a-88ee3e3636f4.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "88ee3e3636f45f94ff9d9eba2b92d651cd30e156c888eb070fdafdb8df943fa4",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax-rate.html",
+  "title": "38/2017-Union Territory tax(rate), dt. 13-10-2017 View (68.4 KB) देखें (87.9 KB) Seeks to exempt payment of tax under section 7(4) of the UTGST Act, 2017 till 31.03.2017.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-38-ugst-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 38/2017-Union Territory tax(rate), dt. 13-10-2017 View (68.4 KB) देखें (87.9 KB) Seeks to exempt payment of tax under section 7(4) of the UTGST Act, 2017 till 31.03.2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 1 of 1 page(s) carry searchable text (1,635 characters). Registered as Notification 38/2017-Union Territory tax(rate) dated 2017-10-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5784,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 48/22/2018-GST F. No. CBEC/20/16/03/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 14th June, 2018 To, The Principal Chief Commissioners/ Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All)/ The Principal Directors General/ Directors General (All) Madam/",
+ "provenance": {
+  "bytes": 363355,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-d6c7278a2aed0352",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_48-22-2018-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/18869c04cb36/d6c7278a2aed0352_Circular_48-22-2018-GST.pdf",
+  "sha256": "d6c7278a2aed0352f67114fcb68b7c9d09d9271acabdc4b23773b717cf0a8125",
+  "title": "Circular_48-22-2018-GST",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_48-22-2018-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_48-22-2018-GST. 3 of 3 page(s) carry searchable text (5,784 characters)."
+}

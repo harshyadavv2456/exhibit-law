@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7527,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/gstcouncil-circular-239-33-2024-gst-65b0fdd1417c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 4 Circular No. 239/33/2024-GST F. No. CBIC-20016/2/2022-GST Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes & Customs GST Policy Wing ***** New Delhi, dated the 4th December, 2024 To, The Principal Chief Commissioners/ Chief Commissioners (All) The Principal Directors General/ Directors General (All) Madam/Sir, Subject: Amendment to Circula",
+ "provenance": {
+  "bytes": 837871,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-circular-239-33-2024-gst",
+  "document_type": "GST circular (CBIC, CGST Act)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2025-01/cir-cgst-239-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2024/gstcouncil-circular-239-33-2024-gst-65b0fdd1417c.pdf",
+  "publication_date": "2024",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "65b0fdd1417c1b3389cd55f1f678f27ee612135780fbede46c3bf94b2ae84ac0",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 239/33/2024-GST — Amendment to Circular No. 31/05/2018-GST, dated 9th February, 2018 on 'Proper officer under sections 73 and 74 of the Central Goods and Services Tax Act, 2017 and under the Integrated Goods and Servic",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2025-01/cir-cgst-239-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST Act): Circular No. 239/33/2024-GST — Amendment to Circular No. 31/05/2018-GST, dated 9th February, 2018 on 'Proper officer under sections 73 and 74 of the Central Goods and Services Tax Act, 2017 and under the Integrated Goods and Servic. Issued by GST Council Secretariat / CBIC, Government of India. Published 2024. 4 of 4 page(s) carry searchable text (7,527 characters). Historical reference copy: not the law in force after its consolidation date."
+}

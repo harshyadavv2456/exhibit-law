@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 40799,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-06-25",
+  "kind": "Notification",
+  "note": "issued 2025-06-25",
+  "number": "69/2025, S.O. 2858(E)",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-69-2025-india-oman-protocol-437e1c3ef197.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4177 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 25 िून, 2025 (आयकर) का.आ. 2858(अ).— चूंदक, आय पर करों के संबंध में िोहरे कराधान से बचाि और रािकोषीय अपिंचन की रोकथाम के जल",
+ "provenance": {
+  "bytes": 1214627,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-69-2025-india-oman-protocol",
+  "document_type": "notification-dtaa",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/264141.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1214627 bytes, SHA-256 437e1c3ef1975777bcb1ecd379782f68d5e316fe48cd86c5cc602a26019b7612; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-69-2025-india-oman-protocol-437e1c3ef197.pdf",
+  "publication_date": "2025-06-25",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "437e1c3ef1975777bcb1ecd379782f68d5e316fe48cd86c5cc602a26019b7612",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 69/2025, S.O. 2858(E) dated 25.06.2025 — Protocol amending India–Oman DTAA (Gazette CG-DL-E-25062025-264141)",
+  "url": "https://egazette.gov.in/WriteReadData/2025/264141.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-dtaa: CBDT Notification No. 69/2025, S.O. 2858(E) dated 25.06.2025 — Protocol amending India–Oman DTAA (Gazette CG-DL-E-25062025-264141). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2025-06-25. 13 of 13 page(s) carry searchable text (40,799 characters). Registered as Notification 69/2025, S.O. 2858(E) dated 2025-06-25; status: issued_instrument."
+}

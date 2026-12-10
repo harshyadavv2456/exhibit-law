@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 83741,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 40,
+  "pages_with_text": 40,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/itr-2-validation-rules-ay2024-25-v1-0-e0d3d531f551.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_ITR 2_Validation Rules for AY 2024-25 V.1.0 1 Central Board of Direct Taxes, e-Filing Project ITR 2 – Validation Rules for AY 2024-25 Version 1.0 01st April 2024 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 601412,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-2-validation-rules-ay2024-25-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/CBDT_e-Filing_ITR%202_Validation%20Rules_AY2024-25_V1.0.pdf",
+  "path": "documents/official/income-tax/2024/itr-2-validation-rules-ay2024-25-v1-0-e0d3d531f551.pdf",
+  "publication_date": "2024-04-01",
+  "sha256": "e0d3d531f551c844f96529d30ba9e7432bc3c349ce69716ad419c763d2d87703",
+  "title": "ITR 2 – Validation Rules for AY 2024-25, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-04/CBDT_e-Filing_ITR%202_Validation%20Rules_AY2024-25_V1.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 2 – Validation Rules for AY 2024-25, Version 1.0. Published 2024-04-01. 40 of 40 page(s) carry searchable text (83,741 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1860,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-05-01",
+  "kind": "Notification",
+  "note": "issued 2021-05-01",
+  "number": "10/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-10-central-tax-english-2021-7c0862a6-d6bde40a6728.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 10/2021 – Central Tax New Delhi, the 1st May, 2021 G.S.R.....(E).— In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017),",
+ "provenance": {
+  "bytes": 302133,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-10-central-tax-english-2021-7c0862a6",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-10-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-10-central-tax-english-2021-7c0862a6-d6bde40a6728.pdf",
+  "publication_date": "2021-05-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d6bde40a67289811b87c5e2250a33085edfffe9467e231e201112861339ca7f7",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "10/2021-Central Tax dated 01.05.2021 View (299 KB) View (170 KB) Seeks to extend the due date for filing FORM GSTR-4 for financial year 2020-21 to 31.05.2021",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-10-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 10/2021-Central Tax dated 01.05.2021 View (299 KB) View (170 KB) Seeks to extend the due date for filing FORM GSTR-4 for financial year 2020-21 to 31.05.2021. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-05-01. 2 of 2 page(s) carry searchable text (1,860 characters). Registered as Notification 10/2021-Central Tax dated 2021-05-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

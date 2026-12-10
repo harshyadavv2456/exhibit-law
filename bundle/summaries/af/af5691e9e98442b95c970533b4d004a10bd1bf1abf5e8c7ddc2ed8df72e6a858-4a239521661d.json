@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4279,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-164-faqs-4a1c297d-af5691e9e984.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 164 – Frequently Asked Questions (Statement under Section 507 of the Income-tax Act, 2025) Name of form as per I.T. Rules, 1962 Form 52A Name of form as per I.T. Rules, 2026 FN 164 Corresponding section of I.T. Act, 1961 285B Corresponding section of I.T. Act, 2025 507 Corresponding Rule of I.T. Rules, 1962 121A Corresponding Rule of I.T. Rules, 2026 RN 236 1: What is Form 164 and why is it r",
+ "provenance": {
+  "bytes": 460093,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-164-faqs-4a1c297d",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-164-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-164-faqs-4a1c297d-af5691e9e984.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "af5691e9e98442b95c970533b4d004a10bd1bf1abf5e8c7ddc2ed8df72e6a858",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "164 52A. Statement to be furnished under section 507 by a person carrying on production of a cinematograph film or engaged in specified activity or both click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-164-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 164 52A. Statement to be furnished under section 507 by a person carrying on production of a cinematograph film or engaged in specified activity or both click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,279 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3636,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular16-2014-105681b9-0b4aec119e6c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 16 /2014 F.No.142/14/2007-TPL(Part) Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes **** Dated: 17th November, 2014 SUB:- Clarification in respect of Circular No.3 of 2008 dated 12/3/2008 of CBDT – reg. Chapter XIX-A of the Income-tax Act, 1961 contains provisions relating to settlement of cases by the Income-tax Settlement Commission (ITSC)",
+ "provenance": {
+  "bytes": 94262,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular16-2014-105681b9",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular16_2014.pdf/5cf41b83-aa7c-1b66-6a75-96503ba6b151",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular16-2014-105681b9-0b4aec119e6c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0b4aec119e6c6e164af2cf4ce1996a804c084aaf6e00ea0ae498b8c643b5593c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular16_2014.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular16_2014.pdf/5cf41b83-aa7c-1b66-6a75-96503ba6b151"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular16_2014.pdf. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,636 characters). Historical reference copy: not the law in force after its consolidation date."
+}

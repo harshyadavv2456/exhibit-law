@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1657,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-second-20extension-20of-20qr-20acetone-20-d307b78b-67cc6ba32ef9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 6/11/2026 - DGTR Government of India Department of Commerce Ministry of Commerce & Industry (Directorate General of Trade Remedies) 4th Floor, Jeevan Tara Building, [ADDRESS-1] ***** Date: 8th May 2026 Case No. AD(OI) - 10/2026 To The Interested Parties, Subject: Second Extension for filing Questionnaire responses in the anti-dumping investigation concerning imports of ‘Acetone’ from the Re",
+ "provenance": {
+  "bytes": 101331,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-second-20extension-20of-20qr-20acetone-20-d307b78b",
+  "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-05/Second%20Extension%20of%20QR%20Acetone%20.pdf",
+  "path": "documents/official/official-law/2026/dgtr-second-20extension-20of-20qr-20acetone-20-d307b78b-67cc6ba32ef9.pdf",
+  "publication_date": "2026-05-08",
+  "sha256": "67cc6ba32ef9199fa2809bed7c4c910f1b86a31f2d9be6f73c73c947b72e556f",
+  "title": "4 Second Extension for filing Questionnaire responses Download (98.96 KB) 08/05/2026 23/04/2026 4 Second Extension for filing Questionnaire responses Anti-dumping investigation concerning imports of Acetone from the Republic of Singapore, the Republic of Korea, Taiwan and the Kingdom of Thailand | Directorate General of Trade Remedies, MOCI, GOI Download (98.96 KB) Second%20Extension%20of%20QR%20Acetone%20.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-05/Second%20Extension%20of%20QR%20Acetone%20.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR procedural extension notice (not a duty-imposition notification): 4 Second Extension for filing Questionnaire responses Download (98.96 KB) 08/05/2026 23/04/2026 4 Second Extension for filing Questionnaire responses Anti-dumping investigation concerning imports of Acetone from the Republic of Singapore, the Republic of Korea, Taiwan and the Kingdom of Thailand | Directorate General of Trade Remedies, MOCI, GOI Download (98.96 KB) Second%20Extension%20of%20QR%20Acetone%20.pdf. Published 2026-05-08. 1 of 1 page(s) carry searchable text (1,657 characters)."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3786,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/itr-6-schema-change-document-ay2025-26-v1-3-6f00d91f8f33.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project AY 2025-26 - ITR 6 - Schema Change Document Version 1.3 01 January 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1] Page 1",
+ "provenance": {
+  "bytes": 212655,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-6-schema-change-document-ay2025-26-v1.3",
+  "document_type": "form schema",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-01/ITR%206_Schema%20change%20document_AY2025-26_V1.3.pdf",
+  "path": "documents/official/income-tax/2026/itr-6-schema-change-document-ay2025-26-v1-3-6f00d91f8f33.pdf",
+  "publication_date": "2026-01-01",
+  "sha256": "6f00d91f8f33af65988e5f414d006572b3c542c2deb1b11d59ee3670deb98873",
+  "title": "AY 2025-26 – ITR 6 – Schema Change Document, Version 1.3",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-01/ITR%206_Schema%20change%20document_AY2025-26_V1.3.pdf"
+ },
+ "schema": 1,
+ "summary": "Form schema: AY 2025-26 – ITR 6 – Schema Change Document, Version 1.3. Published 2026-01-01. 6 of 6 page(s) carry searchable text (3,786 characters)."
+}

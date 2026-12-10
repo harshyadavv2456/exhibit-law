@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 53885,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 32,
+  "pages_with_text": 32,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/cbic-circularno-41-cgst-f2b08a88-bd253c17ca56.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 32 Circular No. 41/15/2018-GST CBEC-20/16/03/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 13th April, 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All)/The Principal Directors General/ Directors General (A",
+ "provenance": {
+  "bytes": 670266,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circularno-41-cgst-f2b08a88",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/circularno-41-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-circularno-41-cgst-f2b08a88-bd253c17ca56.pdf",
+  "publication_date": "2018",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "bd253c17ca562ee0e8fb9c3aa8aeaf162a994f828620382532f5b18fe1a3797c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "41/15/2018-GST View (655 KB) 13-04-2018 clarifying the procedure for interception of conveyances for inspection of goods in movement, and detention, release and confiscation of such goods and conveyances.",
+  "url": "https://cbic-gst.gov.in/pdf/circularno-41-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 41/15/2018-GST View (655 KB) 13-04-2018 clarifying the procedure for interception of conveyances for inspection of goods in movement, and detention, release and confiscation of such goods and conveyances.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018. 32 of 32 page(s) carry searchable text (53,885 characters). Historical reference copy: not the law in force after its consolidation date."
+}

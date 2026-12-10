@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4516,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-11082026-275382-a53670a18b05.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6212 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 11 अगस्ट् त, 2026 का.आ. 4459(अ).— क ें द्र सरकार आयकर अजधजनयम, 2025 (2025 का 30) की धारा 11",
+ "provenance": {
+  "bytes": 603991,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-11082026-275382",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/275382.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-11082026-275382-a53670a18b05.pdf",
+  "publication_date": "11-Aug-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "a53670a18b05fd83253ca77912de7da0bcf637bac28ca3aa0e7ad7e2e39330e3",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification in the case of District Legal Service Authority, Panchkula",
+  "url": "https://egazette.gov.in/WriteReadData/2026/275382.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification in the case of District Legal Service Authority, Panchkula. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 11-Aug-2026. 3 of 3 page(s) carry searchable text (4,516 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3292,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-9-2018-cf9989f8-b1ed3c8c220e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F No 370142/17/2018 -TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes **** Circular No. 9/2018 New Delhi. Dated December 26. 2018 Order unde r section 119 of the Income -tax Act. 1961 Vide Notification in GSR 1217 (E) dated December 18. 2018 with effect from the date of its publication in the Official Gazette . i.e .. December 18. 2018: amendments to ",
+ "provenance": {
+  "bytes": 291960,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-9-2018-cf9989f8",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_9_2018.pdf/82ca8d5a-df5b-f19b-34be-cf21ca56847b",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-9-2018-cf9989f8-b1ed3c8c220e.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b1ed3c8c220e5829cfe96a3bda923dabfba5f35f549b5d2f11d423913dac3927",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_9_2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_9_2018.pdf/82ca8d5a-df5b-f19b-34be-cf21ca56847b"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_9_2018.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (3,292 characters). Historical reference copy: not the law in force after its consolidation date."
+}

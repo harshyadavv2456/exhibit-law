@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3672,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-157-faqs-87843256-43338b89088d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 157 – Frequently Asked Questions (Form for furnishing the certificate under Section 420(4) of the Income-tax Act, 2025 | Rule 228 of Income-tax Rules, 2026) Q1. What is Form 157? Ans: Form 157 is a declaration in the form of a certificate required to be furnished by persons domiciled in India before leaving India, in certain specific instances. It is to be filed at time of departure. Q2. Who ",
+ "provenance": {
+  "bytes": 121255,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-157-faqs-87843256",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-157-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-157-faqs-87843256-43338b89088d.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "43338b89088da2345aecbfd046be4b456c777785382e7babcb577f863a9d5e19",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "157 New form Form for furnishing the certificate under section 420(4) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-157-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 157 New form Form for furnishing the certificate under section 420(4) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,672 characters). Historical reference copy: not the law in force after its consolidation date."
+}

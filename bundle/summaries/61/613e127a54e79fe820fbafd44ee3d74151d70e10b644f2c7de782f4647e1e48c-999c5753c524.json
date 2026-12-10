@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4196,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-advisory-on-return-and-rejects-in-eccs-d628d435-613e127a54e7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[ADDRESS-1]",
+ "provenance": {
+  "bytes": 144321,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-on-return-and-rejects-in-eccs-d628d435",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Advisory%20on%20Return%20and%20Rejects%20in%20ECCS.pdf",
+  "path": "documents/official/official-law/2026/cbic-advisory-on-return-and-rejects-in-eccs-d628d435-613e127a54e7.pdf",
+  "publication_date": "2026-04-06",
+  "sha256": "613e127a54e79fe820fbafd44ee3d74151d70e10b644f2c7de782f4647e1e48c",
+  "title": "9 03/SYS/WZU/2026 06.04.2026 2026 Implementation of risk-based mechanism for Returns and Rejects for E-Commerce in ECCS -reg. View",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Advisory on Return and Rejects in ECCS.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 9 03/SYS/WZU/2026 06.04.2026 2026 Implementation of risk-based mechanism for Returns and Rejects for E-Commerce in ECCS -reg. View. Published 2026-04-06. 2 of 2 page(s) carry searchable text (4,196 characters)."
+}

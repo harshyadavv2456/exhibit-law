@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2024/cgst-circular-225-19-2024-533d4e38099d.pdf",
+   "target_date": "2024-07-10",
+   "target_number": "12/2024",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13354,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-07-11",
+  "kind": "Circular",
+  "note": "issued 2024-07-11",
+  "number": "225/19/2024-GST",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-225-19-2024-533d4e38099d.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Circular No. 225/19/2024-GST F. No. CBIC-20001/4/2024 - GST Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, Dated the 11th July, 2024 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Director",
+ "provenance": {
+  "bytes": 320907,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-225-19-2024",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-225-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-225-19-2024-533d4e38099d.pdf",
+  "publication_date": "2024-07-11",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "533d4e38099d20b70674ba6386953fab08df64d81f1ef9755548c20d08a0c0eb",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 225/19/2024-GST dated 2024-07-11 — Clarification on various issues pertaining to taxability and valuation of supply of services of providing corporate guarantee between related persons.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-225-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 225/19/2024-GST dated 2024-07-11 — Clarification on various issues pertaining to taxability and valuation of supply of services of providing corporate guarantee between related persons.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2024-07-11. 5 of 5 page(s) carry searchable text (13,354 characters). Registered as Circular 225/19/2024-GST dated 2024-07-11; status: issued_instrument. It amends 12/2024 of 2024-07-10. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1688,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-05-01",
+  "kind": "Notification",
+  "note": "issued 2021-05-01",
+  "number": "12/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-12-central-tax-english-2021-bb9509f2-cae71616759a.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 12/2021 – Central Tax New Delhi, the 1st May, 2021 G.S.R.....(E).- In exercise of the powers conferred by the second proviso to sub - section (1) of section 37 read with section 1",
+ "provenance": {
+  "bytes": 301213,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-12-central-tax-english-2021-bb9509f2",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-12-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-12-central-tax-english-2021-bb9509f2-cae71616759a.pdf",
+  "publication_date": "2021-05-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "cae71616759a5bab261fb6414dc7ecf0d9ca7c15515cd9cbeb2303dae18b0e7f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "12/2021-Central Tax dated 01.05.2021 View (295 KB) View (602 KB) Seeks to extend the due date of furnishing FORM GSTR-1 for April, 2021",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-12-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 12/2021-Central Tax dated 01.05.2021 View (295 KB) View (602 KB) Seeks to extend the due date of furnishing FORM GSTR-1 for April, 2021. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-05-01. 2 of 2 page(s) carry searchable text (1,688 characters). Registered as Notification 12/2021-Central Tax dated 2021-05-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

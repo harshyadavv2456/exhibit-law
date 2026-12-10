@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1851,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-10072026-274353-ec2cc5866365.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5221 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 10 िुलाई, 2026 का.आ. 3759(अ).— क ें द्र सरकार आयकर अजधजनयम, 2025 की धारा 258(1)(ख) क े अनुस",
+ "provenance": {
+  "bytes": 1056861,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-10072026-274353",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274353.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-10072026-274353-ec2cc5866365.pdf",
+  "publication_date": "10-Jul-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "ec2cc58663659d20586d2110e47aefbaa459fd463e2e049cdf44c0c1fbec5528",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 258(1)(b) of the Income tax Act, 2025 in the case of Principal Secretary, Cooperation, Marketing and Textile Department, Government of Maharashtra",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274353.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 258(1)(b) of the Income tax Act, 2025 in the case of Principal Secretary, Cooperation, Marketing and Textile Department, Government of Maharashtra. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 10-Jul-2026. 2 of 2 page(s) carry searchable text (1,851 characters). Historical reference copy: not the law in force after its consolidation date."
+}

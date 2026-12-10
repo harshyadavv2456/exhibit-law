@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-37-central-tax-english-2021-404e8154-6c34fba261ab.pdf",
+   "target_date": "2021-09-24",
+   "target_number": "35/2021 - Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-35-central-tax-hindi-2021-ac85d658-c1bc2ae39794.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6030,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-09-24",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "35/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-35-central-tax-hindi-2021-ac85d658-c1bc2ae39794.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग-2, ख�-3, उपख� (i) म� प्रकाशनाथ�] भारत सरकार िव� मंत्रलाय (राजस् व िवभाग) के न् द्रीय अप्रत् य� कर और सीमा शुल् क बोड� अिधसूचना सं.35/2021-के न् द्रीय कर नई िद�ी, 24 िसतंबर, 2021 सा.का.िन. ....(अ).– के न् द्रीय माल और सेवा कर अिधिनयम, 2017 (2017 का 12) की धारा 164 �ारा प्रदत् त शक् ितयों का प्रयोग करते �ए, के न् द्रीय सरकार, प � र ष द् की िसफा�रशों पर, के न् द्रीय माल",
+ "provenance": {
+  "bytes": 186798,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-35-central-tax-hindi-2021-ac85d658",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-35-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-35-central-tax-hindi-2021-ac85d658-c1bc2ae39794.pdf",
+  "publication_date": "2021-09-24",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c1bc2ae39794807cc03e85a08facce95ce19db0275793e43602438b4f4084a8e",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "35/2021-Central Tax dated 24.09.2021 View (147 KB) View (183 KB) Seeks to make amendments (Eighth Amendment, 2021) to the CGST Rules, 2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-35-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 35/2021-Central Tax dated 24.09.2021 View (147 KB) View (183 KB) Seeks to make amendments (Eighth Amendment, 2021) to the CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-09-24. 4 of 4 page(s) carry searchable text (6,030 characters). Registered as Notification 35/2021-Central Tax dated 2021-09-24; status: amended_by_later_instrument. Later instruments: cbic-notfctn-37-central-tax-english-2021-404e8154-6c34fba261ab.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

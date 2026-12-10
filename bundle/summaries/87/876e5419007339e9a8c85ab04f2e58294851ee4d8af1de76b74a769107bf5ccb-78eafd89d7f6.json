@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 30256,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Instruction No. 02/2022-GST Page 1 of 13 CBIC-20006/4/2022-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, dated 22nd March, 2022 To, All the Principal Chief Commissioners / Chief Commissioners / Principal Commissioners /Commissioners of Central Tax All the Principal Directors General/ Directors General o",
+ "provenance": {
+  "bytes": 1033263,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-876e5419007339e9",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/02-2022-GST-DATED-22032022.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c822a95b5de4/876e5419007339e9_02-2022-GST-DATED-22032022.pdf",
+  "sha256": "876e5419007339e9a8c85ab04f2e58294851ee4d8af1de76b74a769107bf5ccb",
+  "title": "02-2022-GST-DATED-22032022",
+  "url": "https://cbic-gst.gov.in/pdf/02-2022-GST-DATED-22032022.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: 02-2022-GST-DATED-22032022. 13 of 13 page(s) carry searchable text (30,256 characters)."
+}

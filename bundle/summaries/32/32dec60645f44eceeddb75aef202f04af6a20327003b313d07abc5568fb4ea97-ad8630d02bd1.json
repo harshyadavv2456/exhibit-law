@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4090,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-18-a8ace2a7-32dec60645f4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form18 – Guidance Note Application for notification of affordable housing project as specified business under section 46 of the Act Name of form as per I.T. Rules, 1962 Form 3CN Name of form as per I.T. Rules, 2026 18 Corresponding section of I.T. Act, 1961 35AD Corresponding section of I.T. Act, 2025 46 Corresponding Rule of I.T. Rules, 1962 11-OA Corresponding Rule of I.T. Rules, 2026 36 Purpose",
+ "provenance": {
+  "bytes": 277833,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-18-a8ace2a7",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-18",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-18-a8ace2a7-32dec60645f4.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "32dec60645f44eceeddb75aef202f04af6a20327003b313d07abc5568fb4ea97",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "18 3CN Application for notification of affordable housing project as specified business under section 46 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-18"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 18 3CN Application for notification of affordable housing project as specified business under section 46 click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,090 characters). Historical reference copy: not the law in force after its consolidation date."
+}

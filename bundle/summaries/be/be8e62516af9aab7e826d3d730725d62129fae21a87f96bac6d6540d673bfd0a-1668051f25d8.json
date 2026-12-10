@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8172,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-153-832f1098-be8e62516af9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 153 – Certificate & Notice of Demand by Tax Recovery Officer (TRO) Purpose Form 153 is a statutory Certificate and Notice of Demand issued by the Tax Recovery Officer (TRO) under the provisions of section 413 or section 414 of the Income-tax Act, 2025, read with Rule No. 225 of the Income-tax Rules, 2026. It serves as a formal demand notice to a taxpayer (individual, company, or other entity)",
+ "provenance": {
+  "bytes": 313807,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-153-832f1098",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-153",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-153-832f1098-be8e62516af9.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "be8e62516af9aab7e826d3d730725d62129fae21a87f96bac6d6540d673bfd0a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "153 57 Certificate under section 413 or 414. click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-153"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 153 57 Certificate under section 413 or 414. click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (8,172 characters). Historical reference copy: not the law in force after its consolidation date."
+}

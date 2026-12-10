@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1305,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-01",
+  "kind": "Notification",
+  "note": "issued 2021-06-01",
+  "number": "23/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-23-central-tax-hindi-2021-20970dc5-b3513194d147.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, ऄसाधारण, भाग 2, खंड 3, ईपखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) क ें द्रीय ऄप्रत्यक्ष कर और सीमा शुल्क बोडथ ऄवधसूचना सं 23 / 2021 - क ें द्रीय कर नइ ददल्ली, तारीख 1 जून, 2021 सा.का.वन...........(ऄ) - सरकार, क ें द्रीय माल और सेिा कर वनयम, 2017 के वनयम 48 के ईपवनयम(4) द्वारा प्रदत्त शवियों का प्रयोग करते हुए, पररषद की वसफ़ाररशों पर, भारत सरकार वित्त मंत्रा",
+ "provenance": {
+  "bytes": 217867,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-23-central-tax-hindi-2021-20970dc5",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-23-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-23-central-tax-hindi-2021-20970dc5-b3513194d147.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b3513194d1472d43c50210552f6c29ba6ac7e5f63d3df2fb198145ecde223521",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "23/2021-Central Tax dated 01.06.2021 View (296 KB) View (213 KB) Seeks to amend Notification no. 13/2020-Central Tax to exclude government departments and local authorities from the requirement of issuance of e-invoice.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-23-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 23/2021-Central Tax dated 01.06.2021 View (296 KB) View (213 KB) Seeks to amend Notification no. 13/2020-Central Tax to exclude government departments and local authorities from the requirement of issuance of e-invoice.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-01. 1 of 1 page(s) carry searchable text (1,305 characters). Registered as Notification 23/2021-Central Tax dated 2021-06-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

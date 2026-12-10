@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3532,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-4-ffd91565-fc2971c518b1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM 4 - Income attributable to assets located in India under section 9(10)(a) of the Act Name of form as per I.T. Rules, 1962 Form 3CT Name of form as per I.T. Rules, 2026 4 Corresponding section of I.T. Act, 1961 9(1) Corresponding section of I.T. Act, 2025 9(10) Corresponding Rule of I.T. Rules, 1962 11UC Corresponding Rule of I.T. Rules, 2026 11 A. PURPOSE The Form is report by Accountant rega",
+ "provenance": {
+  "bytes": 178823,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-4-ffd91565",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-4",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-4-ffd91565-fc2971c518b1.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "fc2971c518b14f42af2a983d7cf9417a5bcea67f8397eeb3df3dbc1353779596",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "4 3CT Income attributable to assets located in India under section 9(10)(a) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-4"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 4 3CT Income attributable to assets located in India under section 9(10)(a) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,532 characters). Historical reference copy: not the law in force after its consolidation date."
+}

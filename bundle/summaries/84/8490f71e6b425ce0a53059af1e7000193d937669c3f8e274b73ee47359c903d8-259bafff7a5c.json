@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 790,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-10-30",
+  "kind": "Notification",
+  "note": "issued 2018-10-30",
+  "number": "60/2018 - Central Tax",
+  "path": "documents/official/gst/2018/cbic-english-corrigendum-notfcn-60-f657aea6-8490f71e6b42.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Corrigendum New Delhi, the 12th November, 2018 G.S.R. (E).:- In the notification of the Government of India, in the Ministry of Finan ce, Department of Revenue, No. 60/2018-Central Tax, dated the 30th October",
+ "provenance": {
+  "bytes": 113216,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-english-corrigendum-notfcn-60-f657aea6",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-60_english_corregendum.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-english-corrigendum-notfcn-60-f657aea6-8490f71e6b42.pdf",
+  "publication_date": "2018-10-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "8490f71e6b425ce0a53059af1e7000193d937669c3f8e274b73ee47359c903d8",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "60/2018 - Central Tax ,dt. 30-10-2018 View (672 KB) Corrigendum (111 KB) देखें (1009 KB) देखें (731 KB) Seeks to make amendments (Thirteenth Amendment, 2018) to the CGST Rules, 2017.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-60_english_corregendum.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 60/2018 - Central Tax ,dt. 30-10-2018 View (672 KB) Corrigendum (111 KB) देखें (1009 KB) देखें (731 KB) Seeks to make amendments (Thirteenth Amendment, 2018) to the CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-10-30. 1 of 1 page(s) carry searchable text (790 characters). Registered as Notification 60/2018 - Central Tax dated 2018-10-30; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1918,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-04-08",
+  "kind": "Notification",
+  "note": "issued 2025-04-08",
+  "number": "CBDT notification S.O. 1650(E)",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-so-1650e-2025-dtvsv-last-date-4edc5631a8c6.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2422 GI/2025 Uploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 and Published by the Controller of Publications, Delhi-110054. रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रा",
+ "provenance": {
+  "bytes": 607220,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-so-1650e-2025-dtvsv-last-date",
+  "document_type": "notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/262344.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Under s.89(1)(l) Finance (No.2) Act 2024. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 607220 bytes, SHA-256 4edc5631a8c628cf0e3ff17c598fbaea0338c57842f7d94d6c4c26c88d925b9c; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-so-1650e-2025-dtvsv-last-date-4edc5631a8c6.pdf",
+  "publication_date": "2025-04-08",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "4edc5631a8c628cf0e3ff17c598fbaea0338c57842f7d94d6c4c26c88d925b9c",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT notification S.O. 1650(E) dated 08.04.2025 — last date (30.04.2025) for DTVSV 2024 declarations (Gazette CG-DL-E-08042025-262344)",
+  "url": "https://egazette.gov.in/WriteReadData/2025/262344.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT notification S.O. 1650(E) dated 08.04.2025 — last date (30.04.2025) for DTVSV 2024 declarations (Gazette CG-DL-E-08042025-262344). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2025-04-08. 1 of 1 page(s) carry searchable text (1,918 characters). Registered as Notification CBDT notification S.O. 1650(E) dated 2025-04-08; status: issued_instrument."
+}

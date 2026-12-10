@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 83,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-02-23",
+  "kind": "Notification",
+  "note": "issued 2021-02-23",
+  "number": "03/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-03-central-tax-hindi-2021-f9febf86-337a9868765b.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "HRA FC e Pareil, ale 23 8a, 2021 t t tà tà ta tàn ti ti ti ti tin à ti cà (RIutaUT)",
+ "provenance": {
+  "bytes": 836253,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-03-central-tax-hindi-2021-f9febf86",
+  "document_type": "GST notification/corrigendum — official Hindi version (CBIC)",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-03-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-03-central-tax-hindi-2021-f9febf86-337a9868765b.pdf",
+  "publication_date": "2021-02-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "337a9868765bac8a2ecd125f523879200a509210742cccb729292e7d34d70ce1",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "03/2021-Central Tax dated 23.02.2021 View (808 KB) View (817 KB) Seeks to notify persons to whom provisions of sub-section (6B) or sub-section (6C) of section 25 of CGST Act will not apply.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-03-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification/corrigendum — official Hindi version (CBIC): 03/2021-Central Tax dated 23.02.2021 View (808 KB) View (817 KB) Seeks to notify persons to whom provisions of sub-section (6B) or sub-section (6C) of section 25 of CGST Act will not apply.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-02-23. 1 of 1 page(s) carry searchable text (83 characters). Registered as Notification 03/2021-Central Tax dated 2021-02-23; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

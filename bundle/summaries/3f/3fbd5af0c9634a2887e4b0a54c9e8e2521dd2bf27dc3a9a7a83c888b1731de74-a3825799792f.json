@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1221,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2020/dgtr-2nd-20extension-20of-20time-20for-20filing-20questionnaire-20responses123-def56bba-3fbd5af0c963.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. NO. 6/38/2020-DGTR (Case No. AD (0 1) -33/2020) Government of India Department of Commerce Ministry of Commerce & Industry Directorate General of Anti-Dumping & Trade Remedies [ADDRESS-1] k k k k Dated: 4\" December, 2020 To, All Interested parties Subject: Further Extension of time for filing questionnaire responses in Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating i",
+ "provenance": {
+  "bytes": 556019,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-2nd-20extension-20of-20time-20for-20filing-20questionnaire-20responses123-def56bba",
+  "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2024-08/2nd%20Extension%20of%20time%20for%20filing%20questionnaire%20responses123.pdf",
+  "path": "documents/official/official-law/2020/dgtr-2nd-20extension-20of-20time-20for-20filing-20questionnaire-20responses123-def56bba-3fbd5af0c963.pdf",
+  "publication_date": "2020-12-04",
+  "sha256": "3fbd5af0c9634a2887e4b0a54c9e8e2521dd2bf27dc3a9a7a83c888b1731de74",
+  "title": "3 Further Extension of time to file Questionnaire response Download (542.99 KB) 04/12/2020 04/11/2020 3 Further Extension of time to file Questionnaire response Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (542.99 KB) 2nd%20Extension%20of%20time%20for%20filing%20questionnaire%20responses123.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2024-08/2nd%20Extension%20of%20time%20for%20filing%20questionnaire%20responses123.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR procedural extension notice (not a duty-imposition notification): 3 Further Extension of time to file Questionnaire response Download (542.99 KB) 04/12/2020 04/11/2020 3 Further Extension of time to file Questionnaire response Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (542.99 KB) 2nd%20Extension%20of%20time%20for%20filing%20questionnaire%20responses123.pdf. Published 2020-12-04. 1 of 1 page(s) carry searchable text (1,221 characters)."
+}

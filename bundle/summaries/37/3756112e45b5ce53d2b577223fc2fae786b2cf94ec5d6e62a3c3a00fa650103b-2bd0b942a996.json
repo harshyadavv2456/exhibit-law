@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9866,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/circular-3-2026-swf-notification-3756112e45b5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No.370142/46/2025-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (TPL Division) ****** Circular No. 03 of 2026 New Delhi , 30th March, 2026 Sub: Notification of Sovereign Wealth Fund under Schedule V [Table: SI. No. 7.Note S(a)(ii)(G)] of the Income-tax Act, 2025-reg. Schedule V [Table: SI. No. 7] of the Income-tax Act, 2025 (hereinafter referred ",
+ "provenance": {
+  "bytes": 1947697,
+  "collection_permission": "public_official_document",
+  "document_id": "circular-3-2026-swf-notification",
+  "document_type": "Circular",
+  "effective_date": "2026-04-01",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/circular-3-2026-pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Circular specifying application process for notification of Sovereign Wealth Fund under Schedule V of Income-tax Act, 2025. Effective 01.04.2026.",
+  "path": "documents/official/income-tax/2026/circular-3-2026-swf-notification-3756112e45b5.pdf",
+  "publication_date": "2026-03-30",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "3756112e45b5ce53d2b577223fc2fae786b2cf94ec5d6e62a3c3a00fa650103b",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 03/2026 — Notification of Sovereign Wealth Fund under Schedule V of Income-tax Act, 2025",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/circular-3-2026-pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 03/2026 — Notification of Sovereign Wealth Fund under Schedule V of Income-tax Act, 2025. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2026-03-30, effective 2026-04-01. 6 of 6 page(s) carry searchable text (9,866 characters)."
+}

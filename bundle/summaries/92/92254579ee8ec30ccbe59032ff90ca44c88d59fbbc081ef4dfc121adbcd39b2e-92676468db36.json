@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7265,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-93-94-95-96-d1e99f4d-92254579ee8e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 93/94/95/96 (Earlier Form No. 49A/49AA) Page 1 of 5 Form Nos. 93/94/95/96: Forms for PAN Allotment Form No. Applicant Type Reference Rule/Section 93 Individual (Being Citizen of India) Rule 158, Sec. 262 94 Non-Individual Indian Entities Rule 158, Sec. 262 95 Individual (Not being a Citizen of India) Rule 158, Sec. 262 96 Non-Individual Foreign Entities Rule 158, Sec. 262 Purpose: PAN all",
+ "provenance": {
+  "bytes": 499961,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-93-94-95-96-d1e99f4d",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-93-94-95-96",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-93-94-95-96-d1e99f4d-92254579ee8e.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "92254579ee8ec30ccbe59032ff90ca44c88d59fbbc081ef4dfc121adbcd39b2e",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "93 49A Application for Allotment of Permanent Account Number click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-93-94-95-96"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 93 49A Application for Allotment of Permanent Account Number click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (7,265 characters). Historical reference copy: not the law in force after its consolidation date."
+}

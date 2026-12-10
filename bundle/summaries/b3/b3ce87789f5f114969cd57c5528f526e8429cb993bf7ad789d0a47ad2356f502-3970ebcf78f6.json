@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3283,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-268786-goods-and-services-tax-appellate-tribunal-recruitment-salary-b3ce87789f5f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "8653 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 24 दिसम् बर, 2025 सा.का.जन. 918(अ).— संजिधान क े अनुच्छेि 390 क े परंतुक द्वारा प्रित्त िजियों का प्रयोग करते हुए, राष्ट्रपज",
+ "provenance": {
+  "bytes": 553763,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-24122025-268786",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/268786.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-24122025-268786, issued 24-Dec-2025. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2025/egazette-268786-goods-and-services-tax-appellate-tribunal-recruitment-salary-b3ce87789f5f.pdf",
+  "publication_date": "24-Dec-2025",
+  "publisher": "Not Applicable, Government of India (Gazette of India)",
+  "sha256": "b3ce87789f5f114969cd57c5528f526e8429cb993bf7ad789d0a47ad2356f502",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Goods and Services Tax Appellate Tribunal Recruitment Salary and other Terms and Conditions of Service of Group C Employees Rules 2024",
+  "url": "https://egazette.gov.in/WriteReadData/2025/268786.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Goods and Services Tax Appellate Tribunal Recruitment Salary and other Terms and Conditions of Service of Group C Employees Rules 2024. Issued by Not Applicable, Government of India (Gazette of India). Published 24-Dec-2025. 2 of 2 page(s) carry searchable text (3,283 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2893,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-53-faqs-8c6d93e1-424469825b21.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 53 – Frequently Asked Questions Form of application under section 170 of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 3CEEA Name of form as per I.T. Rules, 2026 53 Corresponding section of I.T. Act, 1961 92CE Corresponding section of I.T. Act, 2025 170 Corresponding Rule of I.T. Rules, 1962 10RB Corresponding Rule of I.T. Rules, 2026 118 1. What is Form 53 ? Ans: Taxpayers im",
+ "provenance": {
+  "bytes": 359845,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-53-faqs-8c6d93e1",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-53-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-53-faqs-8c6d93e1-424469825b21.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "424469825b217ff05c0bff9584a5e41da2fae89ba8ee7489151209e912424ade",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "53 3CEEA Form for filing particulars of past years for calculating relief in tax payable under section 206(1) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-53-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 53 3CEEA Form for filing particulars of past years for calculating relief in tax payable under section 206(1) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,893 characters). Historical reference copy: not the law in force after its consolidation date."
+}

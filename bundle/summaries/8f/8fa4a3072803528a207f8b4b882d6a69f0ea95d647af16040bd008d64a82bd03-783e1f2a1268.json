@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 505045,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 286,
+  "pages_with_text": 286,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/model-all-india-gst-audit-manual-8fa4a3072803.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "i Model All India GST Audit Manual 2023 Prepared by The Committee of Officers on GST Audits",
+ "provenance": {
+  "bytes": 5636299,
+  "collection_permission": "public_official_document",
+  "document_id": "model-all-india-gst-audit-manual",
+  "document_type": "GST manual (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-03/model-all-india-gst-audit-manual_final.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/model-all-india-gst-audit-manual-8fa4a3072803.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "8fa4a3072803528a207f8b4b882d6a69f0ea95d647af16040bd008d64a82bd03",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "Model All India GST Audit Manual",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-03/model-all-india-gst-audit-manual_final.pdf"
+ },
+ "schema": 1,
+ "summary": "GST manual (official): Model All India GST Audit Manual. Issued by GST Council Secretariat / CBIC. 286 of 286 page(s) carry searchable text (505,045 characters). Historical reference copy: not the law in force after its consolidation date."
+}

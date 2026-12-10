@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5525,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग 2, खंड 3, उऩखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्राऱय (राजस्ि विभाग) क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अधधसूचना सं 19/2022 - क ें द्रीय कर नई ददल्ऱी, तारीख 28 ससतंबर,2022 सा.का.नि.........(अ).- क ें द्रीय सरकार, क ें द्रीय माऱ और सेवा कर अधिनियम, 2017 (2017 का 12) की िारा 164 द्वारा प्रदत्त शक्तियों का प्रयोग करिे हुए, पररषद की ससफ़ाररशों पर, क ें द्",
+ "provenance": {
+  "bytes": 216803,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-d37c366d46dde037",
+  "document_type": "notification",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-19-2022-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/20c932fc37f4/d37c366d46dde037_19_2022-_2017_2022.pdf",
+  "sha256": "d37c366d46dde03732ebbbc28b713e065cb91693f23b9ddeacda43e200b10ab1",
+  "title": "19/2022- केन्द्रीय कर – सीजीएसटी नियम, 2017 में संशोधन (दूसरा संशोधन, 2022) करने के लिए ।",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-19-2022-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: 19/2022- केन्द्रीय कर – सीजीएसटी नियम, 2017 में संशोधन (दूसरा संशोधन, 2022) करने के लिए ।. 4 of 4 page(s) carry searchable text (5,525 characters)."
+}

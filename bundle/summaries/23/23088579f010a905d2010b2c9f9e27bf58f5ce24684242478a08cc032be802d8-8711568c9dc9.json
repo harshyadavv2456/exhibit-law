@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5686,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 98/17/2019-जीएसटी Page 1 of 4 फा. सं. सीबीईसी - 20/16/04/2018 - जीएसटी भारत सरकार वित्त मत्ांलय राजस्ि विभाग कें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड जीएसटी पॉललसी विंग **** नई दिल्ली, दिनांक 23 अप्रैल 2019 सेिा में, प्रधान मुख्य आयुक्त/मुख्य आयुक्त/प्रधान आयुक्त/क ें द्रीय कर के आयुक्त (सभी) प्रमुख महाननिेशक/महाननिेशक (सभी) महोिया/महोिय, विषय: जीएसटी के तहत इनपुट टैक्स क्रेडिट के उ",
+ "provenance": {
+  "bytes": 140827,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-23088579f010a905",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-98-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/3b3d8a772131/23088579f010a905_166_KB.pdf",
+  "sha256": "23088579f010a905d2010b2c9f9e27bf58f5ce24684242478a08cc032be802d8",
+  "title": "देखें (166 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-98-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (166 KB). 4 of 4 page(s) carry searchable text (5,686 characters)."
+}

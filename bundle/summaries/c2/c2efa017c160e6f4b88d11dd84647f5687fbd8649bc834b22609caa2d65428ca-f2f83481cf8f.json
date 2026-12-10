@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3505,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2011/indiabudget-finance-bill-2011-chapter-i-preliminary-c2efa017c160.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 2. (1) Subject to the provisions of sub-sections (2) and (3), for the assessment year commencing on the 1st day of April, 2011, income-tax shall be charged at the rates specified in Part I of the First Schedule and such tax shall be increased by a surcharge, for purposes of the Union, calculated in each case in the manner provided therein. (2) In the cases to which Paragraph A of Part I of the F",
+ "provenance": {
+  "bytes": 401404,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.indiabudget.gov.in (reviewed 2026-12-10)",
+  "document_id": "indiabudget-finance-bill-2011-chapter-i-preliminary",
+  "document_type": "Finance Bill as introduced — Chapter I component; Bill No. 8 of 2011, not an enacted Act text",
+  "final_url": "https://www.indiabudget.gov.in/budget2011-2012/ub2011-12/fb/bill1.pdf",
+  "path": "documents/official/official-law/2011/indiabudget-finance-bill-2011-chapter-i-preliminary-c2efa017c160.pdf",
+  "publication_date": "2011-02-28",
+  "sha256": "c2efa017c160e6f4b88d11dd84647f5687fbd8649bc834b22609caa2d65428ca",
+  "title": "Finance Bill, 2011 — Chapter I (Preliminary), Bill No. 8 of 2011, as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2011-2012/ub2011-12/fb/bill1.pdf"
+ },
+ "schema": 1,
+ "summary": "Finance Bill as introduced — Chapter I component; Bill No. 8 of 2011, not an enacted Act text: Finance Bill, 2011 — Chapter I (Preliminary), Bill No. 8 of 2011, as introduced in Lok Sabha. Published 2011-02-28. 1 of 1 page(s) carry searchable text (3,505 characters)."
+}

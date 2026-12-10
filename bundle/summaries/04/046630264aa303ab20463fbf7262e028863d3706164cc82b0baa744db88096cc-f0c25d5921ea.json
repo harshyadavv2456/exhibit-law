@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3581,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-27-faqs-20758038-046630264aa3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 27 – Frequently Asked Questions (FAQs) Details of Amount Attributed to Capital Asset Remaining with the Specified Entity (See Rule 50 of the Income-tax Rules) 1. What is Form No. 27? Form No. 27 is a form prescribed under Rule 50 of the Income-tax Rules to be furnished by a specified entity for reporting the amount attributed to capital assets remaining with the specified entity, in cases",
+ "provenance": {
+  "bytes": 267594,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-27-faqs-20758038",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-27-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-27-faqs-20758038-046630264aa3.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "046630264aa303ab20463fbf7262e028863d3706164cc82b0baa744db88096cc",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "27 5C Details of amount attributed to capital asset remaining with the specified entity click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-27-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 27 5C Details of amount attributed to capital asset remaining with the specified entity click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,581 characters). Historical reference copy: not the law in force after its consolidation date."
+}

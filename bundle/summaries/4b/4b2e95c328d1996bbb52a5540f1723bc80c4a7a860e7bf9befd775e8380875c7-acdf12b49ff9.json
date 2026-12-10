@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9340,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-06-26",
+  "kind": "Circular",
+  "note": "issued 2024-06-26",
+  "number": "214/08/2024-GST",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-214-08-2024-4b2e95c328d1.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 7 Circular No.-214/8/2024-GST F.No. CBIC-20001/4/2024-GST Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs GST Policy Wing ***** North Block, New Delhi Dated the 26th June, 2024 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ ",
+ "provenance": {
+  "bytes": 192703,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-214-08-2024",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-214-08-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2024/cgst-circular-214-08-2024-4b2e95c328d1.pdf",
+  "publication_date": "2024-06-26",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "4b2e95c328d1996bbb52a5540f1723bc80c4a7a860e7bf9befd775e8380875c7",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 214/08/2024-GST dated 2024-06-26 — Clarification on the requirement of reversal of input tax credit in respect of the portion of the premium for life insurance policies which is not included in taxable value",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-214-08-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 214/08/2024-GST dated 2024-06-26 — Clarification on the requirement of reversal of input tax credit in respect of the portion of the premium for life insurance policies which is not included in taxable value. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2024-06-26. 7 of 7 page(s) carry searchable text (9,340 characters). Registered as Circular 214/08/2024-GST dated 2024-06-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

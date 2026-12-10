@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9625,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Circular No. 183/15/2022-GST F. No. CBIC-20001/2/2022 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, Dated the 27th December, 2022 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All)/ The Principal Directors General/ Direc",
+ "provenance": {
+  "bytes": 182768,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-3a01e14d8fc2218d",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-183.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/020193a6939a/3a01e14d8fc2218d_circular-183.pdf",
+  "sha256": "3a01e14d8fc2218de660c5b57955121206c14fc82506a3dbcba708cf568d80a0",
+  "title": "circular-183",
+  "url": "https://cbic-gst.gov.in/pdf/circular-183.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: circular-183. 5 of 5 page(s) carry searchable text (9,625 characters)."
+}

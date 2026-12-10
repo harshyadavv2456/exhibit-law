@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4079,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular3-2015-7fba69a1-b49061a8fa85.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India | Circular No. 3/2015 Ministry of Finance Department of Revenue Central Board of Direct Taxes North Block, New Delhi Dated the 12th of February, 2015 Subject: - | Clarification regarding 'Amounts not deductible' under sub-clause (i) of clause (a) of section 40 of Income-tax Act, 1961 ('Act') -regarding. the head \"Profits or gains of business or profession\", any interest, royalt",
+ "provenance": {
+  "bytes": 1519577,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular3-2015-7fba69a1",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular3_2015.pdf/d18cb403-3521-c570-14f4-b7d950dc2aa8",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular3-2015-7fba69a1-b49061a8fa85.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b49061a8fa854c74a547b98dc97074155fd8b6dbad053ddc5ed11e8db9abec74",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular3_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular3_2015.pdf/d18cb403-3521-c570-14f4-b7d950dc2aa8"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular3_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (4,079 characters). Historical reference copy: not the law in force after its consolidation date."
+}

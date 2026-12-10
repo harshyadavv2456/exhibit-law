@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1345,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-10-26",
+  "kind": "Notification",
+  "note": "issued 2018-10-26",
+  "number": "59/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-59-central-tax-english-2018-8f8c106e-67b8b97e5ebd.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs Notification No. 59/2018 – Central Tax New Delhi, the 26th October, 2018 G.S.R… (E). - In pursuance of section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017) and sub -rule (3) of rul",
+ "provenance": {
+  "bytes": 208910,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-59-central-tax-english-2018-8f8c106e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-59-central-tax-english-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-59-central-tax-english-2018-8f8c106e-67b8b97e5ebd.pdf",
+  "publication_date": "2018-10-26",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "67b8b97e5ebdb394684fb1a1903aec97edcd8727d80b8e633f364e04f6b0876c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "59/2018-Central Tax ,dt. 26-10-2018 View (205 KB) देखें (553 KB) Seeks to extends the time limit for furnishing the declaration in FORM GST ITC-04 for the period from July, 2017 to September, 2018 till 31st December, 2018",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-59-central-tax-english-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 59/2018-Central Tax ,dt. 26-10-2018 View (205 KB) देखें (553 KB) Seeks to extends the time limit for furnishing the declaration in FORM GST ITC-04 for the period from July, 2017 to September, 2018 till 31st December, 2018. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-10-26. 1 of 1 page(s) carry searchable text (1,345 characters). Registered as Notification 59/2018-Central Tax dated 2018-10-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14983,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faqs-tcs-e1039db0a883.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "(Updated as on 30.11.2018 ) LAW COMMITTEE GST COUNCIL MIN 28TH SEPTEMBER, 2018",
+ "provenance": {
+  "bytes": 382071,
+  "collection_permission": "public_official_document",
+  "document_id": "faqs-tcs",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs_tcs.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faqs-tcs-e1039db0a883.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "e1039db0a883982f3e55954be1fbd54a566a024ea1af3a6d6bfcdc7e60b791b2",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST FAQs — Frequently Asked Questions on TCS.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs_tcs.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST FAQs — Frequently Asked Questions on TCS.. Issued by GST Council Secretariat / CBIC. 12 of 12 page(s) carry searchable text (14,983 characters). Historical reference copy: not the law in force after its consolidation date."
+}

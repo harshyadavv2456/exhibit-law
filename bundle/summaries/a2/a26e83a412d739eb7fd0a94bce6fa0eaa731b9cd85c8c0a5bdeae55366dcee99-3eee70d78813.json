@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1285,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular312016-64b60abd-a26e83a412d7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.31 of 2016 F.No.142/8/2016-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes *** New Delhi, dated 30th August, 2016 In continuation to Circular No. 19 of 2016 dated 25 th May, 2016 , the Commissioner of Income -tax, Centralized Processing Centre , Bengaluru, headquartered at Bengaluru, Karnataka shall exercise the concurrent p owers and fun",
+ "provenance": {
+  "bytes": 62535,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular312016-64b60abd",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular312016.pdf/ba64ad1a-7be5-770a-689f-425f4b9881b2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular312016-64b60abd-a26e83a412d7.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "a26e83a412d739eb7fd0a94bce6fa0eaa731b9cd85c8c0a5bdeae55366dcee99",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular312016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular312016.pdf/ba64ad1a-7be5-770a-689f-425f4b9881b2"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular312016.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,285 characters). Historical reference copy: not the law in force after its consolidation date."
+}

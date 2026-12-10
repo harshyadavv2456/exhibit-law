@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6847,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-24-faqs-43920771-6355d656be35.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 24 – Frequently Asked Questions (FAQs) Form of Audit Report under Section 59(4) of the Income-tax Act, 2025. Name of Form as per I.T.Rules, 1962 Form 3CE Name of Form as per I.T.Rules, 2026 Form No. 24 Corresponding Section of I.T.Act, 1961 44DA Corresponding section of I.T.Act, 2025 59 Corresponding Rule of I.T.Rules, 1962 Rule 6GA Corresponding Rules of I.T.Rules, 2026 Rule 43 1. What i",
+ "provenance": {
+  "bytes": 183726,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-24-faqs-43920771",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-24-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-24-faqs-43920771-6355d656be35.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6355d656be35c3000c9ea6584d7865b4a9745493c33809a59516c392af32a953",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "24 3CE Audit Report under section 59 for computation of royalty and fee for technical services in the case of nonresident (not being a company) or a foreign company click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-24-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 24 3CE Audit Report under section 59 for computation of royalty and fee for technical services in the case of nonresident (not being a company) or a foreign company click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (6,847 characters). Historical reference copy: not the law in force after its consolidation date."
+}

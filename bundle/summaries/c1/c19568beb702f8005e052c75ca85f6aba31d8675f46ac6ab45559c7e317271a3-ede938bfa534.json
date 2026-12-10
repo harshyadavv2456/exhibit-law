@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2282,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/incometax-circular-5-2018-6eaeb83a-c19568beb702.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 5/2018 F. No. 370149/155/2018-TPL Government of India Ministry of Finance Department of Revenue (Central Board of Direct Taxes) New Delhi, Dated 16th August, 2018 Clarification on the immunity provided u/s 270AA of the Income-tax Act, 1961 Section 270AA of the Income -tax Act, 1961 (the Act) inter alia provides that w.e.f. 1st April, 2017, the Assessing Officer, on an application made",
+ "provenance": {
+  "bytes": 9759,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-5-2018-6eaeb83a",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-5-2018.pdf/944d178a-ca3c-34f7-89ae-5342e4132f8a",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2018/incometax-circular-5-2018-6eaeb83a-c19568beb702.pdf",
+  "publication_date": "2018",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "c19568beb702f8005e052c75ca85f6aba31d8675f46ac6ab45559c7e317271a3",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular-5-2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-5-2018.pdf/944d178a-ca3c-34f7-89ae-5342e4132f8a"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular-5-2018.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2018. 1 of 1 page(s) carry searchable text (2,282 characters). Historical reference copy: not the law in force after its consolidation date."
+}

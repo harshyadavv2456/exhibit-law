@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 276651,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 92,
+  "pages_with_text": 92,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/undated/egazette-finance-act-2017-no-7-of-2017-3c0c3924710e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "THE FINANCE ACT, 2017 NO. 7 OF 2017 [31st March, 2017.] A n Act to give effect to the financial proposals of the Central Government for the financial year 2017-2018. BE it enacted by Parliament in the Sixty-eighth Year of the Republic of India as follows:— CHAPTER I PRELIMINARY 1. (1) This Act may be called the Finance Act, 2017. (2) Save as otherwise provided in this Act, sections 2 to 88 shall c",
+ "provenance": {
+  "bytes": 1404142,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-finance-act-2017-no-7-of-2017",
+  "document_type": "enacted Act (Gazette of India Extraordinary, Part II Section 1)",
+  "final_url": "https://egazette.gov.in/WriteReadData/2017/175141.pdf",
+  "path": "documents/official/income-tax/undated/egazette-finance-act-2017-no-7-of-2017-3c0c3924710e.pdf",
+  "sha256": "3c0c3924710ea600bcd07109a3d759427c2fd16c273d90b8f1c63abacca3be20",
+  "title": "The Finance Act, 2017 (No. 7 of 2017) — enacted, Gazette of India Extraordinary",
+  "url": "https://egazette.gov.in/WriteReadData/2017/175141.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Act (Gazette of India Extraordinary, Part II Section 1): The Finance Act, 2017 (No. 7 of 2017) — enacted, Gazette of India Extraordinary. 92 of 92 page(s) carry searchable text (276,651 characters)."
+}

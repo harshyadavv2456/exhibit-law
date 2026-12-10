@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3033,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-107-faqs-a0d5e788-b5fc1707738e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 107 – Frequently Asked Questions Form for passing of order for grant of registration under section 332 or approval under section 354 or rejection of application or cancellation of registration or approval granted Name of form as per I.T. Rules, 1962 Form 10AD Name of form as per I.T. Rules, 2026 Form No. 107 Corresponding section of I.T. Act, 1961 Section 12AB 80G(5)(vi) Corresponding sec",
+ "provenance": {
+  "bytes": 160479,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-107-faqs-a0d5e788",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-107-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-107-faqs-a0d5e788-b5fc1707738e.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b5fc1707738ea12dadc6e9474ee789fa20e894af2d196c07a97e5e0dd9ec04f3",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "107 10AD Order for grant of registration under section 332 or approval under section 354 or rejection of application or cancellation of registration or approval granted click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-107-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 107 10AD Order for grant of registration under section 332 or approval under section 354 or rejection of application or cancellation of registration or approval granted click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,033 characters). Historical reference copy: not the law in force after its consolidation date."
+}

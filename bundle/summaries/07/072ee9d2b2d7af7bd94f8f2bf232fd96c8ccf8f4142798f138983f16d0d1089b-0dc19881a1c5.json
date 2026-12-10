@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12273,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2021/cbic-guidelines-rule-86a-2569f51a-072ee9d2b2d7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "cBEC-20/r610s/2021-GSr / Government of India I ISSL o t lr rl >o'>tMinistry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing To, Madam/Sir, Subject: Guidelines for disallowing debit of electronic credit ledger under Rule 86A of the CGST Rules, 2017 -Reg. Rule 86,4 of the Central Goods and Services Tax Rules, 2017 (hereinafter retbrred to as \"the Rules\") ",
+ "provenance": {
+  "bytes": 1999824,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-guidelines-rule-86a-2569f51a",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/guidelines-rule-86A.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-guidelines-rule-86a-2569f51a-072ee9d2b2d7.pdf",
+  "publication_date": "2021-05-16",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "072ee9d2b2d7af7bd94f8f2bf232fd96c8ccf8f4142798f138983f16d0d1089b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "20/16/05/2021 - GST View (2000 KB) 02-11-2021 Guidelines for disallowing debit of electronic credit ledger under Rule 86A of the CGST Rules, 2017-Reg.",
+  "url": "https://cbic-gst.gov.in/pdf/guidelines-rule-86A.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 20/16/05/2021 - GST View (2000 KB) 02-11-2021 Guidelines for disallowing debit of electronic credit ledger under Rule 86A of the CGST Rules, 2017-Reg.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-05-16. 5 of 5 page(s) carry searchable text (12,273 characters). Historical reference copy: not the law in force after its consolidation date."
+}

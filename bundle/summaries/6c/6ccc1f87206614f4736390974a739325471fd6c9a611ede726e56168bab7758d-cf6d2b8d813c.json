@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 28984,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular13-2015-e7ab86a1-6ccc1f872066.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 13 Circular No. 13 of 2015 F. No. 142/18/2015-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (TPL Division) *** Dated 6th of July, 2015 Clarifications on Tax Compliance for Undisclosed Foreign Income and Assets The Black Money (Undisclosed Foreign Incom e and Assets) and Imposition of Tax Act, 2015 (hereinafter referred to as ‘the Act’) ha",
+ "provenance": {
+  "bytes": 245670,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular13-2015-e7ab86a1",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular13_2015.pdf/1096913c-f1b8-0ae6-f0f5-75a9ebe2eeb2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular13-2015-e7ab86a1-6ccc1f872066.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6ccc1f87206614f4736390974a739325471fd6c9a611ede726e56168bab7758d",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular13_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular13_2015.pdf/1096913c-f1b8-0ae6-f0f5-75a9ebe2eeb2"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular13_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 13 of 13 page(s) carry searchable text (28,984 characters). Historical reference copy: not the law in force after its consolidation date."
+}

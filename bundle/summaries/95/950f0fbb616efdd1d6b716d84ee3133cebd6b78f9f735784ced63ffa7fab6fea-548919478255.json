@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6248,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-advisory-sez-import-33ac767d-950f0fbb616e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "कार्ाालर्, अपर महानिदेशक (प्रणाली), पनिमी क्षेत्र इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन सीमाशुल्क भवन, बैलार्ड एस्टेट, मुुंबई-400001 [ADDRESS-1] द ू रभाष- [PHONE-1], फ ै क्स- 022-220825148 Phone: [PHONE-1], Fax: [PHONE-2],Email: systems.wzumumbai@gov.in Date:30.04.2026 Advisory No. 05/SYS/WZU/2026 Subject: Automation of Imports for Special Economic Zone (SE",
+ "provenance": {
+  "bytes": 628225,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-sez-import-33ac767d",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Advisory%20SEZ%20Import.pdf",
+  "path": "documents/official/official-law/2026/cbic-advisory-sez-import-33ac767d-950f0fbb616e.pdf",
+  "publication_date": "2026-04-30",
+  "sha256": "950f0fbb616efdd1d6b716d84ee3133cebd6b78f9f735784ced63ffa7fab6fea",
+  "title": "7 05/SYS/WZU/2026 30.04.2026 2026 Automation of Imports for Special Economic Zone (SEZ) through the courier mode. View",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Advisory SEZ Import.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 7 05/SYS/WZU/2026 30.04.2026 2026 Automation of Imports for Special Economic Zone (SEZ) through the courier mode. View. Published 2026-04-30. 5 of 5 page(s) carry searchable text (6,248 characters)."
+}

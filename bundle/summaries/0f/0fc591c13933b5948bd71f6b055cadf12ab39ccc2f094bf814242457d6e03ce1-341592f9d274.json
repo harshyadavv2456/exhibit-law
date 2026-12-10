@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1035,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/cbic-procedure-locate-e-payment-challan-032d98d5-0fc591c13933.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Procedure to locate e-payment challan under ICEGATE portal 1. Generate Challan with CTIN under www.cbic-gst.gov.in Once Challan with CTIN creation is confirmed, DON'T MAKE PAYEMNT there. Instead, 2. Open a New Window www.icegate.gov.in 3. Under ICEGATE PORTAL > HOME PAGE > SERVICES > e-PAYMENT > ACES-GST Payment (2nd menu) > 4. Under ECL Customs DUTY page > select ENQUIRY or HOME > 5. Under Centra",
+ "provenance": {
+  "bytes": 266952,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-procedure-locate-e-payment-challan-032d98d5",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/procedure-locate-e-payment-challan.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2024/cbic-procedure-locate-e-payment-challan-032d98d5-0fc591c13933.pdf",
+  "publication_date": "2024",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "0fc591c13933b5948bd71f6b055cadf12ab39ccc2f094bf814242457d6e03ce1",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Latest Update - 6th February 2024 - alternate steps to locate e-Payment Challan under ICEGATE portal.",
+  "url": "https://cbic-gst.gov.in/pdf/procedure-locate-e-payment-challan.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Latest Update - 6th February 2024 - alternate steps to locate e-Payment Challan under ICEGATE portal.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2024. 1 of 1 page(s) carry searchable text (1,035 characters). Historical reference copy: not the law in force after its consolidation date."
+}

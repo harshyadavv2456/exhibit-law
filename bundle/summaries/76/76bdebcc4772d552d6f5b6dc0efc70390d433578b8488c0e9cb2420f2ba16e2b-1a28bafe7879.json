@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 843,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-order9-cgst-e0da8000-76bdebcc4772.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 349/58/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs *** New Delhi, the 15th November, 2017 Order No. 9/2017-GST Subject: Extension of time limit for submitting the declaration in FORM GST TRAN-1 under rule 117 of the Central Goods and Service Tax Rules, 2017 In exercise of the powers conferred by rule 117 of the Central Goods and",
+ "provenance": {
+  "bytes": 6174,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-order9-cgst-e0da8000",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/order9-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-order9-cgst-e0da8000-76bdebcc4772.pdf",
+  "publication_date": "2017-11-15",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "76bdebcc4772d552d6f5b6dc0efc70390d433578b8488c0e9cb2420f2ba16e2b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Order-09/2017-GST View (7 KB) 15-11-2017 Seeks to extend the due date for submitting FORM GST TRAN-1",
+  "url": "https://cbic-gst.gov.in/pdf/order9-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Order-09/2017-GST View (7 KB) 15-11-2017 Seeks to extend the due date for submitting FORM GST TRAN-1. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-15. 1 of 1 page(s) carry searchable text (843 characters). Historical reference copy: not the law in force after its consolidation date."
+}

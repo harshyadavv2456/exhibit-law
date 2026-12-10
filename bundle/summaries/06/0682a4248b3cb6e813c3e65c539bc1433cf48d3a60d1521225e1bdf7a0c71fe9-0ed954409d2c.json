@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3491,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "74703085()4007/2003-17 REGISTERED NO. DL-(N)04/0007/2003—17 The Gazette of Hudia EXTRAORDINARY PART II — Section 1 PUBLISHED BY AUTHORITY Fio 261 | 7 17 99 (z[) No.261 NEW DELHI, SATURDAY, JULY 8, 2017/ASHADHA 17, 1939 (SAKA) Separate paging is given to this Part in order that it may be filed as a separate compilation. MINISTRY OF LAW AND JUSTICE (Legislative Department) New Delhi, the 8th July, 2",
+ "provenance": {
+  "bytes": 1166406,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-0682a4248b3cb6e8",
+  "document_type": "ordinance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ordinance/08072017-Ordinance-CGST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/a47added2317/0682a4248b3cb6e8_CGST.pdf",
+  "sha256": "0682a4248b3cb6e813c3e65c539bc1433cf48d3a60d1521225e1bdf7a0c71fe9",
+  "title": "CGST",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ordinance/08072017-Ordinance-CGST.pdf"
+ },
+ "schema": 1,
+ "summary": "Ordinance: CGST. 3 of 3 page(s) carry searchable text (3,491 characters)."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 15739,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 59/33 /2018 - GST Page 1 of 6 F. No . 349 / 21/2016 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 4 th September , 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All)/The Principal Directors General/ Directors Gen",
+ "provenance": {
+  "bytes": 155104,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-c5e079ad8b4d4219",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_59-33_Refund_Circular.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d82c16678590/c5e079ad8b4d4219_Circular_59-33_Refund_Circular.pdf",
+  "sha256": "c5e079ad8b4d4219316e00ab72ffc7c64e1a778ee8636145310c39693d725eb7",
+  "title": "Circular_59-33_Refund_Circular",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_59-33_Refund_Circular.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_59-33_Refund_Circular. 6 of 6 page(s) carry searchable text (15,739 characters)."
+}

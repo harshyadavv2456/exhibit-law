@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2022/cgst-circular-169-01-2022-9c636582ae7b.pdf",
+   "target_date": "2018-02-09",
+   "target_number": "31/05/2018-GST",
+   "target_path": "documents/official/gst/circulars/2018/cgst-circular-31-05-2018-2454c1507d99.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8377,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-02-09",
+  "kind": "Circular",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "31/05/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-31-05-2018-2454c1507d99.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 4 Circular No . 31 / 05 /201 8 - GST F. No. 349/75/2017 - GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing *** New Delhi, 9 th February 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of C entral T ax / Commissioners of C entral T ax (Audit)/ Principal Director Gener",
+ "provenance": {
+  "bytes": 99063,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-31-05-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-31-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-31-05-2018-2454c1507d99.pdf",
+  "publication_date": "2018-02-09",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "2454c1507d99dfa55b02ddf30f0f2c1ae9fa75615f424eaf1860e6a389456e35",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 31/05/2018-GST dated 2018-02-09 — Proper officer under sections 73 and 74 of the Central Goods and Services Tax Act, 2017 and under the Integrated Goods and Services Tax Act, 2017.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-31-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 31/05/2018-GST dated 2018-02-09 — Proper officer under sections 73 and 74 of the Central Goods and Services Tax Act, 2017 and under the Integrated Goods and Services Tax Act, 2017.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-02-09. 4 of 4 page(s) carry searchable text (8,377 characters). Registered as Circular 31/05/2018-GST dated 2018-02-09; status: amended_by_later_instrument. Later instruments: cgst-circular-169-01-2022-9c636582ae7b.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

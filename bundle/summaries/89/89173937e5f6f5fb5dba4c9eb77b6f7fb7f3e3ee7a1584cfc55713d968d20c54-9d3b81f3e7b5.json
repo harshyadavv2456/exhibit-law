@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9198,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-08-22",
+  "kind": "Notification",
+  "note": "issued 2017-08-22",
+  "number": "20/2017-Union Territory Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-20-utgst-rate-english-8b6cd1ed-89173937e5f6.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 20/2017-Union Territory Tax (Rate) New Delhi, the 22nd August, 2017 G.S.R......(E).- In exercise of the powers conferred by sub-section (1) of section 7, sub- section (1) of section 8 and clause (iv) and clause (v) of secti",
+ "provenance": {
+  "bytes": 306240,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-20-utgst-rate-english-8b6cd1ed",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-20-UTGST-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-20-utgst-rate-english-8b6cd1ed-89173937e5f6.pdf",
+  "publication_date": "2017-08-22",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "89173937e5f6f5fb5dba4c9eb77b6f7fb7f3e3ee7a1584cfc55713d968d20c54",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax-rate.html",
+  "title": "20/2017-Union Territory Tax (Rate), dt. 22-08-2017 View (261 KB) देखें (316 KB) Seeks to amend notification No. 11/2017-UTT(R), to reduce UTGST rate on specified supplies of Works Contract Services, job work for textile & textile products, printing service of books, newspapers etc, admission to planetarium, and, also to provide option to GTA & transport of passengers by motorcab service providers to avail full ITC & discharge UTGST @ 6%.",
+  "url": "https://cbic-gst.gov.in/pdf/ut-tax/notfctn-20-UTGST-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 20/2017-Union Territory Tax (Rate), dt. 22-08-2017 View (261 KB) देखें (316 KB) Seeks to amend notification No. 11/2017-UTT(R), to reduce UTGST rate on specified supplies of Works Contract Services, job work for textile & textile products, printing service of books, newspapers etc, admission to planetarium, and, also to provide option to GTA & transport of passengers by motorcab service providers to avail full ITC & discharge UTGST @ 6%.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-08-22. 6 of 6 page(s) carry searchable text (9,198 characters). Registered as Notification 20/2017-Union Territory Tax (Rate) dated 2017-08-22; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

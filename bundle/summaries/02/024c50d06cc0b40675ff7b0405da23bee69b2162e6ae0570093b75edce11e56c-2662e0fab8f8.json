@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6291,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-88-2fd9ee7e-024c50d06cc0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 88 - Application for Information under Section 258(2)(a) Purpose: Form 88 is used to make a formal request for information under Section 258(2)(a) of the Income-tax Act, 2025. It enables public authorities and other competent authorities authorised under Rule 155 to obtain specific information relating to an assessee from the Income-tax Department for statutory, regulatory, investigative, enf",
+ "provenance": {
+  "bytes": 280158,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-88-2fd9ee7e",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-88",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-88-2fd9ee7e-024c50d06cc0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "024c50d06cc0b40675ff7b0405da23bee69b2162e6ae0570093b75edce11e56c",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "88 46 Application for information under section 258(2)(a) of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-88"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 88 46 Application for information under section 258(2)(a) of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (6,291 characters). Historical reference copy: not the law in force after its consolidation date."
+}

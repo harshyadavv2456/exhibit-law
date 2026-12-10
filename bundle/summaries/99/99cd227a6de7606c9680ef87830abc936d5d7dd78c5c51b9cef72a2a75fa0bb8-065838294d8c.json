@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 27443,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/undated/gstcouncil-faq-0-aba66469-99cd227a6de7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Ministry of Finance Frequently Asked Questions (FAQs) on the decisions of the 56th GST Council held in New Delhi Posted On: 03 SEP 2025 11:28PM by PIB Delhi 1. When will the changes in GST rates come into force? As per recommendations of the GST Council in its 56 meeting, the changes in GST rates on services and goods other than cigarettes, chewing tobacco products like zarda, unmanufactured tobac",
+ "provenance": {
+  "bytes": 244681,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host gstcouncil.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstcouncil-faq-0-aba66469",
+  "document_type": "GST Council FAQ (nonbinding explanatory guidance)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq_0.pdf",
+  "path": "documents/official/gst/undated/gstcouncil-faq-0-aba66469-99cd227a6de7.pdf",
+  "sha256": "99cd227a6de7606c9680ef87830abc936d5d7dd78c5c51b9cef72a2a75fa0bb8",
+  "title": "Frequently Asked Questions (FAQs) on the decisions of the 56th GST Council held in New Delhi",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq_0.pdf"
+ },
+ "schema": 1,
+ "summary": "GST Council FAQ (nonbinding explanatory guidance): Frequently Asked Questions (FAQs) on the decisions of the 56th GST Council held in New Delhi. 10 of 10 page(s) carry searchable text (27,443 characters)."
+}

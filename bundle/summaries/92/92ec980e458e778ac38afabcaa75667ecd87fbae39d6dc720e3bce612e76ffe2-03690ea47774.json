@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1344,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-15",
+  "kind": "Notification",
+  "note": "issued 2017-11-15",
+  "number": "59/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-59-central-tax-english-a1453ded-92ec980e458e.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) [Central Board of Excise and Customs] Notification No. 59/2017 – Central Tax New Delhi, the 15th November, 2017 G.S.R. (E): - In exercise of the powers conferred by sub -section (6) of section 39 read with section 168 of the Central Goods and",
+ "provenance": {
+  "bytes": 207994,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-59-central-tax-english-a1453ded",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-59-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-59-central-tax-english-a1453ded-92ec980e458e.pdf",
+  "publication_date": "2017-11-15",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "92ec980e458e778ac38afabcaa75667ecd87fbae39d6dc720e3bce612e76ffe2",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "59/2017-Central Tax ,dt. 15-11-2017 View (204 KB) देखें (79 KB) Seeks to extend the time limit for filing of FORM GSTR-4",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-59-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 59/2017-Central Tax ,dt. 15-11-2017 View (204 KB) देखें (79 KB) Seeks to extend the time limit for filing of FORM GSTR-4. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-15. 1 of 1 page(s) carry searchable text (1,344 characters). Registered as Notification 59/2017-Central Tax dated 2017-11-15; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

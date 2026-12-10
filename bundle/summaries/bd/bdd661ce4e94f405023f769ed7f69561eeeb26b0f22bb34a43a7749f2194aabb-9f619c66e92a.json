@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1632,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2024/dgtr-eqr-20extension-9ba767ee-bdd661ce4e94.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 7/15/2023 – DGTR (Case No. MTR03/2023) Government of India Ministry of Commerce & Industry Department of Commerce Directorate General of Trade Remedies ***** Dated: 06th May, 2024 To, All Interested Parties Subject: Extension of the timeline for filing the questionnaire response in the case of Mid-Term Review concerning imports of “Décor Paper” originating in or exported from China PR -reg.",
+ "provenance": {
+  "bytes": 132496,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-eqr-20extension-9ba767ee",
+  "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2024-08/EQR%20extension.pdf",
+  "path": "documents/official/official-law/2024/dgtr-eqr-20extension-9ba767ee-bdd661ce4e94.pdf",
+  "publication_date": "2024-05-06",
+  "sha256": "bdd661ce4e94f405023f769ed7f69561eeeb26b0f22bb34a43a7749f2194aabb",
+  "title": "17 Extension for filing questionnaire response Download (129.39 KB) 06/05/2024 03/04/2024 17 Extension for filing questionnaire response Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (129.39 KB) EQR%20extension.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2024-08/EQR%20extension.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR procedural extension notice (not a duty-imposition notification): 17 Extension for filing questionnaire response Download (129.39 KB) 06/05/2024 03/04/2024 17 Extension for filing questionnaire response Anti-Dumping Investigation concerning imports of \"Decor Paper\" originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (129.39 KB) EQR%20extension.pdf. Published 2024-05-06. 1 of 1 page(s) carry searchable text (1,632 characters)."
+}

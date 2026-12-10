@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1050,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/incometax-press-release-cbdt-notifies-protocol-amending-double-taxation-avoidance-agr-a619-3646311af46f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 7th May, 2018 PRESS RELEASE CBDT notifies the Protocol amending the Double Taxation Avoidance Agreement (DTAA) between India and Kuwait A Protocol to amend the existing Double Taxation Avoidance Agreement (DTAA) between India and Kuwait signed on 15.06.2006 for the avoidance of dou ble taxation a",
+ "provenance": {
+  "bytes": 29201,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-cbdt-notifies-protocol-amending-double-taxation-avoidance-agr-a619993f",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-notifies-Protocol-amending-Double-Taxation-Avoidance-Agreement-7-5-2018.pdf/39a5095a-5262-a7cf-a7bc-0280da17a71b",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2018/incometax-press-release-cbdt-notifies-protocol-amending-double-taxation-avoidance-agr-a619-3646311af46f.pdf",
+  "publication_date": "2018-05-07",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3646311af46fbb50cdf6835568c781700f291cf481a18fe94e47d13171f28127",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "Press-Release-CBDT-notifies-Protocol-amending-Double-Taxation-Avoidance-Agreement-7-5-2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-notifies-Protocol-amending-Double-Taxation-Avoidance-Agreement-7-5-2018.pdf/39a5095a-5262-a7cf-a7bc-0280da17a71b"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-Release-CBDT-notifies-Protocol-amending-Double-Taxation-Avoidance-Agreement-7-5-2018.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2018-05-07. 1 of 1 page(s) carry searchable text (1,050 characters). Historical reference copy: not the law in force after its consolidation date."
+}

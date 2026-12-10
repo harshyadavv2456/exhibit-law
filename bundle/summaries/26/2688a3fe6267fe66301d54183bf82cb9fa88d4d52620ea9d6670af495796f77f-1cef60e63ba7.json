@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2803,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-78-faqs-04c4e90e-2688a3fe6267.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 78 – Frequently Asked Questions Statement of income paid or credited by investment fund to be furnished to the investors under section 224 Name of form as per I.T. Rules, 1962 Form 64C Name of form as per I.T. Rules, 2026 Form 78 Corresponding section of I.T. Act, 1961 115UB Corresponding section of I.T. Act, 2025 224 Corresponding Rule of I.T. Rules, 1962 12CB Corresponding Rule of I.T. Rule",
+ "provenance": {
+  "bytes": 212505,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-78-faqs-04c4e90e",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-78-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-78-faqs-04c4e90e-2688a3fe6267.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "2688a3fe6267fe66301d54183bf82cb9fa88d4d52620ea9d6670af495796f77f",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "78 64C Statement of income distributed by an investment fund to be provided to the unit holder under section 224 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-78-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 78 64C Statement of income distributed by an investment fund to be provided to the unit holder under section 224 click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,803 characters). Historical reference copy: not the law in force after its consolidation date."
+}

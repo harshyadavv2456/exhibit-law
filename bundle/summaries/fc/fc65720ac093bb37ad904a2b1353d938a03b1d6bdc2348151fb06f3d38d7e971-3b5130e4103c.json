@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 25075,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/gst-compensation-to-states-act-2017-fc65720ac093.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Short title, extent and commencement. THE GOODS AND SERVICES TAX (COMPENSATION TO STATES) ACT, 2017 NO. 15 OF 2017 [12th April, 2017.] An Act to provide for compensation to the States for the loss of revenue arising on account of implementation of the goods and services tax in pursuance of the provisions of the Constitution (One Hundred and First Amendment) Act, 2016. BE it enacted by Parliament i",
+ "provenance": {
+  "bytes": 1056405,
+  "collection_permission": "public_official_document",
+  "document_id": "gst-compensation-to-states-act-2017",
+  "document_type": "Act",
+  "effective_date": "2017-07-01",
+  "final_url": "https://cbic-gst.gov.in/aces/Documents/compensation-cess-bill.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official Gazette-published original Act text. Preserve as enacted text and pair with subsequent amending Acts, commencement notices, and related notifications; not a current consolidated version.",
+  "path": "documents/official/gst/2017/gst-compensation-to-states-act-2017-fc65720ac093.pdf",
+  "publication_date": "2017-04-12",
+  "publisher": "Ministry of Law and Justice / Government of India",
+  "sha256": "fc65720ac093bb37ad904a2b1353d938a03b1d6bdc2348151fb06f3d38d7e971",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/compensation-cess-bill-e.html",
+  "title": "Goods and Services Tax (Compensation to States) Act, 2017 — original Gazette-published Act",
+  "url": "https://cbic-gst.gov.in/aces/Documents/compensation-cess-bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: Goods and Services Tax (Compensation to States) Act, 2017 — original Gazette-published Act. Issued by Ministry of Law and Justice / Government of India. Published 2017-04-12, effective 2017-07-01. 8 of 8 page(s) carry searchable text (25,075 characters). Historical reference copy: not the law in force after its consolidation date."
+}

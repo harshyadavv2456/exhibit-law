@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13311,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 147/03//2021-GST CBEC-20/23/03/2020-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 12th March, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/ Director Generals (All) Madam/Sir,",
+ "provenance": {
+  "bytes": 509042,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-c4f398382a58ed49",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_Refund_147.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/de303121941e/c4f398382a58ed49_Circular_Refund_147.pdf",
+  "sha256": "c4f398382a58ed49a28e0f83d6451adfc25713778b0b1b40c3afbac44e1767ae",
+  "title": "Circular_Refund_147",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_Refund_147.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_Refund_147. 5 of 5 page(s) carry searchable text (13,311 characters)."
+}

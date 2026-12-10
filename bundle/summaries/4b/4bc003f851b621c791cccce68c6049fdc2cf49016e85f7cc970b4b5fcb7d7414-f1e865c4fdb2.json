@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12557,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faqs-foodprocessin-4bc003f851b6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Directorate General of Taxpayer Services CENTRAL BOARD OF EXCISE & CUSTOMS www.cbec.gov.in SECTORAL SERIES Food Processing GST @CBEC_India @askGST_GoI cbecindia Follow us on:",
+ "provenance": {
+  "bytes": 1512541,
+  "collection_permission": "public_official_document",
+  "document_id": "faqs-foodprocessin",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs-foodprocessin.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faqs-foodprocessin-4bc003f851b6.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "4bc003f851b621c791cccce68c6049fdc2cf49016e85f7cc970b4b5fcb7d7414",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on Sectoral series Food Processing",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs-foodprocessin.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on Sectoral series Food Processing. Issued by GST Council Secretariat / CBIC. 6 of 6 page(s) carry searchable text (12,557 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 116859,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 46,
+  "pages_with_text": 46,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-ff-ncv-pet-film-29-09-2026-6d5ce859-230e883f40bc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CASE No. AD (OI) – 48/2025 To be published in Part-l Section I of the Gazette of India Extraordinary F. No. 6/55/2025-DGTR Government of India Ministry of Commerce & Industry Department of Commerce Directorate General of Trade Remedies [ADDRESS-1] Dated: 29.09.2026 FINAL FINDINGS CASE No. AD (OI) – 48/2025 Subject: Anti-dumping investigation concerning imports of “Polyethylene Terephthalate Film” ",
+ "provenance": {
+  "bytes": 700384,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-ff-ncv-pet-film-29-09-2026-6d5ce859",
+  "document_type": "DGTR final finding/recommendation (not itself a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-09/FF%20NCV%20PET%20Film%2029.09.2026.pdf",
+  "path": "documents/official/official-law/2026/dgtr-ff-ncv-pet-film-29-09-2026-6d5ce859-230e883f40bc.pdf",
+  "publication_date": "2026-09-29",
+  "sha256": "230e883f40bc48f9f24a073ccf29cd60e51b759b3398c36c425a3d53d3f96bb6",
+  "title": "29 Sep 2026 Anti-dumping investigation concerning imports of Polyethylene Terephthalate Film (PET Films) originating in or exported from Bangladesh, China PR, Taiwan, Thailand and United States of America. Final Findings Download FF NCV PET Film 29.09.2026.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-09/FF NCV PET Film 29.09.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR final finding/recommendation (not itself a duty-imposition notification): 29 Sep 2026 Anti-dumping investigation concerning imports of Polyethylene Terephthalate Film (PET Films) originating in or exported from Bangladesh, China PR, Taiwan, Thailand and United States of America. Final Findings Download FF NCV PET Film 29.09.2026.pdf. Published 2026-09-29. 46 of 46 page(s) carry searchable text (116,859 characters)."
+}

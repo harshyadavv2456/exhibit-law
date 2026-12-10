@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 209703,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 70,
+  "pages_with_text": 70,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-no-sebi-ho-mrd-3d21f48a-fb47cccb620a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MASTER CIRCULAR FOR DEPOSITORIES CIRCULAR NO.SEBI/HO/MRD/DP/CIR/P/2016/134, DATED 15-12-2016 Securities and Exchange Board of India (SEBI) has been issuing various circulars/directions from time to time. In order to enable the users to have an access to all the applicable circulars/directions at one place, Master Circular for Depositories has been prepared. This Master Circular is a compilation of",
+ "provenance": {
+  "bytes": 462993,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-sebi-ho-mrd-3d21f48a",
+  "document_type": "circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-NO-SEBI-HO-MRD-.pdf/5065ddce-3c08-4d17-cc17-7400bb1a6b96",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-no-sebi-ho-mrd-3d21f48a-fb47cccb620a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "fb47cccb620addde7bfca04a365c9b609648bb2d6c22b74471c40ce2c697813e",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR-NO-SEBI-HO-MRD-",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-NO-SEBI-HO-MRD-.pdf/5065ddce-3c08-4d17-cc17-7400bb1a6b96"
+ },
+ "schema": 1,
+ "summary": "Circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in): CIRCULAR-NO-SEBI-HO-MRD-. Issued by Income Tax Department / CBDT, Government of India. 70 of 70 page(s) carry searchable text (209,703 characters). Historical reference copy: not the law in force after its consolidation date."
+}

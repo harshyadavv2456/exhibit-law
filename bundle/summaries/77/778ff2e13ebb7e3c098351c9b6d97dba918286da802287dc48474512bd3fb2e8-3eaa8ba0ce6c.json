@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1587,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/finance-act-2023-corrigenda-778ff2e13ebb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "vlk/kkj.k EXTRAORDINARY Hkkx II — [k.M 1 PART II — Section 1 izkf/kdkj ls izdkf'kr PUBLISHED BY AUTHORITY lañ 10] ubZ fnYyh] cq/kokj] vizSy 12] 2023@pS= 22] 1945 ¼'kd½ No. 10] NEW DELHI, WEDNESDAY, APRIL 12, 2023/CHAITRA 22, 1945 (SAKA) bl Hkkx esa fHkUu i`\"B la[;k nh tkrh gS ftlls fd ;g vyx ladyu ds :i esa j[kk tk ldsA Separate paging is given to this Part in order that it may be filed as a separ",
+ "provenance": {
+  "bytes": 143181,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2023-corrigenda",
+  "document_type": "Corrigenda",
+  "final_url": "https://egazette.gov.in/WriteReadData/2023/245119.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Gazette corrigenda correcting typographical errors in Finance Act 2023.",
+  "path": "documents/official/income-tax/2023/finance-act-2023-corrigenda-778ff2e13ebb.pdf",
+  "publication_date": "2023-04-12",
+  "publisher": "Ministry of Law and Justice, Government of India",
+  "sha256": "778ff2e13ebb7e3c098351c9b6d97dba918286da802287dc48474512bd3fb2e8",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigenda to the Finance Act, 2023",
+  "url": "https://egazette.gov.in/WriteReadData/2023/245119.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigenda: Corrigenda to the Finance Act, 2023. Issued by Ministry of Law and Justice, Government of India. Published 2023-04-12. 1 of 1 page(s) carry searchable text (1,587 characters)."
+}

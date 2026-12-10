@@ -1,0 +1,60 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-70-central-tax-english-2018-48d8a49a-a131aa2b3e05.pdf",
+   "target_date": "2018-11-29",
+   "target_number": "62/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-62-central-tax-english-2018-e85ba443-5062c12ba3d5.pdf"
+  }
+ ],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-62-central-tax-english-2018-e85ba443-5062c12ba3d5.pdf",
+   "target_date": "2018-10-21",
+   "target_number": "55/2018",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2231,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-11-29",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "62/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-62-central-tax-english-2018-e85ba443-5062c12ba3d5.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 62/2018 – Central Tax New Delhi, the 29th November, 2018 G.S.R.....(E).– In exercise of the powers conferred by section 168 of the Central Goods and Services Tax Act, 2017 (12 of 20",
+ "provenance": {
+  "bytes": 75919,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-62-central-tax-english-2018-e85ba443",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-62-central-tax-english-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-62-central-tax-english-2018-e85ba443-5062c12ba3d5.pdf",
+  "publication_date": "2018-11-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "5062c12ba3d5f774f000853dc6ecf628886d551f753002f03607903b2dada33b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "62/2018-Central Tax ,dt. 29-11-2018 View (75 KB) देखें (172 KB) Seeks to extend the last date for filing of FORM GSTR-3B for taxpayers in Srikakulam district of Andhra Pradesh and 11 districts of Tamil Nadu.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-62-central-tax-english-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 62/2018-Central Tax ,dt. 29-11-2018 View (75 KB) देखें (172 KB) Seeks to extend the last date for filing of FORM GSTR-3B for taxpayers in Srikakulam district of Andhra Pradesh and 11 districts of Tamil Nadu.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-11-29. 1 of 1 page(s) carry searchable text (2,231 characters). Registered as Notification 62/2018-Central Tax dated 2018-11-29; status: amended_by_later_instrument. It amends 55/2018 of 2018-10-21. Later instruments: cbic-notfctn-70-central-tax-english-2018-48d8a49a-a131aa2b3e05.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

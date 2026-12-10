@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 135,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": ".#.ґÎựн{/зŞ∞/ğ/2022-23 Tata Paaar 1al Hiel, 2ia-2, Pанiф 25 H§, 2022 3.",
+ "provenance": {
+  "bytes": 1315581,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-bc78c051879416fe",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/01-instruction-recovery-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/8ee544bd94f2/bc78c051879416fe_01-instruction-recovery-hindi.pdf",
+  "sha256": "bc78c051879416fe2b30ff0c14c8d1398154c5fbc2357c9d85a16abf9ef711ff",
+  "title": "01-instruction-recovery-hindi",
+  "url": "https://cbic-gst.gov.in/pdf/01-instruction-recovery-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: 01-instruction-recovery-hindi. 2 of 2 page(s) carry searchable text (135 characters)."
+}

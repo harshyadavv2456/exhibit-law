@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7359,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-hncircular24-2016-afa600fa-cfb0b9e7a2b1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2016 का पǐरपğ सं. 24 फा.सं. 142/8/2016-टȣपीएल भारत सरकार ͪव× त मंğालय राजè व ͪवभाग क Ʌ ġȣय Ĥ× य¢ कर बोड[ (टȣ पी एल ͫडवीज़न) *** Ǒदनांक 27 जून, 2016 आय घोषणा योजना, 2016 क े संबंध मɅ èपçटȣकरण आय घोषणा योजना , 2016 (यहां इसक े पæ चात् ‘योजना’ क े Ǿप मɅ उिãलͨखत) िजसे ͪव× त अͬधǓनयम , 2016 के अÚ याय IX के तौर पर सिàमͧलत ͩकया गया है , उन å यिÈतयɉ को आगे आने और अपनी अघोͪषत आय कȧ घोषणा करने तथा घोͪषत कȧ गई",
+ "provenance": {
+  "bytes": 120364,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular24-2016-afa600fa",
+  "document_type": "CBDT circular — official Hindi version",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HNCircular24_2016.pdf/d988df15-97ef-0495-76e1-25a09a5d3664",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-hncircular24-2016-afa600fa-cfb0b9e7a2b1.pdf",
+  "publication_date": "2016",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "cfb0b9e7a2b144b3d593f75a73ad8a79cf76e7b8a5d9c9187ea7f89ac1554d0d",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HNCircular24_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HNCircular24_2016.pdf/d988df15-97ef-0495-76e1-25a09a5d3664"
+ },
+ "schema": 1,
+ "summary": "CBDT circular — official Hindi version: HNCircular24_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016. 4 of 4 page(s) carry searchable text (7,359 characters). Historical reference copy: not the law in force after its consolidation date."
+}

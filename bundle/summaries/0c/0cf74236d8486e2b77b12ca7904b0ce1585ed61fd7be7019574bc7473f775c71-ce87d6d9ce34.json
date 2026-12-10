@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6071,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/gst-rate-faq-1-0cf74236d848.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "PROPOSED GST RATE FAQs S. No. Question Answer 1. What is the HS code for Mahua Flower and its GST rate? 1. Mohua flowers fall under heading 1212 and attract 5% GST. 2. What is the HS code for Sal Leaves which is used for making plates and its GST rate? 1. Sal leaves are classifiable under heading 0604 and attract Nil GST 3. What is the HS code for Sabai Grass (a kind of grass used for making of ro",
+ "provenance": {
+  "bytes": 281498,
+  "collection_permission": "public_official_document",
+  "document_id": "gst-rate-faq-1",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gst_rate_faq_1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/gst-rate-faq-1-0cf74236d848.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "0cf74236d8486e2b77b12ca7904b0ce1585ed61fd7be7019574bc7473f775c71",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST FAQs — GST Rate-I",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gst_rate_faq_1.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST FAQs — GST Rate-I. Issued by GST Council Secretariat / CBIC. 3 of 3 page(s) carry searchable text (6,071 characters). Historical reference copy: not the law in force after its consolidation date."
+}

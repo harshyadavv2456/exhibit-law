@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3550,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-13-154eba12-0cb1e3458839.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Proposed FORM 13 is a statutory audit report required to be furnished in respect of an approved in-house scientific research and development (R&D) facility under section 45(2) of the Income-tax Act, 2025. The form provides independent assurance regarding maintenance of accounts and correctness of expenditure incurred on the approved facility. 2. Legislative Framework Section 45(2) of the Income-ta",
+ "provenance": {
+  "bytes": 158813,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-13-154eba12",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-13",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-13-154eba12-0cb1e3458839.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0cb1e34588392a34453cf6147e7c68f7051942ef8a05fd058714441c1ddf846a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "13 3CLA Report from an accountant to be furnished under Section 45(2) relating to in-house scientific research and development facilityy click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-13"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 13 3CLA Report from an accountant to be furnished under Section 45(2) relating to in-house scientific research and development facilityy click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,550 characters). Historical reference copy: not the law in force after its consolidation date."
+}

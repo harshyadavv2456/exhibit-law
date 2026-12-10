@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 377393,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 92,
+  "pages_with_text": 92,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/indiabudget-budget2017-2018-ub2017-18-fb-bill-764c084c47af.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 12 OF 2017 THE FINANCE BILL, 2017 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 585414,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2017-2018-ub2017-18-fb-bill",
+  "document_type": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act)",
+  "final_url": "https://www.indiabudget.gov.in/budget2017-2018/ub2017-18/fb/bill.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Introduced Bill text, not the enacted Finance Act; provisions may have been amended before enactment. The enacted Finance Act (Gazette/India Code) remains a separate gap.",
+  "path": "documents/official/income-tax/2017/indiabudget-budget2017-2018-ub2017-18-fb-bill-764c084c47af.pdf",
+  "publication_date": "2017",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "764c084c47afaaa359a75849f9577d6da4b1801162ed78a75114a70b1cee008f",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2017-2018/bill.asp",
+  "title": "The Finance Bill, 2017 (Bill No. 12 of 2017) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2017-2018/ub2017-18/fb/bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act): The Finance Bill, 2017 (Bill No. 12 of 2017) as introduced in Lok Sabha. Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2017. 92 of 92 page(s) carry searchable text (377,393 characters). Historical reference copy: not the law in force after its consolidation date."
+}

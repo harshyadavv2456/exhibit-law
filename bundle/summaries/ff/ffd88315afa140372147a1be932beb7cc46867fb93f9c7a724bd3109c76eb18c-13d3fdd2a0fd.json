@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17160,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2022/incometax-circular-3-2022-c32b32ac-ffd88315afa1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No.S03/1/2021-FT&TR-1 Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (FT&TR-I) Circular No. 3/2022 New Delhi, 3rd February, 2022 Subject: Clarification regarding the Most-Favoured-Nation (MFN) clause in the Protocol to India's DTAAs with certain countries- Reg. The Protocol to India's Double Taxation Avoidance Agreements (DTAAs) with some of the count",
+ "provenance": {
+  "bytes": 3493940,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-3-2022-c32b32ac",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-3-2022.pdf/94054efc-27a2-3625-5efe-a71ceb598372",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2022/incometax-circular-3-2022-c32b32ac-ffd88315afa1.pdf",
+  "publication_date": "2022",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ffd88315afa140372147a1be932beb7cc46867fb93f9c7a724bd3109c76eb18c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "Circular-3-2022.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-3-2022.pdf/94054efc-27a2-3625-5efe-a71ceb598372"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular-3-2022.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2022. 8 of 8 page(s) carry searchable text (17,160 characters). Historical reference copy: not the law in force after its consolidation date."
+}

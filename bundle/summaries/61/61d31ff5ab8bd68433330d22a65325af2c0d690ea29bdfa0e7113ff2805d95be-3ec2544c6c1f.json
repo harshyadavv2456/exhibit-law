@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2384,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-171-6368fa72-61d31ff5ab8b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 171: Application for Authorised Income Tax practitioner 1. Purpose Form 171 is used to apply to the Income Tax authority for registration as an authorised Income Tax Practitioner (ITP) under Section 515(3) (v), (vi), or (vii) /(viii) of the Income Tax Act, 2025. It serves as the formal request for recognition to practice before Income Tax Authorities. 2. Who Should File This form should be fi",
+ "provenance": {
+  "bytes": 508742,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-171-6368fa72",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-171",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-171-6368fa72-61d31ff5ab8b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "61d31ff5ab8bd68433330d22a65325af2c0d690ea29bdfa0e7113ff2805d95be",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "171 - Form of application for registration as authorised income-tax practitioner under section 515 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-171"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 171 - Form of application for registration as authorised income-tax practitioner under section 515 click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,384 characters). Historical reference copy: not the law in force after its consolidation date."
+}

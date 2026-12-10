@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4595,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-12102024-257814-27a1cf5c7bae.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6548 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल् ली, 11 अक् तूबर, 4202 का.आ. 4399(अ).— आयकर अजधजनयम, 1961 (1961 का 43) की धारा 10 क े खंड (46)",
+ "provenance": {
+  "bytes": 1775051,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-12102024-257814",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/257814.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-12102024-257814-27a1cf5c7bae.pdf",
+  "publication_date": "12-Oct-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "27a1cf5c7bae46eaa1aa5f6cb25bb63cb804e0ec207e3bee462651eb645ef1a4",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 10(46) of the Income Tax Act, 1961 in the case of Gujarat Water Supply and Sewerage Board, Gandhinagar",
+  "url": "https://egazette.gov.in/WriteReadData/2024/257814.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 10(46) of the Income Tax Act, 1961 in the case of Gujarat Water Supply and Sewerage Board, Gandhinagar. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 12-Oct-2024. 2 of 2 page(s) carry searchable text (4,595 characters). Historical reference copy: not the law in force after its consolidation date."
+}

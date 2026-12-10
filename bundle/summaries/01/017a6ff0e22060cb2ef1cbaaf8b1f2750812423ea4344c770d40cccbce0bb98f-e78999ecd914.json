@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 118768,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 41,
+  "pages_with_text": 41,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-final-findings-axle-trailers-ssr-02-2026-2026-10-22-017a6ff0e220.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 To be published in Part-I Section I of the Gazette of India - Extraordinary F. No. 7/5/2026-DGTR Government of India Ministry of Commerce & Industry Department of Commerce Directorate General of Trade Remedies [ADDRESS-1] Dated: 22nd October, 2026 FINAL FINDINGS Case No. AD (SSR) – 02/2026 Subject: Sunset review investigation of anti -dumping duties imposed on imports of “Axle for Trailers” orig",
+ "provenance": {
+  "bytes": 558489,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-final-findings-axle-trailers-ssr-02-2026-2026-10-22",
+  "document_type": "DGTR final findings — official administrative findings; not the binding Customs anti-dumping-duty notification",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/FF%20NCV%20Axle%2022.10.2026.pdf",
+  "path": "documents/official/official-law/2026/dgtr-final-findings-axle-trailers-ssr-02-2026-2026-10-22-017a6ff0e220.pdf",
+  "publication_date": "2026-10-22",
+  "sha256": "017a6ff0e22060cb2ef1cbaaf8b1f2750812423ea4344c770d40cccbce0bb98f",
+  "title": "DGTR Final Findings — Sunset Review of Anti-Dumping Duties on Axle for Trailers from China PR (Case AD (SSR)-02/2026; binary validation pending)",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/FF%20NCV%20Axle%2022.10.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR final findings — official administrative findings; not the binding Customs anti-dumping-duty notification: DGTR Final Findings — Sunset Review of Anti-Dumping Duties on Axle for Trailers from China PR (Case AD (SSR)-02/2026; binary validation pending). Published 2026-10-22. 41 of 41 page(s) carry searchable text (118,768 characters)."
+}

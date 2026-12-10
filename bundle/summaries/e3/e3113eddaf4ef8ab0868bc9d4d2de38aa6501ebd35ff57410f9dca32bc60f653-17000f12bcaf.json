@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5052,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 110/29/2019-जीएसटी मिमसल सं. सीबीईसी-20/06/2019-जीएसटी भाित सिकाि वित्त िंत्रालय िाजस्ि विभाग केंद्रीय अप्रत्यक्ष कि औि सीिा शुल्क बोर्ड (जीएसटी पॉमलसी विंग) **** नई दिल्ली, दिनांक 3 अक्टूबि, 2019 सेिा िें, प्रधान िुख्य आयुक्त / िुख्य आयुक्त/प्रधान आयुक्त/ आयुक्त केन्द्द्रीय कि (सभी) प्रधान िहाननिेशक/िहाननिेशक (सभी) िहोिय/िहोिया, विषय: फार्म जीएसटी आरएफडी -01 र्ें एक अिधि के लिए प्रतिद",
+ "provenance": {
+  "bytes": 100584,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-e3113eddaf4ef8ab",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-110-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/e068391bbe96/e3113eddaf4ef8ab_99_KB.pdf",
+  "sha256": "e3113eddaf4ef8ab0868bc9d4d2de38aa6501ebd35ff57410f9dca32bc60f653",
+  "title": "देखें (99 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-110-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (99 KB). 3 of 3 page(s) carry searchable text (5,052 characters)."
+}

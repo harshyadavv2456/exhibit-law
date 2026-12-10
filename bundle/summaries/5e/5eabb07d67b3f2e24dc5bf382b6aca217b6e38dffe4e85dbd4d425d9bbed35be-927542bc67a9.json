@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-61-central-tax-english-2018-d4502c37-5eabb07d67b3.pdf",
+   "target_date": "2018-10-23",
+   "target_number": "57/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-57-central-tax-english-2018-d42e53c5-ac5a8018b1dd.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1760,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-11-05",
+  "kind": "Notification",
+  "note": "issued 2018-11-05",
+  "number": "61/2018 - Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-61-central-tax-english-2018-d4502c37-5eabb07d67b3.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 61/2018 – Central Tax New Delhi, the 5th November, 2018 G.S.R. …..(E).— In exercise of the powers conferred by sub -section (3) of section 1, read with section 51 of the Central Goo",
+ "provenance": {
+  "bytes": 208441,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-61-central-tax-english-2018-d4502c37",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-61-central-tax-english-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-61-central-tax-english-2018-d4502c37-5eabb07d67b3.pdf",
+  "publication_date": "2018-11-05",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "5eabb07d67b3f2e24dc5bf382b6aca217b6e38dffe4e85dbd4d425d9bbed35be",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "61/2018 - Central Tax ,dt. 05-11-2018 View (203 KB) देखें (521 KB) Seeks to exempt supply from PSU to PSU from applicability of provisions relating to TDS.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-61-central-tax-english-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 61/2018 - Central Tax ,dt. 05-11-2018 View (203 KB) देखें (521 KB) Seeks to exempt supply from PSU to PSU from applicability of provisions relating to TDS.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-11-05. 1 of 1 page(s) carry searchable text (1,760 characters). Registered as Notification 61/2018 - Central Tax dated 2018-11-05; status: issued_instrument. It amends 57/2018-Central Tax of 2018-10-23. Historical reference copy: not the law in force after its consolidation date."
+}

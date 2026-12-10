@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 178356,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 68,
+  "pages_with_text": 68,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular2-2018-9ee1c85b-aa231b89a87d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR No. 2/2018 F. No. 370142/15/2017-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ******* Dated, 15th of February, 2018 EXPLANATORY NOTES TO THE PROVISIONS OF THE FINANCE ACT, 2017",
+ "provenance": {
+  "bytes": 848070,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular2-2018-9ee1c85b",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular2_2018.pdf/61ce9ca1-09f6-df86-d049-0ded12a4ee08",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular2-2018-9ee1c85b-aa231b89a87d.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "aa231b89a87d9d5dfd669afc87087aefd0f0141d30eb1c3da138ca3b93b5a5cd",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular2_2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular2_2018.pdf/61ce9ca1-09f6-df86-d049-0ded12a4ee08"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular2_2018.pdf. Issued by Income Tax Department / CBDT, Government of India. 68 of 68 page(s) carry searchable text (178,356 characters). Historical reference copy: not the law in force after its consolidation date."
+}

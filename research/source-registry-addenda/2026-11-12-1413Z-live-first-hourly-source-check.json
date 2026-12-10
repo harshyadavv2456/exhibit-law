@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-12T14:13:04Z",
+  "previous_checkpoint_utc": "2026-11-12T13:04:23Z",
+  "main_sha_at_start": "b88e7630ec34f7d4ca26a99e073ba9a13ad582aa",
+  "main_sha_before_addendum": "a9fd660ab1064c5c729c3d2264fdf15a0d158f32",
+  "tree_sha_at_start": null,
+  "tree_read_limitation": "The connected authenticated GitHub interface exposed main commit metadata and individual file/blob reads for this private repository, but not a recursive Git tree read. No full-tree SHA or current full-tree counts are claimed.",
+  "blob_shas_at_start": {
+    "research/download-queue.json": "3d7d75a9d488783de4de0f446f6cc86dbcffae91",
+    "research/download-manifest.json": "c9e70ebbf5a534cc72ac033840e76210eec7b219",
+    "research/source-registry.json": "6f6de09419ed7735ab53edbf018a416b391e7c84",
+    "research/COVERAGE.md": "7d7dcc7a5604052ced96a8792a6767581a0b0705",
+    "research/backfill-plan.md": "dfd5b7d2e5ced7229750f87596c272cec87f990c",
+    "research/LATEST.md": "66329fb6289576defcba42fbb35ba7f0f277ff4e",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+  },
+  "live_blob_shas_before_addendum": {
+    "research/download-queue.json": "66c803f0173ac867dd26fc805ce6ad086977f6d0",
+    "research/download-manifest.json": "ecd5abd9aa9ed2978a20a0f20feee9a9d742ffad",
+    "research/source-registry.json": "6f6de09419ed7735ab53edbf018a416b391e7c84",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+  },
+  "documentation_commits": {
+    "report": "d3a635ae32bedaecaddd0bdf28f6a712f98df858",
+    "latest": "0c7cf5cf84f6d4d8cda4cce6487bee0455a91908",
+    "coverage": "a638b2bd191db3dfec56bf74d3d5fc03f107e03c",
+    "backfill_plan": "a9fd660ab1064c5c729c3d2264fdf15a0d158f32"
+  },
+  "official_release_sweep": {
+    "window_start_utc": "2026-11-12T13:04:23Z",
+    "window_end_utc": "2026-11-12T14:13:04Z",
+    "new_binding_tax_instruments": 0,
+    "new_dated_official_guidance_versions": 0,
+    "new_substantive_tax_judgment_bodies_with_official_primary_document": 0,
+    "queue_ids_added_by_this_audit": 0,
+    "post_checkpoint_queue_additions_already_present": 1,
+    "post_checkpoint_queue_addition_id": "dgtr-rock-breaker-interested-party-final-4323a72a",
+    "post_checkpoint_queue_addition_classification": "DGTR procedural interested-party list; not a duty-imposition instrument; permission required before reproduction",
+    "note": "The queue's 13:16 portal discovery summary already contains one new DGTR record. No duplicate was added by this audit."
+  },
+  "queue_integrity": {
+    "blob_sha": "66c803f0173ac867dd26fc805ce6ad086977f6d0",
+    "updated_at_utc": "2026-11-12T13:16:33Z",
+    "records": 908,
+    "unique_ids": 908,
+    "duplicate_ids": 0,
+    "direct_pdf_url_count": 358,
+    "candidate_or_alternate_pdf_url_count": 58,
+    "candidate_only_pdf_url_count": 53,
+    "without_any_pdf_url_count": 497,
+    "integrity_record_verified": true
+  },
+  "portal_discovery_summary": {
+    "checked_at_utc": "2026-11-12T13:16:04Z",
+    "pages_checked": 50,
+    "new_candidates_queued": 1,
+    "existing_metadata_candidates_enriched": 1,
+    "index_failures": 4,
+    "failure_host": "gstat.gov.in",
+    "failure_detail": "SSLV3_ALERT_HANDSHAKE_FAILURE on announcements, Whats-new, explore-service and orders",
+    "headless_api_checked": false,
+    "manual_source_cooldown_host": "www.incometaxindia.gov.in",
+    "manual_source_cooldown_until_utc": "2026-11-12T19:21:00Z"
+  },
+  "manifest_snapshot": {
+    "blob_sha": "ecd5abd9aa9ed2978a20a0f20feee9a9d742ffad",
+    "updated_at_utc": "2026-11-12T13:16:33Z",
+    "records": 2708,
+    "downloaded": 2707,
+    "pending_identity_verification": 1,
+    "pdf_records": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_path_declared_bytes": 1811249274,
+    "last_run_summary_time_utc": "2026-11-12T13:16:33Z",
+    "last_run_summary_is_current_for_this_audit": false,
+    "last_run_attempted_entries": 0,
+    "last_run_new_files": 0,
+    "last_run_bytes_downloaded": 0,
+    "last_run_bytes_archived": 0,
+    "last_run_failures": 0,
+    "permission_skips": 784,
+    "item_retry_cooldown_skips": 15,
+    "manual_source_cooldown_skips": 1
+  },
+  "archive_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "media_download_attempts": 0,
+    "media_download_failures": 0,
+    "note": "No media attempt occurred in the current manifest summary; zero failures must not be represented as successful ingestion."
+  },
+  "protected_documents": {
+    "income-tax-notification-121-2026-fifth-amendment-rules": {
+      "status": "downloaded",
+      "bytes": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "lfs_pointer_path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf",
+      "lfs_pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "lfs_pointer_oid_matches_manifest": true,
+      "lfs_pointer_size_matches_manifest": true,
+      "official_source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-121-2026.pdf",
+      "issue_date": "2026-09-22",
+      "effective_date": "2026-10-01"
+    },
+    "dgit-systems-notification-3-2026-form-98-registration": {
+      "status": "downloaded",
+      "bytes": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "lfs_pointer_path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf",
+      "lfs_pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "lfs_pointer_oid_matches_manifest": true,
+      "lfs_pointer_size_matches_manifest": true,
+      "official_source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-3-of-2026.pdf",
+      "issue_date": "2026-09-15",
+      "effective_date": "2026-09-15"
+    }
+  },
+  "source_observations": [
+    {
+      "host": "incometax.gov.in",
+      "status": "web_listing_and_official_pdfs_responded",
+      "finding": "Latest dated statutory listing is 06-Nov Notification 141/2026; 03-Nov Notification 139/2026; 27-Oct item is a proposal. Official PDFs for Notification 121/2026 and DGIT(Systems) Notification 3 of 2026 opened and first-page identity matched."
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "status": "web_listing_responded",
+      "finding": "Latest press release is 08-Oct-2026 recommendations of the 57th GST Council meeting; recommendations remain nonbinding pending implementation."
+    },
+    {
+      "host": "egazette.gov.in",
+      "status": "web_search_listing_visible_direct_session_page_unavailable",
+      "finding": "Visible 12-Nov extraordinary entries concern Road Transport and Highways, Railways and FSSAI; no Finance/Revenue item in the visible latest list. Direct session page did not open."
+    },
+    {
+      "host": "itat.gov.in",
+      "status": "whats_new_listing_responded",
+      "finding": "11-Nov entries are pronouncement/cause lists and administrative notices; no individual signed substantive order body verified."
+    },
+    {
+      "host": "gstat.gov.in",
+      "status": "homepage_visible_queue_discovery_tls_failures",
+      "finding": "Homepage advertises e-Journal coverage through 31-Aug-2026 and latest visible circular dated 03-Nov; queue discovery recorded four TLS handshake failures on catalogue paths."
+    },
+    {
+      "host": "sci.gov.in",
+      "status": "official_latest_pages_responded_no_judgment_pdf",
+      "finding": "Latest-judgments page says no documents found; latest-orders page lists orders through 05-Nov, uploaded 10-Nov. Case-status form requires CAPTCHA."
+    },
+    {
+      "host": "bombayhighcourt.gov.in",
+      "status": "official_search_page_responded_security_code_required",
+      "finding": "Unified orders/judgments search page loaded; security code required; no case-specific signed PDF resolved."
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "status": "direct_web_timeout_http_400",
+      "finding": "Direct portal retrieval timed out; no newer CBIC item verified."
+    },
+    {
+      "host": "cbic.gov.in",
+      "status": "direct_web_timeout_http_400",
+      "finding": "Direct portal retrieval timed out; no newer CBIC item verified."
+    },
+    {
+      "host": "mea.gov.in",
+      "status": "treaty_page_redirected_to_404",
+      "finding": "Official treaty page redirected to the MEA error page; no new treaty/protocol verified."
+    },
+    {
+      "host": "indiacode.gov.in",
+      "status": "homepage_no_readable_lines",
+      "finding": "Official homepage returned no readable content; catalogue/API route remains unresolved."
+    },
+    {
+      "host": "www.incometaxindia.gov.in",
+      "status": "active_http_403_cooldown",
+      "finding": "Manual source cooldown remains active until 19:21 UTC; no retry."
+    },
+    {
+      "host": "cestat.gov.in",
+      "status": "captcha_gated_prior_observation",
+      "finding": "Final-order search remains CAPTCHA-gated; no bypass."
+    },
+    {
+      "host": "egazette.gov.in_runner",
+      "status": "prior_strict_tls_certificate_failure_not_retested",
+      "finding": "Prior SSL: CERTIFICATE_VERIFY_FAILED remains unresolved; no TLS bypass and no current runner probe."
+    }
+  ],
+  "historical_backfill_leads": [
+    {
+      "case": "Arjun Flour Mills v State of Orissa",
+      "docket": "C.A. Nos. 8763 and 8909 of 1994",
+      "decision_date_reported": "2026-11-04",
+      "status": "secondary discovery lead only; official 2026 judgment PDF unresolved; not queued or archived",
+      "official_docket_record": "https://api.sci.gov.in/officereport/1994/71852/71852_1994_2024-01-09.pdf",
+      "official_search_blocker": "Latest judgments page says no documents found; case-status workflow requires CAPTCHA"
+    },
+    {
+      "case": "Nilesh Ramesh Modi v Income Tax Officer",
+      "docket": "Bombay HC W.P. No. 4898 of 2026",
+      "decision_date_reported": "2026-11-02",
+      "status": "secondary discovery lead only; official signed order PDF unresolved; not queued or archived",
+      "official_search_blocker": "Bombay High Court unified search requires security code"
+    }
+  ],
+  "actions_observation": {
+    "last_directly_inspectable_run_number": 935,
+    "run_id": 43221705551,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43221705551",
+    "job_id": 131194562083,
+    "conclusion": "failure",
+    "visible_steps": 0,
+    "log_retrieval_error": "404 BlobNotFound",
+    "runner_allocation": "not exposed",
+    "newer_private_repo_run_list_available": false,
+    "note": "No runner-side source probes are evidenced. This is an infrastructure/workflow failure, not a media download failure."
+  },
+  "workflow_observation": {
+    "blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "cron_utc": "21 * * * *",
+    "discovery_before_ingestion": true,
+    "strict_tls_retained": true,
+    "workflow_changed": false
+  },
+  "coverage_status": "incomplete; no subject/year catalogue family declared complete",
+  "report_path": "research/reports/2026/11/12/20261112T1413Z-live-first-release-sweep-case-law-gaps-actions-935.md"
+}

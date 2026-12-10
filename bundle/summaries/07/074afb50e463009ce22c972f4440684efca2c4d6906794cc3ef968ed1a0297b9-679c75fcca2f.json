@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5340,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-37-faqs-025263f2-074afb50e463.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 37 – Frequently Asked Questions Certificate for claiming deduction under section 152(5) of the Income-tax Act, 2025 by resident individual patentees in receipt of royalty on patents Name of form as per I.T. Rules, 1962 Form 10CCE Name of form as per I.T. Rules, 2026 37 Corresponding section of I.T. Act, 1961 80RRB Corresponding section of I.T. Act, 2025 152(5) Corresponding Rule of I.T. Rules",
+ "provenance": {
+  "bytes": 659151,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-37-faqs-025263f2",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-37-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-37-faqs-025263f2-074afb50e463.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "074afb50e463009ce22c972f4440684efca2c4d6906794cc3ef968ed1a0297b9",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "37 10CCE Certificate under section 152(5) of the Act for Patentees in receipt of royalty income click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-37-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 37 10CCE Certificate under section 152(5) of the Act for Patentees in receipt of royalty income click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (5,340 characters). Historical reference copy: not the law in force after its consolidation date."
+}

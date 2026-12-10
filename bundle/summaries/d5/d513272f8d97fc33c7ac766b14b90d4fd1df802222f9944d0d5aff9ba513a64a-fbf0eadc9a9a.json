@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 22692,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-igst-exemption-concession-list-03-06-2017-2ef5c112-d513272f8d97.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "IGST Exemptions/Concessions under GST [As per discussions in the GST Council Meeting held on 18th/19th May, 2017] I. Multilateral/Bilateral Commitments – Imports by Privileges Persons, Organizations, Authorities and Foreigners S. No Present Customs Notification No. and date Gist of the notification 1 3/57-Customs, dated 08.01.1957 1. Goods imported by Diplomatic missions in India and their familie",
+ "provenance": {
+  "bytes": 537775,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-igst-exemption-concession-list-03-06-2017-2ef5c112",
+  "document_type": "explanatory summary (CBIC; GST Council decisions, May 2017)",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/igst-exemption-concession-list-03.06.2017.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-igst-exemption-concession-list-03-06-2017-2ef5c112-d513272f8d97.pdf",
+  "publication_date": "2017-06-03",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d513272f8d97fc33c7ac766b14b90d4fd1df802222f9944d0d5aff9ba513a64a",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "आईजीएसटी छूट, रियायत सूची (03.06.2017)",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/igst-exemption-concession-list-03.06.2017.pdf"
+ },
+ "schema": 1,
+ "summary": "Explanatory summary (CBIC; GST Council decisions, May 2017): आईजीएसटी छूट, रियायत सूची (03.06.2017). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-03. 10 of 10 page(s) carry searchable text (22,692 characters). Historical reference copy: not the law in force after its consolidation date."
+}

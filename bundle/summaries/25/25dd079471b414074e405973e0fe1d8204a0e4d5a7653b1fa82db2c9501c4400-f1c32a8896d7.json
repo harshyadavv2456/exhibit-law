@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4230,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/companies/2026/egazette-roc-fees-amendment-2026-271973-25dd079471b4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2822 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY कारपोरेट कार्य मंत्रालर् अजधसूचना नई दिल्ली, 21 अप्रैल, 2026 सा.का.जन. 300(अ).— क े न्द्रीय सरकार, क ं पनी अधिधनर्म, 2013 (2013 का 18) की िारा 469 की उप-िारा (1) और (2) के साथ ",
+ "provenance": {
+  "bytes": 1155384,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-roc-fees-amendment-2026-271973",
+  "document_type": "rules",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/271973.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/companies/2026/egazette-roc-fees-amendment-2026-271973-25dd079471b4.pdf",
+  "publication_date": "2026",
+  "publisher": "Ministry of Corporate Affairs (Gazette of India)",
+  "sha256": "25dd079471b414074e405973e0fe1d8204a0e4d5a7653b1fa82db2c9501c4400",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Companies (Registration Offices and Fees) Amendment Rules, 2026 (G.S.R. 300(E), 21 April 2026): DIR-3 KYC fees",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271973.pdf"
+ },
+ "schema": 1,
+ "summary": "Rules: Companies (Registration Offices and Fees) Amendment Rules, 2026 (G.S.R. 300(E), 21 April 2026): DIR-3 KYC fees. Issued by Ministry of Corporate Affairs (Gazette of India). Published 2026. 2 of 2 page(s) carry searchable text (4,230 characters)."
+}

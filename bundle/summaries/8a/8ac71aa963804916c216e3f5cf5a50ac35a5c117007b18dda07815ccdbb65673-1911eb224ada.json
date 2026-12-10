@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5281,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-18092025-266246-8ac71aa96380.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6209 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY MINISTRY OF FINANCE (Department of Revenue) CORRIGENDA New Delhi, the 18th September, 2025 G.S.R. 676(E).— In the notification number 9/2025 - Central Tax (Rate), dated the 17t",
+ "provenance": {
+  "bytes": 579386,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-18092025-266246",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/266246.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-18092025-266246-8ac71aa96380.pdf",
+  "publication_date": "18-Sep-2025",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "8ac71aa963804916c216e3f5cf5a50ac35a5c117007b18dda07815ccdbb65673",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigenda to GST rate notifications",
+  "url": "https://egazette.gov.in/WriteReadData/2025/266246.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Corrigenda to GST rate notifications. Issued by Ministry of Finance / GST authorities, Government of India. Published 18-Sep-2025. 3 of 3 page(s) carry searchable text (5,281 characters). Historical reference copy: not the law in force after its consolidation date."
+}

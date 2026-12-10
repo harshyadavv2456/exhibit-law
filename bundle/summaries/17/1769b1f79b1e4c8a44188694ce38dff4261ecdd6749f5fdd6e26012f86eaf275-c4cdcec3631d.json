@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4680,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-01082025-265164-1769b1f79b1e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5166 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 1 अगस्ट्त, 2025 का.आ. 3557(अ).— क ें र सरकार, आयकर अजधजनयम, 1961 (1961 का 43) की धारा 10 क",
+ "provenance": {
+  "bytes": 945061,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-01082025-265164",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/265164.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-01082025-265164-1769b1f79b1e.pdf",
+  "publication_date": "01-Aug-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "1769b1f79b1e4c8a44188694ce38dff4261ecdd6749f5fdd6e26012f86eaf275",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 10(46) of the Income Tax Act, 1961 in the case of Haryana State Pollution Control Board",
+  "url": "https://egazette.gov.in/WriteReadData/2025/265164.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 10(46) of the Income Tax Act, 1961 in the case of Haryana State Pollution Control Board. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 01-Aug-2025. 3 of 3 page(s) carry searchable text (4,680 characters). Historical reference copy: not the law in force after its consolidation date."
+}

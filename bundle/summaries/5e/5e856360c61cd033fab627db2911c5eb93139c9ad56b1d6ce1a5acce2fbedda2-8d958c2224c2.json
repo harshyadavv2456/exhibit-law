@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13374,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-26-84562ab6-5e856360c61c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 8 Form No. 26 is the prescribed Audit Report and Statement of Par Ɵculars under SecƟon 63 of the Income-tax Act, 2025 read with Rule 47 of the Income-tax Rules, 2026, consisƟng of Parts A to D, which cover the statement of particulars and audit-related information for assessees whose accounts are audited or not audited under any other law. Parts A & B of Form No. 26 [corresponding to ers",
+ "provenance": {
+  "bytes": 851844,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-26-84562ab6",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-26",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-26-84562ab6-5e856360c61c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "5e856360c61cd033fab627db2911c5eb93139c9ad56b1d6ce1a5acce2fbedda2",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "26 3CA, 3CB, 3CD Audit report and Statement of particulars required to be furnished under section 63 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-26"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 26 3CA, 3CB, 3CD Audit report and Statement of particulars required to be furnished under section 63 click here click here. Issued by Income Tax Department / CBDT, Government of India. 8 of 8 page(s) carry searchable text (13,374 characters). Historical reference copy: not the law in force after its consolidation date."
+}

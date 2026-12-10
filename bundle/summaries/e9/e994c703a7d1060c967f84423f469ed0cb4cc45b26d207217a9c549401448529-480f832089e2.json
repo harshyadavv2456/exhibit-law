@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1229,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-28-758642d9-e994c703a7d1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No 28 (Form No 3CEA) Purpose Form No 28 (Form 3CEA) is a report by an accountant for assessees undertaking a slump sale, to certify the computation of net worth and capital gains under Section 77(4) of the Income Tax Act, 2025. Who Should File? Form No 28 (Form 3CEA) must be furnished by any assessee who transfers an undertaking or division as a \"going concern\" for a lump-sum consideration wi",
+ "provenance": {
+  "bytes": 67414,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-28-758642d9",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-28",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-28-758642d9-e994c703a7d1.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e994c703a7d1060c967f84423f469ed0cb4cc45b26d207217a9c549401448529",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "28 3CEA Report of an accountant to be furnished by an assessee under section 77(4) of the Act relating to the computation of capital gains in the case of slump sale click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-28"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 28 3CEA Report of an accountant to be furnished by an assessee under section 77(4) of the Act relating to the computation of capital gains in the case of slump sale click here click here. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,229 characters). Historical reference copy: not the law in force after its consolidation date."
+}

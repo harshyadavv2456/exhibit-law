@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3157,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circularno-5-21072008-5eab2e1e-6692e60c40c4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.5 /2008 F.No.134/35/2008-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (Tax Policy and Legislation Division) New Delhi, dated the 14 th July, 2008. Subject : Mandatory e-payment of taxes – reg. The Central Board of Direct Taxes, vide notification S.O.No.493(E) dated 13.3.2008 have notified the categories of taxpayers who are m andatoril",
+ "provenance": {
+  "bytes": 47241,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circularno-5-21072008-5eab2e1e",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/CircularNo.5-21072008.pdf/dfb3d733-b065-9cb5-c7e8-ba933f62a9e8",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circularno-5-21072008-5eab2e1e-6692e60c40c4.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6692e60c40c4f17a1dcba7be64a79ec7270f580065136d722905ab4a106b2bd3",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CircularNo.5-21072008.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/CircularNo.5-21072008.pdf/dfb3d733-b065-9cb5-c7e8-ba933f62a9e8"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CircularNo.5-21072008.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,157 characters). Historical reference copy: not the law in force after its consolidation date."
+}

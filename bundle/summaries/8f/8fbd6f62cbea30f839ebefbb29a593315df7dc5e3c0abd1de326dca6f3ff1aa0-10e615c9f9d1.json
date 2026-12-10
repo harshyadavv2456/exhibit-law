@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1883,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-advisory022026-9310279e-8fbd6f62cbea.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "File No: DGSYS/APP/CZU/RGMO/1/2025-ACES/GST O/o-ADG-DGS-ZU-CHENNAI-Part(1) Date: 29.01.2026 ADVISORY NO. 02 /2026 – HSNS CESS - ACCOUNTING HEAD FOR PAYMENT Sub: HSNS Cess - Accounting Head for Payment – Regarding. ***** Kind reference is invited to the levy of “ The Health Security se National Security Cess (HSNS Cess)”, under The Health Security se National Security Cess Act,2025 in respect of no",
+ "provenance": {
+  "bytes": 335108,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-advisory022026-9310279e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Advisory022026.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2026/cbic-advisory022026-9310279e-8fbd6f62cbea.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "8fbd6f62cbea30f839ebefbb29a593315df7dc5e3c0abd1de326dca6f3ff1aa0",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/Advisory022026.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Click here for Advisory.. Issued by Central Board of Indirect Taxes and Customs, Government of India. 2 of 2 page(s) carry searchable text (1,883 characters). Historical reference copy: not the law in force after its consolidation date."
+}

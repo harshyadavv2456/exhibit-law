@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11385,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-141-c1f704d2-196d02fa835d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 141 (Earlier Form Nos. 26QB/QC/QD/QE) Page 1 of 8 Form No. 141: Challan-cum-Statement of deduction of tax under section 393(1) [Table: Sl. Nos. 2(i), 3(i), 6(ii) & 8(vi)] [erstwhile PAN based challan-cum-statement in Form nos. 26QB, 26QC, 26QD & 26QE, now combined together into a single form]: Name of form as per Income Tax Rules, 1962 26QB, 26QC, 26QD & 26QE Name of form as per Income Ta",
+ "provenance": {
+  "bytes": 687499,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-141-c1f704d2",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-141",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-141-c1f704d2-196d02fa835d.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "196d02fa835d7bdfaf4ca83bb24437f30f11ce0cf2b31c1f4a43befe5843fb8b",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "141 26QB, 26QC, 26QD, 26QE Challan-cum-statement of deduction of tax under section 393(1) [Table Sl. No. 2(i), 3(i), 6(ii) and 8(vi)] click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-141"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 141 26QB, 26QC, 26QD, 26QE Challan-cum-statement of deduction of tax under section 393(1) [Table Sl. No. 2(i), 3(i), 6(ii) and 8(vi)] click here click here. Issued by Income Tax Department / CBDT, Government of India. 8 of 8 page(s) carry searchable text (11,385 characters). Historical reference copy: not the law in force after its consolidation date."
+}

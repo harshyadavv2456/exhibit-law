@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1272,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2025/commissioner-central-tax-v-varun-beverages-order-2025-12-02-043c7716c033.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "ITEM NO.23 COURT NO.4 SECTION XVII-A S U P R E M E C O U R T O F I N D I A RECORD OF PROCEEDINGS CIVIL APPEAL NO(S). 3573/2022 COMMISSIONER OF CENTRAL TAX GST AND CENTRAL EXCISE APPELLANT(S) VERSUS M/S VARUN BEVERAGES LTD. RESPONDENT(S) IA NO. 67421/2022 - EXEMPTION FROM FILING C/C OF THE IMPUGNED JUDGMENT IA NO. 67420/2022 - STAY APPLICATION WITH C.A. NO. 4660/2022 (XVII-A) IA NO. 91877/2022 - EX",
+ "provenance": {
+  "bytes": 33983,
+  "collection_permission": "public_official_document",
+  "document_id": "commissioner-central-tax-v-varun-beverages-order-2025-12-02",
+  "document_type": "Procedural order",
+  "final_url": "https://api.sci.gov.in/supremecourt/2022/5289/5289_2022_4_23_66561_Order_02-Dec-2025.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Procedural order in connected appeals. Do not label it a final merits holding.",
+  "path": "documents/official/case-law/2025/commissioner-central-tax-v-varun-beverages-order-2025-12-02-043c7716c033.pdf",
+  "publication_date": "2025-12-02",
+  "publisher": "Supreme Court of India",
+  "sha256": "043c7716c0337da9b885b38cfe935ea4956280901a305f3890904d80ef78aa34",
+  "source_page_url": "https://www.sci.gov.in/",
+  "title": "Commissioner of Central Tax GST and Central Excise v. Varun Beverages Ltd. — Supreme Court order",
+  "url": "https://api.sci.gov.in/supremecourt/2022/5289/5289_2022_4_23_66561_Order_02-Dec-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Procedural order: Commissioner of Central Tax GST and Central Excise v. Varun Beverages Ltd. — Supreme Court order. Issued by Supreme Court of India. Published 2025-12-02. 1 of 2 page(s) carry searchable text (1,272 characters)."
+}

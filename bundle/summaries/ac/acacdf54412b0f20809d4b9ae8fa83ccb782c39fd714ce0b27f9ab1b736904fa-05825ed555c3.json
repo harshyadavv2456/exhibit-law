@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17104,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/notification-19-2026-crs-rules-acacdf54412b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण् ड 3(i)] भारत का रािपत्र : असाधारण 9 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 5th March, 2026 G.S.R. 158(E).— In exercise of the powers conferred by section 295 read with section 285BA of the Income- tax Act, 1961 (43 of 1961), the Central Government hereby makes the following rules further to amend the Income-tax Rules, 196",
+ "provenance": {
+  "bytes": 398091,
+  "collection_permission": "public_official_document",
+  "document_id": "notification-19-2026-crs-rules",
+  "document_type": "Notification",
+  "effective_date": "2026-01-01",
+  "final_url": "https://www.incometaxindia.gov.in/documents/81799/15509036/Notification-19-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official notification amending Income-tax Rules, 1962 (Rule 114F) for Common Reporting Standard updates. Gazette-published.",
+  "path": "documents/official/income-tax/2026/notification-19-2026-crs-rules-acacdf54412b.pdf",
+  "publication_date": "2026-03-05",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "acacdf54412b0f20809d4b9ae8fa83ccb782c39fd714ce0b27f9ab1b736904fa",
+  "source_page_url": "https://www.incometaxindia.gov.in/notifications",
+  "title": "Notification No. 19/2026 — Income-tax (Amendment) Rules, 2026 amending Rule 114F (CRS)",
+  "url": "https://www.incometaxindia.gov.in/documents/81799/15509036/Notification-19-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification No. 19/2026 — Income-tax (Amendment) Rules, 2026 amending Rule 114F (CRS). Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2026-03-05, effective 2026-01-01. 6 of 6 page(s) carry searchable text (17,104 characters)."
+}

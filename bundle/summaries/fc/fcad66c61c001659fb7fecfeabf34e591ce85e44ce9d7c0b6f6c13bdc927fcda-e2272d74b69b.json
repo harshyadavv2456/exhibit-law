@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 30258,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/electronic-way-bill-050819-fcad66c61c00.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "(GOODS AND SERVICES TAX)GST Directorate General of Taxpayer Services CENTRAL BOARD OF INDIRECT TAXES & CUSTOMS www.cbic.gov.in Electronic Way Bill in GST Introduction E-Way Billis a document required for movement of goods and it includes details such as name of consignor, consignee, transporter, the point of origin of the movement of goodsand its destination.Electronic Way Bill (e-way bill) is bas",
+ "provenance": {
+  "bytes": 432940,
+  "collection_permission": "public_official_document",
+  "document_id": "electronic-way-bill-050819",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/electronic-way-bill-050819.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/electronic-way-bill-050819-fcad66c61c00.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "fcad66c61c001659fb7fecfeabf34e591ce85e44ce9d7c0b6f6c13bdc927fcda",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQS on E-Way Bill System",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/electronic-way-bill-050819.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQS on E-Way Bill System. Issued by GST Council Secretariat / CBIC. 5 of 5 page(s) carry searchable text (30,258 characters). Historical reference copy: not the law in force after its consolidation date."
+}

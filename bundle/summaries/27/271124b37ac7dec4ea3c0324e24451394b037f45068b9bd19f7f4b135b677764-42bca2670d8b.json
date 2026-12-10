@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2017/cbic-notfctn-37-central-tax-english-8061fe7b-271124b37ac7.pdf",
+   "target_date": "2017-07-07",
+   "target_number": "16/2017- Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-16-central-tax-english-013881f0-6484684e0183.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3008,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-04",
+  "kind": "Notification",
+  "note": "issued 2017-10-04",
+  "number": "37/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-37-central-tax-english-8061fe7b-271124b37ac7.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue ) [Central Board of Excise and Customs] Notification No. 37 /2017 – Central Tax New Delhi, the 4th October, 2017 G.S.R….(E).- In exercise of the powers conferred by section 54 of the Central Goods and Services Tax Act, 2017 , and section 20 of",
+ "provenance": {
+  "bytes": 349850,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-37-central-tax-english-8061fe7b",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-37-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-37-central-tax-english-8061fe7b-271124b37ac7.pdf",
+  "publication_date": "2017-10-04",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "271124b37ac7dec4ea3c0324e24451394b037f45068b9bd19f7f4b135b677764",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "37/2017-Central Tax,dt. 04-10-2017 View (342 KB) देखें (895 KB) Notification on extension of facility of LUT to all exporters issued",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-37-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 37/2017-Central Tax,dt. 04-10-2017 View (342 KB) देखें (895 KB) Notification on extension of facility of LUT to all exporters issued. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-04. 2 of 2 page(s) carry searchable text (3,008 characters). Registered as Notification 37/2017-Central Tax dated 2017-10-04; status: issued_instrument. It supersedes 16/2017- Central Tax of 2017-07-07. Historical reference copy: not the law in force after its consolidation date."
+}

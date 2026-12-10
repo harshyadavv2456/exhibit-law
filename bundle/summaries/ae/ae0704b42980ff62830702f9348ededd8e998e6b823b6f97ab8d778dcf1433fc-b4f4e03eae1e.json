@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 73648,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 52,
+  "pages_with_text": 52,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2021/uoi-v-bharti-airtel-gst-2021-10-28-ae0704b42980.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. OF 2021 (ARISING OUT OF S.L.P. (C) NO. 8654 OF 2020) UNION OF INDIA APPELLANT(S) VERSUS BHARTI AIRTEL LTD. & ORS. RESPONDENT(S) J U D G M E N T A.M. KHANWILKAR, J. 1. This appeal emanates from the judgment and order dated 05.05.2020 passed by the High Court of Delhi in W.P. (C) No.6345 of 2018, whereby the High ",
+ "provenance": {
+  "bytes": 502202,
+  "collection_permission": "public_official_document",
+  "document_id": "uoi-v-bharti-airtel-gst-2021-10-28",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2020/13465/13465_2020_3_1502_30887_Judgement_28-Oct-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Supreme Court judgment as uploaded by the Court (official copy). Check later larger-bench rulings, reviews and statutory amendments before relying on it.",
+  "path": "documents/official/case-law/2021/uoi-v-bharti-airtel-gst-2021-10-28-ae0704b42980.pdf",
+  "publication_date": "2021-10-28",
+  "publisher": "Supreme Court of India",
+  "sha256": "ae0704b42980ff62830702f9348ededd8e998e6b823b6f97ab8d778dcf1433fc",
+  "source_page_url": "https://www.sci.gov.in/judgements-judgement-date/",
+  "title": "Union of India v. Bharti Airtel Ltd. & Ors. — Supreme Court judgment (GSTR-3B rectification, ITC), 2021 INSC 684",
+  "url": "https://api.sci.gov.in/supremecourt/2020/13465/13465_2020_3_1502_30887_Judgement_28-Oct-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Union of India v. Bharti Airtel Ltd. & Ors. — Supreme Court judgment (GSTR-3B rectification, ITC), 2021 INSC 684. Issued by Supreme Court of India. Published 2021-10-28. 52 of 52 page(s) carry searchable text (73,648 characters). Historical reference copy: not the law in force after its consolidation date."
+}

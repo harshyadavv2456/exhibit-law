@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3407,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-149-faqs-0d6fbbc9-378e534d4230.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 149 (Earlier Form No. 26A) Page 1 of 2 Form No. 149 - Frequently Asked Questions Form for furnishing Accountant Certificate under section 398(2) of the Income -tax Act, 2025 Name of form as per I.T. Rules, 1962 26A Name of form as per I.T. Rules, 2026 149 Corresponding section of I.T. Act, 1961 201(1) Corresponding section of I.T. Act, 2025 398(2) Corresponding Rule of I.T. Rules, 1962 31",
+ "provenance": {
+  "bytes": 139521,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-149-faqs-0d6fbbc9",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-149-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-149-faqs-0d6fbbc9-378e534d4230.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "378e534d4230fefe695d664c421d25129e2e547f10051bbb5189c72e235c3005",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "149 26A. Form for furnishing accountant certificate under section 398(2) for person responsible for deduction of tax not to be deemed to be an assessee in default click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-149-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 149 26A. Form for furnishing accountant certificate under section 398(2) for person responsible for deduction of tax not to be deemed to be an assessee in default click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,407 characters). Historical reference copy: not the law in force after its consolidation date."
+}

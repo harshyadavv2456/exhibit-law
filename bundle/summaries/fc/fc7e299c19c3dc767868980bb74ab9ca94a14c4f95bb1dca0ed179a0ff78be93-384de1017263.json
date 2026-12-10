@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7905,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2023-01-13",
+  "kind": "Circular",
+  "note": "issued 2023-01-13",
+  "number": "189/01/2023-GST",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-189-01-2023-fc7e299c19c3.pdf",
+  "status": "issued_instrument",
+  "year": 2023
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 189/01/2023-GST 1 F. No. CBIC-190354/316/2022-TRU Section-CBEC Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi Date: 13th January, 2023 To, The Principal Chief Commissioners/ Principal Directors General, The Chief Commissioners/ Directors General, The Principal Commissioners/ Commissioners of Central Excise & Central Tax M",
+ "provenance": {
+  "bytes": 195299,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-189-01-2023",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-189-01-2023-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-189-01-2023-fc7e299c19c3.pdf",
+  "publication_date": "2023-01-13",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "fc7e299c19c3dc767868980bb74ab9ca94a14c4f95bb1dca0ed179a0ff78be93",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 189/01/2023-GST dated 2023-01-13 — clarification regarding GST rates and classification of certain goods.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-189-01-2023-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 189/01/2023-GST dated 2023-01-13 — clarification regarding GST rates and classification of certain goods.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2023-01-13. 4 of 4 page(s) carry searchable text (7,905 characters). Registered as Circular 189/01/2023-GST dated 2023-01-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

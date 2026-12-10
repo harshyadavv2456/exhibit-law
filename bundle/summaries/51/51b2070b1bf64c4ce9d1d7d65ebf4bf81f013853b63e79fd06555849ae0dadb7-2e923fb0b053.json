@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3651,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-150-faqs-61e3e8e6-51b2070b1bf6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 150 (Earlier Form No. 27BA) Page 1 of 2 Form No. 150 - Frequently Asked Questions Form for furnishing Accountant Certificate under section 398(2) of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 27BA Name of form as per I.T. Rules, 2026 150 Corresponding section of I.T. Act, 1961 206C(6A) Corresponding section of I.T. Act, 2025 398(2) Corresponding Rule of I.T. Rules, 1962",
+ "provenance": {
+  "bytes": 280265,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-150-faqs-61e3e8e6",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-150-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-150-faqs-61e3e8e6-51b2070b1bf6.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "51b2070b1bf64c4ce9d1d7d65ebf4bf81f013853b63e79fd06555849ae0dadb7",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "150 27BA Form for furnishing accountant certificate under section 398(2) for person responsible for collection of tax as per section 394(1)[Table: Sl. No. 1 to 5 and 9] not to be deemed to be an assessee in default click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-150-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 150 27BA Form for furnishing accountant certificate under section 398(2) for person responsible for collection of tax as per section 394(1)[Table: Sl. No. 1 to 5 and 9] not to be deemed to be an assessee in default click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,651 characters). Historical reference copy: not the law in force after its consolidation date."
+}

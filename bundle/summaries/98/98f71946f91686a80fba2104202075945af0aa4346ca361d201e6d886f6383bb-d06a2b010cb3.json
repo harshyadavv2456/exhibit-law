@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2308,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-08-29",
+  "kind": "Notification",
+  "note": "issued 2021-08-29",
+  "number": "32/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-32-central-tax-hindi-2021-73ff9273-98f71946f916.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं. 32/2021-क ें द्रीय कर नई वदल्ली, तारीख 29 अगस्त, 2021 सा.का.नन. ...... (अ)— सरकार, क ें द्रीय माल और सेवा कर अनधननयम, 2017 (2017 का 12) की धारा 164 द्वारा प्रदत्त शक्तियोों क े प्रयोग करते हुए, पररषद ् की नसफाररशोों पर, क ें द्रीय माल",
+ "provenance": {
+  "bytes": 688204,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-32-central-tax-hindi-2021-73ff9273",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-32-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-32-central-tax-hindi-2021-73ff9273-98f71946f916.pdf",
+  "publication_date": "2021-08-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "98f71946f91686a80fba2104202075945af0aa4346ca361d201e6d886f6383bb",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "32/2021-Central Tax dated 29.08.2021 View (207 KB) View (673 KB) Seeks to make seventh amendment (2021) to CGST Rules, 2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-32-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 32/2021-Central Tax dated 29.08.2021 View (207 KB) View (673 KB) Seeks to make seventh amendment (2021) to CGST Rules, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-08-29. 2 of 2 page(s) carry searchable text (2,308 characters). Registered as Notification 32/2021-Central Tax dated 2021-08-29; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

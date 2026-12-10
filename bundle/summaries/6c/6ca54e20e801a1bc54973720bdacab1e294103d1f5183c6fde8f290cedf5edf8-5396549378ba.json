@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4587,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular1-2016-98e11984-6ca54e20e801.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 1/2016 Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes North Block, New Delhi, the 15\" February, 2016 Subject: Clarification of the term 'initial assessment year' in section 80IA (5) of the Income-tax Act, 1961 Section 80IA of the Income-tax Act, 1961 ('Act'), as substituted by the Finance Act, 1999 with effect from 01.04.2000, provides for ",
+ "provenance": {
+  "bytes": 715844,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular1-2016-98e11984",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular1_2016.pdf/a215ba7a-110b-d8f9-7d48-9c8f697e70bd",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular1-2016-98e11984-6ca54e20e801.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6ca54e20e801a1bc54973720bdacab1e294103d1f5183c6fde8f290cedf5edf8",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular1_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular1_2016.pdf/a215ba7a-110b-d8f9-7d48-9c8f697e70bd"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular1_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (4,587 characters). Historical reference copy: not the law in force after its consolidation date."
+}

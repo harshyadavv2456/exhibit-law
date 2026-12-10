@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3547,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-92-faqs-18203202-0ed60211cc4c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 092 – Frequently Asked Questions (Quarterly Statement by Specified Fund / Stock Broker in respect of Non-Residents referred to in Rule 157) Name of form as per I.T. Rules, 1962 Form 49BA Name of form as per I.T. Rules, 2026 FN 092 Corresponding section of I.T. Act, 1961 139A Corresponding section of I.T. Act, 2025 262 Corresponding Rule of I.T. Rules, 1962 114AAB Corresponding Rule of I.T. Ru",
+ "provenance": {
+  "bytes": 461981,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-92-faqs-18203202",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-92-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-92-faqs-18203202-0ed60211cc4c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0ed60211cc4c3bcf974ceccc48603be97bcd546f30833831a360aa67b78ab054",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "92 49BA Quarterly statement to be furnished by specified fund or stock broker in respect of a non-resident referred to in rule 157 for the quarter of ________________ of ___________ (Financial Year) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-92-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 92 49BA Quarterly statement to be furnished by specified fund or stock broker in respect of a non-resident referred to in rule 157 for the quarter of ________________ of ___________ (Financial Year) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,547 characters). Historical reference copy: not the law in force after its consolidation date."
+}

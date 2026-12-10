@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2698,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 15,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-09-16",
+  "kind": "Notification",
+  "note": "issued 2025-09-16",
+  "number": "Advisory No. 11/SYS/WZU/2025",
+  "path": "documents/official/official-law/2025/cbic-advisory-no-11-sys-wzu-2025-dated-16-sep-2025-with-sop-1-3fa0be9d-4e93604fc5cb.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "HOW TO MODIFY THE USER ACCOUNT INDEX Sr. No. Topics Page Number 1 Login To ECCS Application and Hierarchy of Admins to User Modification 2 2 How To Modify Port Admin 3 3 How To Modify RMS Admin 5 4 How To Modify Custom/Courier/Custodian Group Admin 7 5 How To Modify Custom/Courier/Custodian User Account 9 6 How To Modify RMS User Account 11",
+ "provenance": {
+  "bytes": 3401592,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-11-sys-wzu-2025-dated-16-sep-2025-with-sop-1-3fa0be9d",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2025/advisory_no_11_sys_wzu_2025_dated_16_sep_2025_with_sop%20(1).pdf",
+  "path": "documents/official/official-law/2025/cbic-advisory-no-11-sys-wzu-2025-dated-16-sep-2025-with-sop-1-3fa0be9d-4e93604fc5cb.pdf",
+  "publication_date": "2025-09-16",
+  "sha256": "4e93604fc5cb5dec061094c776e62bb66f898d8400f753c28dcd78c8430600f5",
+  "title": "Advisory No. 11/SYS/WZU/2025 dated 16.09.2025.",
+  "url": "https://courier.cbic.gov.in/advisory/2025/advisory_no_11_sys_wzu_2025_dated_16_sep_2025_with_sop (1).pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: Advisory No. 11/SYS/WZU/2025 dated 16.09.2025.. Published 2025-09-16. 13 of 15 page(s) carry searchable text (2,698 characters). Registered as Notification Advisory No. 11/SYS/WZU/2025 dated 2025-09-16; status: issued_instrument."
+}

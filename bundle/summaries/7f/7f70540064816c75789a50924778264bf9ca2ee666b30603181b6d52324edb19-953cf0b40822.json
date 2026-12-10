@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5723,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-20-d00173fa-7f7054006481.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note on Form 20 Form 20 is an Income-tax form used by an assessee to apply for approval of an Agricultural Extension Project under Section 47(1)(a) of the Income-tax Act, 2025, in accordance with Rule 37. Purpose of Form 20 The primary purpose of filing Form 20 is to:  Apply for approval of an Agricultural Extension Project under Section 47(1)(a) of the Income-tax Act, 2025.  Seek recog",
+ "provenance": {
+  "bytes": 289790,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-20-d00173fa",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-20",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-20-d00173fa-7f7054006481.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7f70540064816c75789a50924778264bf9ca2ee666b30603181b6d52324edb19",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "20 3C-O Application for approval of agricultural extension project under section 47(1)(a) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-20"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 20 3C-O Application for approval of agricultural extension project under section 47(1)(a) click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (5,723 characters). Historical reference copy: not the law in force after its consolidation date."
+}

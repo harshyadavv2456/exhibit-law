@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 793,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Corrigendum to Circular No. 160/16/2021-GST No. CBIC-20001/8/2021-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, dated the 24th September, 2021 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors ",
+ "provenance": {
+  "bytes": 75000,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-0a42a5dc4a83a8c8",
+  "document_type": "corrigendum",
+  "final_url": "https://cbic-gst.gov.in/pdf/Corrigendum-Circular-160162021.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/182fc8630f87/0a42a5dc4a83a8c8_Corrigendum_74_KB.pdf",
+  "sha256": "0a42a5dc4a83a8c84e5e3df4db9d0258b03ca245c05412dd304a110188b8f8a7",
+  "title": "Corrigendum (74 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Corrigendum-Circular-160162021.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigendum: Corrigendum (74 KB). 1 of 1 page(s) carry searchable text (793 characters)."
+}

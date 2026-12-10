@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 243,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-citizens-f24e1fc5-8e508fdaf044.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Citizens: (i) Simpler tax system (ii) Reduction in prices of goods and services due to elimination of cascading (iii) Uniform prices throughout the country (iv) Transparency in taxation system (v) Increase in employment opportunities",
+ "provenance": {
+  "bytes": 305429,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-citizens-f24e1fc5",
+  "document_type": "guidance leaflet (CBIC; benefits of GST)",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/citizens.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2026/cbic-citizens-f24e1fc5-8e508fdaf044.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "8e508fdaf044a3ca1ebfdd6ff5329242ee19ff9ee0e01bbe856b4015066eb7e2",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "नागरिक",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/citizens.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance leaflet (CBIC; benefits of GST): नागरिक. Issued by Central Board of Indirect Taxes and Customs, Government of India. 1 of 1 page(s) carry searchable text (243 characters). Historical reference copy: not the law in force after its consolidation date."
+}

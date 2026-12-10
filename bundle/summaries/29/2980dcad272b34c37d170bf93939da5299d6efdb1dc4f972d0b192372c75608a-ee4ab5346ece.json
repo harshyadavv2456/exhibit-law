@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2763,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular14-2016-9eb98a4c-2980dcad272b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 14 /2016 F.No.370149/68/2016-TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 18th May, 2016 Subject: Digital reporting of Form No.60-reg. 1. Vide Notification No.95, dated 30th December, 2015, rules 114B, 114C and 114D of the Income-tax Rules, 1962 ( the Rules) were amended and have come into force from the 1st day of January,",
+ "provenance": {
+  "bytes": 25436,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular14-2016-9eb98a4c",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular14_2016.pdf/e1b384b1-aea6-bce5-7737-518585cc7084",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular14-2016-9eb98a4c-2980dcad272b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "2980dcad272b34c37d170bf93939da5299d6efdb1dc4f972d0b192372c75608a",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular14_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular14_2016.pdf/e1b384b1-aea6-bce5-7737-518585cc7084"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular14_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,763 characters). Historical reference copy: not the law in force after its consolidation date."
+}

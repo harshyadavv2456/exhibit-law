@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1895,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-18",
+  "kind": "Circular",
+  "note": "issued 2017-10-18",
+  "number": "9/09/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-9-09-2017-9ddccd71c6d2.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No 9/9/2017- GST F. No. 349/75/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs (GST Policy Wing) *** New Delhi, Dated the 18th October, 2017 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central tax (All)/ Commissioners of Central tax (Audit)/ Principal Director General of Good",
+ "provenance": {
+  "bytes": 106209,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-9-09-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-9-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-9-09-2017-9ddccd71c6d2.pdf",
+  "publication_date": "2017-10-18",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "9ddccd71c6d2fdac6bc1850c2a36e3b12329b70a6c215218b929860dbaebc9b8",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 9/09/2017-GST dated 2017-10-18 — Authorized officer for enrollment of Goods and Services Tax Practitioner.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-9-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 9/09/2017-GST dated 2017-10-18 — Authorized officer for enrollment of Goods and Services Tax Practitioner.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-10-18. 1 of 1 page(s) carry searchable text (1,895 characters). Registered as Circular 9/09/2017-GST dated 2017-10-18; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

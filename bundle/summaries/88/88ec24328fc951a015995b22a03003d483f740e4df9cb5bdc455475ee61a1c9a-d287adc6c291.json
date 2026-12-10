@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 273376,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 152,
+  "pages_with_text": 152,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/authority-for-advance-rulings-v-tiger-global-international-ii-holdings-2026-01-15-88ec24328fc9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2026 INSC 60 1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 262 OF 2026 [Arising out of SLP (C) No. 2640 OF 2025] THE AUTHORITY FOR ADVANCE RULINGS (INCOME TAX) AND OTHERS .... APPELLANT(S) VERSUS TIGER GLOBAL INTERNATIONAL II HOLDINGS .... RESPONDENT(S) WITH CIVIL APPEAL NO. 263 OF 2026 [Arising out of SLP (C) No. 2565 of 2026] [Arising out of SLP (C) Dia",
+ "provenance": {
+  "bytes": 1075804,
+  "collection_permission": "public_official_document",
+  "document_id": "authority-for-advance-rulings-v-tiger-global-international-ii-holdings-2026-01-15",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2025/1251/1251_2025_7_1501_67552_Judgement_15-Jan-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Supreme Court judgment, 2026 INSC 60, in Civil Appeal No. 262 of 2026 and connected appeals. Concerns Mauritius-resident Tiger Global entities, capital gains, the India–Mauritius DTAA, advance-ruling jurisdiction and GAAR/anti-avoidance issues. Review the full text and subsequent treatment before encoding a precise holding.",
+  "path": "documents/official/case-law/2026/authority-for-advance-rulings-v-tiger-global-international-ii-holdings-2026-01-15-88ec24328fc9.pdf",
+  "publication_date": "2026-01-15",
+  "publisher": "Supreme Court of India",
+  "sha256": "88ec24328fc951a015995b22a03003d483f740e4df9cb5bdc455475ee61a1c9a",
+  "source_page_url": "https://api.sci.gov.in/supremecourt/2025/1251/1251_2025_7_1501_67552_Judgement_15-Jan-2026.pdf",
+  "title": "Authority for Advance Rulings (Income Tax) & Ors. v. Tiger Global International II Holdings & connected appeals — Supreme Court judgment, 2026 INSC 60",
+  "url": "https://api.sci.gov.in/supremecourt/2025/1251/1251_2025_7_1501_67552_Judgement_15-Jan-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Authority for Advance Rulings (Income Tax) & Ors. v. Tiger Global International II Holdings & connected appeals — Supreme Court judgment, 2026 INSC 60. Issued by Supreme Court of India. Published 2026-01-15. 152 of 152 page(s) carry searchable text (273,376 characters)."
+}

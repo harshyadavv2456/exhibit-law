@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2650,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-23042025-262636-bb91d2e0b850.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2702 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित् त मंत्रालय (रािस्ट् ि जिभाग) (क े न्‍द रीय प्रत् यक्ष कर बोडड) अजधसूचना नई दिल् ली, 23 अप्रैल, 2025 (आय-कर) का.आ. 1838(अ).—क ेन्‍द रीय सरकार, आय-कर अजधजनयम, 196 1 (1961 ",
+ "provenance": {
+  "bytes": 706051,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-23042025-262636",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/262636.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-23042025-262636-bb91d2e0b850.pdf",
+  "publication_date": "23-Apr-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "bb91d2e0b850ba911986ec51daacc6ed1913ff058e5ce104d512dc388992e3fc",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification under Section 37 of the Income Tax Act, 1961",
+  "url": "https://egazette.gov.in/WriteReadData/2025/262636.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification under Section 37 of the Income Tax Act, 1961. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 23-Apr-2025. 2 of 2 page(s) carry searchable text (2,650 characters). Historical reference copy: not the law in force after its consolidation date."
+}

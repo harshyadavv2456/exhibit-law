@@ -1,0 +1,67 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-05-central-tax-english-2021-703fe892-78dc25e9a235.pdf",
+   "target_date": "2020-11-10",
+   "target_number": "88/2020-Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-88-central-tax-english-2020-799da6cb-e836bdc0d846.pdf"
+  }
+ ],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-88-central-tax-english-2020-799da6cb-e836bdc0d846.pdf",
+   "target_date": "2020-09-30",
+   "target_number": "70/2020-Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-70-central-tax-english-2020-2f26ce21-0686871b3968.pdf"
+  },
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-88-central-tax-english-2020-799da6cb-e836bdc0d846.pdf",
+   "target_date": "2020-03-21",
+   "target_number": "13/2020 – Central Tax",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1476,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-11-10",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "88/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-88-central-tax-english-2020-799da6cb-e836bdc0d846.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 88/2020 – Central Tax New Delhi, the 10th November, 2020 G.S.R……(E). - In exercise of the powers conferred by sub-rule (4) of rule 48 of the Central Goods and Services Tax Rules , 2",
+ "provenance": {
+  "bytes": 381388,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-88-central-tax-english-2020-799da6cb",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-88-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-88-central-tax-english-2020-799da6cb-e836bdc0d846.pdf",
+  "publication_date": "2020-11-10",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e836bdc0d8468d67daa103fd9279fe2927824c44fe82c29db4575a1d7eb53b08",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "88/2020-Central Tax dated 10.11.2020 View (589 KB) View (478 KB) Seeks to implement e-invoicing for the taxpayers having aggregate turnover exceeding Rs. 100 Cr from 01st January 2021.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-88-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 88/2020-Central Tax dated 10.11.2020 View (589 KB) View (478 KB) Seeks to implement e-invoicing for the taxpayers having aggregate turnover exceeding Rs. 100 Cr from 01st January 2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-11-10. 1 of 1 page(s) carry searchable text (1,476 characters). Registered as Notification 88/2020-Central Tax dated 2020-11-10; status: amended_by_later_instrument. It amends 70/2020-Central Tax of 2020-09-30; supersedes 13/2020 – Central Tax of 2020-03-21. Later instruments: cbic-notfctn-05-central-tax-english-2021-703fe892-78dc25e9a235.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1722,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular16-2015-2b4507b9-4f01e74bc090.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 16/2015 F.No.279/Misc./140/2015-ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 6 October, 2015 Subject:- Non-applicability of Rule 9A of the Income Tax Rules 1962 in the case of Abandoned Feature Films- The deduction in respect of the cost of production of a feature film certified for release by the Board of Film Censo",
+ "provenance": {
+  "bytes": 1345019,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular16-2015-2b4507b9",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular16_2015.pdf/e9cb8bdf-a920-6c24-3700-c7617641e9a2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular16-2015-2b4507b9-4f01e74bc090.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "4f01e74bc09046a489efbd86388396b4fc72f995cb9181fc1aed0266b6b33fe8",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular16_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular16_2015.pdf/e9cb8bdf-a920-6c24-3700-c7617641e9a2"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular16_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,722 characters). Historical reference copy: not the law in force after its consolidation date."
+}

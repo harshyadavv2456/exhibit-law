@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 166205,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 66,
+  "pages_with_text": 66,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/itr-5-validation-rules-ay2025-26-v1-0-bbc66662aafd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e - Filing Project ITR 5 – Validation Rules for AY 202 5 - 2 6 Version 1. 0 12 th August - 202 5 Directorate of Income Tax (Systems) E - , A.R.A. Centre, Ground Floor 2 J handewalan Extension New Delhi – 110055",
+ "provenance": {
+  "bytes": 908629,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-5-validation-rules-ay2025-26-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-09/CBDT_e-Filing_ITR%205_Validation%20Rules_V%201.0.pdf",
+  "path": "documents/official/income-tax/2025/itr-5-validation-rules-ay2025-26-v1-0-bbc66662aafd.pdf",
+  "publication_date": "2025-08-12",
+  "sha256": "bbc66662aafd8f9b9890242c790b912e5a66e6677052461959074c70f3c39007",
+  "title": "ITR 5 – Validation Rules for AY 2025-26, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-09/CBDT_e-Filing_ITR%205_Validation%20Rules_V%201.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 5 – Validation Rules for AY 2025-26, Version 1.0. Published 2025-08-12. 66 of 66 page(s) carry searchable text (166,205 characters)."
+}

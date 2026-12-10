@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7891,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2021/gstcouncil-circular-167-23-2021-gst-20b21e14bab2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 167 / 23 /2021 - GST 1 CBIC-190354/207/2021-TRU Section-CBEC Government of India Ministry of Finance Department of Revenue **** North Block, New Delhi, Dated the 17th December, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Sub: GST on serv",
+ "provenance": {
+  "bytes": 143983,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-circular-167-23-2021-gst",
+  "document_type": "GST circular (CBIC, CGST Act)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-167-2021-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/gstcouncil-circular-167-23-2021-gst-20b21e14bab2.pdf",
+  "publication_date": "2021",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "20b21e14bab2a1149b24d8e90546ce5e30f7bc4a86760dcadd30929deabd3715",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 167/23/2021-GST — GST on service supplied by restaurants through e-commerce operators-reg.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-167-2021-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST Act): Circular No. 167/23/2021-GST — GST on service supplied by restaurants through e-commerce operators-reg.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2021. 5 of 5 page(s) carry searchable text (7,891 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3888,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-138-faqs-82783292-c23f30205a1d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 138 (Earlier Form No. 24Q) Page 1 of 2 Form No. 138 – Frequently Asked Questions Quarterly statement of deduction of tax in respect of salary paid to employee under section 392 [other than section 392(7)], or income of specified senior citizen under section 393(1) [Table: Sl. No. 8(iii)] Name of form as per I.T. Rules, 1962 24Q Name of form as per I.T. Rules, 2026 138 Corresponding sectio",
+ "provenance": {
+  "bytes": 264871,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-138-faqs-82783292",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-138-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-138-faqs-82783292-c23f30205a1d.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "c23f30205a1d4a49007c1d1c992f7dea536b7d5c0abb65547decd7d195916639",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "138 24Q. Quarterly statement of deduction of tax under section 397(3)(b) of the Act in respect of salary paid to employee under section 392, or income of specified senior citizen under section 393(1) [Table: Sl. No. 8(iii)], for the quarter ended ……….. (June/September/December/March) ……. (Tax Year)] click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-138-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 138 24Q. Quarterly statement of deduction of tax under section 397(3)(b) of the Act in respect of salary paid to employee under section 392, or income of specified senior citizen under section 393(1) [Table: Sl. No. 8(iii)], for the quarter ended ……….. (June/September/December/March) ……. (Tax Year)] click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,888 characters). Historical reference copy: not the law in force after its consolidation date."
+}

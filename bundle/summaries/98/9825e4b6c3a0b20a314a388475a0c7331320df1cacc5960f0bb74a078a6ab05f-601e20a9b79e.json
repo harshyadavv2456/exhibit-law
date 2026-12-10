@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3324,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-28",
+  "kind": "Notification",
+  "note": "issued 2017-10-28",
+  "number": "51/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-51-2017-ct-b5982a8c-9825e4b6c3a0.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 51/2017 – Central Tax New Delhi, the 28th October, 2017 G.S.R……(E):- In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Centr",
+ "provenance": {
+  "bytes": 214144,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-51-2017-ct-b5982a8c",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/51_2017_CT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-51-2017-ct-b5982a8c-9825e4b6c3a0.pdf",
+  "publication_date": "2017-10-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9825e4b6c3a0b20a314a388475a0c7331320df1cacc5960f0bb74a078a6ab05f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "51/2017-Central Tax ,dt. 28-10-2017 View (210 KB) देखें (821 KB) Eleventh Amendment to CGST Rules, 2017",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/51_2017_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 51/2017-Central Tax ,dt. 28-10-2017 View (210 KB) देखें (821 KB) Eleventh Amendment to CGST Rules, 2017. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-28. 2 of 2 page(s) carry searchable text (3,324 characters). Registered as Notification 51/2017-Central Tax dated 2017-10-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

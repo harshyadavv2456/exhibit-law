@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 25343,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 79/53/2018-GST Page 1 of 10 F. No. CBEC-20/16/04/2018 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, Dated the 31st December, 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) / The Principal Directors General/ Direc",
+ "provenance": {
+  "bytes": 327093,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-14e7748d7822a90e",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_79-53-2018_Refund.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/27bc305092c8/14e7748d7822a90e_Circular_79-53-2018_Refund.pdf",
+  "sha256": "14e7748d7822a90ed6c7e3be644d69e5bddecf94477f10386025a34ffba6de79",
+  "title": "Circular_79-53-2018_Refund",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_79-53-2018_Refund.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_79-53-2018_Refund. 10 of 10 page(s) carry searchable text (25,343 characters)."
+}

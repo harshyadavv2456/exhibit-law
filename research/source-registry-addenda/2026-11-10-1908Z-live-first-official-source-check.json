@@ -1,0 +1,275 @@
+{
+  "checked_at_utc": "2026-11-10T19:08:12Z",
+  "checked_at_ist": "2026-11-11 00:38:12 IST",
+  "discovery_window": {
+    "start_utc": "2026-11-10T17:15:59Z",
+    "end_utc": "2026-11-10T19:08:12Z",
+    "new_binding_tax_instruments": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_official_guidance_candidates": 0,
+    "new_queue_ids": 0,
+    "historical_candidates_added": 0,
+    "historical_complete_official_pdf_urls_resolved": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_uploaded": 0,
+    "current_releases_reconfirmed": [
+      "dgtr-extension-of-timeline-cpp-fc533e9f",
+      "dgtr-puc-pcn-notification-acb0c3eb"
+    ],
+    "future_dated_watch_items": [
+      {
+        "source": "https://setu.dgtr.gov.in/Notifications",
+        "case_id": "AD/OI/063/2026",
+        "displayed_publication_date": "2026-11-12",
+        "status": "future_dated_not_queued",
+        "reason": "Publication date is after the current check date."
+      }
+    ],
+    "findings": "No new, previously unrepresented binding tax instrument, substantive tax judgment body or dated official guidance publication was verified. The two 10-Nov DGTR procedural releases are already queued and remain subject to prior-permission reproduction conditions. The 10-Nov eGazette Ministry of Finance index row was not classified from its title alone. ITAT pronouncement/cause-list entries were treated as indexes, not individual decisions."
+  },
+  "live_repository": {
+    "repository": "harshyadavv2456/NeuroTrom-legal",
+    "branch": "main",
+    "main_sha_at_start": "a6cae4489586efe522d0164a6e99f88420fa68fc",
+    "tree_sha_at_start": "ea049867bc695438da19e8108c50225916f22723",
+    "tree_entries": 4300,
+    "tree_truncated": false,
+    "blob_shas_at_start": {
+      "research/download-queue.json": "f523c3eb7518701e4c7a7602d408ce8bd247f972",
+      "research/download-manifest.json": "f63ea01fb1f13557f9cd1e2f31d710f5492eee84",
+      "research/source-registry.json": "66590d8e5df2db4e5b8a0f9705161b6326ccb130",
+      "research/LATEST.md": "588eddafeb850b7d96e0f5358e4c1dfdf396cdbc",
+      "research/COVERAGE.md": "1ca2b3086a2fbd45ff0fd613916363102ee993c7",
+      "research/backfill-plan.md": "5c5f5052c36be3b5dec455d9bd6adb6939f92e95",
+      ".github/workflows/ingest-official-pdfs.yml": "61c0968cde5001f7bba0e2ddeae02926a46642f3",
+      "scripts/ingest_official_pdfs.py": "bedac706e0372bad5888121b642f1d094cd56bb2"
+    },
+    "queue": {
+      "records": 890,
+      "unique_ids": 890,
+      "duplicate_ids": 0,
+      "direct_pdf_urls": 340,
+      "candidate_pdf_url_records": 58,
+      "without_direct_or_candidate_pdf_url": 497
+    },
+    "manifest": {
+      "records": 2708,
+      "downloaded_status": 2707,
+      "pending_identity_verification": 1,
+      "pdf_path_records": 2697,
+      "declared_bytes": 1816515074,
+      "structured_media_verified_records": 33,
+      "structured_media_verified_actual_bytes": 36369157
+    },
+    "pdf_lfs_crosswalk": {
+      "pdf_paths_in_tree": 2718,
+      "lfs_pointer_text_blobs": 2451,
+      "lfs_pointer_text_bytes": 321223,
+      "manifest_tracked_lfs_pointers": 2430,
+      "manifest_declared_lfs_payload_bytes": 1553106091,
+      "ordinary_git_pdf_blobs": 267,
+      "ordinary_git_pdf_bytes": 258143183,
+      "manifest_pdf_paths_missing_from_tree": 0,
+      "unmanifested_pdf_paths": 21,
+      "unmanifested_path_classes": {
+        "unmanifested_finance_act_2025_pointer": 1,
+        "sample_or_fixture_pdfs": 20
+      },
+      "actual_lfs_payloads_freshly_rehashed": false
+    },
+    "last_manifest_collector_summary": {
+      "time_utc": "2026-11-10T18:45:04Z",
+      "queued_entries": 890,
+      "attempted_entries": 15,
+      "remaining_queue_entries": 890,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "failures_this_run": 15,
+      "permission_skips": 766,
+      "source_cooldown_skips": 0,
+      "failure_breakdown": {
+        "egazette_first_page_identity_mismatches": 8,
+        "naa_first_page_identity_mismatches": 6,
+        "naa_non_pdf_responses": 1
+      },
+      "note": "These are the manifest's latest recorded attempts and are not attributed to Actions run #917."
+    }
+  },
+  "protected_records": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded",
+      "bytes": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "lfs_pointer_oid_matches_manifest": true,
+      "lfs_pointer_size_matches_manifest": true,
+      "media_verification_status": "verified",
+      "queued": false,
+      "actual_payload_rehashed_this_run": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded",
+      "bytes": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "lfs_pointer_oid_matches_manifest": true,
+      "lfs_pointer_size_matches_manifest": true,
+      "media_verification_status": "verified",
+      "queued": false,
+      "actual_payload_rehashed_this_run": false
+    }
+  ],
+  "official_source_observations": {
+    "web_accessible_or_search_visible": [
+      {
+        "host": "www.incometax.gov.in",
+        "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+        "status": "responded",
+        "finding": "Latest visible dated items are Notification 141/2026 (06-Nov portal item; notification dated 04-Nov; effective 01-Apr-2026) and Notification 139/2026 (03-Nov portal item; notification dated 30-Oct); both are already manifest-downloaded. The 27-Oct Seventh Amendment Rules item is a proposal."
+      },
+      {
+        "host": "taxinformation.cbic.gov.in",
+        "url": "https://taxinformation.cbic.gov.in/",
+        "status": "search_surface_visible",
+        "finding": "Latest visible dated item is 10/2026-Central Tax (Rate), 28-Oct-2026; current direct binary/runner retrieval not verified."
+      },
+      {
+        "host": "cbic-gst.gov.in",
+        "url": "https://cbic-gst.gov.in/",
+        "status": "search_surface_visible",
+        "finding": "No newer dated tax instrument than already represented items verified."
+      },
+      {
+        "host": "gstcouncil.gov.in",
+        "url": "https://www.gstcouncil.gov.in/press-release",
+        "status": "responded",
+        "finding": "57th GST Council recommendations dated 08-Oct-2026 and related FAQs remain latest substantive meeting material; recommendations are nonbinding until implemented."
+      },
+      {
+        "host": "dgtr.gov.in",
+        "url": "https://dgtr.gov.in/en",
+        "status": "responded",
+        "finding": "10-Nov Copolymer Polyol timeline extension and Copper Tubes/Pipes PUC/PCN methodology documents already exist in the queue; prior-permission reproduction condition remains."
+      },
+      {
+        "host": "setu.dgtr.gov.in",
+        "url": "https://setu.dgtr.gov.in/Notifications",
+        "status": "responded",
+        "finding": "09-Nov and 08-Nov items already represented; AD/OI/063/2026 displays 12-Nov-2026 and was held as future-dated."
+      },
+      {
+        "host": "sci.gov.in",
+        "url": "https://www.sci.gov.in/latest-orders/",
+        "status": "responded",
+        "finding": "10-Nov uploads visible; no new tax judgment body established from the visible matters."
+      },
+      {
+        "host": "itat.gov.in",
+        "url": "https://itat.gov.in/page/whatsnew",
+        "status": "search_listing_visible_direct_open_intermitent",
+        "finding": "10-Nov pronouncement/bench/cause-list entries visible, including Mumbai pronouncement list for 11-Nov; no individual substantive order body verified."
+      },
+      {
+        "host": "egazette.gov.in",
+        "url": "https://egazette.gov.in/",
+        "status": "search_index_visible_direct_open_disabled",
+        "finding": "10-Nov Ministry of Finance row is index-only and was not classified from title; prior runner SSL: CERTIFICATE_VERIFY_FAILED remains unresolved. No TLS bypass."
+      }
+    ],
+    "web_limited_or_failed": [
+      {
+        "host": "cestat.gov.in",
+        "status": "captcha_gated",
+        "blocker": "No CAPTCHA bypass."
+      },
+      {
+        "host": "gstat.gov.in",
+        "status": "prior_strict_tls_issuer_chain_failure_not_retested",
+        "blocker": "No runner allocated by Actions."
+      },
+      {
+        "host": "taxinformation.cbic.gov.in",
+        "status": "prior_direct_502_or_issuer_chain_issue",
+        "blocker": "No fresh runner reachability test."
+      },
+      {
+        "host": "www.naa.gov.in",
+        "status": "identity_mismatch_or_non_pdf_on_latest_manifest_attempts",
+        "blocker": "First-page identity checks failed or response lacked %PDF- signature/content type."
+      }
+    ],
+    "runner_probe_status": "not_run_actions_job_failed_before_steps",
+    "note": "Web/search visibility does not prove GitHub Actions runner reachability."
+  },
+  "actions": {
+    "latest_run_number": 917,
+    "run_id": 42876683095,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42876683095",
+    "event": "workflow_dispatch",
+    "conclusion": "failure",
+    "head_sha": "24409b82332d5948d4925cb86c2fdaec34aa0dd1",
+    "job_id": 130041735544,
+    "visible_steps": 0,
+    "log_retrieval_error": "404 BlobNotFound",
+    "collector_executed": false,
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_uploaded": 0,
+    "workflow_cron_utc": "21 * * * *",
+    "root_cause": "Not exposed by available Actions job/log metadata."
+  },
+  "historical_backfill": {
+    "new_candidates_added": 0,
+    "new_complete_official_pdf_urls_resolved": 0,
+    "findings": [
+      "India Code official Finance Act 2010 upload found is a partial Central Sales Tax amendment extract (sections 78-79), not the complete Finance Act.",
+      "CBDT Circular No. 1/2011 explains Finance Act 2010 but is explanatory guidance, not the enacted Act.",
+      "Income Tax Department section 1 page is a consolidation as amended by Finance Act 2010, not the original as-enacted text."
+    ],
+    "highest_value_gaps": [
+      "Income-tax Act 1961 original as-enacted Gazette text and amendment/commencement history",
+      "Income-tax Act 2025 as-enacted text and commencement/version history",
+      "Central Finance Acts 2009-2014",
+      "Complete Income-tax Rules 1962/2026 with amending notifications and corrigenda",
+      "Original GST Acts and CBIC notifications/circulars/orders",
+      "DTAA/TIEA/MoU treaty texts and protocols",
+      "Substantive Supreme Court/High Court/ITAT/CESTAT/GSTAT judgment/order corpus",
+      "Full LFS payload, signature, first-page, final-URL and SHA-256 audit"
+    ],
+    "historical_coverage_complete": false
+  },
+  "repository_writes_blocked": false,
+  "report_path": "research/reports/2026/11/10/20261110T1908Z-live-first-official-release-check.md",
+  "pipeline_review": {
+    "checked_read_only": true,
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "workflow_blob_sha_at_check_start": "61c0968cde5001f7bba0e2ddeae02926a46642f3",
+    "workflow_cron_utc": "21 * * * *",
+    "workflow_dispatch_enabled_in_yaml": true,
+    "order": [
+      "refresh_egazette_live_discovery.py",
+      "queue_official_portal_backfill.py",
+      "queue_supreme_court_tax_orders.py",
+      "queue_gazette_backfill.py",
+      "reconcile_archive_metadata.py",
+      "verify_priority_lfs.py",
+      "ingest_official_pdfs.py"
+    ],
+    "eGazette_discovery_continue_on_error": true,
+    "strict_tls": {
+      "script": "scripts/ingest_official_pdfs.py",
+      "function": "strict_tls_context",
+      "behavior": "ssl.create_default_context(cafile=certifi.where()); CERT_REQUIRED; certificate verification remains enabled."
+    },
+    "media_validation": [
+      "PDF signature %PDF- and PDF content-type",
+      "first-page identity validation before returning media",
+      "byte limit enforcement",
+      "final URL captured"
+    ],
+    "queue_priority": "Explicit live/recent official releases first, then other recent dated items, then unclassified items, then explicit historical backfill.",
+    "permission_and_cooldown_guards": true,
+    "lfs_path": "git lfs pull / Git CLI commit path; no GitHub Contents API media upload",
+    "no_code_change": "Actions run #917 failed before visible steps; no collector code executed, so no code defect was inferred or patched."
+  }
+}

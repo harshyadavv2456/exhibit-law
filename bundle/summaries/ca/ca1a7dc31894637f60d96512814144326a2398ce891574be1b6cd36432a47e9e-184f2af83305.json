@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12718,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2023/sci-cit-v-jasjit-singh-2023-09-26-ca1a7dc31894.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2023INSC882 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO............OF 2023 (@ S.L.P.(C) No. 6644 of 2016) COMMISSIONER OF INCOME TAX 14 .....Appellant(s) Vs. JASJIT SINGH .....Respondent(s) WITH CIVIL APPEAL NO............OF 2023 (@ S.L.P.(C) No. 14447 of 2016) WITH CIVIL APPEAL NO............OF 2023 (@ S.L.P.(C) No. 23621 of 2016) WITH CIVIL APPEAL NO....",
+ "provenance": {
+  "bytes": 191169,
+  "collection_permission": "public_official_document",
+  "document_id": "sci-cit-v-jasjit-singh-2023-09-26",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2016/6379/6379_2016_8_26_47226_Judgement_26-Sep-2023.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official SCI judgment. Batch of appeals on search assessment issues.",
+  "path": "documents/official/case-law/2023/sci-cit-v-jasjit-singh-2023-09-26-ca1a7dc31894.pdf",
+  "publication_date": "2023-09-26",
+  "publisher": "Supreme Court of India",
+  "sha256": "ca1a7dc31894637f60d96512814144326a2398ce891574be1b6cd36432a47e9e",
+  "source_page_url": "https://www.sci.gov.in/",
+  "title": "Commissioner of Income Tax v. Jasjit Singh — Supreme Court judgment",
+  "url": "https://api.sci.gov.in/supremecourt/2016/6379/6379_2016_8_26_47226_Judgement_26-Sep-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Commissioner of Income Tax v. Jasjit Singh — Supreme Court judgment. Issued by Supreme Court of India. Published 2023-09-26. 9 of 9 page(s) carry searchable text (12,718 characters)."
+}

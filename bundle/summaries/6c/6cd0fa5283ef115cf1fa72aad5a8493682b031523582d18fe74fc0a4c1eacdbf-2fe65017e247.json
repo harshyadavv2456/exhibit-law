@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9904,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/gstcouncil-newsletter-83-february-2026-6cd0fa5283ef.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MESSAGE The GST ecosystem continues to evolve with a focus on simplification, transparency and improved compliance. Reflecting this progress, gross GST revenues for February, 2026 stood at ₹1.83 lakh crore, marking an 8.1% increase over the same month last year. With Integrated tax collections exceeding ₹1 lakh crore, the figures indicate steady economic activity and continued strengthening of the",
+ "provenance": {
+  "bytes": 5708839,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.gstcouncil.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstcouncil-newsletter-83-february-2026",
+  "document_type": "GST Council Secretariat newsletter — informational/secondary; not itself legislation or binding guidance",
+  "final_url": "https://www.gstcouncil.gov.in/sites/default/files/2026-03/newsletter_february_issue-1_1.pdf",
+  "path": "documents/official/gst/2026/gstcouncil-newsletter-83-february-2026-6cd0fa5283ef.pdf",
+  "publication_date": "2026-02",
+  "sha256": "6cd0fa5283ef115cf1fa72aad5a8493682b031523582d18fe74fc0a4c1eacdbf",
+  "title": "83rd Edition GSTC Newsletter — February 2026 (official GST Council Secretariat informational newsletter; nonbinding)",
+  "url": "https://www.gstcouncil.gov.in/sites/default/files/2026-03/newsletter_february_issue-1_1.pdf"
+ },
+ "schema": 1,
+ "summary": "GST Council Secretariat newsletter — informational/secondary; not itself legislation or binding guidance: 83rd Edition GSTC Newsletter — February 2026 (official GST Council Secretariat informational newsletter; nonbinding). Published 2026-02. 5 of 5 page(s) carry searchable text (9,904 characters)."
+}

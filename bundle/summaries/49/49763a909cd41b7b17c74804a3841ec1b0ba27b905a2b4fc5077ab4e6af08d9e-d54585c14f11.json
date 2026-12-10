@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5266,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र संख्या 111/30/2019 - जीएसटी फा.सं. सीबीईसी-20/06/03/2019-जीएसटी भाित सिकाि वित्त मंत्रालय िाजस्ि विभाग केन्द्रीय अप्रत्यक्ष कि एिं सीमाशुल्क बोर्ड जीएसटी पॉललसी विंग ***** नई दिल्ली, 03 अक्टूबर, 2019 सेवा में, प्रधान मुख्य आयुक्त/मुख्य आयुक्त/प्रधान आयुक्त/आयुक्त, क ें द्रीय कर (सभी) प्रधान महाननिेश/महाननिेशक (सभी) महोिया/महोिय, विषय:- दािाकताड को अपील या ककसी अन्द्य फोिम में दािे की मंजूि",
+ "provenance": {
+  "bytes": 103159,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-49763a909cd41b7b",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-111-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/cd11919abfc4/49763a909cd41b7b_101_KB.pdf",
+  "sha256": "49763a909cd41b7b17c74804a3841ec1b0ba27b905a2b4fc5077ab4e6af08d9e",
+  "title": "देखें (101 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-111-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (101 KB). 3 of 3 page(s) carry searchable text (5,266 characters)."
+}

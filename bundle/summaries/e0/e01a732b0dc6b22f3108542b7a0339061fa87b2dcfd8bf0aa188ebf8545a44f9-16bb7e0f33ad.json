@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-55-central-tax-english-2019-c408ec5b-18bca65cd5bc.pdf",
+   "target_date": "2019-08-31",
+   "target_number": "40/2019 – Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-40-central-tax-english-2019-3a62b298-e01a732b0dc6.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3352,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-08-31",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "40/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-40-central-tax-english-2019-3a62b298-e01a732b0dc6.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 40/2019 – Central Tax New Delhi, the 31st August, 2019 G.S.R. .....(E).— In exercise of the powers conferred by sub -section (6) of section 39 read with section 168 of the Central G",
+ "provenance": {
+  "bytes": 120883,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-40-central-tax-english-2019-3a62b298",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-40-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-40-central-tax-english-2019-3a62b298-e01a732b0dc6.pdf",
+  "publication_date": "2019-08-31",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e01a732b0dc6b22f3108542b7a0339061fa87b2dcfd8bf0aa188ebf8545a44f9",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "40/2019-Central Tax ,dt. 31-08-2019 View (119 KB) View (184 KB) Seeks to extend the last date in certain cases for furnishing GSTR-7 for the month of July, 2019.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-40-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 40/2019-Central Tax ,dt. 31-08-2019 View (119 KB) View (184 KB) Seeks to extend the last date in certain cases for furnishing GSTR-7 for the month of July, 2019.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-08-31. 2 of 2 page(s) carry searchable text (3,352 characters). Registered as Notification 40/2019-Central Tax dated 2019-08-31; status: amended_by_later_instrument. Later instruments: cbic-notfctn-55-central-tax-english-2019-c408ec5b-18bca65cd5bc.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

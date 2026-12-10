@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2249,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/circulars/income-tax/2026/cbdt-circular-2-2026-tds-certificate-timeline-7bdc1e0bebe1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.~- . ./2026 F. No.: 275/10/2026-IT (8) Government of lndia/(irr«f-tf ..... ~..,.cp---l\"T>~) Ministry of Finance/(fcftt +l~ictll) Department of Revenue/(~ luifcl fcr1-fllT) Central Board of Direct Taxes/l ch--s{lq mqecr cfR\" ~ ******** .... New Delhi, dated .'?..?. .. March, 2026 Subject: Order under section 119 of the Income-tax Act, 1961 for extension of timeline for issuance of tax d",
+ "provenance": {
+  "bytes": 307166,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-2-2026-tds-certificate-timeline",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/circular-2-2026-pdf.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 307166 bytes, SHA-256 7bdc1e0bebe1e0bc68dab604e488f222b0b931d9dc20177ba13472f22ff1f787; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2026/cbdt-circular-2-2026-tds-certificate-timeline-7bdc1e0bebe1.pdf",
+  "publication_date": "2026-03",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "7bdc1e0bebe1e0bc68dab604e488f222b0b931d9dc20177ba13472f22ff1f787",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 2/2026 (March 2026) — order u/s 119 extending timeline for issuance of TDS certificates (Q3 FY 2025-26)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/circular-2-2026-pdf.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 2/2026 (March 2026) — order u/s 119 extending timeline for issuance of TDS certificates (Q3 FY 2025-26). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-03. 1 of 1 page(s) carry searchable text (2,249 characters)."
+}

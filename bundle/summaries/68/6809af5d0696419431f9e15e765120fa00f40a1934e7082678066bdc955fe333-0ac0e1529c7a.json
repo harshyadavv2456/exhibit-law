@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 33711,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 14,
+  "pages_with_text": 14,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/cbdt-notification-19-2026-gazette-270690-6809af5d0696.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1598 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 5 माचड, 2026 सा.का.जन. 158(अ).— क ें रीय सरकार, आयकर अजधजनयम, 1961 (1961 का 43) की धारा 285ख",
+ "provenance": {
+  "bytes": 842245,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-19-2026-gazette-270690",
+  "document_type": "Notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/270690.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official CBDT notification. Queued for verification and archival. Distinct from primary legislation.",
+  "path": "documents/official/income-tax/2026/cbdt-notification-19-2026-gazette-270690-6809af5d0696.pdf",
+  "publication_date": "2026-03-05",
+  "publisher": "Ministry of Finance / CBDT / Gazette of India",
+  "sha256": "6809af5d0696419431f9e15e765120fa00f40a1934e7082678066bdc955fe333",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification No. 19/2026 — amendments relating to reporting and crypto-assets — Gazette 270690",
+  "url": "https://egazette.gov.in/WriteReadData/2026/270690.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification No. 19/2026 — amendments relating to reporting and crypto-assets — Gazette 270690. Issued by Ministry of Finance / CBDT / Gazette of India. Published 2026-03-05. 14 of 14 page(s) carry searchable text (33,711 characters)."
+}

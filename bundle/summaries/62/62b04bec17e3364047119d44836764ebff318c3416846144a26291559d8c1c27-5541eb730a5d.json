@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1092,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/gstcouncil-circular-20-20-2017-igst-62b04bec17e3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 20/20/2017-IGST F. No. 354/320/2017 –TRU (Pt) Government of India Ministry of Finance Department of Revenue Tax Research Unit North Block, New Delhi Dated the 22nd of November, 2017 To, The Principal Chief Commissioner/Chief Commissioners/ Principal Commissioner/ Commissioner of Central Tax (All) / Director General of Systems Subject: Issue related to classification and GST rate on Te",
+ "provenance": {
+  "bytes": 335834,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-circular-20-20-2017-igst",
+  "document_type": "GST circular (CBIC)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-20-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/gstcouncil-circular-20-20-2017-igst-62b04bec17e3.pdf",
+  "publication_date": "2017",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "62b04bec17e3364047119d44836764ebff318c3416846144a26291559d8c1c27",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 20/20/2017 — GST dated 22.11.2017 is issued to clarify classification and GST rate on Terracotta idols.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-20-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC): Circular No. 20/20/2017 — GST dated 22.11.2017 is issued to clarify classification and GST rate on Terracotta idols.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2017. 1 of 1 page(s) carry searchable text (1,092 characters). Historical reference copy: not the law in force after its consolidation date."
+}

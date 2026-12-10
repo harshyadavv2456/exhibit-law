@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 893,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-10-21",
+  "kind": "Notification",
+  "note": "issued 2022-10-21",
+  "number": "21/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-21-2022-english-387d8b0e-b2113b9f2fd1.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PA RT II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 21/2022 – CENTRAL TAX New Delhi, the 21st October, 2022 G.S.R.....(E).— In exercise of the powers conferred by sub -section (6) of section 39 of the Central Goods and Services Tax ",
+ "provenance": {
+  "bytes": 195902,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-21-2022-english-387d8b0e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-21-2022-English.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-21-2022-english-387d8b0e-b2113b9f2fd1.pdf",
+  "publication_date": "2022-10-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b2113b9f2fd1fbb14c085f68e54cee18a8a8d27b837026eebd7c37a00a636592",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "21/2022- Central Tax dated 21.10.2022 View (192 KB) View (230 KB) Seeks to extend the due date of filing FORM GSTR-3B for the month of September, 2022",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-21-2022-English.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 21/2022- Central Tax dated 21.10.2022 View (192 KB) View (230 KB) Seeks to extend the due date of filing FORM GSTR-3B for the month of September, 2022. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-10-21. 1 of 1 page(s) carry searchable text (893 characters). Registered as Notification 21/2022- Central Tax dated 2022-10-21; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

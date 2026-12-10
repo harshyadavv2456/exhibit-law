@@ -1,0 +1,49 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1006918,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 288,
+  "pages_with_text": 288,
+  "section_index": {
+   "code": "COA2013",
+   "expected": 470,
+   "found": 471,
+   "headed": 438,
+   "ok": 1,
+   "path": "documents/official/acts/companies/2013/companies-act-2013-official.pdf",
+   "title": "Companies Act, 2013"
+  }
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/acts/companies/2013/companies-act-2013-official.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India",
+ "opening_text": "1 THE COMPANIES ACT, 2013 __________________ ARRANGEMENT OF SECTIONS __________________ CHAPTER I PRELIMINARY SECTIONS 1. Short title, extent, commencement and application. 2. Definitions. CHAPTER II INCORPORATION OF COMPANY AND MATTERS INCIDENTAL THERETO 3. Formation of company. 4. Memorandum. 5. Articles. 6. Act to override memorandum, articles, etc. 7. Incorporation of company. 8. Formation of ",
+ "provenance": {
+  "bytes": 1995201,
+  "collection_permission": "public_official_document",
+  "document_id": "companies-act-2013-consolidated-2017-copy",
+  "document_type": "Act (consolidated copy)",
+  "is_historical_reference": false,
+  "legal_status_note": "Consolidated text last saved 6 January 2017 (PDF metadata), 288 pages; includes the Companies (Amendment) Act 2015 changes (e.g. s.11 omitted, s.76A). NOT updated for the Companies (Amendment) Acts 2017, 2019 and 2020 or later. A copy, not the Gazette text: every section quoted from it states this currency.",
+  "path": "documents/official/acts/companies/2013/companies-act-2013-official.pdf",
+  "publication_date": "2017-01-06",
+  "publisher": "Ministry of Corporate Affairs / Legislative Department (consolidated copy supplied by the owner)",
+  "sha256": "325a7d09574541cd2cd48f558c42d8a8f9109830a271007c46196caa6675a832",
+  "title": "Companies Act, 2013 (Act No. 18 of 2013), consolidated text as of January 2017 (copy, not updated)"
+ },
+ "schema": 1,
+ "summary": "Act (consolidated copy): Companies Act, 2013 (Act No. 18 of 2013), consolidated text as of January 2017 (copy, not updated). Issued by Ministry of Corporate Affairs / Legislative Department (consolidated copy supplied by the owner). Published 2017-01-06. 288 of 288 page(s) carry searchable text (1,006,918 characters). Section index: 471 of 470 expected provisions parsed (COA2013)."
+}

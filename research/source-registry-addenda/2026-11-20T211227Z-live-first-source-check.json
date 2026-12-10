@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-11-20T21:12:27Z",
+  "previous_successful_check_utc": "2026-11-20T13:10:18Z",
+  "main_commit_at_start": "641f0cd2690a9156b1f0a858260c070dff8a4f1a",
+  "main_tree_at_start": "3e5b62d2c6160721fc0cb5f0c97125fe652bc29d",
+  "blob_shas_at_start": {
+    "research/download-queue.json": "a49133babaed99e7837a475bb12c6c19bb29dd9c",
+    "research/download-manifest.json": "66e9d68372efdd89abf30183679bfa7c59648fb8",
+    "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+    "research/COVERAGE.md": "659726ae93562c67f90b5ab1a91b6b8b350b66ee",
+    "research/backfill-plan.md": "a318bb77c5036165e72e4663b64b2dd2116c1d9c",
+    "research/LATEST.md": "0fad9108c31def832246df021be487b95a47d08c",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+  },
+  "access_method": "Official government/court web search and text extraction plus authenticated read-only GitHub API inspection. No GitHub Actions runner was allocated.",
+  "source_hosts_worked": [
+    {
+      "host": "egazette.gov.in",
+      "mode": "official homepage / RecentUploads search index",
+      "status": "listing_rows_visible",
+      "finding": "Gazette IDs 278085 and 278098 dated 20-Nov-2026 were visible. Exact PDF binaries and instrument identities were not resolved."
+    },
+    {
+      "host": "www.sci.gov.in",
+      "mode": "official Latest Orders page",
+      "status": "responded",
+      "finding": "Seven tax/revenue party-name listings were surfaced. No order body was verified; the Appollo Tyres viewer click-through returned an unrelated press-release page."
+    },
+    {
+      "host": "delhihighcourt.nic.in",
+      "mode": "official homepage",
+      "status": "responded",
+      "finding": "20-Nov pronouncement listings were visible; no new tax judgment body identified."
+    }
+  ],
+  "official_search_index_only": [
+    "egazette.gov.in — 278085 and 278098; listing metadata only; no direct PDF URL, first page, binary size or hash."
+  ],
+  "web_reader_blockers": [
+    {
+      "host": "egazette.gov.in",
+      "blocker": "Direct PDF open returned DisabledError; prior Actions runner attempts reported SSL: CERTIFICATE_VERIFY_FAILED. TLS verification remains enabled."
+    },
+    {
+      "host": "www.sci.gov.in",
+      "blocker": "Individual order bodies did not resolve; Appollo Tyres viewer URL returned an unrelated press release."
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "blocker": "Prior direct retrieval timed out; no exact alternate official PDF for Gazette IDs 278085/278098 surfaced."
+    },
+    {
+      "host": "cestat.gov.in",
+      "blocker": "Final-order search CAPTCHA-gated; no bypass attempted."
+    },
+    {
+      "host": "gstat.gov.in",
+      "blocker": "Prior SSL handshake failure; not re-probed."
+    }
+  ],
+  "runner_tested_hosts": [],
+  "runner_worked_hosts": [],
+  "runner_failed_hosts": [],
+  "runner_blocker": {
+    "workflow_run_number": 989,
+    "workflow_run_id": 44818428884,
+    "workflow_run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44818428884",
+    "job_id": 136572707939,
+    "conclusion": "failure",
+    "steps": 0,
+    "log_retrieval": "404 BlobNotFound",
+    "collector_attempts": 0,
+    "note": "The job failed before any workflow step. No runner-side source probes, PDF downloads or LFS writes occurred."
+  },
+  "queue_update_attempt": {
+    "attempted_via": "mcp__GitHub__update_file authenticated Contents API",
+    "status": "transport_error_no_commit",
+    "error": "h2 protocol error: error reading a body from connection",
+    "post_error_recheck_at_utc": "2026-11-20T21:20:43Z",
+    "post_error_main_commit": "641f0cd2690a9156b1f0a858260c070dff8a4f1a",
+    "post_error_queue_blob_sha": "a49133babaed99e7837a475bb12c6c19bb29dd9c",
+    "post_error_queue_records": 1018,
+    "candidate_records_not_committed": 9,
+    "alternate_write_route_used": false
+  },
+  "candidate_discovery": {
+    "official_gazette_listing_candidates": 2,
+    "exact_instrument_identities_verified": 0,
+    "court_order_listings_late_discovered": 7,
+    "court_order_upload_times_predate_previous_checkpoint": true,
+    "substantive_order_bodies_verified": 0,
+    "verified_pdfs": 0,
+    "actual_lfs_bytes_added": 0
+  },
+  "manifest_snapshot": {
+    "updated_at_utc": "2026-11-20T14:53:26Z",
+    "records": 2716,
+    "downloaded": 2715,
+    "pending_identity_verification": 1,
+    "duplicate_document_ids": 2,
+    "declared_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "rehashed_this_run": false
+  },
+  "queue_snapshot": {
+    "updated_at_utc": "2026-11-20T14:52:35Z",
+    "records": 1018,
+    "unique_ids": 1018,
+    "duplicate_ids": 0,
+    "direct_pdf_urls": 373,
+    "candidate_pdf_urls": 103,
+    "candidate_only_pdf_urls": 98,
+    "no_pdf_url": 547
+  },
+  "lfs_snapshot": {
+    "tree_entries": 4447,
+    "pdf_paths": 2726,
+    "pointer_sized_pdf_paths": 2459,
+    "pointer_text_bytes": 322272,
+    "ordinary_git_pdf_paths": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "total_lfs_payload_bytes_rehashed": false
+  },
+  "protected_notification_checks": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded",
+      "manifest_bytes": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "live_pointer_oid_matches": true,
+      "live_pointer_size_matches": true,
+      "payload_re_downloaded": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded",
+      "manifest_bytes": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "live_pointer_oid_matches": true,
+      "live_pointer_size_matches": true,
+      "payload_re_downloaded": false
+    }
+  ],
+  "schedule": {
+    "repository_workflow_cron_utc": "21 * * * *",
+    "latest_scheduled_run_number": 989,
+    "latest_scheduled_run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44818428884",
+    "separate_hourly_automation_enabled": true,
+    "separate_hourly_automation_end_date": null,
+    "schedule_changed": false
+  },
+  "historical_gaps": [
+    "Original/as-enacted Income-tax Act 1961 and Income-tax Rules 1962 plus amendment chains.",
+    "Year-wise Finance Acts, Bills and memoranda, especially 2011–2014.",
+    "Income-tax Act 2025 and Rules 2026 version/commencement/amendment history.",
+    "Post-2017 CGST/IGST/UTGST/Compensation Acts, Rules and CBIC instruments.",
+    "Treaty and protocol versions.",
+    "Substantive signed SC/HC/ITAT/CESTAT/GSTAT decision bodies.",
+    "21 previously unmatched LFS pointers and archive-wide payload re-hash."
+  ],
+  "note": "The root source-registry file was not rewritten; this addendum records the current check. Coverage/backfill documents were not changed because no subject/year catalogue reconciliation was completed. No full-coverage claim is made."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3362,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-143-faqs-ffcb9cbc-5bfa257d9718.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 143 (Earlier Form No. 27EQ) Page 1 of 2 Form No. 143 – Frequently Asked Questions Quarterly Statement of Collection of Tax at Source under section 397(3)(b) of the Income- tax Act, 2025 Name of form as per I.T. Rules, 1962 27EQ Name of form as per I.T. Rules, 2026 143 Corresponding section of I.T. Act, 1961 200(3) Corresponding section of I.T. Act, 2025 397(3)(b) Corresponding Rule of I.T",
+ "provenance": {
+  "bytes": 535774,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-143-faqs-ffcb9cbc",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-143-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-143-faqs-ffcb9cbc-5bfa257d9718.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "5bfa257d971867746470c0f727346039d8799895f8db818e55e20fcdce25ba82",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "143 27EQ. Quarterly statement of collection of tax at source under section 397(3)(b) for the quarter ended………………………….. (June/September/December/March) ……………………….. (Tax Year) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-143-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 143 27EQ. Quarterly statement of collection of tax at source under section 397(3)(b) for the quarter ended………………………….. (June/September/December/March) ……………………….. (Tax Year) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,362 characters). Historical reference copy: not the law in force after its consolidation date."
+}

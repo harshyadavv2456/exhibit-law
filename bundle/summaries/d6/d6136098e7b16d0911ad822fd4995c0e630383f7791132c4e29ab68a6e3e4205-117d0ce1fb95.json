@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5775,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-18102024-258049-d6136098e7b1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6788 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल् ली, 18 अक् तूबर, 4202 का.आ. 4570(अ).—आयकर अजधजनयम, 1961 (1961 का 43) की धारा 10 क े खंड (46) ",
+ "provenance": {
+  "bytes": 1792354,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-18102024-258049",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/258049.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-18102024-258049-d6136098e7b1.pdf",
+  "publication_date": "18-Oct-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "d6136098e7b16d0911ad822fd4995c0e630383f7791132c4e29ab68a6e3e4205",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 10(46) of the Income Tax Act, 1961 in the case of West Bengal Pollution Control Board",
+  "url": "https://egazette.gov.in/WriteReadData/2024/258049.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 10(46) of the Income Tax Act, 1961 in the case of West Bengal Pollution Control Board. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 18-Oct-2024. 3 of 3 page(s) carry searchable text (5,775 characters). Historical reference copy: not the law in force after its consolidation date."
+}

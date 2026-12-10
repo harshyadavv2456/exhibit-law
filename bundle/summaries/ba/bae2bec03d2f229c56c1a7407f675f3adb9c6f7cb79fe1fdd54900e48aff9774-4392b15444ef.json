@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 95650,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 69,
+  "pages_with_text": 69,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "F$PVSUT 1SPKFDU Phase II Objectives Accomplishment Report As per Policy Action Plan Document eCommittee, Supreme Court of India Page 1 of 69",
+ "provenance": {
+  "bytes": 12899164,
+  "category": "judiciary-admin",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host ecourts.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-bae2bec03d2f229c",
+  "document_type": "guidance",
+  "final_url": "https://ecourts.gov.in/ecourts2.0/static/docs/Objective_Accomplishment_Report-2019.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/ecourts_judgments/bae2bec03d2f229c56c1a7407f675f3adb9c6f7cb79fe1fdd54900e48aff9774.pdf",
+  "sha256": "bae2bec03d2f229c56c1a7407f675f3adb9c6f7cb79fe1fdd54900e48aff9774",
+  "title": "eCourts Project Phase II Objectives Accomplishment Report As per Policy Action Plan Document eCommittee, Supreme Court o",
+  "url": "https://ecourts.gov.in/ecourts2.0/static/docs/Objective_Accomplishment_Report-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: eCourts Project Phase II Objectives Accomplishment Report As per Policy Action Plan Document eCommittee, Supreme Court o. 69 of 69 page(s) carry searchable text (95,650 characters)."
+}

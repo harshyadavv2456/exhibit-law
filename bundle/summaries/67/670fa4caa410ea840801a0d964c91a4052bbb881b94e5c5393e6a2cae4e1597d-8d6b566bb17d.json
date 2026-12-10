@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3907,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-notification-55-2026-amendment-rules-670fa4caa410.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2347 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई ददल्ली, 31 माचड, 2026 आयकर सा.का.जन. 241(अ).—क ें रीय प्रत्यक्ष कर बोडड आयकर अजधजनयम, 2025 (2025 का ",
+ "provenance": {
+  "bytes": 1069470,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-notification-55-2026-amendment-rules",
+  "document_type": "Income-tax Rules amendment notification",
+  "effective_date": "2026-04-01",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/271474.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Gazette notification amending the Income-tax Rules, 2026 under sections 533 and 183 of the Income-tax Act, 2025. Local sandbox verification 2026-10-14T09:38Z: 1,069,470 bytes, SHA-256 670fa4caa410ea840801a0d964c91a4052bbb881b94e5c5393e6a2cae4e1597d, %PDF-. Distinct from later numbered amendment notifications (Fifth, Sixth etc.).",
+  "path": "documents/official/income-tax/2026/income-tax-notification-55-2026-amendment-rules-670fa4caa410.pdf",
+  "publication_date": "2026-03-31",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "670fa4caa410ea840801a0d964c91a4052bbb881b94e5c5393e6a2cae4e1597d",
+  "source_page_url": "https://egazette.gov.in/WriteReadData/2026/271474.pdf",
+  "title": "CBDT Notification No. 55/2026, G.S.R. 241(E) — Income-tax (Amendment) Rules, 2026",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271474.pdf"
+ },
+ "schema": 1,
+ "summary": "Income-tax Rules amendment notification: CBDT Notification No. 55/2026, G.S.R. 241(E) — Income-tax (Amendment) Rules, 2026. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2026-03-31, effective 2026-04-01. 2 of 2 page(s) carry searchable text (3,907 characters)."
+}

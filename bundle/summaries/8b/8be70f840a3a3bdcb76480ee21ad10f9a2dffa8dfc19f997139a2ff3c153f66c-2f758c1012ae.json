@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3558,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular22-2015-f975c219-8be70f840a3a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 22/2015 F.No.279/Misc./140/2015-ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 17\" December, 2015 Subject:- Allowability of employer's contribution to funds for the welfare of employees in terms of section 43B(b) of the Income Tax Act. As per section 43B of the Act certain deductions are admissible only on payment basi",
+ "provenance": {
+  "bytes": 2075643,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular22-2015-f975c219",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular22_2015.pdf/8eaf56d6-0501-bae0-1684-1c536e407151",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular22-2015-f975c219-8be70f840a3a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "8be70f840a3a3bdcb76480ee21ad10f9a2dffa8dfc19f997139a2ff3c153f66c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular22_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular22_2015.pdf/8eaf56d6-0501-bae0-1684-1c536e407151"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular22_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,558 characters). Historical reference copy: not the law in force after its consolidation date."
+}

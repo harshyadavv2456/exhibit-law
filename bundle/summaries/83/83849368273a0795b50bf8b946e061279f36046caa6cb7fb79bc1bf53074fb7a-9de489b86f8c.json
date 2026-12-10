@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5824,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-10-09",
+  "kind": "Circular",
+  "note": "issued 2020-10-09",
+  "number": "142/12/2020-GST",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-142-12-2020-83849368273a.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 142/12/2020- GST Page 1 of 3 F. No. CBIC/20/06/14/2020-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, the 9th October, 2020 To The Pr. Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All), The Principal Director Generals / Director Generals (All",
+ "provenance": {
+  "bytes": 194948,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-142-12-2020",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_142_11_2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-142-12-2020-83849368273a.pdf",
+  "publication_date": "2020-10-09",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "83849368273a0795b50bf8b946e061279f36046caa6cb7fb79bc1bf53074fb7a",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 142/12/2020-GST dated 2020-10-09 — Clarification of issues relating to application of sub-rule (4) of rule 36 of the CGST Rules, 2017, cumulatively for the months of February, 2020 to August, 2020",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_142_11_2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 142/12/2020-GST dated 2020-10-09 — Clarification of issues relating to application of sub-rule (4) of rule 36 of the CGST Rules, 2017, cumulatively for the months of February, 2020 to August, 2020. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2020-10-09. 3 of 3 page(s) carry searchable text (5,824 characters). Registered as Circular 142/12/2020-GST dated 2020-10-09; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

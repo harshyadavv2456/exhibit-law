@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 156206,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 48,
+  "pages_with_text": 32,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2020/memorandum-explaining-finance-bill-2020-2020-21-473e1033c82c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FINANCE BILL, 2020 PROVISIONS RELATING TO DIRECT TAXES Introduction The provisions of Finance Bill, 2020 (hereafter referred to as \"the Bill\") , relating to direct taxes seek to amend the Income-tax Act, 1961 (hereafter referred to as 'the Act'), Prohibit ion of Benami Property Transaction s Act, 1988 (hereafter referred to as “PBPT Act”), and Finance Act, 2013, to continue to provide momentum to ",
+ "provenance": {
+  "bytes": 5581919,
+  "collection_permission": "public_official_document",
+  "document_id": "memorandum-explaining-finance-bill-2020-2020-21",
+  "document_type": "Memorandum explaining Finance Bill provisions",
+  "final_url": "https://www.indiabudget.gov.in/budget2020-21/doc/memo.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory memorandum for the Bill as introduced; not law. Provisions may have changed at enactment.",
+  "path": "documents/official/income-tax/2020/memorandum-explaining-finance-bill-2020-2020-21-473e1033c82c.pdf",
+  "publication_date": "2020",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "473e1033c82c3263d4508f04fa8de7b0831e8e9cea64fa37be8ca1a6d26e2d79",
+  "title": "Memorandum explaining the provisions in the Finance Bill, 2020",
+  "url": "https://www.indiabudget.gov.in/budget2020-21/doc/memo.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions: Memorandum explaining the provisions in the Finance Bill, 2020. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2020. 32 of 48 page(s) carry searchable text (156,206 characters)."
+}

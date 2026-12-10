@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5113,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 148/04/2021-GST CBEC-20/06/04/2020-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, dated the18th May, 2021 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) Madam/Sir, Subject: Standard Operating Procedure (SOP) for impl",
+ "provenance": {
+  "bytes": 391615,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-3dad051c19b106f3",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_Refund_148.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/0d9c06e4bcf5/3dad051c19b106f3_Circular_Refund_148.pdf",
+  "sha256": "3dad051c19b106f3cee8a0d1a9d132a90853815523ce9f19f105924bf8218411",
+  "title": "Circular_Refund_148",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_Refund_148.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_Refund_148. 3 of 3 page(s) carry searchable text (5,113 characters)."
+}

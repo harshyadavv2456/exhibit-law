@@ -1,0 +1,172 @@
+{
+  "run_at_utc": "2026-11-24T13:40Z",
+  "run_at_ist": "2026-11-24 19:10 IST (approximate)",
+  "repository": "harshyadavv2456/NeuroTrom-legal",
+  "main_sha_at_start": "31edf780c9b9ccefadffce61fdc5dac2fbc7b9a9",
+  "discovery_window_utc": "2026-11-24T12:08:05Z to 2026-11-24T13:40Z",
+  "priority": "new official tax-law publications first; historical backfill secondary",
+  "new_official_release_delta": {
+    "newly_verified_in_scope_tax_law_instruments": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "confirmed_queue_ids_added": 0,
+    "manifest_records_added": 0,
+    "official_egazette_listing_observations": [
+      {
+        "gazette_id": "CG-DL-E-24112026-278149",
+        "publish_date": "2026-11-24",
+        "official_listing_source": "https://egazette.gov.in/",
+        "listing_title": "Notification for allowing imports of alkaloids under the proviso to rule 54 of NDPS Rules",
+        "scope_assessment": "Outside tax-law collection scope based on the official listing title; no tax-law classification or archive entry created."
+      },
+      {
+        "gazette_id": "CG-DL-E-24112026-278150",
+        "publish_date": "2026-11-24",
+        "official_listing_source": "https://egazette.gov.in/",
+        "listing_title": "Notification under section 536(2)(a) and (b) ...",
+        "discovery_index_status": "Already present exactly once in unclassified_recent.",
+        "official_pdf_url_resolved": false,
+        "official_instrument_identity_verified": false,
+        "binary_verified": false,
+        "secondary_lead_only": "Search results suggest CBDT Notification 151/2026 / S.O. 6350(E) concerning Regional Air Connectivity Fund Trust. Not used to change classification, queue, or archive."
+      },
+      {
+        "gazette_id": "CG-DL-E-24112026-278152",
+        "publish_date": "2026-11-24",
+        "official_listing_source": "https://egazette.gov.in/",
+        "listing_title": "Tariff Value Notification",
+        "discovery_index_status": "Already present exactly once in unclassified_recent.",
+        "official_pdf_url_resolved": false,
+        "official_instrument_identity_verified": false,
+        "binary_verified": false,
+        "secondary_lead_only": "Search results suggest CBIC Notification 96/2026-Customs (N.T.) / S.O. 6366(E), dated 2026-11-23 and effective 2026-11-24. Not used to change classification, queue, or archive."
+      },
+      {
+        "gazette_id": "CG-DL-E-24112026-278154",
+        "publish_date": "2026-11-24",
+        "official_listing_source": "https://egazette.gov.in/",
+        "listing_title": "Auction for Sale (re issue) of Government Securities",
+        "scope_assessment": "Not a tax-law instrument; excluded."
+      }
+    ],
+    "secondary_only_unverified_lead": {
+      "gazette_id": "CG-DL-E-24112026-278148",
+      "claimed_publish_date": "2026-11-24",
+      "secondary_source": "https://www.gazettetracker.com/g/CG-DL-E-24112026-278148",
+      "claimed_title": "Notification under Schedule III Table: Sl. No. 36 read with section 11 of the Income-tax Act, 2025, concerning Regional Air Connectivity Fund Trust",
+      "official_listing_confirmed": false,
+      "official_pdf_url_resolved": false,
+      "queue_or_index_mutation": false,
+      "treatment": "Retain as secondary lead only; do not classify or archive until matched to an official listing and document."
+    },
+    "queue_insertions_confirmed": 0,
+    "discovery_index_changed": false
+  },
+  "official_source_checks": {
+    "responded_or_searchable": [
+      "egazette.gov.in recent-upload listing search results (metadata only)",
+      "www.incometax.gov.in home and latest-news page; latest dated statutory cards remained 06-Nov Notification 141/2026 and 03-Nov Notification 139/2026",
+      "itat.gov.in official 24-Nov-2026 Mumbai cause-list PDF; marked HOLIDAY",
+      "cestat.gov.in official administrative tour-order page"
+    ],
+    "failed_or_limited": [
+      "egazette.gov.in direct PDF URLs for Gazette 278150 and 278152: inaccessible/DisabledError through web reader",
+      "taxinformation.cbic.gov.in/view-pdf/1010837/ENG/Notifications: inaccessible through web reader",
+      "Supreme Court: no 24-Nov tax decision body verified in the current search pass"
+    ],
+    "runner_working_hosts": [],
+    "runner_failed_hosts": [],
+    "runner_probe_performed": false,
+    "note": "Web-reader reachability does not establish GitHub Actions runner reachability. TLS verification was not disabled."
+  },
+  "historical_source_inventory": {
+    "official_sources": [
+      "Income Tax Department official Notification 88/2016: https://incometaxindia.gov.in/Communications/Notification/Notification882016.pdf; confirms the principal Income-tax Rules, 1962 were published by S.O.969(E), dated 26-Mar-1962.",
+      "Official Income Tax Department 2013-2015 notification records also cite S.O.969(E) as the principal Rules promulgation."
+    ],
+    "catalogue_families_reconciled": 0,
+    "historical_pdf_bytes_added": 0,
+    "note": "The original S.O.969(E) Gazette text remains unresolved; source references are not a substitute for the original binary."
+  },
+  "repository_state": {
+    "main_sha_at_start": "31edf780c9b9ccefadffce61fdc5dac2fbc7b9a9",
+    "queue_blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "queue_last_parsed_unique_ids": 1038,
+    "queue_current_parse": "UTF-8 and line-range reads returned empty content; exact current count not freshly parsed",
+    "manifest_blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "manifest_last_parsed": {
+      "records": 2716,
+      "unique_ids": 2714,
+      "duplicate_ids": 2,
+      "downloaded_status": 2715,
+      "pending": 1,
+      "declared_bytes": 1820669294
+    },
+    "manifest_current_parse": "UTF-8, base64 and line-range reads returned empty content; totals remain last-parsed claims",
+    "source_registry_blob_sha": "7b164880eb5a55d87ef77d8dd49fad4a789867f4",
+    "discovery_index_blob_sha": "c32db54cc05653eff1033c1e7940e34fe495efe1",
+    "workflow_blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+  },
+  "protected_pointers": {
+    "notification_121_2026": {
+      "path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf",
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "oid_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size_bytes": 421278,
+      "requeued": false,
+      "payload_downloaded": false
+    },
+    "dgit_systems_notification_3_2026": {
+      "path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf",
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "oid_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size_bytes": 929515,
+      "requeued": false,
+      "payload_downloaded": false
+    }
+  },
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "cron": "21 * * * * UTC",
+    "strict_tls": true,
+    "discovery_before_ingestion": true,
+    "last_retrievable_run": {
+      "number": 1009,
+      "id": 45239944821,
+      "attempt": 3,
+      "job_id": 138113467731,
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": null,
+      "log_retrieval": "404 BlobNotFound"
+    },
+    "newer_run_listing": "Not available through connected GitHub Actions tools",
+    "collector_attempts": "Not measurable; last retrievable run failed before first step"
+  },
+  "highest_value_historical_gaps": [
+    "Original Income-tax Act, 1961 and amendment/commencement history",
+    "Original Income-tax Rules, 1962, S.O.969(E), and amendment/corrigendum chain",
+    "Finance Acts/Bills/memoranda by year, especially 2009-2014 and original Finance Act 2010",
+    "Income-tax Act, 2025 and Income-tax Rules, 2026 transition history",
+    "Post-2017 GST/CBIC and state GST Acts, Rules, notifications, circulars and orders",
+    "Treaties/protocols and entry-into-force/effective-date versions",
+    "Substantive signed SC/HC/ITAT/CESTAT/GSTAT judgments/orders",
+    "Annual forms, instructions, FAQs, schemas and validation rules",
+    "Unmatched LFS pointer paths, duplicate manifest IDs and unindexed PDFs"
+  ],
+  "conclusion": "No new in-scope official tax-law instrument or verified PDF was added in this pass. The existing 278150/278152 candidates remain metadata-only and unclassified. Gazette 278148 remains secondary-only. Historical source references were reinforced, but no subject/year family is complete.",
+  "existing_guidance_reconciliation": {
+    "title": "Frequently Asked Questions (FAQs) on GST Law and procedures — GST Council 57th Meeting",
+    "official_pdf_url": "https://www.gstcouncil.gov.in/sites/default/files/2026-10/faqs_on_recommendations_made_in_57th_gst_council_meeting_0.pdf",
+    "first_page_identity": "Frequently Asked Questions (FAQs) on GST Law and procedures",
+    "status": "Existing historical guidance record; nonbinding explanatory material; not a new release in the current discovery window.",
+    "pointer_path": "documents/official/gst/2026/gstcouncil-57th-meeting-faqs-2026-10-08-86b1f2f49276.pdf",
+    "pointer_blob_sha": "86be61603a58d9ee68370de8dcc143c39c648c76",
+    "lfs_oid_sha256": "86b1f2f492760d9f1cd21cf046e5d010af498a8f22abbb2f47abbf9787f4ea4e",
+    "pointer_size_bytes": 563840,
+    "requeued": false,
+    "payload_downloaded": false,
+    "publication_date": null,
+    "note": "08-Oct-2026 is the 57th Meeting date, not a verified FAQ publication date. Pointer continuity only; no fresh LFS payload rehash."
+  }
+}

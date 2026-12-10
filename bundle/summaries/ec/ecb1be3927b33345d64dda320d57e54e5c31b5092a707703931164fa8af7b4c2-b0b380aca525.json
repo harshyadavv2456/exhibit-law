@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9013,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-no-dbr-aml-bc-4-59ce7371-ecb1be3927b3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "AMENDMENT IN MASTER DIRECTION DBR.AML.NO.81/14.01.001/2015-16, DATED 25-2-2016 ON KNOW YOUR CUSTOMER CIRCULAR NO.DBR.AML.BC.47/14.01.01/2016-17, DATED 8-12-2016 In exercise of the powers conferred under section 35A of the Banking Regulation Act, 1949, it has been decided to make certain amendments to the Master Direction on Know Your Customer (KYC). The two major changes being notified are as unde",
+ "provenance": {
+  "bytes": 55793,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-dbr-aml-bc-4-59ce7371",
+  "document_type": "circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-NO-DBR-AML-BC-4.pdf/aba313f3-1a21-f3bd-efc7-d189028230b2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-no-dbr-aml-bc-4-59ce7371-ecb1be3927b3.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ecb1be3927b33345d64dda320d57e54e5c31b5092a707703931164fa8af7b4c2",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR-NO-DBR-AML-BC-4",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-NO-DBR-AML-BC-4.pdf/aba313f3-1a21-f3bd-efc7-d189028230b2"
+ },
+ "schema": 1,
+ "summary": "Circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in): CIRCULAR-NO-DBR-AML-BC-4. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (9,013 characters). Historical reference copy: not the law in force after its consolidation date."
+}

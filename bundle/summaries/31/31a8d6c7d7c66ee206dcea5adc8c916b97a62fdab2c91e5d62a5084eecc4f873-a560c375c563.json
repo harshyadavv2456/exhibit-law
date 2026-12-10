@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2714,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-07042025-262332-31a8d6c7d7c6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2405 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 7 अप्रैल, 2025 का.आ. 1638(अ).—आयकर अजधजनयम, 1961 (1961 का 43), (इसमें इसक े पश्चात \"आयकर अ",
+ "provenance": {
+  "bytes": 441391,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-07042025-262332",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/262332.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-07042025-262332-31a8d6c7d7c6.pdf",
+  "publication_date": "07-Apr-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "31a8d6c7d7c66ee206dcea5adc8c916b97a62fdab2c91e5d62a5084eecc4f873",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification under section 10(46A) of the Income Tax Act, 1961 in the case of Greater Mohali Area Development Authority",
+  "url": "https://egazette.gov.in/WriteReadData/2025/262332.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification under section 10(46A) of the Income Tax Act, 1961 in the case of Greater Mohali Area Development Authority. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 07-Apr-2025. 2 of 2 page(s) carry searchable text (2,714 characters). Historical reference copy: not the law in force after its consolidation date."
+}

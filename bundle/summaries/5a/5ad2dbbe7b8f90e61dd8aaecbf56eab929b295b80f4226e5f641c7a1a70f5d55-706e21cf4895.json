@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4081,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/circular-1-2026-form-10a-condonation-5ad2dbbe7b8f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 0 l /2026 F.No.300173/26/2026-ITA-I Government of India / ~ ~ Ministry of Finance ~ ~ Department of Revenue ~ fcri:n1T Central Board of Direct Taxes ~ ~~ <fR ~ Subject: Clarification regarding power to condone delay in filing Form No. 10A under sub-clause (I) clause (ac) of sub-section (1) of section 12A of the Income Tax Act, 1961 - reg. Section 12A of the Income Tax Act, 1961 (\"the ",
+ "provenance": {
+  "bytes": 411458,
+  "collection_permission": "public_official_document",
+  "document_id": "circular-1-2026-form-10a-condonation",
+  "document_type": "Circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/circular-no-1-2026-pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Circular clarifying powers of jurisdictional PCIT/CIT to condone delay in filing Form 10A under s.12A(1)(ac)(i). Issued under s.119(2)(b).",
+  "path": "documents/official/income-tax/2026/circular-1-2026-form-10a-condonation-5ad2dbbe7b8f.pdf",
+  "publication_date": "2026-03",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "5ad2dbbe7b8f90e61dd8aaecbf56eab929b295b80f4226e5f641c7a1a70f5d55",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 01/2026 — Clarification regarding power to condone delay in filing Form No. 10A under section 12A(1)(ac)(i)",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/circular-no-1-2026-pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 01/2026 — Clarification regarding power to condone delay in filing Form No. 10A under section 12A(1)(ac)(i). Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2026-03. 2 of 2 page(s) carry searchable text (4,081 characters)."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 36175,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 15,
+  "pages_with_text": 15,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2022/itr-1-validation-rules-ay2022-23-v1-0-12c4664c2a78.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e- Filing Project ITR 1 – Validation Rules for AY 2022-23 Version 1.0 19th April 2022 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor, Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 291642,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-1-validation-rules-ay2022-23-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2022-04/CBDT_e-Filing_ITR%201_Validation%20Rules.pdf",
+  "path": "documents/official/income-tax/2022/itr-1-validation-rules-ay2022-23-v1-0-12c4664c2a78.pdf",
+  "publication_date": "2022-04-19",
+  "sha256": "12c4664c2a78bed76bb62c1158194684f1b73dc95d2635b63dea86f58ec52c7b",
+  "title": "ITR 1 – Validation Rules for AY 2022-23, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2022-04/CBDT_e-Filing_ITR%201_Validation%20Rules.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 1 – Validation Rules for AY 2022-23, Version 1.0. Published 2022-04-19. 15 of 15 page(s) carry searchable text (36,175 characters)."
+}

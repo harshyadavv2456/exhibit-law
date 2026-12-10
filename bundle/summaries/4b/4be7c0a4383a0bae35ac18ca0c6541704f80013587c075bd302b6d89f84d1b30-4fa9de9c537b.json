@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 88332,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 36,
+  "pages_with_text": 36,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2024/cbdt-notification-104-2024-dtvsv-rules-2024-4be7c0a4383a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6112 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अधिसूचना नई दिल् ली, 20 जसतम् बर, 2024 सा.का.जन. 584(अ).—क े न्द्रीय सरकार, वित्त (सं. 2) अविवियम, 2024 की िारा 99 द्वारा प्रदत्त शक्तिय ं का प्",
+ "provenance": {
+  "bytes": 2219918,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-104-2024-dtvsv-rules-2024",
+  "document_type": "notification-rules",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/257307.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Rules and Forms 1-4 under DTVSV Scheme 2024. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 2219918 bytes, SHA-256 4be7c0a4383a0bae35ac18ca0c6541704f80013587c075bd302b6d89f84d1b30; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2024/cbdt-notification-104-2024-dtvsv-rules-2024-4be7c0a4383a.pdf",
+  "publication_date": "2024-09-20",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "4be7c0a4383a0bae35ac18ca0c6541704f80013587c075bd302b6d89f84d1b30",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 104/2024, G.S.R. 584(E) — Direct Tax Vivad se Vishwas Rules, 2024 and forms (Gazette CG-DL-E-20092024-257307)",
+  "url": "https://egazette.gov.in/WriteReadData/2024/257307.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-rules: CBDT Notification No. 104/2024, G.S.R. 584(E) — Direct Tax Vivad se Vishwas Rules, 2024 and forms (Gazette CG-DL-E-20092024-257307). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2024-09-20. 36 of 36 page(s) carry searchable text (88,332 characters)."
+}

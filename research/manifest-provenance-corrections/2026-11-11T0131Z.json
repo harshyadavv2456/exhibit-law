@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-11-11T01:31:00Z",
+  "purpose": "Correct archive-grade interpretation of three 2025 Gazette records whose prior verification report explicitly documents insecure TLS.",
+  "status": "pending_strict_tls_revalidation",
+  "archive_grade": false,
+  "strict_tls_retry_attempted": false,
+  "alternate_official_binary_found": false,
+  "prior_evidence_report": "research/reports/2026/11/08/0836Z-verified-finance-act-2025-and-ita-2025-gazette-pdfs.md",
+  "prior_report_finding": "The 2026-11-08 report states that the direct eGazette downloads used insecure SSL because of a local issuer-certificate problem. That acquisition method is not accepted under the current verified-TLS rule.",
+  "manifest_update_attempt": {
+    "attempted": true,
+    "result": "failed_transport",
+    "error": "h2 protocol error: error reading a body from connection",
+    "manifest_blob_sha_unchanged": "bb869251ed265d774d2eeda76f59bb3c6d908123",
+    "no_alternate_write_route_used": true
+  },
+  "documents": [
+    {
+      "document_id": "finance-act-2025-enacted-gazette",
+      "title": "Finance Act, 2025 (Act No. 7 of 2025)",
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/262125.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2025/262125.pdf",
+      "manifest_status": "downloaded",
+      "manifest_bytes": 1280178,
+      "manifest_sha256": "6eb45d58a1859b5a25ab3d4ce9a56726121662d76b2ce3ee3b87b66274d42dd6",
+      "lfs_pointer_oid": "6eb45d58a1859b5a25ab3d4ce9a56726121662d76b2ce3ee3b87b66274d42dd6",
+      "lfs_pointer_size": 1280178,
+      "pointer_matches_manifest": true,
+      "structured_media_verification": "verified",
+      "first_page_identity": "Finance Act, 2025 (Act No. 7 of 2025), enacted Gazette Act",
+      "source_transport_tls_verified": false,
+      "archive_grade": false,
+      "pending_reason": "Media bytes, first-page identity and LFS pointer are recorded as verified, but the prior source acquisition was documented with TLS verification disabled; strict-TLS source provenance remains unverified."
+    },
+    {
+      "document_id": "finance-act-2025-commencement-notification-16-2025-central-tax",
+      "title": "Notification No. 16/2025-Central Tax — commencement of specified Finance Act 2025 provisions",
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/266213.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2025/266213.pdf",
+      "manifest_status": "downloaded",
+      "manifest_bytes": 598480,
+      "manifest_sha256": "aa224eb0a469861cbf4817b7d70007d1f05439cfd46944864e0e84752265b8a9",
+      "lfs_pointer_oid": "aa224eb0a469861cbf4817b7d70007d1f05439cfd46944864e0e84752265b8a9",
+      "lfs_pointer_size": 598480,
+      "pointer_matches_manifest": true,
+      "structured_media_verification": "not_recorded",
+      "source_transport_tls_verified": false,
+      "archive_grade": false,
+      "pending_reason": "The prior report records insecure TLS and does not provide a structured media_verification record for this item."
+    },
+    {
+      "document_id": "income-tax-act-2025-original-gazette",
+      "title": "Income-tax Act, 2025 (Act No. 30 of 2025), as-enacted Gazette text",
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+      "manifest_status": "downloaded",
+      "manifest_bytes": 6428678,
+      "manifest_sha256": "7acfb16fd7f3db8b4f85fc532b6d6924478ef86fa2e5b7683d282f8825f8017c",
+      "lfs_pointer_oid": "7acfb16fd7f3db8b4f85fc532b6d6924478ef86fa2e5b7683d282f8825f8017c",
+      "lfs_pointer_size": 6428678,
+      "pointer_matches_manifest": true,
+      "structured_media_verification": "not_recorded",
+      "source_transport_tls_verified": false,
+      "archive_grade": false,
+      "pending_reason": "The prior report records insecure TLS and the live manifest has no structured media_verification object; first-page identity is not verified in the manifest."
+    }
+  ],
+  "alternate_source_search": {
+    "income_tax_act_2025": "No exact alternate official binary for the original Act was found. The Income Tax Department's accessible consolidated text is amended by Finance Act 2026 and is not a substitute for the original as-enacted version.",
+    "finance_act_2025": "No exact alternate official full-text binary was found. The Income Tax Department section 1 page is only a section-level text page, not the full Act PDF.",
+    "commencement_notification_16_2025": "No exact alternate official binary was found."
+  },
+  "action": "Keep the three existing LFS pointers intact. Do not requeue or overwrite them during the active source cooldown. Seek a strict-TLS fetch from an alternate official government domain when found; otherwise retain pending provenance status.",
+  "note": "This overlay does not change the live download-manifest.json, whose records still say downloaded. Do not interpret those status values as archive-grade verification until the manifest correction can be committed."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5585,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-15",
+  "kind": "Circular",
+  "note": "issued 2017-11-15",
+  "number": "16/16/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-16-16-2017-94e4d1784a23.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 16/16/2017-GST F. No. 354/173/2017-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** North Block, New Delhi 15th November 2017 To, The Principal Chief Commissioner s/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Clarifications regardi",
+ "provenance": {
+  "bytes": 269391,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-16-16-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-consolidated.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-16-16-2017-94e4d1784a23.pdf",
+  "publication_date": "2017-11-15",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "94e4d1784a23efe9019228d0455ab7cbee4aace4ce7b9748b9f8d99df0c2f6c3",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 16/16/2017-GST dated 2017-11-15 — Clarifications regarding applicability of GST and availability of ITC in respect of certain services.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-consolidated.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 16/16/2017-GST dated 2017-11-15 — Clarifications regarding applicability of GST and availability of ITC in respect of certain services.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-11-15. 3 of 3 page(s) carry searchable text (5,585 characters). Registered as Circular 16/16/2017-GST dated 2017-11-15; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

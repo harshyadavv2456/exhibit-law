@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14074,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2021/finance-act-2021-gstcouncil-fea832526748.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 vlk/kkj.k EXTRAORDINARY Hkkx II — [k.M 1 PART II — Section 1 izkf/kdkj ls izdkf'kr PUBLISHED BY AUTHORITY lañ 15] ubZ fnYyh] jfookj] ekpZ 28] 2021@pS= 7] 1943 ¼'kd½ No. 15] NEW DELHI, SUNDAY, MARCH 28, 2021/CHAITRA 7, 1943 (SAKA) bl Hkkx esa fHkUu i`\"B la[;k nh tkrh gS ftlls fd ;g vyx ladyu ds :i esa j[kk tk ldsA Separate paging is given to this Part in order that it may be filed as a separate c",
+ "provenance": {
+  "bytes": 73426,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2021-gstcouncil",
+  "document_type": "Act",
+  "effective_date": "2021-04-01",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_2021.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Enacted Finance Act, 2021. Verified %PDF-1.6, 73426 bytes, SHA-256 fea832526748bcddeae938e82994d3d72764ce12bbdb578f124d2bb571163857. Pair with commencement notifications. Not a Bill.",
+  "path": "documents/official/income-tax/2021/finance-act-2021-gstcouncil-fea832526748.pdf",
+  "publication_date": "2021-03-28",
+  "publisher": "Ministry of Law and Justice / GST Council, Government of India",
+  "sha256": "fea832526748bcddeae938e82994d3d72764ce12bbdb578f124d2bb571163857",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "The Finance Act, 2021 (No. 13 of 2021) — official hosted enacted text",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_2021.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: The Finance Act, 2021 (No. 13 of 2021) — official hosted enacted text. Issued by Ministry of Law and Justice / GST Council, Government of India. Published 2021-03-28, effective 2021-04-01. 5 of 5 page(s) carry searchable text (14,074 characters)."
+}

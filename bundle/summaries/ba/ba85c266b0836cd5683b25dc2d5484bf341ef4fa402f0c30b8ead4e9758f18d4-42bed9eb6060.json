@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12583,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_Form10BB (A.Y. 2023-24 onwards)_Schema_Changes V1.8 Page | 1 Central Board of Direct Taxes, e-Filing Project Form 10BB (A.Y. 2023-24 onwards) - Schema Change Document Version 1.8 31st March 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 362945,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-ba85c266b0836cd5",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/CBDT_e-Filing_Form%2010BB%20%28A.Y.%202023-24%20onwards%29_Schema_Change_Document_V1.8.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/ba85c266b0836cd5683b25dc2d5484bf341ef4fa402f0c30b8ead4e9758f18d4.pdf",
+  "sha256": "ba85c266b0836cd5683b25dc2d5484bf341ef4fa402f0c30b8ead4e9758f18d4",
+  "title": "CBDT_e-Filing_Form10BB (A.Y. 2023-24 onwards)_Schema_Changes V1.8 Central Board of Direct Taxes, e-Filing Project Form 1",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/CBDT_e-Filing_Form%2010BB%20%28A.Y.%202023-24%20onwards%29_Schema_Change_Document_V1.8.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: CBDT_e-Filing_Form10BB (A.Y. 2023-24 onwards)_Schema_Changes V1.8 Central Board of Direct Taxes, e-Filing Project Form 1. 9 of 9 page(s) carry searchable text (12,583 characters)."
+}

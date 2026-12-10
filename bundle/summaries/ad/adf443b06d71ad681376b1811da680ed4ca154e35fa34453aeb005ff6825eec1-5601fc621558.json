@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 77643,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 34,
+  "pages_with_text": 34,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2022/checkmate-services-v-cit-2022-10-12-adf443b06d71.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 2833 OF 2016 CHECKMATE SERVICES P. LTD. …APPELLANT(S) VERSUS COMMISSIONER OF INCOME TAX-1 …RESPONDENT(S) WITH C.A. No. 2830/2016 C.A. No.159/2019 C.A. No.2832/2016 C.A. No.2831/2016 C.A. _____________________2022 (Arising out of SLP(C) No.23388/2019) C.A._____________________2022 Arising out of SLP(C) No.23295",
+ "provenance": {
+  "bytes": 454690,
+  "collection_permission": "public_official_document",
+  "document_id": "checkmate-services-v-cit-2022-10-12",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2015/3538/3538_2015_1_1501_38928_Judgement_12-Oct-2022.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Supreme Court judgment as uploaded by the Court (official copy). Check later larger-bench rulings, reviews and statutory amendments before relying on it.",
+  "path": "documents/official/case-law/2022/checkmate-services-v-cit-2022-10-12-adf443b06d71.pdf",
+  "publication_date": "2022-10-12",
+  "publisher": "Supreme Court of India",
+  "sha256": "adf443b06d71ad681376b1811da680ed4ca154e35fa34453aeb005ff6825eec1",
+  "source_page_url": "https://www.sci.gov.in/judgements-judgement-date/",
+  "title": "Checkmate Services P. Ltd. v. Commissioner of Income Tax-1 — Supreme Court judgment (employees' PF/ESI contributions, s.36(1)(va)/43B), 2022 INSC 1069",
+  "url": "https://api.sci.gov.in/supremecourt/2015/3538/3538_2015_1_1501_38928_Judgement_12-Oct-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Checkmate Services P. Ltd. v. Commissioner of Income Tax-1 — Supreme Court judgment (employees' PF/ESI contributions, s.36(1)(va)/43B), 2022 INSC 1069. Issued by Supreme Court of India. Published 2022-10-12. 34 of 34 page(s) carry searchable text (77,643 characters). Historical reference copy: not the law in force after its consolidation date."
+}

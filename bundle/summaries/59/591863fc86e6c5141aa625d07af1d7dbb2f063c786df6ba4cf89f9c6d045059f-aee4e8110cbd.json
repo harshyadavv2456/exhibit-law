@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 724,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/indiabudget-budget2015-2016-ub2015-16-memo-corrigenda-mem-591863fc86e6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MEMORANDUM EXPLAINING THE PROVISIONS IN THE FINANCE BILL, 2015 CORRIGENDA Page No. Line(s) No. For Read 8 30 being resident resident 25 35 35 33 MEMORANDUM EXPLAINING THE PROVISIONS IN THE FINANCE BILL, 2015 CORRIGENDA Page No. Line(s) No. For Read 8 30 being resident resident 25 35 35 33 MEMORANDUM EXPLAINING THE PROVISIONS IN THE FINANCE BILL, 2015 CORRIGENDA Page No. Line(s) No. For Read 8 30 b",
+ "provenance": {
+  "bytes": 7036,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2015-2016-ub2015-16-memo-corrigenda-mem",
+  "document_type": "Corrigendum (to Finance Bill Memorandum)",
+  "final_url": "https://www.indiabudget.gov.in/budget2015-2016/ub2015-16/memo/corrigenda_mem.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Explanatory/ancillary budget document; not a statutory instrument.",
+  "path": "documents/official/income-tax/2015/indiabudget-budget2015-2016-ub2015-16-memo-corrigenda-mem-591863fc86e6.pdf",
+  "publication_date": "2015",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "591863fc86e6c5141aa625d07af1d7dbb2f063c786df6ba4cf89f9c6d045059f",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2015-2016/memo.asp",
+  "title": "Corrigenda to the Memorandum explaining the provisions in the Finance Bill, 2015",
+  "url": "https://www.indiabudget.gov.in/budget2015-2016/ub2015-16/memo/corrigenda_mem.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigendum (to Finance Bill Memorandum): Corrigenda to the Memorandum explaining the provisions in the Finance Bill, 2015. Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2015. 1 of 1 page(s) carry searchable text (724 characters). Historical reference copy: not the law in force after its consolidation date."
+}

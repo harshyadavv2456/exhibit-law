@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 201882,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 106,
+  "pages_with_text": 101,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2021/memorandum-explaining-finance-bill-2021-2021-22-63e88d5b1c80.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 FINANCE BILL, 2021 PROVISIONS RELATING TO DIRECT TAXES Introduction The provisions of Finance Bill, 2021 (hereafter referred to as \"the Bill\"), relating to direct taxes seek to amend the Income-tax Act, 1961 (hereafter referred to as 'the Act'), Prohibition of Benami Property Transactions Act, 1988 (hereafter referred to a s ―PBPT Act‖), Finance (No 2) Act, 2004 and Finance Act, 2016 and the Dir",
+ "provenance": {
+  "bytes": 1390991,
+  "collection_permission": "public_official_document",
+  "document_id": "memorandum-explaining-finance-bill-2021-2021-22",
+  "document_type": "Memorandum explaining Finance Bill provisions",
+  "final_url": "https://www.indiabudget.gov.in/budget2021-22/doc/memo.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory memorandum for the Bill as introduced; not law. Provisions may have changed at enactment.",
+  "path": "documents/official/income-tax/2021/memorandum-explaining-finance-bill-2021-2021-22-63e88d5b1c80.pdf",
+  "publication_date": "2021",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "63e88d5b1c80170825f48ab5e7b5695794aecdbe32b16f73b21547bdd4dbceee",
+  "title": "Memorandum explaining the provisions in the Finance Bill, 2021",
+  "url": "https://www.indiabudget.gov.in/budget2021-22/doc/memo.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions: Memorandum explaining the provisions in the Finance Bill, 2021. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2021. 101 of 106 page(s) carry searchable text (201,882 characters)."
+}

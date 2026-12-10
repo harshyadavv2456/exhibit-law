@@ -1,0 +1,29 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2272800,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 976,
+  "pages_with_text": 976,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण्‍ ड 3(i)] भारत‍का‍राजपत्र‍:‍असाधारण 1533 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 20th March, 2026 G.S.R. 198(E).—In exercise of powers conferred by section 533 of the Income-tax Act, 2025 (30 of 2025), the Central Board of Direct Taxes hereby makes the following rules, namely:– 1. Short title and commencement.–(1) These rul",
+ "provenance": {
+  "bytes": 10019228,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "official instrument by its own content (Gazette of India / CBDT / Finance Bill); source URL not recorded for this early upload (reviewed 2026-12-10)",
+  "document_id": "tree-30bc85bf9d3ff23f",
+  "document_type": "rules",
+  "path": "archive/colab-v2.2/02_raw/c61441fdc5cf_En-Notified-IT-Rules-2026-20-03-2026.pdf",
+  "sha256": "30bc85bf9d3ff23f378d5ddd2ca1d2e3d223134471fc8163aa5e2feecacb7e51",
+  "title": "[भाग II—खण्‍ड 3(i)] भारत‍का‍राजपत्र‍:‍असाधारण 1533 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT "
+ },
+ "schema": 1,
+ "summary": "Rules: [भाग II—खण्‍ड 3(i)] भारत‍का‍राजपत्र‍:‍असाधारण 1533 MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT . 976 of 976 page(s) carry searchable text (2,272,800 characters)."
+}

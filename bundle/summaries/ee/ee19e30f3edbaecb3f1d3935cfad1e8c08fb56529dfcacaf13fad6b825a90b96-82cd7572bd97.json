@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3031,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-35-faqs-24bc39ad-ee19e30f3edb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 35 – FAQs Form of report of accountant to be furnished under section 147(4)(a) Name of form as per I.T. Rules, 1962 Form 10CCF Name of form as per I.T. Rules, 2026 35 Corresponding section of I.T. Act, 1961 80LA(3) Corresponding section of I.T. Act, 2025 147(4)(a) Corresponding Rule of I.T. Rules, 1962 19AE Corresponding Rule of I.T. Rules, 2026 69 Purpose : Form 35 is required to be filed al",
+ "provenance": {
+  "bytes": 240907,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-35-faqs-24bc39ad",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-35-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-35-faqs-24bc39ad-ee19e30f3edb.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ee19e30f3edbaecb3f1d3935cfad1e8c08fb56529dfcacaf13fad6b825a90b96",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "35 10CCF Report for deduction in respect of income of Offshore Banking Units and Units of International Financial Services Centre under section 147(4)(a) of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-35-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 35 10CCF Report for deduction in respect of income of Offshore Banking Units and Units of International Financial Services Centre under section 147(4)(a) of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,031 characters). Historical reference copy: not the law in force after its consolidation date."
+}

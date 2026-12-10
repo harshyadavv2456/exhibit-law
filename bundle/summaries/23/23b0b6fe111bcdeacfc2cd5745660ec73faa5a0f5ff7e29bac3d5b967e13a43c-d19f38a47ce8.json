@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 62576,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 36,
+  "pages_with_text": 36,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/sc-2025-insc-891-hyatt-international-v-addl-dit-23b0b6fe111b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2025 INSC 891 1 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 9766 OF 2025 (Arising out of SLP (C) No. 5710 of 2024) HYATT INTERNATIONAL SOUTHWEST ASIA LTD. ...APPELLANT(S) VERSUS ADDITIONAL DIRECTOR OF INCOME TAX ...RESPONDENT(S) WITH CIVIL APPEAL NO. 9767 OF 2025 (Arising out of SLP (C) No. 20019 of 2025) (Arising out of SLP(C) Diary No. 14972 of 2024) WI",
+ "provenance": {
+  "bytes": 513171,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2025-insc-891-hyatt-international-v-addl-dit",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2024/9277/9277_2024_9_1502_62468_Judgement_24-Jul-2025.pdf",
+  "path": "documents/official/income-tax/2025/sc-2025-insc-891-hyatt-international-v-addl-dit-23b0b6fe111b.pdf",
+  "publication_date": "2025-07-24",
+  "sha256": "23b0b6fe111bcdeacfc2cd5745660ec73faa5a0f5ff7e29bac3d5b967e13a43c",
+  "title": "Hyatt International Southwest Asia Ltd. v. Additional Director of Income Tax (2025 INSC 891), Civil Appeal No. 9766 of 2025",
+  "url": "https://api.sci.gov.in/supremecourt/2024/9277/9277_2024_9_1502_62468_Judgement_24-Jul-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Hyatt International Southwest Asia Ltd. v. Additional Director of Income Tax (2025 INSC 891), Civil Appeal No. 9766 of 2025. Published 2025-07-24. 36 of 36 page(s) carry searchable text (62,576 characters)."
+}

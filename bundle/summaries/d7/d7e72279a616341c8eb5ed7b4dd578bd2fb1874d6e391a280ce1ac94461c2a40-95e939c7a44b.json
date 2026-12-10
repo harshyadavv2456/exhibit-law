@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 601,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-01",
+  "kind": "Notification",
+  "note": "issued 2021-06-01",
+  "number": "16/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-16-central-tax-hindi-2021-97f58d0e-d7e72279a616.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग II, खंड 3, उपखंड (ii) प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं- 16/2021 - क ें रीय कर नई ददल्ली, तारीख 1 जून, 2021 सां. आ.... (अ) – क ें रीय सरकार, वित्त अवधवनयम, 2021 (2021 का 13) (वजसे इसक े पश्चात् उक्त अवधवनयम कहा गया है) की धारा 1 की उप-धारा (2) द्वारा प्रदत्त शवक्तयों का प्रयोग करते हुए, 1 जून",
+ "provenance": {
+  "bytes": 202539,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-16-central-tax-hindi-2021-97f58d0e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-16-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-16-central-tax-hindi-2021-97f58d0e-d7e72279a616.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d7e72279a616341c8eb5ed7b4dd578bd2fb1874d6e391a280ce1ac94461c2a40",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "16/2021-Central Tax dated 01.06.2021 View (193 KB) View (198 KB) Seeks to appoint 01.06.2021 as the day from which the provisions of section 112 of Finance Act, 2021, relating to amendment of section 50 of the CGST Act, 2017 shall come into force.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-16-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 16/2021-Central Tax dated 01.06.2021 View (193 KB) View (198 KB) Seeks to appoint 01.06.2021 as the day from which the provisions of section 112 of Finance Act, 2021, relating to amendment of section 50 of the CGST Act, 2017 shall come into force.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-01. 1 of 1 page(s) carry searchable text (601 characters). Registered as Notification 16/2021-Central Tax dated 2021-06-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

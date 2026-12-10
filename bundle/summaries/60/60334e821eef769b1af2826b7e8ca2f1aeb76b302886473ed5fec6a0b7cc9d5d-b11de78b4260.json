@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 177968,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 73,
+  "pages_with_text": 73,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_ITR 3_Validation Rules for AY 20 26-27 V 1.0 1 Central Board of Direct Taxes, e-Filing Project ITR 3 – Validation Rules for AY 20 26-27 Version 1.0 18th June 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 1112874,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-60334e821eef769b",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-06/CBDT_e-filing_ITR-3_Validation%20Rules_V1.0_AY%2026-27.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/60334e821eef769b1af2826b7e8ca2f1aeb76b302886473ed5fec6a0b7cc9d5d.pdf",
+  "sha256": "60334e821eef769b1af2826b7e8ca2f1aeb76b302886473ed5fec6a0b7cc9d5d",
+  "title": "CBDT_e-Filing_ITR 3_Validation Rules for AY 2026-27 V 1.0 Central Board of Direct Taxes, e-Filing Project ITR 3 – Valida",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-06/CBDT_e-filing_ITR-3_Validation%20Rules_V1.0_AY%2026-27.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: CBDT_e-Filing_ITR 3_Validation Rules for AY 2026-27 V 1.0 Central Board of Direct Taxes, e-Filing Project ITR 3 – Valida. 73 of 73 page(s) carry searchable text (177,968 characters)."
+}

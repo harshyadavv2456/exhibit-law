@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 715,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-corrigendum-circular-9-2020-f87891aa-7ef23d26509c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "IT(A)/1/2020-TPL GOVERNMENT OF INDIA MINISTRY OF FINANCE DEPARTMENT OF REVENUE CENTRAL BOARD OF DIRECT TAXES New Delhi, the 27 1h April, 2020 CORRIGENDA TO CIRCULAR NO.9 OF 2020 DATED 22.04.2020 In the Circular No. 9/2020 of the Government of India, Ministry of Finance, Department of Revenue (Central Board of Direct taxes) , issued on the 220d April, 2020,- (i) in the answer to question number I, ",
+ "provenance": {
+  "bytes": 129883,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-corrigendum-circular-9-2020-f87891aa",
+  "document_type": "CBDT corrigendum",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/corrigendum_circular_9_2020.pdf/560cc3f3-f9fd-aa92-8bb6-fc0a94f49b67",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-corrigendum-circular-9-2020-f87891aa-7ef23d26509c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7ef23d26509cb5526573548e16864572859cbf41d896fa63ee6ca81066f9eb6b",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "corrigendum_circular_9_2020.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/corrigendum_circular_9_2020.pdf/560cc3f3-f9fd-aa92-8bb6-fc0a94f49b67"
+ },
+ "schema": 1,
+ "summary": "CBDT corrigendum: corrigendum_circular_9_2020.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (715 characters). Historical reference copy: not the law in force after its consolidation date."
+}

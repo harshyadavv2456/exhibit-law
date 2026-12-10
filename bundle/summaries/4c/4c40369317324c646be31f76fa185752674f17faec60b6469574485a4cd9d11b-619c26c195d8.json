@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1551,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2025/safari-retreats-review-order-2025-05-20-4c4036931732.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "IN THE SUPREME COURT OF INDIA INHERENT JURISDICTION REVIEW PETITION (C)NO. OF 2025 [Diary No.1188 of 2025] In Civil Appeal No.2948 of 2023 Chief Commissioner of Central Goods and Service Tax & Ors. .....Petitioners Versus M/s. Safari Retreats Private Limited & Ors. …..Respondents O R D E R In the interest of justice, the defects raised by the Registry are waived. Delay condoned. We have gone throu",
+ "provenance": {
+  "bytes": 47048,
+  "collection_permission": "public_official_document",
+  "document_id": "safari-retreats-review-order-2025-05-20",
+  "document_type": "Review order",
+  "final_url": "https://api.sci.gov.in/supremecourt/2025/1188/1188_2025_3_1002_61960_Order_20-May-2025.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Review petition dismissed after the 3 October 2024 judgment. This order does not replace the original merits judgment, which still needs to be located.",
+  "path": "documents/official/case-law/2025/safari-retreats-review-order-2025-05-20-4c4036931732.pdf",
+  "publication_date": "2025-05-20",
+  "publisher": "Supreme Court of India",
+  "sha256": "4c40369317324c646be31f76fa185752674f17faec60b6469574485a4cd9d11b",
+  "source_page_url": "https://www.sci.gov.in/",
+  "title": "Chief Commissioner of Central Goods and Service Tax & Ors. v. M/s Safari Retreats Pvt. Ltd. — review petition order",
+  "url": "https://api.sci.gov.in/supremecourt/2025/1188/1188_2025_3_1002_61960_Order_20-May-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Review order: Chief Commissioner of Central Goods and Service Tax & Ors. v. M/s Safari Retreats Pvt. Ltd. — review petition order. Issued by Supreme Court of India. Published 2025-05-20. 2 of 2 page(s) carry searchable text (1,551 characters)."
+}

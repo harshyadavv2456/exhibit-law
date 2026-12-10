@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1511,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 176/08/2022-GST F.No. CBIC-20001/2/2022-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 6th July, 2022 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General/ Directors General (All) Madam",
+ "provenance": {
+  "bytes": 54438,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-e733e1de0a3e30f2",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-176-08-2022-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/083f547035c6/e733e1de0a3e30f2_Circular-176-08-2022-GST.pdf",
+  "sha256": "e733e1de0a3e30f21953c725a3528665741bac58b9efceb340e026c109363e04",
+  "title": "Circular-176-08-2022-GST",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-176-08-2022-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-176-08-2022-GST. 1 of 1 page(s) carry searchable text (1,511 characters)."
+}

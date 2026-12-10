@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3380,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-9-f4aefc0a-de9260e77357.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Proposed FORM 9 is a statutory receipt issued for payments received towards an approved scientific research programme under section 45(3)(c) of the Income-tax Act, 2025. It forms a critical link between the approval granted through FORM 8 and the deduction claimed by the sponsor in the return of income. 2. Legislative Framework Section 45(3)(c) of the Income-tax Act, 2025 allows deduction in respe",
+ "provenance": {
+  "bytes": 158664,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-9-f4aefc0a",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-9",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-9-f4aefc0a-de9260e77357.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "de9260e7735750d30c5d34d0f607cdf871f0b0e368115786422db493a2374d2d",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "9 3CI Receipt of payment for carrying out scientific research under section 45(3)(c) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-9"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 9 3CI Receipt of payment for carrying out scientific research under section 45(3)(c) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,380 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1820,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/gstcouncil-circular-06-06-2017-cgst-484c4dd8910c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.06/06/2017-CGST F. No. 354/149/2017-TRU Government of India Ministry of Finance Department of Revenue Tax Research Unit ***** New Delhi, the 27th August, 2017 To, The Principal Chief Commissioner/Chief Commissioners/ Principal Commissioner/ Commissioner of Central Tax (All) / Director General of Systems Madam/Sir, Subject: - Issue related to classification and GST rate on lottery ticke",
+ "provenance": {
+  "bytes": 338352,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-circular-06-06-2017-cgst",
+  "document_type": "GST circular (CBIC, CGST Act)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-6-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/gstcouncil-circular-06-06-2017-cgst-484c4dd8910c.pdf",
+  "publication_date": "2017",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "484c4dd8910cf8ab6efe33247a6cf758287fd48d0393c2643206aa89b8729c07",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 06/06/2017-CGST — CGST dated 27.08.2017 is issued to clarify classification and GST rate on lottery.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-6-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST Act): Circular No. 06/06/2017-CGST — CGST dated 27.08.2017 is issued to clarify classification and GST rate on lottery.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2017. 1 of 1 page(s) carry searchable text (1,820 characters). Historical reference copy: not the law in force after its consolidation date."
+}

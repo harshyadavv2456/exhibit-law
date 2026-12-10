@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3534,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-112015-edc0daae-18e3dd9b4851.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 11/2015 F.No.325/02/2014-WT Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, the 11\" June 2015 Order under section 10(2)(b) of the Wealth-tax Act Prior to amendment by Finance Act 2013, sub clause (b) of Explanation 1 to clause (ea) ot section 2 ot the Wealth-tax Act 1957 (Act) provided that an urban land shall be chargeable to wea",
+ "provenance": {
+  "bytes": 2064982,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-112015-edc0daae",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_112015.pdf/122d3b72-6147-6ac8-a856-153ed34bab8c",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-112015-edc0daae-18e3dd9b4851.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "18e3dd9b48514355506ff643ed8af29783d0cd73b77d89e9b4320440e567236f",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_112015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_112015.pdf/122d3b72-6147-6ac8-a856-153ed34bab8c"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_112015.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,534 characters). Historical reference copy: not the law in force after its consolidation date."
+}

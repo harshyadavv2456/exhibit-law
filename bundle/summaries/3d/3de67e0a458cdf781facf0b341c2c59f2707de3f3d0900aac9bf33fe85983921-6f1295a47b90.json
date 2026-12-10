@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10721,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Circular No.24/24/2017-GST F. No. 349/58/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, dated the 21st December, 2017 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/Sir, S",
+ "provenance": {
+  "bytes": 525086,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-3de67e0a458cdf78",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_24_Refund.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/71aa9b1c7a30/3de67e0a458cdf78_Circular_24_Refund.pdf",
+  "sha256": "3de67e0a458cdf781facf0b341c2c59f2707de3f3d0900aac9bf33fe85983921",
+  "title": "Circular_24_Refund",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_24_Refund.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_24_Refund. 4 of 4 page(s) carry searchable text (10,721 characters)."
+}

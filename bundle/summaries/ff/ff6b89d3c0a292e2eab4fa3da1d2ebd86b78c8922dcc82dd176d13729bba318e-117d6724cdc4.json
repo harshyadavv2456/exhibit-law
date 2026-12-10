@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1277,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-09-12",
+  "kind": "Circular",
+  "note": "issued 2018-09-12",
+  "number": "62/36/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-62-36-2018-ff6b89d3c0a2.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR No.62/36/2018-GST F. No. 354/124/2018-TRU Government Of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs New Delhi, 12th September, 2018 To The Principal Chief Commissioners / Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All). Madam/Sir, Subject: Levy of GST ",
+ "provenance": {
+  "bytes": 94411,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-62-36-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no_62of_2018_on_pslc.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-62-36-2018-ff6b89d3c0a2.pdf",
+  "publication_date": "2018-09-12",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "ff6b89d3c0a292e2eab4fa3da1d2ebd86b78c8922dcc82dd176d13729bba318e",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 62/36/2018-GST dated 2018-09-12 — Levy of GST on Priority Sector Lending Certificate-reg.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no_62of_2018_on_pslc.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 62/36/2018-GST dated 2018-09-12 — Levy of GST on Priority Sector Lending Certificate-reg.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-09-12. 1 of 1 page(s) carry searchable text (1,277 characters). Registered as Circular 62/36/2018-GST dated 2018-09-12; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

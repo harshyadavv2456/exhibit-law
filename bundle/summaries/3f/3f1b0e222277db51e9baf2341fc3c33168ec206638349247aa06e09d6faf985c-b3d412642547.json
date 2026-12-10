@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 59891,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 22,
+  "pages_with_text": 22,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/itr-4-validation-rules-ay2025-26-v1-1-3f1b0e222277.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e - Filing Project ITR 4 – Validation Rules for AY 202 5 - 26 Version 1.1 1.1 10 th July 2025 Directorate of Income Tax (Systems) E - 2 , A.R.A. Centre, Ground Floor Jhandewalan Extension New Delhi – 110055",
+ "provenance": {
+  "bytes": 580534,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-4-validation-rules-ay2025-26-v1.1",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-07/CBDT_e-Filing_ITR%204_Validation%20Rules_AY%202025-26_V1.1.pdf",
+  "path": "documents/official/income-tax/2025/itr-4-validation-rules-ay2025-26-v1-1-3f1b0e222277.pdf",
+  "publication_date": "2025-07-10",
+  "sha256": "3f1b0e222277db51e9baf2341fc3c33168ec206638349247aa06e09d6faf985c",
+  "title": "ITR 4 – Validation Rules for AY 2025-26, Version 1.1",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-07/CBDT_e-Filing_ITR%204_Validation%20Rules_AY%202025-26_V1.1.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 4 – Validation Rules for AY 2025-26, Version 1.1. Published 2025-07-10. 22 of 22 page(s) carry searchable text (59,891 characters)."
+}

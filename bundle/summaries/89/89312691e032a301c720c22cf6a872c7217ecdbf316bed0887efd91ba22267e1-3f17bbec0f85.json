@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2661,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 120/39/2019- GST 1 F. No. 354/136/2019-TRU Government of India Ministry of Finance Department of Revenue (Tax research Unit) ***** Room No. 146G, North Block, New Delhi, the 11th October 2019 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subjec",
+ "provenance": {
+  "bytes": 125079,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-89312691e032a301",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-120.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/3a3260c29f09/89312691e032a301_circular-cgst-120.pdf",
+  "sha256": "89312691e032a301c720c22cf6a872c7217ecdbf316bed0887efd91ba22267e1",
+  "title": "circular-cgst-120",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-120.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: circular-cgst-120. 2 of 2 page(s) carry searchable text (2,661 characters)."
+}

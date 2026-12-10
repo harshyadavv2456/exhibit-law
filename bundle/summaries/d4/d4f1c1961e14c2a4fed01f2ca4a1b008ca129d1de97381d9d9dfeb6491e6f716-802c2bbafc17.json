@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1969,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-114-5b133928-d4f1c1961e14.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Form 114 – Certificate of donation u/s 354(1)(g) of the Income Tax Act, 2025 ( the Act) Purpose: Form 114 is an acknowledgement/certificate for the donor in respect of donations given to a registered non-profit organisation who has filed Form-113 in respect of such donations. Who Should File: This form-114 shall get Generated upon due filing and processing of Form-113 Frequency & Due D",
+ "provenance": {
+  "bytes": 492762,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-114-5b133928",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-114",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-114-5b133928-d4f1c1961e14.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d4f1c1961e14c2a4fed01f2ca4a1b008ca129d1de97381d9d9dfeb6491e6f716",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "114 10BE Certificate of donation under section 354(1)(g) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-114"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 114 10BE Certificate of donation under section 354(1)(g) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (1,969 characters). Historical reference copy: not the law in force after its consolidation date."
+}

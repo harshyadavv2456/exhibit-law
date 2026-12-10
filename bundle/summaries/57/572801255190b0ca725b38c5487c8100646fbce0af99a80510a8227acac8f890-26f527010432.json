@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3202,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 121/40/2019-GST F. No. 354/136/2019-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** North Block, New Delhi, Dated the 11th October, 2019 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject– GST on lice",
+ "provenance": {
+  "bytes": 120012,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-572801255190b0ca",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-121.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/f0db8b758c54/572801255190b0ca_circular-cgst-121.pdf",
+  "sha256": "572801255190b0ca725b38c5487c8100646fbce0af99a80510a8227acac8f890",
+  "title": "circular-cgst-121",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-121.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: circular-cgst-121. 2 of 2 page(s) carry searchable text (3,202 characters)."
+}

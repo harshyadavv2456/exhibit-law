@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6530,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 24,
+  "pages_with_text": 24,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-advisory-05-2026-ce-pmt-01-f2b7f3f5-5fc578784b42.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "File No: DGSYS/APP/CZU/AGST/1/2026-ACES/GST O/o-ADG-DGS-ZU- CHENNAI Dated 10.02.2026 ADVISORY NO. 05 /2026 – Central Excise PMT-01 Filing Procedure Sub: Filing Procedure of Form CE PMT-01 for Central Excise Taxpayers –Regarding ***** Attention is invited to Chewing Tobacco, Jarda Scented Tobacco and Gutkha Packing Machines (Capacity Determination and Collection of Duty) Rules, 2026 (hereinafter re",
+ "provenance": {
+  "bytes": 2512122,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-advisory-05-2026-ce-pmt-01-f2b7f3f5",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ADVISORY_05-2026_CE_PMT_01.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2026/cbic-advisory-05-2026-ce-pmt-01-f2b7f3f5-5fc578784b42.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "5fc578784b429442ce62fe79eb095a48670556e6c7d9a6521ca20832b2647db1",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/ADVISORY_05-2026_CE_PMT_01.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Click here for Advisory.. Issued by Central Board of Indirect Taxes and Customs, Government of India. 24 of 24 page(s) carry searchable text (6,530 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2465,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2024/cbic-eccs-budget-advisory-2024-25-30jan2024-d29a3d3f-0bab61e34ae7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 1 कार्ाालर्, अपर महानिदेशक (प्रणाली) , पश्चिमी क्षेत्र इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन सीमाशुल्क भवन, बैलार्ड एस्टेट, मुुंबई-400001 [ADDRESS-1] दूरभाष - [PHONE-1], फैक्स - 022-220825148 Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in F.No. DGSYS/APP/ECCS/MISC/1/2023-DD/AD-I-O/o ADG-DGS-ZU-MUMBAI 29.01.2024 Advisory No. 03/2",
+ "provenance": {
+  "bytes": 73147,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-eccs-budget-advisory-2024-25-30jan2024-d29a3d3f",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2024/ECCS-Budget-Advisory-2024-25-30jan2024.pdf",
+  "path": "documents/official/official-law/2024/cbic-eccs-budget-advisory-2024-25-30jan2024-d29a3d3f-0bab61e34ae7.pdf",
+  "publication_date": "2024-01-29",
+  "sha256": "0bab61e34ae7a9e1fe5169b932f0fd5336be5dc7b62372cbb0258dc7beae32c4",
+  "title": "24 Advisory no. 03/2024 29.01.2024 2024 Updation of ECCS in view of Budget 2024-25 View",
+  "url": "https://courier.cbic.gov.in/advisory/2024/ECCS-Budget-Advisory-2024-25-30jan2024.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 24 Advisory no. 03/2024 29.01.2024 2024 Updation of ECCS in view of Budget 2024-25 View. Published 2024-01-29. 1 of 1 page(s) carry searchable text (2,465 characters)."
+}

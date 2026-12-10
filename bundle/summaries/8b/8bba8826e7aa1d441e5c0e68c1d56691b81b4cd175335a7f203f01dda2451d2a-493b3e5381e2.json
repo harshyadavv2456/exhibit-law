@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1750,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/incometax-press-release-clarification-on-circular-01-of-2025-dated-15-03-2025-d271273c-8bba8826e7aa.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 15th March, 2025 Press Release CBDT issues clarification on Circular 01/2025 Circular No. 01/2025 dated 21.01.2025 was issued in the form of a guidance to provide clarity and certainty on the application of the Principal Purpose Test (PPT) provision under India’s Doub le Taxation Avoidance",
+ "provenance": {
+  "bytes": 105256,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-clarification-on-circular-01-of-2025-dated-15-03-2025-d271273c",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Clarification-on-Circular-01-of-2025-dated-15-03-2025.pdf/f86e3bcd-6372-cb22-271d-da7acbf98469",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/incometax-press-release-clarification-on-circular-01-of-2025-dated-15-03-2025-d271273c-8bba8826e7aa.pdf",
+  "publication_date": "2025-03-15",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "8bba8826e7aa1d441e5c0e68c1d56691b81b4cd175335a7f203f01dda2451d2a",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Press-Release-Clarification-on-Circular-01-of-2025-dated-15-03-2025.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Clarification-on-Circular-01-of-2025-dated-15-03-2025.pdf/f86e3bcd-6372-cb22-271d-da7acbf98469"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-Release-Clarification-on-Circular-01-of-2025-dated-15-03-2025.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2025-03-15. 1 of 1 page(s) carry searchable text (1,750 characters). Historical reference copy: not the law in force after its consolidation date."
+}

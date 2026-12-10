@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 43051,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 19,
+  "pages_with_text": 19,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-05012024-251190-35a2145aa248.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "153 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय अप्रत्यक्ष कर और सीमािुल्क बोडड) अजधसूचना नई दिल्ली, 5 िनिरी, 2024 सं. 03/2024- क ें द्रीय कर का.आ. 84(अ).—क ें द्रीय सरकार, क ें द",
+ "provenance": {
+  "bytes": 1653494,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-05012024-251190",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/251190.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-05012024-251190-35a2145aa248.pdf",
+  "publication_date": "05-Jan-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "35a2145aa24849956c09e3f81a42e3f9151535222818a5ea8a2371af2b668736",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "NOTIFICATION",
+  "url": "https://egazette.gov.in/WriteReadData/2024/251190.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: NOTIFICATION. Issued by Ministry of Finance / GST authorities, Government of India. Published 05-Jan-2024. 19 of 19 page(s) carry searchable text (43,051 characters). Historical reference copy: not the law in force after its consolidation date."
+}

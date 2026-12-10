@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 268644,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 87,
+  "pages_with_text": 87,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2020/finance-act-2020-gst-council-2608fdf5eabd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "THE FINANCE ACT, 2020 NO. 12 OF 2020 [27th March, 2020.] An Act to give effect to the financial proposals of the Central Government for the financial year 2020-2021. BE it enacted by Parliament in the Seventy-first Year of the Republic of India as follows:— CHAPTER I PRELIMINARY 1. (1) This Act may be called the Finance Act, 2020. (2) Save as otherwise provided in this Act,— (a) sections 2 to 104 ",
+ "provenance": {
+  "bytes": 769691,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2020-gst-council",
+  "document_type": "Act",
+  "effective_date": "2020-04-01",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Enacted Finance Act, 2020. Official copy hosted by GST Council. Prefer Gazette when available. Not a Bill. Historical reference for past-to-date coverage.",
+  "path": "documents/official/income-tax/2020/finance-act-2020-gst-council-2608fdf5eabd.pdf",
+  "publication_date": "2020-03-27",
+  "publisher": "Ministry of Law and Justice / GST Council",
+  "sha256": "2608fdf5eabdb4d1f99132cf1905546940946f6b616e593bb862b9fc488435d2",
+  "source_page_url": "https://www.gstcouncil.gov.in/en/finance-act",
+  "title": "The Finance Act, 2020 (No. 12 of 2020) — official copy via GST Council",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_2020.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: The Finance Act, 2020 (No. 12 of 2020) — official copy via GST Council. Issued by Ministry of Law and Justice / GST Council. Published 2020-03-27, effective 2020-04-01. 87 of 87 page(s) carry searchable text (268,644 characters). Historical reference copy: not the law in force after its consolidation date."
+}

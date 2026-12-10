@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1313,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-07-05",
+  "kind": "Notification",
+  "note": "issued 2022-07-05",
+  "number": "12/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-12-2022-hindi-9de45611-0a0300d1908d.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (i) भें प्रकाशनाथथ] बायत सयकाय वित् त भंत्रारम (याजस् ि विबाग केन्‍द रीम अप्रत् मऺ कय रय समभा शल्‍ क फरडथ अधधसूचना स०12/2022-केन्‍द रीम कय नई दद्‍ री, तायीख 5 जलराई, 2022 सा.का.नन.........(अ केन्‍द रीम सयकाय, केन्‍द रीम भार रय सेिा कय अधधननमभ 2017 (2017 का 12 की धाया 128 द्िाया प्रदत् त श्‍त तमक का प्रमरग कयते हल , ऩरयषद की ससपारयशक ऩय, बायत सयकाय, वि",
+ "provenance": {
+  "bytes": 216134,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-12-2022-hindi-9de45611",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-12-2022-Hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-12-2022-hindi-9de45611-0a0300d1908d.pdf",
+  "publication_date": "2022-07-05",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "0a0300d1908d597b6d6b54ba3c3103e39d54da82c05d54857609175b44947c72",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "12/2022- Central Tax, dated 05.07.2022 View (198 KB) View (211 KB) Seeks to extend the waiver of late fee for delay in filing FORM GSTR-4 for FY 2021-22",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-12-2022-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 12/2022- Central Tax, dated 05.07.2022 View (198 KB) View (211 KB) Seeks to extend the waiver of late fee for delay in filing FORM GSTR-4 for FY 2021-22. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-07-05. 1 of 1 page(s) carry searchable text (1,313 characters). Registered as Notification 12/2022- Central Tax dated 2022-07-05; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

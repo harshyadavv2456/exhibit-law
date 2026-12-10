@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3171,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular11-2016-d303d6c3-b8677babffb3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 11/2016 F.No.279/Misc./M-140/2015-ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 26\" April, 2016 Subject:- Payment of interest on refund under section 244A of excess TDS deposited under section 195 of the Income tax Act, 1961- reg. 1961, to the person deducting the tax is delineated in CBDT Circular No. 7/2007 dated 23",
+ "provenance": {
+  "bytes": 1180693,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular11-2016-d303d6c3",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular11_2016.pdf/e4c40037-8332-79d5-c411-41862c20ec75",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular11-2016-d303d6c3-b8677babffb3.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b8677babffb32da5474390ab114b80387721b493f964ccfa13537950b327efca",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular11_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular11_2016.pdf/e4c40037-8332-79d5-c411-41862c20ec75"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular11_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,171 characters). Historical reference copy: not the law in force after its consolidation date."
+}

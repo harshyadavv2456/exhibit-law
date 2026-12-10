@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11731,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2020/cbic-circular-cgst-133-9d0a7360-99122f983899.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "` Circular No.133 03/2020-GST Page 1 of 6 F.No. CBEC-20/06/13/2019-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes & Customs GST Policy Wing *** New Delhi, dated the 23rd March, 2020 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) / The Principal Director Generals/ Director Gener",
+ "provenance": {
+  "bytes": 245117,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circular-cgst-133-9d0a7360",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-133.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-circular-cgst-133-9d0a7360-99122f983899.pdf",
+  "publication_date": "2020-03-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "99122f9838996e73eb9906b400047298e40bef35c6702a6671fe098418415a73",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "133/03/2020-GST View (240 KB) 23-03-2020 Seeks to clarify issues in respect of apportionment of input tax credit (ITC) in cases of business reorganization under section 18 (3) of CGST Act read with rule 41(1) of CGST Rules.",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-133.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 133/03/2020-GST View (240 KB) 23-03-2020 Seeks to clarify issues in respect of apportionment of input tax credit (ITC) in cases of business reorganization under section 18 (3) of CGST Act read with rule 41(1) of CGST Rules.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-03-23. 6 of 6 page(s) carry searchable text (11,731 characters). Historical reference copy: not the law in force after its consolidation date."
+}

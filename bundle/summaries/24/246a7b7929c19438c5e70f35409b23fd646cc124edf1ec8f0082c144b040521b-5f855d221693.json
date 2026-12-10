@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3086,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2022/gstcouncil-notification-12-2022-central-tax-rate-246a7b7929c1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB - SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) NOTIFICATION No. 12/2022-Central Tax (Rate) New Delhi, the 30th December, 2022 G.S.R. ......(E).- In exercise of the powers conferred by sub -section (1) of section 9 and sub -section (5) of section 15 of the Central Goods and Services Tax ",
+ "provenance": {
+  "bytes": 263348,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-12-2022-central-tax-rate",
+  "document_type": "GST rate notification (CGST, Central Tax (Rate))",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/12_2022-ctr-eng.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/gstcouncil-notification-12-2022-central-tax-rate-246a7b7929c1.pdf",
+  "publication_date": "2022",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "246a7b7929c19438c5e70f35409b23fd646cc124edf1ec8f0082c144b040521b",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-rate-notification",
+  "title": "Notification No. 12/2022-Central Tax (Rate) — Seeks to amend notification No. 1/2017- Central Tax (Rate)",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/12_2022-ctr-eng.pdf"
+ },
+ "schema": 1,
+ "summary": "GST rate notification (CGST, Central Tax (Rate)): Notification No. 12/2022-Central Tax (Rate) — Seeks to amend notification No. 1/2017- Central Tax (Rate). Issued by GST Council Secretariat / CBIC, Government of India. Published 2022. 2 of 2 page(s) carry searchable text (3,086 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8193,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-15072026-274523-8593d75e74b7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5404 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 15 िुलाई, 2026 (आयकर) का.आ. 3890(अ).— आयकर अजधजनयम, 2025 (एतजममन् पश्चात जिसे ‘उक्त अजधजनयम",
+ "provenance": {
+  "bytes": 722888,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-15072026-274523",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274523.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-15072026-274523-8593d75e74b7.pdf",
+  "publication_date": "15-Jul-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "8593d75e74b715d32dfc58e25d886252cd176690dc3b2d54745a4a1d3d02bb3b",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification of the Pension Fund under Schedule V (Table Sl.No.7) read with Section 11 of the Income tax Act 2025",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274523.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification of the Pension Fund under Schedule V (Table Sl.No.7) read with Section 11 of the Income tax Act 2025. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 15-Jul-2026. 3 of 3 page(s) carry searchable text (8,193 characters). Historical reference copy: not the law in force after its consolidation date."
+}

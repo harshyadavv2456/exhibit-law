@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3718,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-hsns-notification-03-2026-gsr-381e-20260520-062a8542511a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3611 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 20 मई, 2026 सं. 03/2026 – एचएसएनएस उपकर सा.का.जन. 381(अ).— क ें द्रीय सरकार स्ट्िास्ट््य सुरक्षा से राष्ट्रीय सुरक्षा उपकर अ",
+ "provenance": {
+  "bytes": 578866,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-hsns-notification-03-2026-gsr-381e-20260520",
+  "document_type": "CBIC notification amending rules",
+  "final_url": "https://cbic-gst.gov.in/pdf/Notification%20No%2003_2026%20-%20HSNS%20CESS.pdf",
+  "path": "documents/official/official-law/2026/cbic-hsns-notification-03-2026-gsr-381e-20260520-062a8542511a.pdf",
+  "publication_date": "2026-05-20",
+  "sha256": "062a8542511a587b2c778af42ac3955591b83365c5834da095273375edb90cd7",
+  "title": "Notification No. 03/2026-HSNS Cess — Health Security se National Security Cess (Second Amendment) Rules, 2026",
+  "url": "https://cbic-gst.gov.in/pdf/Notification%20No%2003_2026%20-%20HSNS%20CESS.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC notification amending rules: Notification No. 03/2026-HSNS Cess — Health Security se National Security Cess (Second Amendment) Rules, 2026. Published 2026-05-20. 2 of 2 page(s) carry searchable text (3,718 characters)."
+}

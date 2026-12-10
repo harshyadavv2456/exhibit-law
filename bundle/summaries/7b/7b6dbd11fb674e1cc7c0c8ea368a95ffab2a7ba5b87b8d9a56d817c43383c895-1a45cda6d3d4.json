@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 220192,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 83,
+  "pages_with_text": 81,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-circularno19-2015-ffd8fac7-7b6dbd11fb67.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO.- 19 /2015 F. No. 142/14/2015-TPL Government of India Ministry of Finance Department of Revenue (Central Board of Direct Taxes) ******* Dated, the 27th November, 2015 EXPLANATORY NOTES TO THE PROVISIONS OF THE FINANCE ACT, 2015",
+ "provenance": {
+  "bytes": 1333024,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circularno19-2015-ffd8fac7",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULARNO19-2015.pdf/e13bbcc6-5db2-6021-9202-48dc70fb85f0",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-circularno19-2015-ffd8fac7-7b6dbd11fb67.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "7b6dbd11fb674e1cc7c0c8ea368a95ffab2a7ba5b87b8d9a56d817c43383c895",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULARNO19-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CIRCULARNO19-2015.pdf/e13bbcc6-5db2-6021-9202-48dc70fb85f0"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CIRCULARNO19-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 81 of 83 page(s) carry searchable text (220,192 characters). Historical reference copy: not the law in force after its consolidation date."
+}

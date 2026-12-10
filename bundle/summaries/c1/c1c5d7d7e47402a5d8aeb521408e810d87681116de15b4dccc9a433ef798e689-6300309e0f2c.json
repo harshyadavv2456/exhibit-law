@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4025,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Circular No. 3/1/2018-IGST F. No. CBEC/20/16/03/2017- GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 25th May, 2018 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All)/ The Principal Directors General/ Directors General ",
+ "provenance": {
+  "bytes": 102438,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-c1c5d7d7e47402a5",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_No_3_IGST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/420cf133a555/c1c5d7d7e47402a5_Circular_No_3_IGST.pdf",
+  "sha256": "c1c5d7d7e47402a5d8aeb521408e810d87681116de15b4dccc9a433ef798e689",
+  "title": "Circular_No_3_IGST",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_No_3_IGST.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_No_3_IGST. 2 of 2 page(s) carry searchable text (4,025 characters)."
+}

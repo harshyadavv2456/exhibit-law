@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 30637,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 19,
+  "pages_with_text": 19,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-10-15",
+  "kind": "Notification",
+  "note": "issued 2020-10-15",
+  "number": "79/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-nn-79-2020-eng-cea25ff1-b2308eb28a37.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 79 /2020 – Central Tax New Delhi, the 15th October, 2020 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017",
+ "provenance": {
+  "bytes": 476796,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-79-2020-eng-cea25ff1",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-79-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-nn-79-2020-eng-cea25ff1-b2308eb28a37.pdf",
+  "publication_date": "2020-10-15",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b2308eb28a37bddbe9923bdd866866b15c99065ffabd46e33ec745a432e59a68",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "79/2020-Central Tax dated 15.10.2020 View (466 KB) View (1007 KB) Seeks to make the Twelfth amendment (2020) to the CGST Rules.2017.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-79-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 79/2020-Central Tax dated 15.10.2020 View (466 KB) View (1007 KB) Seeks to make the Twelfth amendment (2020) to the CGST Rules.2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-10-15. 19 of 19 page(s) carry searchable text (30,637 characters). Registered as Notification 79/2020-Central Tax dated 2020-10-15; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

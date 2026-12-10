@@ -1,0 +1,59 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-25-central-tax-english-2019-d031a935-c46b69cabdc4.pdf",
+   "target_date": "2019-04-23",
+   "target_number": "22/2019- Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-22-central-tax-english-2019-d880fbbd-e695cb9675fc.pdf"
+  },
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-36-central-tax-english-2019-a08991f4-d13bc104ec02.pdf",
+   "target_date": "2019-04-23",
+   "target_number": "22/2019- Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-22-central-tax-english-2019-d880fbbd-e695cb9675fc.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 939,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-04-23",
+  "kind": "Notification",
+  "note": "amended or superseded by 2 later instrument(s) in the archive",
+  "number": "22/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-22-central-tax-english-2019-d880fbbd-e695cb9675fc.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No.22 /2019 – Central Tax New Delhi, the 23rd April, 2019 G.S.R. ….(E) — In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017),",
+ "provenance": {
+  "bytes": 356474,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-22-central-tax-english-2019-d880fbbd",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-22-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-22-central-tax-english-2019-d880fbbd-e695cb9675fc.pdf",
+  "publication_date": "2019-04-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e695cb9675fc0730b16ebd376c7c4df6f8865e65333991e0ee465d193a1d0d0e",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "22/2019-Central Tax ,dt. 23-04-2019 View (349 KB) View (109 KB) Seeks to notify the provisions of rule 138E of the CGST Rules w.e.f 21st June, 2019.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-22-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 22/2019-Central Tax ,dt. 23-04-2019 View (349 KB) View (109 KB) Seeks to notify the provisions of rule 138E of the CGST Rules w.e.f 21st June, 2019.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-04-23. 1 of 1 page(s) carry searchable text (939 characters). Registered as Notification 22/2019-Central Tax dated 2019-04-23; status: amended_by_later_instrument. Later instruments: cbic-notfctn-25-central-tax-english-2019-d031a935-c46b69cabdc4.pdf supersedes it; cbic-notfctn-36-central-tax-english-2019-a08991f4-d13bc104ec02.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1709,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 67/41/2018-DOR F.No.S.31011/11/2018-ST-I-DoR Government of India Ministry of Finance Department of Revenue *** New Delhi, Dated the 28th September, 2018 To, 1. Secretaries of the Central M inistries as pe list enclosed. 2. Chief Secretaries of all States/UTs with legislature/ UTs wi thout Legislature. 3. All Finance Secretaries/ CCTs o f t h e S t a t e s / U T s w i t h L e g i s lat",
+ "provenance": {
+  "bytes": 99321,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-5cbda841c56970e0",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-on-TDS.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/570372be5534/5cbda841c56970e0_Circular-on-TDS.pdf",
+  "sha256": "5cbda841c56970e0fcd012b5f0d68739641cdfd6737a8d03d7ebb5f39f0b2fce",
+  "title": "Circular-on-TDS",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-on-TDS.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-on-TDS. 1 of 1 page(s) carry searchable text (1,709 characters)."
+}

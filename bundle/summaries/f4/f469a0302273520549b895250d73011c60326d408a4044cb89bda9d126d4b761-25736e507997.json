@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2607,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-31032026-271454-f469a0302273.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2338 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्ि विभाग) (क े न्द्रीय प्रत्यक्ष कर बोर्ड) अविसूचना नई दिल्ली, 31 माचड, 2026 का.आ. 1664(अ).—क ें द्र सरकार आयकर अविवनयम, 1961 (1961 का 43) (वजसे आगे “आयकर",
+ "provenance": {
+  "bytes": 664863,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-31032026-271454",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/271454.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-31032026-271454-f469a0302273.pdf",
+  "publication_date": "31-Mar-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "f469a0302273520549b895250d73011c60326d408a4044cb89bda9d126d4b761",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 10(46A) in the case of Rajasthan Electricity Regulatory Commission",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271454.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 10(46A) in the case of Rajasthan Electricity Regulatory Commission. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 31-Mar-2026. 2 of 2 page(s) carry searchable text (2,607 characters). Historical reference copy: not the law in force after its consolidation date."
+}

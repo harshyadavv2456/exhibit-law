@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3059,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circularno13-2014-b33999a6-9fef63d5ff57.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 13/2014 [F.NO.225/78/2014-ITA.II], DATED 28-7-2014 The SEBI (Alternative Investment Funds) Regulations, 2012 ('AIF Regulations') vide Regulation No. 4 issued in May 2012 aims at regulating all forms of private pool of funds in India. The said Regulations divide the Alternative Investment Funds ('AIFs') in to three broad categories - Category-I, Category-II and Category-III Alterna tiv",
+ "provenance": {
+  "bytes": 9072,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circularno13-2014-b33999a6",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CircularNo13_2014.pdf/ffc2220e-c33e-da12-d23c-963da8adb034",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circularno13-2014-b33999a6-9fef63d5ff57.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "9fef63d5ff57203b8078e29e1675e859a9810a0527636aa4ce3d54688ee9988c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CircularNo13_2014.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/CircularNo13_2014.pdf/ffc2220e-c33e-da12-d23c-963da8adb034"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CircularNo13_2014.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (3,059 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2017/cbic-notfctn-68-central-tax-english-fe121e68-e4ca06932200.pdf",
+   "target_date": "2017-11-15",
+   "target_number": "60/2017-Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-60-central-tax-english-f0137ea3-54504e5a6e43.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1308,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-12-21",
+  "kind": "Notification",
+  "note": "issued 2017-12-21",
+  "number": "68/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-68-central-tax-english-fe121e68-e4ca06932200.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) [Central Board of Excise and Customs] Notification No.68/2017 – Central Tax New Delhi, the 21st December, 2017 G.S.R. (E). - In exercise of the powers conferred by sub -section (6) of section 39 read with section 168 of the Central Goods and ",
+ "provenance": {
+  "bytes": 213853,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-68-central-tax-english-fe121e68",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-68-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-68-central-tax-english-fe121e68-e4ca06932200.pdf",
+  "publication_date": "2017-12-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e4ca06932200bee7f8f3d0a8a81f3c3cfa4f4be0a8169946f7768bf98ab1dc5d",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "68/2017-Central Tax ,dt. 21-12-2017 View (209 KB) देखें (1145 KB) Seeks to extend the time limit for filing FORM GSTR-5.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-68-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 68/2017-Central Tax ,dt. 21-12-2017 View (209 KB) देखें (1145 KB) Seeks to extend the time limit for filing FORM GSTR-5.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-12-21. 1 of 1 page(s) carry searchable text (1,308 characters). Registered as Notification 68/2017-Central Tax dated 2017-12-21; status: issued_instrument. It supersedes 60/2017-Central Tax of 2017-11-15. Historical reference copy: not the law in force after its consolidation date."
+}

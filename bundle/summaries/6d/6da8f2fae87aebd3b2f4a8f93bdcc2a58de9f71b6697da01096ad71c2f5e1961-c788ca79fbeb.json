@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 69928,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 25,
+  "pages_with_text": 25,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2021/itr2-validation-rules-ay2021-22-v1-0-6da8f2fae87a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project ITR 2 – Validation Rules for AY 2021-22 Version 1.0 20th May 2021 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 455827,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr2-validation-rules-ay2021-22-v1.0",
+  "document_type": "form-validation-rules",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2021-06/CBDT_e-Filing_ITR_2_Validation_Rules_V_1.0.pdf",
+  "path": "documents/official/income-tax/2021/itr2-validation-rules-ay2021-22-v1-0-6da8f2fae87a.pdf",
+  "publication_date": "2021-05-20",
+  "sha256": "6da8f2fae87aebd3b2f4a8f93bdcc2a58de9f71b6697da01096ad71c2f5e1961",
+  "title": "ITR-2 Validation Rules for AY 2021-22 V1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2021-06/CBDT_e-Filing_ITR_2_Validation_Rules_V_1.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Form-validation-rules: ITR-2 Validation Rules for AY 2021-22 V1.0. Published 2021-05-20. 25 of 25 page(s) carry searchable text (69,928 characters)."
+}

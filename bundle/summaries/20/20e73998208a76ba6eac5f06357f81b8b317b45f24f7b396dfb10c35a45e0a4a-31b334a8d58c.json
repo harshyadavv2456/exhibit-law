@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 23896,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2014/indiabudget-budget2014-2015-i-ub2014-15-fb-bill1-20e73998208a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No.7 OF 2014 THE FINANCE BILL, 2014 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 57108,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2014-2015-i-ub2014-15-fb-bill1",
+  "document_type": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act)",
+  "final_url": "https://www.indiabudget.gov.in/budget2014-2015(I)/ub2014-15/fb/bill1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Introduced Bill text, not the enacted Finance Act; provisions may have been amended before enactment. The enacted Finance Act (Gazette/India Code) remains a separate gap.",
+  "path": "documents/official/income-tax/2014/indiabudget-budget2014-2015-i-ub2014-15-fb-bill1-20e73998208a.pdf",
+  "publication_date": "2014",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "20e73998208a76ba6eac5f06357f81b8b317b45f24f7b396dfb10c35a45e0a4a",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2014-2015(I)/bill.asp",
+  "title": "The Finance Bill, 2014 (Bill No. 7 of 2014) as introduced in Lok Sabha (interim budget)",
+  "url": "https://www.indiabudget.gov.in/budget2014-2015(I)/ub2014-15/fb/bill1.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act): The Finance Bill, 2014 (Bill No. 7 of 2014) as introduced in Lok Sabha (interim budget). Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2014. 9 of 9 page(s) carry searchable text (23,896 characters). Historical reference copy: not the law in force after its consolidation date."
+}

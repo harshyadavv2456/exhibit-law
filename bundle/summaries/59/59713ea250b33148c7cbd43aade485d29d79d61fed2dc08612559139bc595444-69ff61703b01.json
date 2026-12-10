@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7440,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular no. 156/12/2021-GST CBEC-20/16/38/2020 -GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, dated the 21st June, 2021 To The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/Si",
+ "provenance": {
+  "bytes": 86098,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-59713ea250b33148",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/156-12-2021-GST-Circular.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/255933a0d2d3/59713ea250b33148_156-12-2021-GST-Circular.pdf",
+  "sha256": "59713ea250b33148c7cbd43aade485d29d79d61fed2dc08612559139bc595444",
+  "title": "156-12-2021-GST-Circular",
+  "url": "https://cbic-gst.gov.in/pdf/156-12-2021-GST-Circular.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: 156-12-2021-GST-Circular. 4 of 4 page(s) carry searchable text (7,440 characters)."
+}

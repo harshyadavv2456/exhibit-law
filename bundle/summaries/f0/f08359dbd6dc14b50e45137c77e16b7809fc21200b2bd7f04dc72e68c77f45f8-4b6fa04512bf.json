@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10058,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Circular No. 8/8/2017-GST F. No. 349/74/2017-GST (Pt.) Vol.-II Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, Dated the 4th October, 2017 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/Director Generals (All",
+ "provenance": {
+  "bytes": 522395,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f08359dbd6dc14b5",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Final_Master_circular_LUT_Bond_04102017.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/123086d644e1/f08359dbd6dc14b5_Final_Master_circular_LUT_Bond_04102017.pdf",
+  "sha256": "f08359dbd6dc14b50e45137c77e16b7809fc21200b2bd7f04dc72e68c77f45f8",
+  "title": "Final_Master_circular_LUT_Bond_04102017",
+  "url": "https://cbic-gst.gov.in/pdf/Final_Master_circular_LUT_Bond_04102017.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Final_Master_circular_LUT_Bond_04102017. 5 of 5 page(s) carry searchable text (10,058 characters)."
+}

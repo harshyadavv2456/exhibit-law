@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3939,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-01032024-252548-90c61ef7ac12.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1455 GI/2024 (1) रजजस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx ऄसाधारण EXTRAORDINARY भाग II—खण् ड 3—ईप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (राजस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) ऄजधसूचना नइ ददल्ली, 1 माचड, 2024 का.अ. 999(ऄ).—क े न्द्द्र सरकार, अयकर ऄजधजनयम, 1961 (1961 का 43) की धारा 10 क ",
+ "provenance": {
+  "bytes": 1091604,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-01032024-252548",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/252548.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-01032024-252548-90c61ef7ac12.pdf",
+  "publication_date": "01-Mar-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "90c61ef7ac1295ff2f06e802730552d8a6d2d3d6dce409a2f190122b974b776e",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification under section 10(46) of the Income tax Act, 1961 in case of Uttar Pradesh Real Estate Regulatory Authority",
+  "url": "https://egazette.gov.in/WriteReadData/2024/252548.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification under section 10(46) of the Income tax Act, 1961 in case of Uttar Pradesh Real Estate Regulatory Authority. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 01-Mar-2024. 2 of 2 page(s) carry searchable text (3,939 characters). Historical reference copy: not the law in force after its consolidation date."
+}

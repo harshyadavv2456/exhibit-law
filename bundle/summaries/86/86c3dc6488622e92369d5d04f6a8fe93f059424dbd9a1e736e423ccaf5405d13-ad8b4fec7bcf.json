@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 670400,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 318,
+  "pages_with_text": 316,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2021/finance-bill-2021-as-introduced-indiabudget-2021-22-86c3dc648862.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 15 OF 2021 THE FINANCE BILL, 2021 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 2292725,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-bill-2021-as-introduced-indiabudget-2021-22",
+  "document_type": "Bill",
+  "final_url": "https://www.indiabudget.gov.in/budget2021-22/doc/Finance_Bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "BILL as introduced. Not enacted law; see the corresponding enacted Finance Act.",
+  "path": "documents/official/income-tax/2021/finance-bill-2021-as-introduced-indiabudget-2021-22-86c3dc648862.pdf",
+  "publication_date": "2021",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "86c3dc6488622e92369d5d04f6a8fe93f059424dbd9a1e736e423ccaf5405d13",
+  "title": "Finance Bill, 2021 (Bill No. 15 of 2021) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2021-22/doc/Finance_Bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill: Finance Bill, 2021 (Bill No. 15 of 2021) as introduced in Lok Sabha. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2021. 316 of 318 page(s) carry searchable text (670,400 characters)."
+}

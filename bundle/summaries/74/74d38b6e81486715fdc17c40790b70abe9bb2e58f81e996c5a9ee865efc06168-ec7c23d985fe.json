@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3034,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-02-18",
+  "kind": "Circular",
+  "note": "issued 2019-02-18",
+  "number": "89/08/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-89-08-2019-74d38b6e8148.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 89/08/2019-GST Page 1 of 2 F. No. CBEC-20/16/04/2018 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing *** New Delhi, Dated the 18th February, 2019 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Dire",
+ "provenance": {
+  "bytes": 351193,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-89-08-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-89.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-89-08-2019-74d38b6e8148.pdf",
+  "publication_date": "2019-02-18",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "74d38b6e81486715fdc17c40790b70abe9bb2e58f81e996c5a9ee865efc06168",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 89/08/2019-GST dated 2019-02-18 — Seeks to clarify situations of mentioning details of inter-State supplies made to unregistered persons in Table 3.2 of FORM GSTR-3B and Table 7B of FORM GSTR-1.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-89.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 89/08/2019-GST dated 2019-02-18 — Seeks to clarify situations of mentioning details of inter-State supplies made to unregistered persons in Table 3.2 of FORM GSTR-3B and Table 7B of FORM GSTR-1.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-02-18. 2 of 2 page(s) carry searchable text (3,034 characters). Registered as Circular 89/08/2019-GST dated 2019-02-18; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

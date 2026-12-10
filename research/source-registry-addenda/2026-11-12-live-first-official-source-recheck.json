@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-11-12T10:06:00Z",
+  "main_sha_at_start": "9c307d99c59c2c504b917f9337fd45e17dcf8331",
+  "queue_blob_sha": "1c044c767b44a86873db6a41e03f727aea3c1c5d",
+  "manifest_blob_sha": "8cb3c85a2a6349ebc521ef906edb5807cb61b1c6",
+  "workflow_blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+  "scope": "new-release discovery after the 2026-11-12 09:02 UTC check; official web-source verification; no media ingestion",
+  "findings": [
+    {
+      "authority": "DGTR / SETU",
+      "case_id": "AD/OI/063/2026",
+      "product": "Isopropyl Alcohol",
+      "publication_date": "2026-11-12",
+      "listing_verified": true,
+      "case_detail_latest_linked_date": "2026-11-06",
+      "direct_pdf_url": "",
+      "media_status": "metadata_only",
+      "first_page_identity_verified": false,
+      "queue_action": "existing candidate retained; no duplicate",
+      "note": "No exact direct PDF or first-page identity found."
+    },
+    {
+      "authority": "DGTR / SETU",
+      "case_id": "AD/OI/079/2026",
+      "product": "Aluminium Extrusion Profiles, Structures and Articles",
+      "publication_date": "2026-11-11",
+      "listing_verified": true,
+      "media_status": "not_verified_in_this_run",
+      "queue_action": "already represented in prior queue evidence; no duplicate"
+    },
+    {
+      "authority": "DGTR / SETU",
+      "case_id": "AD/OI/067/2026",
+      "product": "Copolymer Polyol",
+      "publication_date": "2026-11-10",
+      "listing_verified": true,
+      "media_status": "not_verified_in_this_run",
+      "queue_action": "already represented in prior queue evidence; no duplicate"
+    },
+    {
+      "authority": "DGTR / SETU",
+      "case_id": "CVD/SSR/001/2026",
+      "product": "Plain Copper Tubes and Pipes",
+      "publication_date": "2026-11-10",
+      "listing_verified": true,
+      "media_status": "not_verified_in_this_run",
+      "queue_action": "already represented in prior queue evidence; no duplicate"
+    },
+    {
+      "authority": "DGTR / SETU",
+      "case_id": "AD/OI/054/2026",
+      "product": "Clavulanic Acid and its Amine Salt",
+      "publication_date": "2026-11-09",
+      "listing_verified": true,
+      "media_status": "not_verified_in_this_run",
+      "queue_action": "already represented in prior queue evidence; no duplicate"
+    },
+    {
+      "authority": "DGTR / SETU",
+      "case_id": "AD/SSR/011/2026",
+      "product": "Toluene Diisocyanate",
+      "publication_date": "2026-11-13",
+      "listing_verified": true,
+      "media_status": "future_dated_metadata_only",
+      "direct_pdf_url": "",
+      "first_page_identity_verified": false,
+      "queue_action": "retain existing candidate pending; do not claim published on 2026-11-12",
+      "note": "The TDI case detail still lists 2026-09-30 as latest linked file; homepage 'new' badge is not a PDF link."
+    },
+    {
+      "authority": "Income Tax Department",
+      "latest_dated_entry": "2026-11-06 Notification 141/2026",
+      "listing_verified": true,
+      "queue_action": "do not requeue; already represented"
+    },
+    {
+      "authority": "CBIC Tax Information Portal",
+      "latest_visible_entry": "2026-10-28 Notification 10/2026-Central Tax (Rate)",
+      "listing_verified_via_search_result": true,
+      "queue_action": "no newer item found"
+    },
+    {
+      "authority": "GST Council",
+      "latest_featured_material": "57th Meeting recommendations and FAQs (meeting 2026-10-08)",
+      "nonbinding_status": "recommendations remain nonbinding until implemented",
+      "queue_action": "no newer material found"
+    },
+    {
+      "authority": "Supreme Court of India",
+      "latest_visible_judgment_date": "2026-11-06",
+      "queue_action": "no new tax decision body found"
+    },
+    {
+      "authority": "ITAT",
+      "latest_visible_upload_date": "2026-11-11",
+      "material_type": "pronouncement lists / cause lists",
+      "queue_action": "not treated as substantive judgment"
+    },
+    {
+      "authority": "GitHub Actions",
+      "run_id": 43150991795,
+      "run_number": 934,
+      "attempt": 3,
+      "conclusion": "failure",
+      "job_count": 1,
+      "steps_count": 0,
+      "runner_id": 0,
+      "runner_name": "",
+      "rerun_attempted": true,
+      "rerun_result": "same pre-step failure",
+      "collector_executed": false,
+      "runner_host_probes_available": false
+    }
+  ],
+  "source_hosts": {
+    "web_retrieval_responded": [
+      "dgtr.gov.in",
+      "setu.dgtr.gov.in",
+      "www.incometax.gov.in",
+      "www.gstcouncil.gov.in",
+      "www.sci.gov.in",
+      "itat.gov.in",
+      "indiacode.gov.in"
+    ],
+    "web_retrieval_limited": [
+      "taxinformation.cbic.gov.in"
+    ],
+    "runner_reachability": "not established; Actions job never received a runner"
+  },
+  "media_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "download_attempts_by_collector": 0
+  },
+  "live_counts_carried_forward": {
+    "queue_records": 905,
+    "queue_unique_ids": 905,
+    "queue_duplicates": 0,
+    "manifest_records": 2708,
+    "manifest_downloaded_status": 2707,
+    "manifest_pending_identity": 1,
+    "manifest_declared_bytes": 1816515074,
+    "manifest_pdf_path_declared_bytes": 1811249274
+  },
+  "notes": [
+    "Queue and manifest bodies exceed the connector's content retrieval limit; counts are carried forward from reconciled 09:02 evidence and the 09:15 manifest refresh, which changed timestamps only.",
+    "No historical coverage family was reconciled to completion.",
+    "Do not change legal classification based only on listing titles or future-dated entries."
+  ]
+}

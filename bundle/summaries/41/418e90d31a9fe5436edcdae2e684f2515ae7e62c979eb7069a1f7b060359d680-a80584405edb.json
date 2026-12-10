@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 63783,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 29,
+  "pages_with_text": 29,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-25072026-274815-418e90d31a9f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5649 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxG IDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 24 िुलाई , 2026 सा.का.जन. 656(अ).—क े न्द्रीय प्रत्यक्ष कर बोडड, आय-कर अजधजनयम, 2025 (2025 ",
+ "provenance": {
+  "bytes": 2715844,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-25072026-274815",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274815.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-25072026-274815-418e90d31a9f.pdf",
+  "publication_date": "25-Jul-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "418e90d31a9fe5436edcdae2e684f2515ae7e62c979eb7069a1f7b060359d680",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification of Income Tax Return (Block assessment) under section 294",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274815.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification of Income Tax Return (Block assessment) under section 294. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 25-Jul-2026. 29 of 29 page(s) carry searchable text (63,783 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 72925,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 32,
+  "pages_with_text": 32,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-synthesised-text-of-mli-india-serbia-dtaa-0f4f845d-6f3f8ab1d1eb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Synthesised Page 1 of 32 SYNTHESISED TEXT OF THE MULTILATERAL CONVENTION TO IMPLEMENT TAX TREATY RELATED MEASURES TO PREVENT BASE EROSION AND PROFIT SHIFTING AND THE CONVENTION BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDIA AND THE COUNCIL OF MINISTERS OF SERBIA AND MONTENEGRO FOR THE AVOIDANCE OF DOUBLE TAXATION WITH RESPECT TO TAXES ON INCOME AND ON CAPITAL (as applicable between the Republic o",
+ "provenance": {
+  "bytes": 995894,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-synthesised-text-of-mli-india-serbia-dtaa-0f4f845d",
+  "document_type": "circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6715095/Synthesised-Text-of-MLI-India-Serbia-DTAA.pdf/0b212a9d-d26a-ca38-5be4-2ce36bd3099b",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-synthesised-text-of-mli-india-serbia-dtaa-0f4f845d-6f3f8ab1d1eb.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6f3f8ab1d1ebd80191a54252f01e8622e343e6a05e81837596487c3acb98b421",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "Synthesised-Text-of-MLI-India-Serbia-DTAA.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6715095/Synthesised-Text-of-MLI-India-Serbia-DTAA.pdf/0b212a9d-d26a-ca38-5be4-2ce36bd3099b"
+ },
+ "schema": 1,
+ "summary": "Circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in): Synthesised-Text-of-MLI-India-Serbia-DTAA.pdf. Issued by Income Tax Department / CBDT, Government of India. 32 of 32 page(s) carry searchable text (72,925 characters). Historical reference copy: not the law in force after its consolidation date."
+}

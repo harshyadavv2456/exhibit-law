@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3782,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-advisory-no-13-sys-wzu-2026-a81eaefa-3ad22ea32eda.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Office of the Additional Director General (Systems), West Zonal Unit [ADDRESS-1] THTG -[PHONE-1], oI -022-220825148 Phone: [PHONE-1], Fax: [PHONE-2], Email: svstems.wzumumbai@gov.in F.No. DGSYS/CORS/MISC/152/2024-SYSTEMS-ADG-DGS-Zu-Mumbai ECCS Advisory No. 13 /SYS/WZU/2026 Sub: Mandatory Hand-held Scanner Arrival Scan for CSB-V Shipments by ICT Custodians in ECCS - reg. Date: 28.10.2026 Attention ",
+ "provenance": {
+  "bytes": 808937,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-13-sys-wzu-2026-a81eaefa",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Advisory%20no.13-SYS-WZU-2026.pdf",
+  "path": "documents/official/official-law/2026/cbic-advisory-no-13-sys-wzu-2026-a81eaefa-3ad22ea32eda.pdf",
+  "publication_date": "2026-10-28",
+  "sha256": "3ad22ea32eda0af68d47a822d8004eea054466abdbafbcc1bd007fbbae29b811",
+  "title": "1 13/SYS/WZU/2026 28.10.2026 Mandatory Hand-held Scanner Arrival Scan for CSB-V Shipments by ICT Custodians in ECCS - reg. ECCS Advisory No. 13/SYS/WZU/2026 .pdf Checking size...",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Advisory no.13-SYS-WZU-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 1 13/SYS/WZU/2026 28.10.2026 Mandatory Hand-held Scanner Arrival Scan for CSB-V Shipments by ICT Custodians in ECCS - reg. ECCS Advisory No. 13/SYS/WZU/2026 .pdf Checking size.... Published 2026-10-28. 2 of 2 page(s) carry searchable text (3,782 characters)."
+}

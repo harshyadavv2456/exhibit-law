@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3690,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-21",
+  "kind": "Circular",
+  "note": "issued 2017-10-21",
+  "number": "23/23/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-23-23-2017-310b9f8afb67.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.23/23/2017-GST F. No. 349/58/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, dated 21st December, 2017 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (All) Madam/Sir, Subject",
+ "provenance": {
+  "bytes": 282496,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-23-23-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-23-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-23-23-2017-310b9f8afb67.pdf",
+  "publication_date": "2017-10-21",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "310b9f8afb67553a26e2f15be82d7f1b598eaff883232ea7149d78833bc0ecc1",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 23/23/2017-GST dated 2017-10-21 — Issues in respect of maintenance of books of accounts relating to additional place of business by a principal or an auctioneer for the purpose of auction of tea, coffee, rubber etc.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-23-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 23/23/2017-GST dated 2017-10-21 — Issues in respect of maintenance of books of accounts relating to additional place of business by a principal or an auctioneer for the purpose of auction of tea, coffee, rubber etc.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-10-21. 2 of 2 page(s) carry searchable text (3,690 characters). Registered as Circular 23/23/2017-GST dated 2017-10-21; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

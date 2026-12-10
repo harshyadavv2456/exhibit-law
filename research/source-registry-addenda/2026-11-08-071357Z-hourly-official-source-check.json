@@ -1,0 +1,177 @@
+{
+  "checked_at_utc": "2026-11-08T07:13:57Z",
+  "discovery_window_start_utc": "2026-11-08T05:16:34Z",
+  "discovery_window_end_utc": "2026-11-08T07:10:17Z",
+  "main_sha_at_start": "7e7a44a99c8ad1e795cbc32629c81b8b5b4423b9",
+  "main_after_queue_update": "8f2ef432267026413a61bb5c8345265862fdbb9b",
+  "live_blob_shas": {
+    "research/download-queue.json": "f2d62d9af8d28c5ce48f780d353509ec1b55d197",
+    "research/download-manifest.json": "e238eb461c60365066294b7d55cb9f8f06e3770e",
+    "research/source-registry.json": "79ed68badd7b8e366dfc6a863541c11b4ae9110a",
+    "research/LATEST.md": "06f58da1ca19e83e64950c5b35d957280116e77e",
+    "research/COVERAGE.md": "cc32f6d91b32f5d2fd386bdd0289c1bdb08bbf82",
+    "research/backfill-plan.md": "efebfd2d21f725b00fc3f0debc5b88ab447bebf8"
+  },
+  "current_release_result": {
+    "checked_at_utc": "2026-11-08T07:10:17Z",
+    "window_start_utc": "2026-11-08T05:16:34Z",
+    "new_binding_tax_instruments": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_current_release_queue_ids": 0,
+    "source_observations": {
+      "income_tax": "Latest visible entries: Notification 141/2026 (dated 4-Nov, published 6-Nov), Notification 139/2026 (dated 30-Oct, published 3-Nov), and 27-Oct Seventh Amendment Rules proposal. 141/2026 and 139/2026 are already in the manifest; proposal remains a proposal.",
+      "cbic": "Search surface showed Notification 10/2026-Central Tax (Rate), dated 28-Oct, as latest surfaced; direct portal open returned 502.",
+      "gst_council": "57th-meeting recommendations and FAQs dated 08-Oct remain latest visible substantive material; already represented and nonbinding until implemented.",
+      "supreme_court": "Three 08-Nov uploads dated 06-Nov had no apparent tax nexus; excluded.",
+      "itat": "06-Nov pronouncement lists visible; no individual order body or PDF resolved.",
+      "cestat": "Accessible notice/circular index showed administrative notices/orders, not a new substantive tax decision.",
+      "egazette": "Direct web access timed out; prior runner-side CERTIFICATE_VERIFY_FAILED remains unresolved; no TLS bypass.",
+      "naa_gstat": "Page 14 access error; no order IDs or PDF links inferred."
+    },
+    "runner_probe_status": "not_run_no_runner_allocated",
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_uploaded": 0
+  },
+  "historical_backfill": {
+    "checked_at_utc": "2026-11-08T07:10:17Z",
+    "source": "Allahabad High Court official case-status index",
+    "source_url": "https://www.allahabadhighcourt.in/apps/status_ccms/index.php/case-status/6022011",
+    "new_candidates": 1,
+    "candidate_ids": [
+      "allahabad-hc-vat-ac11359-2011-sri-traders-2026-10-29-rop-lead"
+    ],
+    "case_title": "Commissioner Commercial Taxes v. S/S Sri Traders Galla Vyapari through proprietor Nitin Agrawal",
+    "case_number": "AC/11359/2011; TTR/229/2010; TTR/230/2010",
+    "order_date": "2026-10-29",
+    "case_status": "Disposed",
+    "order_table_label": "ROP - of Main Case",
+    "direct_pdf_url_resolved": false,
+    "raw_pdf_binaries_downloaded": 0,
+    "archive_grade_first_page_verifications": 0,
+    "terms_review_required": true,
+    "note": "Metadata-only lead. Direct page reader timed out; no order PDF or substantive holding verified."
+  },
+  "source_observations": {
+    "checked_at_utc": "2026-11-08T07:13:57Z",
+    "web_accessible": [
+      {
+        "host": "www.incometax.gov.in",
+        "url": "https://www.incometax.gov.in/iec/foportal/",
+        "status": "accessible",
+        "finding": "Latest visible updates: Notification 141/2026 and 139/2026; both already in manifest."
+      },
+      {
+        "host": "gstcouncil.gov.in",
+        "url": "https://gstcouncil.gov.in/what-s-new",
+        "status": "accessible",
+        "finding": "57th-meeting recommendations/FAQs remain latest; nonbinding until implemented."
+      },
+      {
+        "host": "sci.gov.in",
+        "url": "https://www.sci.gov.in/latest-orders/",
+        "status": "accessible",
+        "finding": "Three 08-Nov uploads dated 06-Nov; no apparent tax nexus."
+      },
+      {
+        "host": "cis.cestat.gov.in",
+        "url": "https://cis.cestat.gov.in/noticestatus",
+        "status": "accessible",
+        "finding": "Notice/circular index visible; latest notices 14-Oct and 13-Oct; no new substantive order."
+      },
+      {
+        "host": "itat.gov.in",
+        "url": "https://itat.gov.in/page/whatsnew",
+        "status": "search_index_visible_direct_page_timeout",
+        "finding": "06-Nov pronouncement lists surfaced; no individual order PDF identified."
+      },
+      {
+        "host": "www.allahabadhighcourt.in",
+        "url": "https://www.allahabadhighcourt.in/apps/status_ccms/index.php/case-status/6022011",
+        "status": "official_search_result_visible_direct_page_timeout",
+        "finding": "VAT case-status metadata AC/11359/2011; 29-Oct ROP PDF unresolved."
+      }
+    ],
+    "web_failed_or_limited": [
+      {
+        "host": "taxinformation.cbic.gov.in",
+        "url": "https://taxinformation.cbic.gov.in/",
+        "status": "direct_open_502",
+        "finding": "Search surface showed Notification 10/2026-Central Tax (Rate), dated 28-Oct; no later item verified."
+      },
+      {
+        "host": "www.naa.gov.in",
+        "url": "https://www.naa.gov.in/news.php?cat=2&page=14&pagesize=30",
+        "status": "page_access_error",
+        "finding": "No page-14 IDs or PDF URLs inferred."
+      },
+      {
+        "host": "egazette.gov.in",
+        "url": "https://egazette.gov.in/",
+        "status": "direct_web_timeout_runner_not_tested",
+        "finding": "Prior runner-side CERTIFICATE_VERIFY_FAILED remains unresolved; strict TLS preserved."
+      }
+    ],
+    "runner_status": "No runner allocated; no runner-side source host tests were possible."
+  },
+  "actions": {
+    "checked_at_utc": "2026-11-08T07:13:57Z",
+    "latest_manual_run": {
+      "run_number": 869,
+      "run_id": 42455355966,
+      "attempt": 2,
+      "job_id": 128660773645,
+      "conclusion": "failure_before_steps",
+      "steps": [],
+      "log_error": "404 BlobNotFound"
+    },
+    "last_scheduled_run": {
+      "run_number": 868,
+      "run_id": 42453820525,
+      "attempt": 2,
+      "conclusion": "failure_before_steps",
+      "steps": [],
+      "log_error": "404 BlobNotFound"
+    },
+    "collector_download_attempts": 0,
+    "collector_download_failures": 0,
+    "workflow_cron_utc": "21 * * * *",
+    "repository_workflow_enabled_state": "not directly exposed; YAML schedule declaration confirmed"
+  },
+  "manifest_reconciliation": {
+    "records": 2708,
+    "downloaded_status": 2707,
+    "pending_identity_verification": 1,
+    "pdf_records": 2697,
+    "declared_bytes": 1816515074,
+    "blob_sha_unchanged": "e238eb461c60365066294b7d55cb9f8f06e3770e",
+    "last_run_summary_stale_at_utc": "2026-11-07T14:16:57Z",
+    "metadata_refresh_attempts": 2,
+    "metadata_refresh_result": "not_committed_http2_response_body_error"
+  },
+  "lfs_pointer_checks": [
+    {
+      "document": "Notification 121/2026",
+      "oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size": 421278
+    },
+    {
+      "document": "DGIT(Systems) Notification 3 of 2026",
+      "oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size": 929515
+    },
+    {
+      "document": "Notification 141/2026",
+      "oid": "384fa9068d15d5b67abf933f3e6b3b715a8cef7a5af8ca6a8a635fbd38a77061",
+      "size": 323675
+    }
+  ],
+  "automation_observation": {
+    "checked_at_utc": "2026-11-08T07:13:57Z",
+    "enabled": true,
+    "frequency": "hourly",
+    "end_date": null,
+    "paused": false,
+    "cancelled": false
+  },
+  "report_path": "research/reports/2026/11/08/071357Z-live-first-release-and-allahabad-hc-vat-order-lead-actions-869-retry2.md"
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4141,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-10-15",
+  "kind": "Notification",
+  "note": "issued 2026-10-15",
+  "number": "85/2026-Customs (N.T.), G.S.R. 891(E)",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-15102026-277188-f9b13dc943de.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7933 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 15 अक् तूबर, 2026 सं. 85/2026- सीमािुल्क (गै.टे.) सा.का.जन. 891(अ).— सीमािुल्क एिं क ें द्रीय उत्पाि िुल्क प्रजतअिायगी जनयमा",
+ "provenance": {
+  "bytes": 1126927,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-cg-dl-e-15102026-277188",
+  "document_type": "amendment notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277188.pdf",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-15102026-277188-f9b13dc943de.pdf",
+  "publication_date": "2026-10-15",
+  "sha256": "f9b13dc943de89dd5147ee54395145e86f784732883e061d210cf1ff73712697",
+  "title": "Notification No. 85/2026-Customs (N.T.), G.S.R. 891(E), dated 15 October 2026 — Ministry of Finance (Dept. of Revenue) further amendment to Notification No. 77/2023-Customs (N.T.) (Duty Drawback Schedule), Chapter 71 entries",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277188.pdf"
+ },
+ "schema": 1,
+ "summary": "Amendment notification: Notification No. 85/2026-Customs (N.T.), G.S.R. 891(E), dated 15 October 2026 — Ministry of Finance (Dept. of Revenue) further amendment to Notification No. 77/2023-Customs (N.T.) (Duty Drawback Schedule), Chapter 71 entries. Published 2026-10-15. 2 of 2 page(s) carry searchable text (4,141 characters). Registered as Notification 85/2026-Customs (N.T.), G.S.R. 891(E) dated 2026-10-15; status: issued_instrument."
+}

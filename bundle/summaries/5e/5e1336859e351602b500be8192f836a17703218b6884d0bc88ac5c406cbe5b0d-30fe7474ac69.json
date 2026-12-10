@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 69007,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 59,
+  "pages_with_text": 59,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/first-discussion-paper-on-gst-5e1336859e35.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "First Discussion Paper On Goods and Services Tax In India The Empowered Committee Of State Finance Ministers New Delhi November 10 , 2009",
+ "provenance": {
+  "bytes": 95417,
+  "collection_permission": "public_official_document",
+  "document_id": "first-discussion-paper-on-gst",
+  "document_type": "GST historical reference (discussion paper)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/first_discussion_paper_on_gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/first-discussion-paper-on-gst-5e1336859e35.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "5e1336859e351602b500be8192f836a17703218b6884d0bc88ac5c406cbe5b0d",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "First Discussion Paper on GST",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/first_discussion_paper_on_gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST historical reference (discussion paper): First Discussion Paper on GST. Issued by GST Council Secretariat / CBIC. 59 of 59 page(s) carry searchable text (69,007 characters). Historical reference copy: not the law in force after its consolidation date."
+}

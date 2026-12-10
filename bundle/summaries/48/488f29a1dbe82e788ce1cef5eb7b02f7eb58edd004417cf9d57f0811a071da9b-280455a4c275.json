@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1669,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "issued 2017-10-13",
+  "number": "34/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-34-igst-rate-english-1312ced1-488f29a1dbe8.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 34/2017- Integrated Tax (Rate) New Delhi, the 13th October, 2017 GSR......(E).-In exercise of the powers conferred by sub -section (3) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017), the Central ",
+ "provenance": {
+  "bytes": 258715,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-34-igst-rate-english-1312ced1",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-34-igst-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-34-igst-rate-english-1312ced1-488f29a1dbe8.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "488f29a1dbe82e788ce1cef5eb7b02f7eb58edd004417cf9d57f0811a071da9b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "34/2017-Integrated Tax (Rate) ,dt. 13-10-2017 View (252 KB) देखें (276 KB) Seeks to amend notification No. 10/2017-IT(R) regarding services provided by Overseeing Committee members to RBI under RCM.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-34-igst-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 34/2017-Integrated Tax (Rate) ,dt. 13-10-2017 View (252 KB) देखें (276 KB) Seeks to amend notification No. 10/2017-IT(R) regarding services provided by Overseeing Committee members to RBI under RCM.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 1 of 1 page(s) carry searchable text (1,669 characters). Registered as Notification 34/2017-Integrated Tax (Rate) dated 2017-10-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

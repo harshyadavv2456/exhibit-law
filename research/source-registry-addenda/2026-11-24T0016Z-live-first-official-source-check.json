@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-24T00:16:00Z",
+  "previous_successful_discovery_check_utc": "2026-11-23T11:39:52Z",
+  "discovery_window": {
+    "start_utc": "2026-11-23T11:39:52Z",
+    "end_utc": "2026-11-24T00:16:00Z"
+  },
+  "priority": "new_official_releases_first; historical_backfill_secondary",
+  "new_in_window_records": [
+    {
+      "document_id": "sc-order-diary-43531-2026-2026-11-23",
+      "title": "The Deputy Commissioner of Income Tax Circle 3(4) Mumbai v Shell India Markets Private Limited",
+      "case_number": "SLP(C) No. 41087/2026",
+      "diary_number": "43531/2026",
+      "document_type": "Supreme Court order listing; substantive order body pending",
+      "publication_date": "2026-11-23",
+      "listing_uploaded_at_ist": "2026-11-23 19:12:02",
+      "listing_uploaded_at_utc": "2026-11-23T13:42:02Z",
+      "official_listing_url": "https://www.sci.gov.in/latest-orders/",
+      "official_viewer_url": "https://www.sci.gov.in/view-pdf/?diary_no=435312026&from=latest_judgements_order&order_date=2026-11-23&type=o",
+      "pdf_url": "",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_viewer_html_direct_pdf_unresolved",
+      "legal_classification": "pending_official_order_body",
+      "archive_status": "metadata_only_not_archived",
+      "binary_verified": false,
+      "first_page_identity_verified": false
+    },
+    {
+      "document_id": "sc-order-diary-48254-2024-2026-11-23",
+      "title": "The Chief Commissioner of Income Tax (OSD) 1 v Manish Kumar Radheshyam Nyati (HUF)",
+      "case_number": "",
+      "diary_number": "48254/2024",
+      "document_type": "Supreme Court order listing; substantive order body pending",
+      "publication_date": "2026-11-23",
+      "listing_uploaded_at_ist": "2026-11-23 19:10:26",
+      "listing_uploaded_at_utc": "2026-11-23T13:40:26Z",
+      "official_listing_url": "https://www.sci.gov.in/latest-orders/",
+      "official_viewer_url": "https://www.sci.gov.in/view-pdf/?diary_no=482542024&from=latest_judgements_order&order_date=2026-11-23&type=o",
+      "pdf_url": "",
+      "candidate_pdf_url": "",
+      "source_resolution_status": "official_viewer_html_direct_pdf_unresolved",
+      "legal_classification": "pending_official_order_body",
+      "archive_status": "metadata_only_not_archived",
+      "binary_verified": false,
+      "first_page_identity_verified": false
+    }
+  ],
+  "other_official_source_observations": [
+    {
+      "source": "eGazette recent uploads",
+      "url": "https://egazette.gov.in/",
+      "observation": "Visible 23-Nov recent uploads were from RBI, BIS, Commerce, Environment and Railways; no Ministry of Finance/Department of Revenue tax instrument was identified in the visible latest results.",
+      "latest_tax_specific_visible_candidate": "CG-DL-E-20112026-278085, dated 20-Nov-2026, CBIC Customs Wing section 7 Customs Act record; existing candidate, not new in this window.",
+      "media_status": "no raw PDF binary verified"
+    },
+    {
+      "source": "Income Tax Department e-Filing Latest News",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "observation": "Latest dated statutory items remain Notification 141/2026 dated 4-Nov (listed 6-Nov) and Notification 139/2026 dated 30-Oct (listed 3-Nov).",
+      "media_status": "no new in-window statutory publication"
+    },
+    {
+      "source": "Income Tax Department FADS guidance",
+      "urls": [
+        "https://www.incometax.gov.in/iec/foportal/newdownloads/form%201%20of%20fads-um",
+        "https://www.incometax.gov.in/iec/foportal/newdownloads/form3-um",
+        "https://www.incometax.gov.in/iec/foportal/newdownloads/form1%20of%20fast%20ds"
+      ],
+      "observation": "Official Form 1/Form 3 user manuals and FAQ are accessible. They describe Finance Act 2026 Chapter IV and Rules notified by CBDT Notification 114/2026 dated 14-Aug-2026. No page publication/last-updated date was exposed; guidance only, not counted as new in-window law."
+    },
+    {
+      "source": "CBIC Tax Information Portal",
+      "url": "https://taxinformation.cbic.gov.in/",
+      "observation": "Search result still shows 10/2026-Central Tax (Rate), dated 28-Oct-2026, as latest visible update. Direct opening timed out in the web reader.",
+      "reachability": "web_reader_timeout; not a runner test"
+    },
+    {
+      "source": "GST Council press releases",
+      "url": "https://www.gstcouncil.gov.in/press-release",
+      "observation": "Latest visible press-release entry remains 57th Meeting recommendations dated 08-Oct-2026; recommendations are nonbinding until implemented."
+    },
+    {
+      "source": "ITAT notice board",
+      "url": "https://itat.gov.in/judicial/notice_board",
+      "observation": "23-Nov items were notices, revised cause lists and pronouncement lists; no signed substantive tax decision body was verified."
+    },
+    {
+      "source": "GSTAT",
+      "url": "https://gstat.gov.in/",
+      "observation": "Homepage E-Journal announcement reports judgments up to 31-Aug-2026; no newer substantive judgment body identified."
+    },
+    {
+      "source": "Delhi High Court cause lists",
+      "url": "https://delhihighcourt.nic.in/",
+      "observation": "23-Nov cause-list PDFs include income-tax matters; these are scheduling documents, not substantive judgments."
+    }
+  ],
+  "repository_state_at_check_start": {
+    "main_sha": "fad2d470c1070a774410501e768769f9af7bcaf0",
+    "tree_sha": "4df3376edeb83fcc5d23724f67794855102e11e5",
+    "queue": {
+      "blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+      "bytes": 3988111,
+      "last_parsed_records": 1038,
+      "last_parsed_unique_ids": 1038,
+      "last_parsed_checkpoint_utc": "2026-11-23T11:39:52Z"
+    },
+    "manifest": {
+      "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+      "bytes": 5310878,
+      "records": 2716,
+      "unique_ids": 2714,
+      "duplicate_ids": 2,
+      "downloaded": 2715,
+      "pending": 1,
+      "declared_total_bytes": 1820669294
+    }
+  },
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "cron": "21 * * * * UTC",
+    "scheduled_run": {
+      "run_number": 1008,
+      "run_id": 45179909414,
+      "attempt": 3,
+      "job_id": 137844659242,
+      "conclusion": "failure",
+      "steps": null,
+      "log_retrieval": "404 BlobNotFound"
+    },
+    "manual_run": {
+      "run_number": 1009,
+      "run_id": 45239944821,
+      "attempt": 3,
+      "job_id": 138113467731,
+      "conclusion": "failure",
+      "steps": null,
+      "log_retrieval": "404 BlobNotFound"
+    },
+    "authorized_rerun_of_previous_attempt_accepted": true,
+    "collector_attempts": 0,
+    "document_failures_measured": 0,
+    "exact_pre_step_infrastructure_cause": "unavailable"
+  },
+  "media_delta": {
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "queue_ids_added_confirmed": 0,
+    "manifest_records_added": 0
+  },
+  "queue_insertion_status": "not confirmed; collector runner did not execute and oversized queue JSON could not be safely parsed for an idempotent manual mutation",
+  "source_reachability": {
+    "web_reader_responded": [
+      "www.sci.gov.in",
+      "api.sci.gov.in",
+      "www.incometax.gov.in",
+      "gstcouncil.gov.in",
+      "itat.gov.in",
+      "gstat.gov.in",
+      "delhihighcourt.nic.in"
+    ],
+    "web_reader_timed_out": [
+      "taxinformation.cbic.gov.in"
+    ],
+    "runner_working_hosts": [],
+    "runner_failed_hosts": [],
+    "note": "No GitHub Actions runner steps executed; web-reader reachability is not runner reachability."
+  },
+  "protected_items": {
+    "notification_121_2026": "remains marked downloaded in unchanged manifest; not requeued or re-downloaded",
+    "notification_3_2026": "remains marked downloaded in unchanged manifest; not requeued or re-downloaded"
+  },
+  "historical_coverage": {
+    "status": "incomplete",
+    "catalogue_families_reconciled": 0,
+    "highest_value_gaps": [
+      "Original Income-tax Act 1961 and amendment/commencement history",
+      "Original Income-tax Rules 1962 S.O. 969(E) and amendment/corrigendum chain",
+      "Finance Acts/Bills/memoranda by year, especially 2009-2014 and Finance Act 2010",
+      "Income-tax Act 2025 and Income-tax Rules 2026 commencement/transition history",
+      "Post-2017 GST Acts, CBIC and state GST instruments",
+      "DTAA/TIEA/MoU treaties and protocols",
+      "Substantive signed SC/HC/ITAT/CESTAT/GSTAT judgments and orders",
+      "Annual forms, instructions, FAQs, schemas and validation rules",
+      "Unmatched LFS pointers, duplicate manifest IDs and unindexed archive PDFs"
+    ]
+  },
+  "safeguards": {
+    "no_third_party_mirror_used": true,
+    "tls_verification_disabled": false,
+    "no_pdf_binary_uploaded": true,
+    "no_lfs_media_written_through_contents_api": true,
+    "queue_or_manifest_modified": false,
+    "no_empty_commit_created": true,
+    "coverage_not_claimed_complete": true
+  },
+  "report_path": "research/reports/2026/11/24/20261124T0016Z-live-first-tax-release-discovery-and-actions-runner-blocker.md",
+  "report_commit_sha": "8243afa2d9af1263bf049bacc895731ea5b87c37"
+}

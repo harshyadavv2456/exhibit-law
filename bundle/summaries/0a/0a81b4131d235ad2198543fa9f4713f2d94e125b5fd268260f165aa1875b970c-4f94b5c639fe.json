@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5235,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-09-14",
+  "kind": "Circular",
+  "note": "issued 2018-09-14",
+  "number": "64/38/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-64-38-2018-0a81b4131d23.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 64/38/2018-GST Page 1 of 3 CBEC/20/16/03/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing *** New Delhi, Dated the 14th September, 2018 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) / The Principal Directors General / Directors ",
+ "provenance": {
+  "bytes": 192532,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-64-38-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.64.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-64-38-2018-0a81b4131d23.pdf",
+  "publication_date": "2018-09-14",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "0a81b4131d235ad2198543fa9f4713f2d94e125b5fd268260f165aa1875b970c",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 64/38/2018-GST dated 2018-09-14 — Modification of the procedure for interception of conveyances for inspection of goods in movement, and detention, release and confiscation of such goods and conveyances, as clarified in Circular Nos. 41/15/2018-GST dated 13.04.2018 an",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.64.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 64/38/2018-GST dated 2018-09-14 — Modification of the procedure for interception of conveyances for inspection of goods in movement, and detention, release and confiscation of such goods and conveyances, as clarified in Circular Nos. 41/15/2018-GST dated 13.04.2018 an. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-09-14. 3 of 3 page(s) carry searchable text (5,235 characters). Registered as Circular 64/38/2018-GST dated 2018-09-14; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

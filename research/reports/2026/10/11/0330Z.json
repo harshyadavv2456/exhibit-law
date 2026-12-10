@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.2",
+  "run_id": "2026-10-11T03:30Z",
+  "run_type": "research_follow_up_and_archive_reconciliation",
+  "coverage": "partial_not_exhaustive",
+  "repository": "harshyadavv2456/NeuroTrom-legal",
+  "branch": "main",
+  "ingestion_workflow": {
+    "run_id": 38108415516,
+    "run_number": 14,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/38108415516",
+    "conclusion": "success",
+    "downloaded_files": 1,
+    "downloaded_bytes": 250900,
+    "failed_or_deferred_downloads_this_successful_run": 0,
+    "archive_commit_sha": "b3cffe59e1fdfcb02d8e91c5c64e22d2f968f64c"
+  },
+  "archive_snapshot": {
+    "pdf_count": 25,
+    "bytes": 44262796,
+    "mib": 42.21,
+    "manifest_path": "research/download-manifest.json"
+  },
+  "new_documents": [
+    {
+      "document_id": "income-tax-notification-119-2026-iit-roorkee",
+      "title": "Notification No. 119/2026-CBDT, S.O. 5063(E) — IIT Roorkee scientific research approval",
+      "authority": "CBDT, Department of Revenue, Ministry of Finance, Government of India",
+      "document_type": "notification",
+      "category": "income-tax",
+      "publication_date": "2026-09-14",
+      "source_listing_upload_date": "2026-09-14",
+      "effective_date": "2026-09-14",
+      "provisions": [
+        "Income-tax Act, 2025 sections 45(3)(a)(i) and 45(4)(b)",
+        "Income-tax Rules, 2026 Rules 32 and 34"
+      ],
+      "tax_years": [
+        "2026-27",
+        "2027-28",
+        "2028-29",
+        "2029-30",
+        "2030-31"
+      ],
+      "primary_source_verified": true,
+      "source_page_url": "https://www.incometaxindia.gov.in/w/notification-no.-119-of-2026-cbdt-no.-203/32/2025/ita-ii-/-so-..........-e-",
+      "pdf_url": "https://www.incometaxindia.gov.in/documents/81799/15509036/Notification-No-119-2026%2B%281%29.pdf/2bdcc1f6-24c9-2f34-86b3-ea31cb8f6aea?t=1789456002523",
+      "collection_permission": "public_official_document",
+      "is_historical_reference": false,
+      "archive": {
+        "status": "downloaded",
+        "path": "documents/official/income-tax/2026/income-tax-notification-119-2026-iit-roorkee-1065836667d0.pdf",
+        "bytes": 250900,
+        "sha256": "1065836667d042031f41704566820539c99e8743ee760ab42c31a5e02753e6d2",
+        "downloaded_at_utc": "2026-10-11T03:27:13Z"
+      },
+      "confidence": "high_for_identity_and_archival; substantive application should be read against the PDF and cited Rules"
+    }
+  ],
+  "corrected_failure": {
+    "document_id": "income-tax-notification-119-2026-iit-roorkee",
+    "failed_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification%20119_2026.pdf",
+    "status": "http_error_404",
+    "checked_at_utc": "2026-10-11T03:24:33Z",
+    "resolution": "Replaced with direct official PDF URL linked from the Income Tax Department listing; download succeeded and is manifest-verified."
+  },
+  "previously_archived_documents": [
+    {
+      "document_id": "income-tax-notification-114-2026-fads-rules",
+      "status": "already_archived",
+      "path": "documents/official/income-tax/2026/income-tax-notification-114-2026-fads-rules-420d74bfa556.pdf",
+      "bytes": 1128161,
+      "sha256": "420d74bfa5565cde76f9dd7961a1751c00fb4d0d38af3c52d9799dd1a557372d"
+    },
+    {
+      "document_id": "income-tax-notification-120-2026-fourth-amendment-rules",
+      "status": "already_archived",
+      "path": "documents/official/income-tax/2026/income-tax-notification-120-2026-fourth-amendment-rules-5a319ea84870.pdf",
+      "bytes": 329260,
+      "sha256": "5a319ea84870e380d4a40c13c1144d90e6e7c7565464553eb0cc0112f790312d"
+    }
+  ],
+  "outstanding": {
+    "deferred_documents": [
+      {
+        "document_id": "income-tax-act-1961-finance-act-2025",
+        "reason": "Known official direct URL previously returned HTTP 404",
+        "defer_retry_until_source_url_found": true
+      }
+    ],
+    "metadata_only": [
+      {
+        "document_id": "itat-practice-note-efiling-2026-09-30",
+        "status": "official listing found; direct PDF unresolved"
+      },
+      {
+        "document_id": "supreme-court-mepco-industries-ca-8694-2012",
+        "status": "official listing found; direct judgment PDF unresolved"
+      }
+    ],
+    "unsearched_or_incomplete": [
+      "Current CBIC implementing instruments after the 57th GST Council meeting",
+      "High Court, ITAT merits, CESTAT and GSTAT primary-text decisions",
+      "Later treatment of the Mepco Industries judgment"
+    ]
+  },
+  "follow_up": [
+    "Trace 57th GST Council recommendations to implementing instruments and effective dates.",
+    "Find a valid official PDF for the historical Income-tax Act, 1961 consolidation.",
+    "Retrieve the official ITAT Practice Note PDF and Mepco judgment PDF.",
+    "Continue improving High Court, ITAT, CESTAT and GSTAT coverage."
+  ]
+}

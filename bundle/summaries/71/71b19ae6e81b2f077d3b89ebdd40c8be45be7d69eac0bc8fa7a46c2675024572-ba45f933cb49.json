@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6717,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-31102026-277559-central-excise-notifications-candidate-71b19ae6e81b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8328 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 31 अक् तूबर, 2026 अजधसूचना सं. 55/2026-क े न्द्रीय उत्पाि िुल्क सा.का.जन. 963(अ).— क ें रीय उत्पाि िुल्क अजधजनयम, 1944 (1944",
+ "provenance": {
+  "bytes": 1294625,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-cg-dl-e-31102026-277559-central-excise-notifications-candidate",
+  "document_type": "Official Gazette issue — Central Excise notifications (constituent instruments not independently mapped)",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277559.pdf",
+  "legal_status_note": "Official eGazette PDF issue 277559: first-page Gazette identity verified; actual PDF 1,294,625 bytes; SHA-256 71b19ae6e81b2f077d3b89ebdd40c8be45be7d69eac0bc8fa7a46c2675024572; LFS pointer OID and size match. This is issue-level verification only. Reported Notifications 55/2026 and 56/2026 have not been independently mapped and are not separately verified instruments.",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-31102026-277559-central-excise-notifications-candidate-71b19ae6e81b.pdf",
+  "publication_date": "2026-10-31",
+  "sha256": "71b19ae6e81b2f077d3b89ebdd40c8be45be7d69eac0bc8fa7a46c2675024572",
+  "title": "Official Gazette CG-DL-E-31102026-277559 — Central Excise Notifications (issue identity verified; constituent mapping pending)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277559.pdf"
+ },
+ "schema": 1,
+ "summary": "Official Gazette issue — Central Excise notifications (constituent instruments not independently mapped): Official Gazette CG-DL-E-31102026-277559 — Central Excise Notifications (issue identity verified; constituent mapping pending). Published 2026-10-31. 3 of 3 page(s) carry searchable text (6,717 characters)."
+}

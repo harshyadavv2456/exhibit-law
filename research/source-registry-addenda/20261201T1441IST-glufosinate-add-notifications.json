@@ -1,0 +1,42 @@
+{
+  "checked_at_ist": "2026-12-01T14:41:00+05:30",
+  "checked_at_utc": "2026-12-01T09:11:00Z",
+  "scope": "New official Gazette index candidate discovered during hourly live-first check; metadata only, not archive evidence",
+  "discovery": {
+    "official_listing": "https://egazette.gov.in/(S(zewjjrtnvdfsc5b2uzq4q150))/Default.aspx",
+    "gazette_id": "CG-DL-E-30112026-278301",
+    "publication_date": "2026-11-30",
+    "official_index_subject": "Ministry of Finance — Glufosinate rescission notification and antidumping notification",
+    "official_pdf_locator": "https://egazette.gov.in/WriteReadData/2026/278301.pdf",
+    "expected_instruments": [
+      {
+        "number": "29/2026-Customs (ADD)",
+        "gazette_number": "G.S.R. 1018(E)",
+        "date": "2026-11-30",
+        "type": "rescission notification",
+        "amends_or_rescinds": "Notification 14/2026-Customs (ADD)"
+      },
+      {
+        "number": "30/2026-Customs (ADD)",
+        "gazette_number": "G.S.R. 1019(E)",
+        "date": "2026-11-30",
+        "type": "anti-dumping duty amendment",
+        "amends_or_rescinds": "Notification 09/2025-Customs (ADD)",
+        "effective": "immediate"
+      }
+    ],
+    "corroboration": "Search-indexed secondary full-text transcription was used only to identify likely instrument numbers and scope; official Gazette binary itself could not be opened in this audit. Confirm exact first-page identity and download from the official source in the runner before canonical queue promotion."
+  },
+  "status": {
+    "classification": "Customs Tariff Act / anti-dumping duty instrument; pending official binary identity validation",
+    "media_verified": false,
+    "archived": false,
+    "canonical_queue_added": false,
+    "bytes": 0,
+    "sha256": null,
+    "lfs_oid": null,
+    "blocker": "Official Gazette PDF locator returned inaccessible via the web reader; authenticated Actions runner download/first-page parse and source final-URL verification remain pending."
+  },
+  "priority": "new-release",
+  "idempotency_key": "gazette:CG-DL-E-30112026-278301"
+}

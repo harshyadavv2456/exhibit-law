@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5703,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र संख्या 99/18/2019- जीएसटी Page 1 of 3 फा. संख्या सी बी ई सी – 20/16/04/2018 – जी एस टी भाित सिकाि वित्त मंत्रालय िाजस्ि विभाग कें द्रीय अप्रत्यक्ष कि एिं सीमाशुल्क बोर्ड जी एस टी पॉललसी विंग **** नयी दिल्ली, दिनांक 23.04.2019 सेवा में, प्रधान मुख्य आयुक्त / मुख्य आयुक्त / प्रधान आयुक्त / आयुक्त, केन्द्रीय कर (सभी) प्रधान महा ननदेशक / महाननदेशक (सभी) महोिया/महोिय, विषय : कदिनाई ननिािण आिेश ",
+ "provenance": {
+  "bytes": 169060,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f01600afbba6826b",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-99-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/09d6e0621b95/f01600afbba6826b_166_KB.pdf",
+  "sha256": "f01600afbba6826b075ac6972f1a5384320c5ad5899518117254e8b8a35ba21a",
+  "title": "देखें (166 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-99-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (166 KB). 4 of 4 page(s) carry searchable text (5,703 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4825,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-119-80081914-17f650426001.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form119 – Guidance note Application to the Dispute Resolution Committee under section 379 of the Act Name of form as per I.T. Rules, 1962 Form 34BC Name of form as per I.T. Rules, 2026 119 Corresponding section of I.T. Act, 1961 245MA Corresponding section of I.T. Act, 2025 379 Corresponding Rule of I.T. Rules, 1962 44DAB Corresponding Rule of I.T. Rules, 2026 197 Purpose Form No. 119 is prescribe",
+ "provenance": {
+  "bytes": 277607,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-119-80081914",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-119",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-119-80081914-17f650426001.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "17f650426001d13e9a4669f5f4846cc9d809e920582ca6c1f156cc656fd0cafc",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "119 34BC Application to the Dispute Resolution Committee under section 379 of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-119"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 119 34BC Application to the Dispute Resolution Committee under section 379 of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,825 characters). Historical reference copy: not the law in force after its consolidation date."
+}

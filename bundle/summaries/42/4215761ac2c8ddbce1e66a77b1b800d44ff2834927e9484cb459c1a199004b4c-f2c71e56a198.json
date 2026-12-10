@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1228,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-corrigendum-tds-circular-21-1-19-1470e40b-4215761ac2c8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "• F.No. 275/192/2018-IT (8) Government of Indial 'l.fR(f I1t1-:r.~Cfl=I~ Ministry of Finance/ fcnr l4::1 I <:IQ Department of Revenue/('!IGj~ ~1WT) Central Board of Direct Taxes/(¢~q ~e-r ~ mil ****** North Block, New Delhi 18th January, 2019 CORRIGENDUM , Subject: Income-Tax Deduction from Salaries during the Financial Year 2018-19 under Section 192 of the Income-tax Act, 1961-regarding. The unde",
+ "provenance": {
+  "bytes": 165736,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-corrigendum-tds-circular-21-1-19-1470e40b",
+  "document_type": "CBDT corrigendum",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Corrigendum_TDS_Circular_21_1_19.pdf/22ac6f85-a413-4f82-30fe-80ce86ed17a6",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-corrigendum-tds-circular-21-1-19-1470e40b-4215761ac2c8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "4215761ac2c8ddbce1e66a77b1b800d44ff2834927e9484cb459c1a199004b4c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Corrigendum_TDS_Circular_21_1_19.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Corrigendum_TDS_Circular_21_1_19.pdf/22ac6f85-a413-4f82-30fe-80ce86ed17a6"
+ },
+ "schema": 1,
+ "summary": "CBDT corrigendum: Corrigendum_TDS_Circular_21_1_19.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,228 characters). Historical reference copy: not the law in force after its consolidation date."
+}

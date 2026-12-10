@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4202,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं. 71/45/2018-जीएसटी Page 1 of 3 फा. संख्या 349/94/2018-जीएसटी भारत सरकार वित्त मंत्रालय राजस्ि विभाग क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड जीएसटी पॉललसी विंग नई दिल्ली, दिनांक 26 अक्टूबर, 2018 सेिा में, प्रधान मुख्य आयुक्त / मुख्य आयुक्त / प्रधान आयुक्त / आयुक्त, क ें द्रीय कर (सभी) / प्रधान महाननिेशक / महाननिेशक (सभी) महोिया/महोिय, विषय: जीएसटी के तहत आकस्स्मक कर योग्य व्यस्क्त स",
+ "provenance": {
+  "bytes": 112596,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-e1567ecc6f98baa9",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-71-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/29a584ed8980/e1567ecc6f98baa9_110_KB.pdf",
+  "sha256": "e1567ecc6f98baa94c4c589eabe2d15def8205755a70a7c86b97ce77710101e7",
+  "title": "देखें (110 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-71-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (110 KB). 3 of 3 page(s) carry searchable text (4,202 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16100,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-notification1022016-9c01623e-c8e33ca6d451.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "¹Hkkx II µ[k.M 3(ii)º Hkkjr dk jkti=k % vlk/kj.k 7 नई ᳰद᭨ली मᱶ वषᭅ 2015 क े ᳰदसम् बर माह क े 11वᱶ ᳰदन जाप ानी, िह᭠ दी और अंᮕेजी मᱶ दो ᮧितयᲂ मᱶ िन᭬ पाᳰदत, सभी पाठ समान ᱨप से ᮧामािणक। अथᭅ िनᱨपण मᱶ ᳰकसी िभ᳖ता कᳱ ि᭭थित मᱶ, अंᮕेजी पाठ ᮧभावी माना जाएगा। भारत गणरा᭔य कᳱ सरकार कᳱ ओर से (हसमुख अᳰढया) राज᭭व सिचव जापान कᳱ सरकार कᳱ ओर से (क ᱶ जी िहराम᭜सु) जापान क े राजदूत MINISTRY OF FINANCE (Department of Rev",
+ "provenance": {
+  "bytes": 162099,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-notification1022016-9c01623e",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification1022016.pdf/011112fb-9804-7ba6-8b09-0f1f43baad1a",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-notification1022016-9c01623e-c8e33ca6d451.pdf",
+  "publication_date": "2016",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "c8e33ca6d4511cedb73d8e7c6e4e188eb51f7616cf37fc5e6760f760661b7b3d",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "notification1022016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/notification1022016.pdf/011112fb-9804-7ba6-8b09-0f1f43baad1a"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: notification1022016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016. 6 of 6 page(s) carry searchable text (16,100 characters). Historical reference copy: not the law in force after its consolidation date."
+}

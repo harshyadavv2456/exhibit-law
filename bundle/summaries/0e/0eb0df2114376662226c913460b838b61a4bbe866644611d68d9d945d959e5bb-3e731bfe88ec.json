@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7854,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 23,
+  "pages_with_text": 23,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Understanding Goods and Services Tax",
+ "provenance": {
+  "bytes": 610682,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-0eb0df2114376662",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/media-interaction-ppt.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/9ce60f22000d/0eb0df2114376662_document.pdf",
+  "sha256": "0eb0df2114376662226c913460b838b61a4bbe866644611d68d9d945d959e5bb",
+  "title": "मीडिया संवाद हेतु जीएसटी की मार्गदर्शिका",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/media-interaction-ppt.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: मीडिया संवाद हेतु जीएसटी की मार्गदर्शिका. 23 of 23 page(s) carry searchable text (7,854 characters)."
+}

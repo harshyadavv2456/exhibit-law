@@ -1,0 +1,15 @@
+{
+ "as_of": "2026-12-10",
+ "content_id": "b10b79da78f5869c613e41dbec4fcb0cd042d96b8108cd3cad79d2ed08c8bf1e",
+ "covers": {
+  "from": "2010-05-10",
+  "to": "2026-12-10"
+ },
+ "manifest": "versions/2026-12-10.1.json",
+ "manifest_sha256": "6837a72ba6ea4dead67d16055d6b6a7662ff993cd3bdcefa3d15957f569ab6e7",
+ "published_utc": "2026-12-10T14:52:03Z",
+ "rollback_of": null,
+ "schema": 1,
+ "seq": 1,
+ "version": "2026-12-10.1"
+}

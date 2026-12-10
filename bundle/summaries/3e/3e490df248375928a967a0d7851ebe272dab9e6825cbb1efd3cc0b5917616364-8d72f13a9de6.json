@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2468,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-109-26b70e86-3e490df24837.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Form 109 – Statement to be furnished for accumulation or set-aside of regular income u/s 342(1) of the Income Tax Act,2025 Purpose: Form 109 is a statement to be furnished electronically/digitally by a registered non-profit organisation willing/opting to accumulate or set-apart a part of regular income ion u/s 342(1) of the Act for application in subsequent tax-years for a period not e",
+ "provenance": {
+  "bytes": 495721,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-109-26b70e86",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-109",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-109-26b70e86-3e490df24837.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3e490df248375928a967a0d7851ebe272dab9e6825cbb1efd3cc0b5917616364",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "109 10 Statement of accumulation or setting apart of income under section 342(1) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-109"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 109 10 Statement of accumulation or setting apart of income under section 342(1) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,468 characters). Historical reference copy: not the law in force after its consolidation date."
+}

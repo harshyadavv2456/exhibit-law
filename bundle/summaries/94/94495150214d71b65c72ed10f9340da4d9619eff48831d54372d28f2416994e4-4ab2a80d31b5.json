@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2020/cgst-circular-143-13-2020-6245194492ed.pdf",
+   "target_date": "2020-11-10",
+   "target_number": "82/2020 – Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-82-central-tax-english-2020-corr-c5e4e0c0-94495150214d.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1196,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-11-10",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "82/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-82-central-tax-english-2020-corr-c5e4e0c0-94495150214d.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Corrigendum New Delhi, the 13th November, 2020 G.S.R...(E).:- In the notification of the Government of India, in the Ministry of Financ e, Department of Revenue, No. 82/2020-Central Tax, dated the 10",
+ "provenance": {
+  "bytes": 479351,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-82-central-tax-english-2020-corr-c5e4e0c0",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-82-central-tax-english-2020-corr.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-82-central-tax-english-2020-corr-c5e4e0c0-94495150214d.pdf",
+  "publication_date": "2020-11-10",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "94495150214d71b65c72ed10f9340da4d9619eff48831d54372d28f2416994e4",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "82/2020-Central Tax dated 10.11.2020 View (658 KB) Corrigendum (469 KB) View (876 KB) शुद्धिपत्र (737 KB) Seeks to make the Thirteenth amendment (2020) to the CGST Rules.2017",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-82-central-tax-english-2020-corr.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 82/2020-Central Tax dated 10.11.2020 View (658 KB) Corrigendum (469 KB) View (876 KB) शुद्धिपत्र (737 KB) Seeks to make the Thirteenth amendment (2020) to the CGST Rules.2017. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-11-10. 1 of 1 page(s) carry searchable text (1,196 characters). Registered as Notification 82/2020-Central Tax dated 2020-11-10; status: amended_by_later_instrument. Later instruments: cgst-circular-143-13-2020-6245194492ed.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

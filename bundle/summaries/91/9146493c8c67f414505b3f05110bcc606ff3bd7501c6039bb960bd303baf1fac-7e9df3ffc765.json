@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 51965,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 29,
+  "pages_with_text": 29,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/labour/2017/esic-faq-9146493c8c67.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India",
+ "opening_text": "FREQUENTLY ASKED QUESTIONS ON ESI SCHEME This booklet is only for awareness purpose and can’t be referred/ quoted as legal document Index Pages EMLOYER & EMPLOYEE RELATED 2- 14 DEFINITIONS/KEY WORDS 15- 24 LIST OF ESI BENEFITS & CONTRIBUTORY CONDITIONS 25-29",
+ "provenance": {
+  "bytes": 455261,
+  "collection_permission": "public_official_document",
+  "document_id": "esic-faq",
+  "document_type": "Official FAQ (guidance)",
+  "final_url": "https://esic.gov.in/attachments/files/faq.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/labour/2017/esic-faq-9146493c8c67.pdf",
+  "publication_date": "2017",
+  "publisher": "Employees' State Insurance Corporation",
+  "sha256": "9146493c8c67f414505b3f05110bcc606ff3bd7501c6039bb960bd303baf1fac",
+  "source_page_url": "https://esic.gov.in/",
+  "title": "ESIC: Frequently asked questions on the ESI Scheme (official)",
+  "url": "https://esic.gov.in/attachments/files/faq.pdf"
+ },
+ "schema": 1,
+ "summary": "Official FAQ (guidance): ESIC: Frequently asked questions on the ESI Scheme (official). Issued by Employees' State Insurance Corporation. Published 2017. 29 of 29 page(s) carry searchable text (51,965 characters)."
+}

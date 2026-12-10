@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8462,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-16072026-274564-0b6330e524ba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5449 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 16 िुलाई, 2026 का.आ. 3919(अ).— िबदक, आयकर अजधजनयम, 1961 (1961 का 43) की धारा 10 (46) में क ",
+ "provenance": {
+  "bytes": 619204,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-16072026-274564",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274564.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-16072026-274564-0b6330e524ba.pdf",
+  "publication_date": "16-Jul-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "0b6330e524ba82c35266479d6e2326657fda235f559e4057d101a65cd2489f41",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification under section 10(46) of the Income Tax Act, 1961 in the case of Delhi Pollution Control Committee for AY 2024 to 2027",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274564.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification under section 10(46) of the Income Tax Act, 1961 in the case of Delhi Pollution Control Committee for AY 2024 to 2027. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 16-Jul-2026. 3 of 3 page(s) carry searchable text (8,462 characters). Historical reference copy: not the law in force after its consolidation date."
+}

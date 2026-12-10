@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 648,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग 2, खंड 3, उऩखंड (i) में प्रकाशनाथथ] भारत सरकार वित् त मंत्राऱय (राजस् ि विभाग) केन्‍द रीय अप्रत् यक्ष कर और सीमा शुल् क ोरडथ शुद्धध ऩत्र नई ददल् ऱी, 29 ससतम्ोर, 2022 सा.का.नन. . . . . (अ) बायत सयकाय, वित्त भंत्रारम (याजस्ि विबाग) की अधधसूचना संख्मा 20/2022- केन्द्रीम कय, ददनांक 28 ससतम्फय, 2022, जजसे सा.का.नन. 735(अ), ददनांक 28 ससतम्फय, 2022, के तहत, बायत के याजऩत्र,",
+ "provenance": {
+  "bytes": 228176,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-650bef7ec73ce3fa",
+  "document_type": "corrigendum",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/corrigendum-20-2022-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/3a3ce0bf5524/650bef7ec73ce3fa_20_2022-_28.09.2022.pdf",
+  "sha256": "650bef7ec73ce3fa289c7d32ea491f8acbd820de1b5c11378938889fcb746cca",
+  "title": "शुद्धिपत्र – अधिसूचना 20/2022- केन्द्रीय कर दिनांक 28.09.2022 का शुद्धिपत्र ।",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/corrigendum-20-2022-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigendum: शुद्धिपत्र – अधिसूचना 20/2022- केन्द्रीय कर दिनांक 28.09.2022 का शुद्धिपत्र ।. 1 of 1 page(s) carry searchable text (648 characters)."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1773,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 07/2026 F. No. 225/128/2026/ITA-II Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, dated 28th September, 2026 Subject: - Extension of timelines for filing of various reports of audit and Income Tax Returns (ITRs) for the Assessment Year 2026-27– reg. The Central Board of Direct Taxes (CBDT), in exercise of its powers under Section",
+ "provenance": {
+  "bytes": 169428,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-62e34ef5e8c82fcd",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Circular-7-2026.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/62e34ef5e8c82fcd12342cfd0aa28ed723aa90a141620117dff7017962ab2cda.pdf",
+  "sha256": "62e34ef5e8c82fcd12342cfd0aa28ed723aa90a141620117dff7017962ab2cda",
+  "title": "Circular No. 07/2026 F. No. 225/128/2026/ITA-II Government of India Ministry of Finance Department of Revenue Central Bo",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Circular-7-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular No. 07/2026 F. No. 225/128/2026/ITA-II Government of India Ministry of Finance Department of Revenue Central Bo. 1 of 1 page(s) carry searchable text (1,773 characters)."
+}

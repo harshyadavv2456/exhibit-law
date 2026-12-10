@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14271,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2021/incometax-hncircular-2-2021-441f05fa-17e0e95b271a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "अधिनियम के तहत कुछ व्यक्ततयों की आवासीय क्थिनत परिपत्र संख्या 2/2021 [फा. सं. 370142/18/2020-टीपीएल], दििांक 3-3-2021 आयकर अधिनियम, 1961 (अधिनियम) की िारा 6 में ककसी व्यक्ति के निवास के नििाारण से संबंधिि प्राविाि हैं। ककसी व्यक्ति की क्थिनि, चाहे वह भारि में निवासी हो, अनिवासी हो या सामान्यिः निवासी ि हो, अन्य बािों के साि-साि, उस अवधि पर निभार करिी है क्िसक े लिए वह व्यक्ति पपछिे वर्ा या उससे पह",
+ "provenance": {
+  "bytes": 154964,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular-2-2021-441f05fa",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular-2-2021.pdf/3d4ae6f0-32cc-8cd8-9459-51016cd0f876",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2021/incometax-hncircular-2-2021-441f05fa-17e0e95b271a.pdf",
+  "publication_date": "2021",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "17e0e95b271a2fe0798d1c7b5cbcf90057c43c3137a135cc462ff6e350446163",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "HnCircular-2-2021.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular-2-2021.pdf/3d4ae6f0-32cc-8cd8-9459-51016cd0f876"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: HnCircular-2-2021.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2021. 8 of 8 page(s) carry searchable text (14,271 characters). Historical reference copy: not the law in force after its consolidation date."
+}

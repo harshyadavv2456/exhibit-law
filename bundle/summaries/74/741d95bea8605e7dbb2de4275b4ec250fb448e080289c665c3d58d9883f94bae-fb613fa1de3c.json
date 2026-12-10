@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-04-central-tax-english-2021-348b4d93-7c6dba327867.pdf",
+   "target_date": "2020-12-30",
+   "target_number": "95/2020 - Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-95-central-tax-hindi-2020-a4609162-741d95bea860.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 953,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-12-30",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "95/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-95-central-tax-hindi-2020-a4609162-741d95bea860.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग II खंड 3, उपखंड (i) में प्रकाशनार्थ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) क ें द्रीय अप्रत्यक्ष कर एिं सीमाशुल्क बोडथ अवधसूचना संख्या. 95/2020-क ें द्रीय कर नई दिल्ली, तारीख 30 दिसंबर, 2020 सा.का.वन.......(अ)- आयुक्त, क ें द्रीय माल और सेिा कर अवधवनयम 2017 (2017 का 12) (वजसे इस अवधसूचना में इसक े पश्चात् उक्त अवधवनयम कहा गया है) की धारा 44 की उपधारा (1) क े सार्",
+ "provenance": {
+  "bytes": 230908,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-95-central-tax-hindi-2020-a4609162",
+  "document_type": "GST notification/corrigendum — official Hindi version (CBIC)",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-95-central-tax-hindi-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-95-central-tax-hindi-2020-a4609162-741d95bea860.pdf",
+  "publication_date": "2020-12-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "741d95bea8605e7dbb2de4275b4ec250fb448e080289c665c3d58d9883f94bae",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "95/2020-Central Tax dated 30.12.2020 View (367 KB) View (226 KB) Seeks to extend the time limit for furnishing of the annual return specified under section 44 of CGST Act, 2017 for the financial year 2019-20 till 28.02.2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-95-central-tax-hindi-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification/corrigendum — official Hindi version (CBIC): 95/2020-Central Tax dated 30.12.2020 View (367 KB) View (226 KB) Seeks to extend the time limit for furnishing of the annual return specified under section 44 of CGST Act, 2017 for the financial year 2019-20 till 28.02.2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-12-30. 1 of 1 page(s) carry searchable text (953 characters). Registered as Notification 95/2020-Central Tax dated 2020-12-30; status: amended_by_later_instrument. Later instruments: cbic-notfctn-04-central-tax-english-2021-348b4d93-7c6dba327867.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

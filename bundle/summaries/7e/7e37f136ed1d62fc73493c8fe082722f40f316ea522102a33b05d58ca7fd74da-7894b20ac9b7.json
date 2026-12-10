@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-74-central-tax-english-2019-ecbe33a5-4fa1038b7ca6.pdf",
+   "target_date": "2018-12-31",
+   "target_number": "75/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-75-central-tax-english-2018-4bce067f-7e37f136ed1d.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1621,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-12-31",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "75/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-75-central-tax-english-2018-4bce067f-7e37f136ed1d.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 75/2018 – Central Tax New Delhi, the 31st December, 2018 G.S.R.....(E),– In exercise of the powers conferred by section 128 of the Central Goods and Services Tax Act, 2017 (12 of 20",
+ "provenance": {
+  "bytes": 211276,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-75-central-tax-english-2018-4bce067f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-75-central-tax-english-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-75-central-tax-english-2018-4bce067f-7e37f136ed1d.pdf",
+  "publication_date": "2018-12-31",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "7e37f136ed1d62fc73493c8fe082722f40f316ea522102a33b05d58ca7fd74da",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "75/2018-Central Tax ,dt. 31-12-2018 View (207 KB) Seeks to fully waive the amount of late fees leviable on account of delayed furnishing of FORM GSTR-1 for the period July, 2017 to September, 2018 in specified cases.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-75-central-tax-english-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 75/2018-Central Tax ,dt. 31-12-2018 View (207 KB) Seeks to fully waive the amount of late fees leviable on account of delayed furnishing of FORM GSTR-1 for the period July, 2017 to September, 2018 in specified cases.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-12-31. 1 of 1 page(s) carry searchable text (1,621 characters). Registered as Notification 75/2018-Central Tax dated 2018-12-31; status: amended_by_later_instrument. Later instruments: cbic-notfctn-74-central-tax-english-2019-ecbe33a5-4fa1038b7ca6.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

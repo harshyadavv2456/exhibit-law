@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1946,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-16-54d09169-03d14292eaea.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance Note on Form 16 Annual Certificate to Donors for Scientific Research (Section 45(4)(a) read with section 45(3) of the Income-tax Act, 2025) 1. Purpose of Form 16 Form 16 is a statutory annual certificate issued to donors who contribute sums for scientific research to prescribed institutions. It facilitates verification of deductions claimed under section 45 of the Income-tax Act, 2025. 2.",
+ "provenance": {
+  "bytes": 160973,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-16-54d09169",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-16",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-16-54d09169-03d14292eaea.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "03d14292eaea2be7e8522a3f5a5ca70fe451f0fa51716ae9fc3f08bc0da4012d",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "16 New Form Certificate of donation under section 45(4)(a) made to the research association, university, college or other institution or company click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-16"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 16 New Form Certificate of donation under section 45(4)(a) made to the research association, university, college or other institution or company click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (1,946 characters). Historical reference copy: not the law in force after its consolidation date."
+}

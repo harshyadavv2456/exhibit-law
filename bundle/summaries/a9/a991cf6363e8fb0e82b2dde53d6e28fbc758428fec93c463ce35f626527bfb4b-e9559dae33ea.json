@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 693,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-05-17",
+  "kind": "Notification",
+  "note": "issued 2022-05-17",
+  "number": "06/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-06-2022-hindi-2d6e015f-a991cf6363e8.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनार्थ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अधधसूचना संख्या. 06/2022-केंद्रीय कर नई दिल्ली, तारीख 17 मई, 2022 सा.का.नि.......(अ).- केन्द्रीय माल और सेवा कर नियम, 2017 के नियम 61 के उपनियम (3) के प्रथम परंतुक के द्वारा प्रद्त शक्ततयों का प्रयोग करते हुए, आयुतत, पररषद की ससफ़ाररशों पर, माह अप्रै",
+ "provenance": {
+  "bytes": 343679,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-06-2022-hindi-2d6e015f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-06-2022-Hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-06-2022-hindi-2d6e015f-a991cf6363e8.pdf",
+  "publication_date": "2022-05-17",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "a991cf6363e8fb0e82b2dde53d6e28fbc758428fec93c463ce35f626527bfb4b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "06/2022- Central Tax dated 17.05.2022 View (220 KB) View (336 KB) Seeks to extend the due date of payment of tax, in FORM GST PMT-06, for the month of April, 2022 by taxpayers who are under QRMP scheme",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-06-2022-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 06/2022- Central Tax dated 17.05.2022 View (220 KB) View (336 KB) Seeks to extend the due date of payment of tax, in FORM GST PMT-06, for the month of April, 2022 by taxpayers who are under QRMP scheme. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-05-17. 1 of 1 page(s) carry searchable text (693 characters). Registered as Notification 06/2022- Central Tax dated 2022-05-17; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

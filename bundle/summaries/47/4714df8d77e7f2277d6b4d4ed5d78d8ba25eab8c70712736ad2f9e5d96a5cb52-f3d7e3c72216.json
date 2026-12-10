@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9407,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-136-pb-2025-2026-01-29-4714df8d77e7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 9 GSTAT Single Bench Court No. 2 NAPA/136/PB/2025 DGAP .............Appellant Versus SHRIVISION TOWERS PVT. LTD. (SHRIRAM GREENFIELD .............Respondent Counsel for Appellant Counsel for Respondent Hon’ble Justice Sh. Mayank Kumar Jain, Member(Judicial) Form GST APL-04A [See rules 113(1) & 115] Summary of the order and demand after issue of order by the GST Appellate Tribunal whether",
+ "provenance": {
+  "bytes": 749985,
+  "category": "case-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.naa.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstat-naa-final-order-napa-136-pb-2025-2026-01-29",
+  "document_type": "Substantive GSTAT final order — anti-profiteering jurisdiction",
+  "final_url": "https://www.naa.gov.in/docs/1769681519SHRIVISION%20TOWERS%20PVT.%20LTD.%20%28SHRIRAM%20GREENFIELD%29%20Final%20Order%20dtd.%2029.01.2026.pdf",
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-136-pb-2025-2026-01-29-4714df8d77e7.pdf",
+  "publication_date": "2026-01-29",
+  "sha256": "4714df8d77e7f2277d6b4d4ed5d78d8ba25eab8c70712736ad2f9e5d96a5cb52",
+  "title": "GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/136/PB/2025 for Shrivision Towers Pvt. Ltd. (Shriram Greenfield), dated 2026-01-29 (official order-body PDF unresolved)",
+  "url": "https://www.naa.gov.in/docs/1769681519SHRIVISION%20TOWERS%20PVT.%20LTD.%20%28SHRIRAM%20GREENFIELD%29%20Final%20Order%20dtd.%2029.01.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Substantive GSTAT final order — anti-profiteering jurisdiction: GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/136/PB/2025 for Shrivision Towers Pvt. Ltd. (Shriram Greenfield), dated 2026-01-29 (official order-body PDF unresolved). Published 2026-01-29. 9 of 9 page(s) carry searchable text (9,407 characters)."
+}

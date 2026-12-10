@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1034,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-01-13",
+  "kind": "Notification",
+  "note": "issued 2020-01-13",
+  "number": "05/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-05-central-tax-english-2020-8a9a4636-bdd65b79b335.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 05/2020 – Central Tax New Delhi, the 13th January, 2020 G.S.R.....(E).– In pursuance of the provisions of section 5 read with clause (99) of section 2 of the Central Goods and Serv",
+ "provenance": {
+  "bytes": 172046,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-05-central-tax-english-2020-8a9a4636",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-05-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-05-central-tax-english-2020-8a9a4636-bdd65b79b335.pdf",
+  "publication_date": "2020-01-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "bdd65b79b3353a72356e6bfd541bd490277b38ca9722f043f5ba4e7f0f81ae02",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "05/2020-Central Tax, dt. 13-01-2020 View (168 KB) View (366 KB) Seeks to appoint Revisional Authority under CGST Act, 2017.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-05-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 05/2020-Central Tax, dt. 13-01-2020 View (168 KB) View (366 KB) Seeks to appoint Revisional Authority under CGST Act, 2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-01-13. 1 of 1 page(s) carry searchable text (1,034 characters). Registered as Notification 05/2020-Central Tax dated 2020-01-13; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,146 @@
+{
+  "run_started_at_utc": "2026-11-09T19:11:38Z",
+  "checkpoint_ist": "2026-11-10 00:41",
+  "main_sha_before_report_commit": "c7db2f7d0dbf2d571edae9dadb449fa36905f3ac",
+  "report_path": "research/reports/2026/11/10/20261110T0041IST-live-first-release-actions-retry.md",
+  "report_commit_sha": "63237f92ce2e05ee51221f7736cfd4bdf0048de3",
+  "current_blobs_at_read": {
+    "research/download-queue.json": "a3d8fbae07db9372ded9cdd8144f85d5435cb2fd",
+    "research/download-manifest.json": "ae7d848f83dac7583465bb0b007ceda737a9100a",
+    "research/source-registry.json": "82849690da48a531183e2b1c525c34d0422eb933",
+    "research/COVERAGE.md": "08ac5b9805dabb3e975890dcc92246663603eb06",
+    "research/backfill-plan.md": "cef48f950519036a7ae7ab8487a0f4e819d98384",
+    "research/LATEST.md": "7fa6888bef10b7420b5c8ff7517326a778bfbd62",
+    ".github/workflows/ingest-official-pdfs.yml": "61c0968cde5001f7bba0e2ddeae02926a46642f3",
+    "scripts/ingest_official_pdfs.py": "bedac706e0372bad5888121b642f1d094cd56bb2"
+  },
+  "tree": {
+    "recursive_tree_read": "not_available_for_private_repository_through_connected_reader",
+    "last_verified_tree_at_utc": "2026-11-09T16:13:46Z",
+    "last_verified_tree_entries": 4281,
+    "latest_main_commit_changed_paths": [
+      "eval/results/engine-history.json",
+      "eval/results/gym-history.json",
+      "eval/results/integrity.json",
+      "research/download-manifest.json",
+      "research/download-queue.json"
+    ],
+    "latest_commit_diff_path_additions": 0,
+    "latest_commit_diff_path_deletions": 0
+  },
+  "queue": {
+    "blob_sha": "a3d8fbae07db9372ded9cdd8144f85d5435cb2fd",
+    "updated_at_utc": "2026-11-09T18:39:34Z",
+    "records": 888,
+    "unique_ids": 888,
+    "duplicates": 0,
+    "direct_pdf_urls": 338,
+    "candidate_pdf_url_records": 58,
+    "candidate_only_pdf_url_records": 53,
+    "no_pdf_url_records": 497,
+    "recent_priority_records": 143,
+    "new_ids_added_this_run": 0
+  },
+  "manifest": {
+    "blob_sha": "ae7d848f83dac7583465bb0b007ceda737a9100a",
+    "updated_at_utc": "2026-11-09T18:39:34Z",
+    "records": 2708,
+    "downloaded": 2707,
+    "pending_identity_verification": 1,
+    "pdf_path_records": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_declared_bytes": 1811249274,
+    "structured_media_verified_records": 33,
+    "structured_media_verified_bytes": 36369157,
+    "pdf_records_without_structured_media_verification": 2664,
+    "last_run_summary": {
+      "time_utc": "2026-11-09T18:39:34Z",
+      "attempted_entries": 15,
+      "failures_this_run": 15,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "permission_skips": 764,
+      "source_cooldown_skips": 0,
+      "manual_source_cooldown_skips": 0,
+      "item_retry_cooldown_skips": 0,
+      "attribution": "runner identity not recorded; do not attribute these attempts to Actions #912"
+    },
+    "last_15_attempts": {
+      "total": 15,
+      "egazette_first_page_identity_mismatch": 8,
+      "naa_first_page_identity_mismatch": 6,
+      "naa_not_pdf": 1,
+      "actual_lfs_bytes_added": 0
+    }
+  },
+  "protected_notifications": {
+    "Notification 121/2026": {
+      "status": "downloaded",
+      "bytes": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "structured_media_verification": "verified"
+    },
+    "DGIT(Systems) Notification 3 of 2026": {
+      "status": "downloaded",
+      "bytes": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "structured_media_verification": "verified"
+    }
+  },
+  "official_release_sweep": {
+    "new_unrepresented_binding_instruments": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_queue_ids": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_added": 0,
+    "observations": {
+      "incometax.gov.in": "Latest-news list latest dated 06-Nov-2026 (Notification 141/2026, dated 04-Nov) and 03-Nov-2026 (Notification 139/2026, dated 30-Oct); both already manifested. 27-Oct Seventh Amendment Rules entry is a proposal.",
+      "setu.dgtr.gov.in": "09-Nov Clavulanic Acid extension and Aluminium Extrusion initiation already queued; AD/OI/063/2026 shows future publication date 12-Nov-2026 and was excluded.",
+      "itat.gov.in": "Delhi ordinary and revised 09-Nov pronouncement lists surfaced as discovery indexes only; no individual substantive order body or PDF verified.",
+      "cbic-gst.gov.in": "HSNS Cess Notifications 01-03/2026, Advisory 09/2026 and HSNS Act 35/2025 already represented.",
+      "taxinformation.cbic.gov.in": "Latest visible dated item surfaced in official search is Notification 10/2026-Central Tax (Rate), dated 28-Oct-2026; direct retrieval not successful.",
+      "gstcouncil.gov.in": "Press release page contains 08-Oct-2026 57th GST Council recommendations; nonbinding until implemented.",
+      "sci.gov.in": "Latest Orders page lists five 06-Nov orders uploaded 08-Nov; no apparent tax/customs nexus.",
+      "egazette.gov.in": "Direct recent-uploads page inaccessible in this run; known runner certificate-verification failure remains; no TLS bypass.",
+      "indiacode.nic.in": "Income-tax Act 1961 official PDF is consolidated with later amendments, not established as original as-enacted text.",
+      "www.incometaxindia.gov.in": "Official PDF search result titled Income-tax Rules 1962 resolved to Form No. 3CL, not the complete Rules; excluded as false lead."
+    }
+  },
+  "actions": {
+    "run_number": 912,
+    "run_id": 42648849248,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42648849248",
+    "rerun_attempt": 3,
+    "job_id": 129377662999,
+    "status": "completed",
+    "conclusion": "failure",
+    "visible_steps": 0,
+    "log_retrieval": "404 BlobNotFound",
+    "collector_executed": false,
+    "runner_source_tests": false,
+    "workflow_yaml_cron_utc": "21 * * * *",
+    "workflow_yaml_blob_sha": "61c0968cde5001f7bba0e2ddeae02926a46642f3",
+    "separate_hourly_automation": {
+      "enabled": true,
+      "end_date": null,
+      "paused": false,
+      "cancelled": false
+    }
+  },
+  "historical_backfill": {
+    "new_candidates_added": 0,
+    "new_verified_historical_pdf_urls": 0,
+    "highest_value_gaps": [
+      "Original as-enacted Income-tax Act 1961 and full amendment/commencement history",
+      "Income-tax Act 2025 authoritative version and commencement history",
+      "Central Finance Acts and Bills/memoranda, especially 2009-2014 enacted texts",
+      "Complete Income-tax Rules 1962/2026 and amending notifications/corrigenda",
+      "Original GST Acts and post-2017 amendments; CBIC notifications/circulars/orders",
+      "Treaty/protocol texts and effective dates",
+      "Substantive SC/HC/ITAT/CESTAT/GSTAT judgments/orders",
+      "Full LFS payload/hash/first-page audit"
+    ]
+  },
+  "note": "This is an append-only source-registry addendum. The 3.29 MB source-registry.json was read but not rewritten in this pass; this addendum records the current run evidence without replacing the large history file."
+}

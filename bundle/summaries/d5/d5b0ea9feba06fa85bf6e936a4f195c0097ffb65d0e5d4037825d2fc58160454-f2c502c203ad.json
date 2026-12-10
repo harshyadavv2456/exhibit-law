@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 195597,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 77,
+  "pages_with_text": 76,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular20-2015-ccad40a3-d5b0ea9feba0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 CIRCULAR NO : 20/2015 F.No. 275/192/2015-IT(B) Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** North Block, New Delhi Dated the 2nd December, 2015 SUBJECT: INCOME-TAX DEDUCTION FROM SALARIES DURING THE FINANCIAL YEAR 2015-16 UNDER SECTION 192 OF THE INCOME-TAX ACT, 1961. ***** Reference is invited to Circular No. 17/2014 dated 10.12.2014 whereby",
+ "provenance": {
+  "bytes": 968598,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular20-2015-ccad40a3",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular20_2015.pdf/69abcc99-52ee-87e1-ac02-ba1cb59a843f",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular20-2015-ccad40a3-d5b0ea9feba0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d5b0ea9feba06fa85bf6e936a4f195c0097ffb65d0e5d4037825d2fc58160454",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular20_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular20_2015.pdf/69abcc99-52ee-87e1-ac02-ba1cb59a843f"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular20_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 76 of 77 page(s) carry searchable text (195,597 characters). Historical reference copy: not the law in force after its consolidation date."
+}

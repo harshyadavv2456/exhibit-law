@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6356,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-105-pb-2025-2026-02-03-b4b04e7ad846.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GSTAT Single Bench Court No. 3 NAPA/105/PB/2025 DG ANTI PROFITEERING, DIRECTOR GENERAL OF ANTI- PROFITEERING, DGAP .............Appellant Versus PRATEEK INFRAPROJECTS INDIA PVT. LTD. .............Respondent Counsel for Appellant Counsel for Respondent Hon’ble Sh. Anil Kumar Gupta, Member (Technical) Form GST APL-04A [See rules 113(1) & 115] Summary of the order and demand after issue of order by t",
+ "provenance": {
+  "bytes": 221436,
+  "category": "case-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.naa.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstat-naa-final-order-napa-105-pb-2025-2026-02-03",
+  "document_type": "Substantive GSTAT final order — anti-profiteering jurisdiction",
+  "final_url": "https://www.naa.gov.in/docs/1770190112Prateek%20Infraprojects%20Final%20Order%20dtd%2003.02.2026.pdf",
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-105-pb-2025-2026-02-03-b4b04e7ad846.pdf",
+  "publication_date": "2026-02-04",
+  "sha256": "b4b04e7ad846a3a8a3e899ce88c8c9419a104976c2f4b838a7494702a84baae1",
+  "title": "GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/105/PB/2025 for Prateek Infraprojects India Pvt. Ltd., dated 2026-02-03 (official order-body PDF unresolved)",
+  "url": "https://www.naa.gov.in/docs/1770190112Prateek%20Infraprojects%20Final%20Order%20dtd%2003.02.2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Substantive GSTAT final order — anti-profiteering jurisdiction: GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA/105/PB/2025 for Prateek Infraprojects India Pvt. Ltd., dated 2026-02-03 (official order-body PDF unresolved). Published 2026-02-04. 5 of 5 page(s) carry searchable text (6,356 characters)."
+}

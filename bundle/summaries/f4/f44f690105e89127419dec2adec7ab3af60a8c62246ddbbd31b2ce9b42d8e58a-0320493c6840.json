@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2633,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-113-f01b4aff-f44f690105e8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Form 113– Statement of particulars to be furnished in respect of donations received by a registered non-profit organisation in accordance with section 354(1)(e) & 354(1)(f) of the Income Tax Act,2025(The Act) Purpose: Form 113 is a statement for furnishing the particulars of donations received by the registered non-profit organisation during the tax-year. Who Should File: Any registere",
+ "provenance": {
+  "bytes": 496300,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-113-f01b4aff",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-113",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-113-f01b4aff-f44f690105e8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f44f690105e89127419dec2adec7ab3af60a8c62246ddbbd31b2ce9b42d8e58a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "113 10BD Statement or Correction Statement to be filed by Donee under section 354(1) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-113"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 113 10BD Statement or Correction Statement to be filed by Donee under section 354(1) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,633 characters). Historical reference copy: not the law in force after its consolidation date."
+}

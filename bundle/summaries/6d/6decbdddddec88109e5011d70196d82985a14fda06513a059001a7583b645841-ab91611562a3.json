@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10444,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "INSTRUCTION No. 04/2022-GST F. No. CBEC-20/08/02/2020-GST / 1377-78 Government of India | dt 28.11.2022 Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 28'h November, 2022 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Chief Commission",
+ "provenance": {
+  "bytes": 1865345,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-6decbdddddec8810",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-04-2022-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/df1d2de8708f/6decbdddddec8810_Instruction-04-2022-GST.pdf",
+  "sha256": "6decbdddddec88109e5011d70196d82985a14fda06513a059001a7583b645841",
+  "title": "Instruction-04-2022-GST",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-04-2022-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instruction-04-2022-GST. 4 of 4 page(s) carry searchable text (10,444 characters)."
+}

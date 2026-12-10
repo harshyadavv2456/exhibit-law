@@ -1,0 +1,22 @@
+name: discover-dtaa-links
+on:
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: comma-separated country slugs
+        default: mauritius,singapore,usa,uk,uae,netherlands,japan,germany,france,cyprus
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - run: python3 scripts/discover_dtaa_links.py dtaa-links.json "${{ inputs.countries }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dtaa-links
+          path: dtaa-links.json

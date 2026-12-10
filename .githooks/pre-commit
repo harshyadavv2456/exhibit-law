@@ -1,0 +1,4 @@
+#!/bin/sh
+# Local guard: nothing staged may carry an identifier. Private names are read from outside the repo (EXHIBIT_PRIVATE_NAMES).
+PY="${EXHIBIT_PYTHON:-python3}"
+exec "$PY" scripts/leak_guard.py --staged

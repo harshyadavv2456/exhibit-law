@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 78767,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 43,
+  "pages_with_text": 43,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-synthesised-text-of-mli-and-india-belgium-dtaa-d9d13545-ddedfa8c1f00.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 43 SYNTHESISED TEXT OF THE MULTILATERAL CONVENTION TO IMPLEMENT TAX TREATY RELATED MEASURES TO PREVENT BASE EROSION AND PROFIT SHIFTING (MLI) AND THE AGREEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDIA AND THE GOVERNMENT OF THE KINGDOM OF BELGIUM FOR THE AVOIDANCE OF DOUBLE TAXATION AND THE PREVENTION OF FISCAL EVASION WITH RESPECT TO TAXES ON INCOME SIGNED AT BRUSSELS ON 26 APRIL ",
+ "provenance": {
+  "bytes": 883201,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-synthesised-text-of-mli-and-india-belgium-dtaa-d9d13545",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6762840/Synthesised-Text-of-MLI-and-India-Belgium-DTAA.pdf/9b8f7d9b-90c6-bce8-be19-26b2f02d1823",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-synthesised-text-of-mli-and-india-belgium-dtaa-d9d13545-ddedfa8c1f00.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ddedfa8c1f0089cdc34f5a2820ff25327e63ce2e63ae3c1b8f8dd1ff25f296ab",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "Synthesised-Text-of-MLI-and-India-Belgium-DTAA.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6762840/Synthesised-Text-of-MLI-and-India-Belgium-DTAA.pdf/9b8f7d9b-90c6-bce8-be19-26b2f02d1823"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: Synthesised-Text-of-MLI-and-India-Belgium-DTAA.pdf. Issued by Income Tax Department / CBDT, Government of India. 43 of 43 page(s) carry searchable text (78,767 characters). Historical reference copy: not the law in force after its consolidation date."
+}

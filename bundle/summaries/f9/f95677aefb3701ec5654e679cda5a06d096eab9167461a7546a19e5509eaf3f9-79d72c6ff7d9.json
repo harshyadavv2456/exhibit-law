@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1772,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/circular-15-2025-due-date-extension-ay-2025-26-f95677aefb37.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 225/131/2025/ITA-II Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes Circular No.15/2025 ***** New Delhi, datedJl1b ctober, 2025 Subject: - Extension of timelines for filing of various reports of audit and Income Tax Returns (ITRs) for the Assessment Year 2025-26- reg. The Central Board of Direct Taxes (CBDT), in exercise of its powers under Sectio",
+ "provenance": {
+  "bytes": 388985,
+  "collection_permission": "public_official_document",
+  "document_id": "circular-15-2025-due-date-extension-ay-2025-26",
+  "document_type": "Circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-15-2025.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Circular extending due date for ITR (audit cases) for AY 2025-26 from 31.10.2025 to 10.12.2025 and specified date for audit report to 10.11.2025. Under s.119.",
+  "path": "documents/official/income-tax/2025/circular-15-2025-due-date-extension-ay-2025-26-f95677aefb37.pdf",
+  "publication_date": "2025-10-29",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "f95677aefb3701ec5654e679cda5a06d096eab9167461a7546a19e5509eaf3f9",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 15/2025 — Extension of timelines for filing of various reports of audit and Income Tax Returns (ITRs) for the Assessment Year 2025-26",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-15-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 15/2025 — Extension of timelines for filing of various reports of audit and Income Tax Returns (ITRs) for the Assessment Year 2025-26. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2025-10-29. 1 of 1 page(s) carry searchable text (1,772 characters)."
+}

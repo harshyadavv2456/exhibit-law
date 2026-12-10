@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2938,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular23-2015-42740f87-eea0730fc1e1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 23 /2015 F.No.279/Misc./140/2015-ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 28\"h December, 2015 Subject:- TDS under section 194A of the Act on interest on fixed deposit made on directions of Courts - reg. Section 194A of Income Tax Act, 1961 (\"the Act\") stipulates deduction of tax at source (TDS) on interest other ",
+ "provenance": {
+  "bytes": 2180078,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular23-2015-42740f87",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular23_2015.pdf/6e3ba43f-9739-764d-8e83-b3a9dedab561",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular23-2015-42740f87-eea0730fc1e1.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "eea0730fc1e13d2d4c7d7cb9fda1486c57869093ecb656f0dde8d64338d309b5",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular23_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular23_2015.pdf/6e3ba43f-9739-764d-8e83-b3a9dedab561"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular23_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,938 characters). Historical reference copy: not the law in force after its consolidation date."
+}

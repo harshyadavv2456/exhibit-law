@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3738,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-127-faqs-baa3378f-ad4ae8066934.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 127 (Earlier Form No. 27C) Page 1 of 2 Form No. 127 – Frequently Asked Questions (FAQ) Declaration under section 394(2) of the Income-tax Act, 2025 to be made by a buyer for obtaining goods without collection of tax Name of form as per I.T. Rules, 1962 27C Name of form as per I.T. Rules, 2026 127 Corresponding section of I.T. Act, 1961 206C(1A) Corresponding section of I.T. Act, 2025 394(",
+ "provenance": {
+  "bytes": 114160,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-127-faqs-baa3378f",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-127-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-127-faqs-baa3378f-ad4ae8066934.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ad4ae806693481c259aea2a8ab925efa51511b19fb890ea8616b30b284244ce7",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "127 27C. Declaration under section 394(2) to be made by a buyer for obtaining goods without collection of tax click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-127-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 127 27C. Declaration under section 394(2) to be made by a buyer for obtaining goods without collection of tax click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,738 characters). Historical reference copy: not the law in force after its consolidation date."
+}

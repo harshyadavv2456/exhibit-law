@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2022/cgst-circular-169-01-2022-9c636582ae7b.pdf",
+   "target_date": "2018-02-09",
+   "target_number": "31/05/2018-GST",
+   "target_path": "documents/official/gst/circulars/2018/cgst-circular-31-05-2018-2454c1507d99.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5563,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-03-12",
+  "kind": "Circular",
+  "note": "issued 2022-03-12",
+  "number": "169/01/2022-GST",
+  "path": "documents/official/gst/circulars/2022/cgst-circular-169-01-2022-9c636582ae7b.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.169/01/2022-GST F. No. CBIC-20016/2/2022-GST Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes & Customs, GST Policy Wing ***** New Delhi, dated the 12th March, 2022 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax and Central Tax (Audit) (All) The Principal Directors Gener",
+ "provenance": {
+  "bytes": 323618,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-169-01-2022",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-169-2022-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2022/cgst-circular-169-01-2022-9c636582ae7b.pdf",
+  "publication_date": "2022-03-12",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "9c636582ae7b62a6b5146d82383cc79afc8946dd404377b89d30703c43bf92c3",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 169/01/2022-GST dated 2022-03-12 — Amendment to Circular No. 31/05/2018-GST, dated 9th February, 2018 on 'Proper officer under sections 73 and 74 of the Central Goods and Services Tax Act, 2017 and under the Integrated Goods and Services Tax Act, 2017",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-169-2022-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 169/01/2022-GST dated 2022-03-12 — Amendment to Circular No. 31/05/2018-GST, dated 9th February, 2018 on 'Proper officer under sections 73 and 74 of the Central Goods and Services Tax Act, 2017 and under the Integrated Goods and Services Tax Act, 2017. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2022-03-12. 4 of 4 page(s) carry searchable text (5,563 characters). Registered as Circular 169/01/2022-GST dated 2022-03-12; status: issued_instrument. It amends 31/05/2018-GST of 2018-02-09. Historical reference copy: not the law in force after its consolidation date."
+}

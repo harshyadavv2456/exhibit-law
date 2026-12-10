@@ -1,0 +1,67 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-54-central-tax-english-2018-f985d0a1-d88ae800e856.pdf",
+   "target_date": "2018-10-09",
+   "target_number": "53/2018 - Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-53-central-tax-english-2018-dcbc5c8c-e78abba45669.pdf"
+  },
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-70-44-2018-f994ece04ac3.pdf",
+   "target_date": "2018-10-09",
+   "target_number": "53/2018 – Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-53-central-tax-english-2018-dcbc5c8c-e78abba45669.pdf"
+  }
+ ],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-53-central-tax-english-2018-dcbc5c8c-e78abba45669.pdf",
+   "target_date": "2018-09-13",
+   "target_number": "49/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-49-central-tax-english-new-1655785e-d764469b0674.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2820,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-10-09",
+  "kind": "Notification",
+  "note": "amended or superseded by 2 later instrument(s) in the archive",
+  "number": "53/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-53-central-tax-english-2018-dcbc5c8c-e78abba45669.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 53/2018 – Central Tax New Delhi, the 9th October, 2018 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017),",
+ "provenance": {
+  "bytes": 351262,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-53-central-tax-english-2018-dcbc5c8c",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-53-central-tax-english-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-53-central-tax-english-2018-dcbc5c8c-e78abba45669.pdf",
+  "publication_date": "2018-10-09",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e78abba45669ba8c59a61d060668c6d575fc4cef972de458417e7686847349f9",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "53/2018-Central Tax ,dt. 09-10-2018 View (344 KB) देखें (149 KB) Seeks to make amendments (Eleventh Amendment, 2018) to the CGST Rules, 2017. This notification restores rule 96(10) to the position that existed before the amendment carried out in the said rule by notification No. 39/2018- Central Tax dated 04.09.2018.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-53-central-tax-english-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 53/2018-Central Tax ,dt. 09-10-2018 View (344 KB) देखें (149 KB) Seeks to make amendments (Eleventh Amendment, 2018) to the CGST Rules, 2017. This notification restores rule 96(10) to the position that existed before the amendment carried out in the said rule by notification No. 39/2018- Central Tax dated 04.09.2018.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-10-09. 2 of 2 page(s) carry searchable text (2,820 characters). Registered as Notification 53/2018-Central Tax dated 2018-10-09; status: amended_by_later_instrument. It amends 49/2018-Central Tax of 2018-09-13. Later instruments: cbic-notfctn-54-central-tax-english-2018-f985d0a1-d88ae800e856.pdf amends it; cgst-circular-70-44-2018-f994ece04ac3.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

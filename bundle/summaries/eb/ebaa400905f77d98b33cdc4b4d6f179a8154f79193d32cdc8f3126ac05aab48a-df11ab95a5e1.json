@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 18355,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 164 /20 /2021-GST CBIC-190354/207/2021-TO (TRU-II)-CBEC Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi, Dated the 6th October, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All), The Principal Director Generals/ Director Generals (All) Madam/Sir, Sub",
+ "provenance": {
+  "bytes": 541094,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-ebaa400905f77d98",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-No-164-2021-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/f5d85cc8bcab/ebaa400905f77d98_Circular-No-164-2021-GST.pdf",
+  "sha256": "ebaa400905f77d98b33cdc4b4d6f179a8154f79193d32cdc8f3126ac05aab48a",
+  "title": "Circular-No-164-2021-GST",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-No-164-2021-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-No-164-2021-GST. 7 of 7 page(s) carry searchable text (18,355 characters)."
+}

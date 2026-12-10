@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7891,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 167 / 23 /2021 - GST 1 CBIC-190354/207/2021-TRU Section-CBEC Government of India Ministry of Finance Department of Revenue **** North Block, New Delhi, Dated the 17th December, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Sub: GST on serv",
+ "provenance": {
+  "bytes": 143983,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-20b21e14bab2a114",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-167-17-12-2021-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/dc2bf0243a7c/20b21e14bab2a114_Circular-167-17-12-2021-GST.pdf",
+  "sha256": "20b21e14bab2a1149b24d8e90546ce5e30f7bc4a86760dcadd30929deabd3715",
+  "title": "Circular-167-17-12-2021-GST",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-167-17-12-2021-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-167-17-12-2021-GST. 5 of 5 page(s) carry searchable text (7,891 characters)."
+}

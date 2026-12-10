@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2017/cbic-notfctn-36-igst-rate-english-2bdd1fb3-2973e67df2e4.pdf",
+   "target_date": "2017-09-22",
+   "target_number": "28/2017- Integrated Tax(Rate)",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3788,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "issued 2017-10-13",
+  "number": "36/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-36-igst-rate-english-2bdd1fb3-2973e67df2e4.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 36/2017- Integrated Tax (Rate) New Delhi, the 13th October, 2017 G.S.R. (E).- In exercise of the powers conferred by sub -section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017), the Central G",
+ "provenance": {
+  "bytes": 264879,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-36-igst-rate-english-2bdd1fb3",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-36-igst-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-36-igst-rate-english-2bdd1fb3-2973e67df2e4.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "2973e67df2e4579ed7faa7830add6be140e74f0d3e6096e8f2f204aa87bc0eb6",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "36/2017-Integrated Tax (Rate) ,dt. 13-10-2017 View (258 KB) देखें (120 KB) Seeks to amend notification No. 2/2017-Integrated Tax (Rate).",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-36-igst-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 36/2017-Integrated Tax (Rate) ,dt. 13-10-2017 View (258 KB) देखें (120 KB) Seeks to amend notification No. 2/2017-Integrated Tax (Rate).. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 2 of 2 page(s) carry searchable text (3,788 characters). Registered as Notification 36/2017-Integrated Tax (Rate) dated 2017-10-13; status: issued_instrument. It amends 28/2017- Integrated Tax(Rate) of 2017-09-22. Historical reference copy: not the law in force after its consolidation date."
+}

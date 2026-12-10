@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5363,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular212016-0d997c51-914084cddbd8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 2! .../2016 F.No.197/17/2016-ITA-I Government of India Ministry of Finance Department of Revenue Central Board of Direet Taxes New Delhi, the 27h May, 2016 Subject - Clarification regarding cancellation of registration u/s 12AA of the Income-tax Act, 1961 in certain circumstances - regarding Sections 11 and 12 of the Income-tax Act, 1961 ('Act) exempt income of charitable trusts or in",
+ "provenance": {
+  "bytes": 1401316,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular212016-0d997c51",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular212016.pdf/9d391ce9-cd92-7118-fc0a-e417d74f8715",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular212016-0d997c51-914084cddbd8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "914084cddbd8695730102f9673c2a097db6383d8c0e99f80a26da558a577e471",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular212016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular212016.pdf/9d391ce9-cd92-7118-fc0a-e417d74f8715"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular212016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (5,363 characters). Historical reference copy: not the law in force after its consolidation date."
+}

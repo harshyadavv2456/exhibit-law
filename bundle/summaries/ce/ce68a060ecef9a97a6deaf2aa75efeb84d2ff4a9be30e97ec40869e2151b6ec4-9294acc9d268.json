@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7472,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-65-04bac6db-ce68a060ecef.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM 65 Guidance Note Form of Application under Section 194(1) (Table: Sl. No. 2) of the Income-tax Act,2025 Name of Form as per I.T. Rules, 1962 Form 3CFA Name of Form as per I.T. Rules, 2026 Form 65 Corresponding section of I.T. Act, 1961 115BBF Corresponding section of I.T. Act, 2025 194(1) (Table: Sl. No. 2) Corresponding Rule of I.T. Rules, 1962 5G Corresponding Rule of I.T. Rules, 2026 Rule ",
+ "provenance": {
+  "bytes": 243960,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-65-04bac6db",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-65",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-65-04bac6db-ce68a060ecef.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ce68a060ecef9a97a6deaf2aa75efeb84d2ff4a9be30e97ec40869e2151b6ec4",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "65 3CFA Form for opting for taxation of income by way of royalty in respect of patent click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-65"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 65 3CFA Form for opting for taxation of income by way of royalty in respect of patent click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (7,472 characters). Historical reference copy: not the law in force after its consolidation date."
+}

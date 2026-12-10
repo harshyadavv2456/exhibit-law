@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6402,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-citizens-charter-cbic-gst-cc6d0fa3-41533536bfeb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CITIZENS' CHARTER Central Board of Indirect Taxes and Customs (CBIC) Government of India (Last updated on 11.12.2024) Vision Partnering in India's socio-economic growth by formulating and implementing progressive indirect tax policies adopting stakeholder centric approach and protecting the frontiers. Mission A robust indirect tax and border control administration, with a view towards delivery of ",
+ "provenance": {
+  "bytes": 323024,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-citizens-charter-cbic-gst-cc6d0fa3",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Citizens_Charter_CBIC_GST.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2026/cbic-citizens-charter-cbic-gst-cc6d0fa3-41533536bfeb.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "41533536bfebf31c8896db8cbaadf6c9717f06b0237ff3f4fe672c663ba32fa6",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Citizen Charter",
+  "url": "https://cbic-gst.gov.in/pdf/Citizens_Charter_CBIC_GST.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Citizen Charter. Issued by Central Board of Indirect Taxes and Customs, Government of India. 5 of 5 page(s) carry searchable text (6,402 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3881,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-262263-notification-under-section-295-of-the-income-tax-act-1961-fo-83d4b07338f3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2359 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रलाय (रािस्ट् ि जिभाग) (क ें द्रीय प्रत् यक्ष कर बोडड) अधिसूचना नई दिल्ली, 3 अप्रैल, 2025 सं. 25/2025 सा.का.जि. 217(अ).— क े न्‍द द्रीय प्रत्यक्ष कर बोडड, आय-कर अजधजि",
+ "provenance": {
+  "bytes": 816760,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-03042025-262263",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/262263.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-03042025-262263, issued 03-Apr-2025. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2025/egazette-262263-notification-under-section-295-of-the-income-tax-act-1961-fo-83d4b07338f3.pdf",
+  "publication_date": "03-Apr-2025",
+  "publisher": "Central Board of Direct Taxes, Government of India (Gazette of India)",
+  "sha256": "83d4b07338f3e16c4a413eeb46caa054763699cb7cdb79ae6af541ec1389ff3d",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification under section 295 of the Income Tax Act 1961 for amendment in Rule 114 of Income Tax Rules, 1962 for Intimation of Aadhaar Number",
+  "url": "https://egazette.gov.in/WriteReadData/2025/262263.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification under section 295 of the Income Tax Act 1961 for amendment in Rule 114 of Income Tax Rules, 1962 for Intimation of Aadhaar Number. Issued by Central Board of Direct Taxes, Government of India (Gazette of India). Published 03-Apr-2025. 2 of 2 page(s) carry searchable text (3,881 characters). Historical reference copy: not the law in force after its consolidation date."
+}

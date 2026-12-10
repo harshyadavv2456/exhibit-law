@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3036,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-notification-53-2023-central-tax-0c3066429fe9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB- SECTION (ii)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 53/2023– CENTRAL TAX New Delhi, dated the 2nd November, 2023 S.O....(E).— In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of",
+ "provenance": {
+  "bytes": 265243,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-53-2023-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-53-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-notification-53-2023-central-tax-0c3066429fe9.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "0c3066429fe93badffb29bf455d80b36f3af6eea287a831cbe395dae4084c115",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 53/2023-Central Tax — Seeks to notify a special procedure for condonation of delay in filing of appeals against demand orders passed until 31st March, 2023.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-53-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 53/2023-Central Tax — Seeks to notify a special procedure for condonation of delay in filing of appeals against demand orders passed until 31st March, 2023.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 2 of 2 page(s) carry searchable text (3,036 characters). Historical reference copy: not the law in force after its consolidation date."
+}

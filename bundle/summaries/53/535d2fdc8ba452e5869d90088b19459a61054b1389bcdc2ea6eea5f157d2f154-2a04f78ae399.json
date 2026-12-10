@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 22842,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 11,
+  "pages_with_text": 11,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/gst-trader-535d2fdc8ba4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GST: Frequently Asked Questions(FAQs) for Traders Q 1. How will GST benefit the Trading Community? Ans. Under GST, a trader would be entitled to avail input tax credit paid on their domestic procurements of goods and services unlike the present indirect tax regime. Presently, a significant portion of indirect taxes namely Central Excise and Service Tax form part of the cost component for a trader.",
+ "provenance": {
+  "bytes": 688518,
+  "collection_permission": "public_official_document",
+  "document_id": "gst-trader",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gst-trader.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/gst-trader-535d2fdc8ba4.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "535d2fdc8ba452e5869d90088b19459a61054b1389bcdc2ea6eea5f157d2f154",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST FAQs — GST traders",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gst-trader.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST FAQs — GST traders. Issued by GST Council Secretariat / CBIC. 11 of 11 page(s) carry searchable text (22,842 characters). Historical reference copy: not the law in force after its consolidation date."
+}

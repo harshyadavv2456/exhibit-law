@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2832,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/cbic-rod1h-2019-ct-735334d4-d36e9108e2b6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "(बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (ii) भें प्रकाशनाथथ) बायत सयकाय वित् त भंत्रारम (याजस् ि विबाग) [क ें द्रीम अप्रत्मक्ष कय एिं सीभा-शुल् क फरडथ] आदेश सं. 01/2019-केन्‍द द्रीम कय नई ददल् री, तायीख 01 पयियी, 2019 का.आ. (अ) .-- क ें द्रीम भार औय सेवा कय अधधननमभ , 2017 (2017 का 12) (जिसे इस आदेश भें इसके ऩश् चात् उ उ‍ त् अधधननमभ कहा गमा ह)) की धाया 10 की उऩ-धाया (1) मह उऩफंधधत् कयत् ी ह)",
+ "provenance": {
+  "bytes": 310214,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-rod1h-2019-ct-735334d4",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD1h_2019_CT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-rod1h-2019-ct-735334d4-d36e9108e2b6.pdf",
+  "publication_date": "2019-02-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d36e9108e2b6aeba7d2095525d11f52e3ba59ac3dd013e9707158f768f1e3819",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Order No. 1/2019 - Central Tax View (62 KB) View (103 KB) 01-02-2019 Seeks to supersede Removal of Difficulties Order No. 1/2017 - Central Tax dated 13.10.2017 in view of the amendment to Section 10 of the CGST Act, 2017 (regarding allowing registered persons opting for Composition Scheme to supply services up to a limit) coming into force w.e.f. 01.02.2019",
+  "url": "https://cbic-gst.gov.in/pdf/ROD1h_2019_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Order No. 1/2019 - Central Tax View (62 KB) View (103 KB) 01-02-2019 Seeks to supersede Removal of Difficulties Order No. 1/2017 - Central Tax dated 13.10.2017 in view of the amendment to Section 10 of the CGST Act, 2017 (regarding allowing registered persons opting for Composition Scheme to supply services up to a limit) coming into force w.e.f. 01.02.2019. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-02-01. 2 of 2 page(s) carry searchable text (2,832 characters). Historical reference copy: not the law in force after its consolidation date."
+}

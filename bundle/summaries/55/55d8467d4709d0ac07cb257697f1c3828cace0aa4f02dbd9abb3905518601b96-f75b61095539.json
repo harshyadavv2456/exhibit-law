@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 19565,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र सं.. 88/07/2019-जीएसटी फा.सं. सीबीईसी-20/16/04/2018 - जीएसटी भाित सिकाि, वित्त मंत्रालय, िाजस्ि विभाग कें द्रीय अप्रत्यक्ष कि औि सीमा शुल्क बोर्ड जीएसटी पॉललसी विंग *** नई दिल्ली, 1 फिििी, 2019 सेवा में, प्रधान मुख्य आयुक्त / प्रधान महाननदेशक / मुख्य आयुक्त / महाननदेशक (सभी) / प्रधान आयुक्त / आयुक्त क ें द्रीय कर (सभी) महोदया / महोदय, विषय: सीजीएसटी अधिननयम, 2017 के तहत पूिड में जािी परिपत",
+ "provenance": {
+  "bytes": 169724,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-55d8467d4709d0ac",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-88-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/ce5f888da27b/55d8467d4709d0ac_166_KB.pdf",
+  "sha256": "55d8467d4709d0ac07cb257697f1c3828cace0aa4f02dbd9abb3905518601b96",
+  "title": "देखें (166 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-88-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (166 KB). 9 of 9 page(s) carry searchable text (19,565 characters)."
+}

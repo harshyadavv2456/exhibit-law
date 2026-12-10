@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13307,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-hncircular10-2015-7952d778-ac99124a236f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "अग्रिम मूल्य निर्धारण समझौतध योजिध के रोलबैक प्रधवर्धिों पर स्पष्टीकरण पररपत्र संख्यध 10/2015 [एफ.सं.500/7/2015-एपीए-II], दििधंक 10-6-2015 वित्त अधिनियम, 2012 द्िारा आयकर अधिनियम, 1961 में िारा 92गग और 92ग को सम्ममलित करके 2012 में अधिम मूल्य नििाारण समझौता प्राििाि शुरू ककए गए थे। इसके बाद, अधिम मूल्य नििाारण समझौता योजिा को एस.ओ. 2005 (ई), ददिाांक 30/8/2012 के तहत अधिसूधित ककया गया, म्जससे आयकर ",
+ "provenance": {
+  "bytes": 147948,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular10-2015-7952d778",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular10-2015.pdf/3d7e9e19-6f60-d7d2-8324-eff1720c5b56",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-hncircular10-2015-7952d778-ac99124a236f.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ac99124a236f00d380d4600176e967413e08ea2600a77213b58e4d186cd416d8",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HnCircular10-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular10-2015.pdf/3d7e9e19-6f60-d7d2-8324-eff1720c5b56"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: HnCircular10-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 7 of 7 page(s) carry searchable text (13,307 characters). Historical reference copy: not the law in force after its consolidation date."
+}

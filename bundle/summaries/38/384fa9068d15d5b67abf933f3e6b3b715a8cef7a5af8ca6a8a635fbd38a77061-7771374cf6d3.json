@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5439,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-11-04",
+  "kind": "Notification",
+  "note": "issued 2026-11-04",
+  "number": "141/2026, S.O. 6016(E)",
+  "path": "documents/official/income-tax/2026/incometax-notification-no-141-2026-50653d77-384fa9068d15.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(ii)] व्याख्यात्मक ज्ञापि एतद्द्वारा प्रमाधणत ककया िाता है कक इस अधिसूचिा को पूविव्यापी प्रभाव देिे से ककसी भी व्यधि पर प्रधतक ू ि प्रभाव िहीं पड़ रहा है। MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 4th November, 2026 INCOME TAX S.O. 6016(E).— In exercise of the powers conferred by sec",
+ "provenance": {
+  "bytes": 323675,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "incometax-notification-no-141-2026-50653d77",
+  "document_type": "CBDT statutory notification under the Income-tax Act, 2025",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
+  "path": "documents/official/income-tax/2026/incometax-notification-no-141-2026-50653d77-384fa9068d15.pdf",
+  "publication_date": "2026-11-06",
+  "sha256": "384fa9068d15d5b67abf933f3e6b3b715a8cef7a5af8ca6a8a635fbd38a77061",
+  "title": "CBDT Notification No. 141/2026, S.O. 6016(E), dated 4 November 2026 — IFSC aircraft-leasing dividend TDS exemption (Form No. 1(N))",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT statutory notification under the Income-tax Act, 2025: CBDT Notification No. 141/2026, S.O. 6016(E), dated 4 November 2026 — IFSC aircraft-leasing dividend TDS exemption (Form No. 1(N)). Published 2026-11-06. 2 of 2 page(s) carry searchable text (5,439 characters). Registered as Notification 141/2026, S.O. 6016(E) dated 2026-11-04; status: issued_instrument."
+}

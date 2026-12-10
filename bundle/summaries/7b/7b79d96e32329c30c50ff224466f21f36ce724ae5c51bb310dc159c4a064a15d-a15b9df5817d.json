@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13422,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "1 of 7 Circular No. 113/32/2019-GST F.No.354/131/2019-TRU Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs Tax Research Unit ***** North Block, New Delhi Dated,11th October, 2019 To, Principal Chief Commissioners/ Principal Directors General, Chief Commissioners/ Directors General Principal Commissioners/ Commissioners of Central Tax and Cus",
+ "provenance": {
+  "bytes": 263102,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-7b79d96e32329c30",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-113.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/7d5b0dcd1a02/7b79d96e32329c30_circular-cgst-113.pdf",
+  "sha256": "7b79d96e32329c30c50ff224466f21f36ce724ae5c51bb310dc159c4a064a15d",
+  "title": "circular-cgst-113",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-113.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: circular-cgst-113. 7 of 7 page(s) carry searchable text (13,422 characters)."
+}

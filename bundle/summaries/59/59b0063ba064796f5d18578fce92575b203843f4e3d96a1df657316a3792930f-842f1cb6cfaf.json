@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10916,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-27032024-253394-59b0063ba064.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2269 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 27 माचड, 2024 सा.का.जन. 233(अ).—क े न्द्रीय प्रत्यक्ष कर बोडड, आय-कर अजधजनयम, 1961 (1961 का ",
+ "provenance": {
+  "bytes": 1191974,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-27032024-253394",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/253394.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-27032024-253394-59b0063ba064.pdf",
+  "publication_date": "27-Mar-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "59b0063ba064796f5d18578fce92575b203843f4e3d96a1df657316a3792930f",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Changes in ITR form V and Acknowlegement for A.Y 2024 25 as per the amemdments in the provisions of the Income tax Act, 1961 and In the Income tax Rules, 1962 in consequence of the Finance Act, 2023",
+  "url": "https://egazette.gov.in/WriteReadData/2024/253394.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Changes in ITR form V and Acknowlegement for A.Y 2024 25 as per the amemdments in the provisions of the Income tax Act, 1961 and In the Income tax Rules, 1962 in consequence of the Finance Act, 2023. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 27-Mar-2024. 6 of 6 page(s) carry searchable text (10,916 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 747672,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 561,
+  "pages_with_text": 558,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/final-gst-fq-31218-a958cfcfb11a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 CENTRAL BOARD OF INDIRECT TAXES & CUSTOMS NEW DELHI FREQUENTLY ASKED QUESTIONS (FAQs) ON GOODS AND SERVICES TAX (GST) 3rd Edition: 15th December, 2018 (Note: Changes announced in GST Council meeting held on 22 nd December, 2018 are being incorporated and the updated edition will be uploaded shortly)",
+ "provenance": {
+  "bytes": 3527349,
+  "collection_permission": "public_official_document",
+  "document_id": "final-gst-fq-31218",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/final-gst-fq-31218.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/final-gst-fq-31218-a958cfcfb11a.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "a958cfcfb11a870264bf8b9e1ffcd633c975d4263ad9ebd5cf85302a722fdc6a",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "Final GST FAQ 3rd Edition December, 2018",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/final-gst-fq-31218.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): Final GST FAQ 3rd Edition December, 2018. Issued by GST Council Secretariat / CBIC. 558 of 561 page(s) carry searchable text (747,672 characters). Historical reference copy: not the law in force after its consolidation date."
+}

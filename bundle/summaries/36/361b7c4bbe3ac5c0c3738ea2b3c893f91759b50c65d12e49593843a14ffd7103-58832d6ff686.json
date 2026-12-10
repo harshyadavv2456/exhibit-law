@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/circulars/2020/cgst-circular-135-05-2020-361b7c4bbe3a.pdf",
+   "target_date": "2019-11-18",
+   "target_number": "125/44/2019 -GST",
+   "target_path": "documents/official/gst/circulars/2019/cgst-circular-125-44-2019-5fb6c309471c.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13780,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-03-31",
+  "kind": "Circular",
+  "note": "issued 2020-03-31",
+  "number": "135/05/2020-GST",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-135-05-2020-361b7c4bbe3a.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.135/05/2020 - GST Page 1 of 6 CBEC-20/01/06/2019-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 31st March, 2020 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/ Director Generals (",
+ "provenance": {
+  "bytes": 709400,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-135-05-2020",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_135_5_2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-135-05-2020-361b7c4bbe3a.pdf",
+  "publication_date": "2020-03-31",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "361b7c4bbe3ac5c0c3738ea2b3c893f91759b50c65d12e49593843a14ffd7103",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 135/05/2020-GST dated 2020-03-31 — Circular on Clarification on refund related issues - Reg",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_135_5_2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 135/05/2020-GST dated 2020-03-31 — Circular on Clarification on refund related issues - Reg. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2020-03-31. 6 of 6 page(s) carry searchable text (13,780 characters). Registered as Circular 135/05/2020-GST dated 2020-03-31; status: issued_instrument. It supersedes 125/44/2019 -GST of 2019-11-18. Historical reference copy: not the law in force after its consolidation date."
+}

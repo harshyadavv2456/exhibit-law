@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-20T05:11:21Z",
+  "discovery_window_start_utc": "2026-11-20T04:19:58Z",
+  "discovery_window_end_utc": "2026-11-20T05:11:21Z",
+  "main_sha_at_start": "32ec497dd5258b89be12bd638fa33c04b36e9171",
+  "live_blob_shas": {
+    "research/download-queue.json": "07db84ad63009389056f9f3b2a4b45b54043b28e",
+    "research/download-manifest.json": "acafbfe61bd1913aafa4ea57ee1de1e5fd4770be",
+    "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+    "research/COVERAGE.md": "7162d0494458c0cf77256547b0db3514adac95d2",
+    "research/backfill-plan.md": "b92be13ecb4ce63dda2efef93f9e89f15ccfd53c",
+    "research/LATEST.md": "78f9246c52038e67c01fae6af1aa60e5511c48f2"
+  },
+  "delta": {
+    "new_official_releases_verified": 0,
+    "new_queue_candidates": 0,
+    "existing_candidates_identity_enriched": 1,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "document_level_failures": 0,
+    "historical_candidates_added": 0,
+    "historical_pdfs_added": 0
+  },
+  "source_observations": [
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278059.pdf",
+      "channel": "web-reader-pdf-text-extraction",
+      "status": "identity_text_extracted_binary_unverified",
+      "detail": "Official PDF text identifies Gazette CG-DL-E-19112026-278059; CBDT Notification No.146/2026, S.O.6292(E), dated 19-Nov-2026. Section 10(46) exemption for Kerala Abkari Workers Welfare Fund Board; applicable AY 2025-26 and AY 2026-27 for FY 2024-25 and FY 2025-26; explanatory memorandum describes retrospective effect from the year of application. This was already a queued index-only candidate, not a new publication. Raw binary, %PDF- signature, parsed binary first page, final URL, bytes, SHA-256, LFS pointer and item-specific reproduction basis remain unverified."
+    },
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/",
+      "channel": "web-reader",
+      "status": "timeout",
+      "detail": "Homepage direct open timed out. Prior Actions-side certificate verification failure remains unresolved; TLS was not weakened."
+    },
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278062.pdf",
+      "channel": "web-reader",
+      "status": "inaccessible",
+      "detail": "Direct PDF open unavailable; Gazette 278062 remains unclassified."
+    },
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "channel": "web-reader",
+      "status": "inaccessible",
+      "detail": "Direct PDF open unavailable; Gazette 278058 remains metadata-only."
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "channel": "web-reader",
+      "status": "search_index_reached",
+      "detail": "Official Income Tax e-Filing Latest News search result surfaced the latest dated statutory cards as Notification 141/2026 (04-Nov, displayed 06-Nov) and Notification 139/2026 (30-Oct, displayed 03-Nov); no later dated release surfaced. This was search-result evidence, not a runner test."
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "url": "https://taxinformation.cbic.gov.in/",
+      "channel": "web-reader",
+      "status": "502_timeout",
+      "detail": "Portal search result showed 10/2026-Central Tax (Rate), dated 28-Oct-2026, as latest visible update; direct open returned 502/timeout. No newer instrument verified."
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "url": "https://gstcouncil.gov.in/press-release",
+      "channel": "web-reader",
+      "status": "search_index_reached",
+      "detail": "Official Press Release search result surfaced the 57th GST Council Meeting recommendations dated 08-Oct-2026 as latest; recommendations are nonbinding until implemented through operative legal instruments. No direct page open or runner test was performed."
+    },
+    {
+      "host": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/latest-orders/",
+      "channel": "web-reader",
+      "status": "search_index_reached",
+      "detail": "Official Latest Orders search result surfaced latest tax/revenue-related listings uploaded 19-Nov-2026; no 20-Nov substantive tax order body identified. Listing metadata is not a judgment body; no runner test was performed."
+    },
+    {
+      "host": "itat.gov.in",
+      "url": "https://itat.gov.in/judicial/notice_board",
+      "channel": "web-reader",
+      "status": "search_index_reached_page_open_timeout",
+      "detail": "Official search results surfaced 20-Nov cause/pronouncement lists uploaded 19-Nov; direct page open timed out. These are lists, not signed individual decisions. No runner test was performed."
+    },
+    {
+      "host": "www.mea.gov.in",
+      "url": "https://www.mea.gov.in/indian-treaties.htm",
+      "channel": "web-reader",
+      "status": "not_verified_this_window",
+      "detail": "Targeted treaty-protocol search surfaced no new protocol; direct MEA page access was not independently re-tested in this window. Prior checkpoint recorded the treaty page as inaccessible."
+    },
+    {
+      "host": "www.incometaxindia.gov.in",
+      "channel": "prior-runner-observation",
+      "status": "cooldown",
+      "detail": "Active HTTP 403 cooldown until 2026-11-20T19:43:12Z after 11 prior 403 responses; not retried."
+    }
+  ],
+  "runner_probe_status": "not_run_runner_not_allocated",
+  "actions": {
+    "run_number": 982,
+    "run_id": 44626585143,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44626585143",
+    "latest_observed_job": {
+      "job_id": 136056239749,
+      "conclusion": "failure",
+      "steps": 0,
+      "log_retrieval": "404 BlobNotFound"
+    },
+    "prior_attempts": [
+      {
+        "attempt": 1,
+        "job_id": 135921917381,
+        "runner_id": 0,
+        "steps": 0,
+        "conclusion": "failure"
+      },
+      {
+        "attempt": 2,
+        "job_id": 135954230540,
+        "runner_id": 0,
+        "steps": 0,
+        "conclusion": "failure"
+      }
+    ],
+    "collector_attempts": 0
+  },
+  "queue_snapshot": {
+    "records": 1015,
+    "unique_ids": 1015,
+    "duplicate_ids": 0,
+    "direct_pdf_urls": 370,
+    "candidate_pdf_urls": 103,
+    "candidate_only_pdf_urls": 98,
+    "no_direct_or_candidate_pdf_url": 547,
+    "updated_at_utc": "2026-11-20T04:19:58Z",
+    "blob_sha": "07db84ad63009389056f9f3b2a4b45b54043b28e",
+    "content_read_status": "large JSON body returned empty by connected file reader; counts carried from latest persisted coverage checkpoint and unchanged document-record diff"
+  },
+  "manifest_snapshot": {
+    "records": 2716,
+    "unique_document_ids": 2714,
+    "duplicate_ids": 2,
+    "downloaded": 2715,
+    "pending_identity_verification": 1,
+    "declared_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "updated_at_utc": "2026-11-20T04:20:28Z",
+    "blob_sha": "acafbfe61bd1913aafa4ea57ee1de1e5fd4770be",
+    "content_read_status": "large JSON body returned empty by connected file reader; counts carried from latest persisted coverage checkpoint and unchanged document-record diff"
+  },
+  "tree_lfs_snapshot": {
+    "last_audited_at_utc": "2026-11-20T01:04:19Z",
+    "pdf_paths": 2726,
+    "lfs_pointer_text_paths": 2459,
+    "lfs_pointer_text_bytes": 322272,
+    "ordinary_git_pdf_paths": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "manifest_declared_bytes_on_pointer_paths": 1557260311,
+    "unmatched_lfs_pointer_paths": 21,
+    "manifest_paths_missing_from_tree": 0,
+    "manifest_pdf_paths_missing_from_tree": 0,
+    "archive_wide_payload_rehash_performed": false,
+    "current_recursive_tree_enumeration_performed": false
+  },
+  "protected_records": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "bytes": 421278,
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "manifest_status": "downloaded_as_of_latest_manifest_checkpoint",
+      "pointer_matches_manifest": true,
+      "requeued": false,
+      "payload_redownloaded": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "bytes": 929515,
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "manifest_status": "downloaded_as_of_latest_manifest_checkpoint",
+      "pointer_matches_manifest": true,
+      "requeued": false,
+      "payload_redownloaded": false
+    }
+  ],
+  "outstanding_recent_candidates": [
+    {
+      "document_id": "egazette-cg-dl-e-19112026-278059",
+      "instrument": "CBDT Notification No.146/2026, S.O.6292(E)",
+      "publication_date": "2026-11-19",
+      "applicable_period": [
+        "FY 2024-25",
+        "FY 2025-26"
+      ],
+      "assessment_years": [
+        "AY 2025-26",
+        "AY 2026-27"
+      ],
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278059.pdf",
+      "raw_pdf_binary_verified": false,
+      "rights_review": "pending",
+      "queue_status": "existing metadata-only candidate; queue file not updated",
+      "archived": false
+    },
+    {
+      "document_id": "egazette-cg-dl-e-19112026-278064-cbdt-notification-148-2026-sakhalin-1",
+      "instrument": "CBDT Notification No.148/2026, S.O.6290(E)",
+      "publication_date": "2026-11-19",
+      "effective_date": "2023-04-01",
+      "official_pdf_url": "https://egazette.gov.in/WriteReadData/2026/278064.pdf",
+      "raw_pdf_binary_verified": false,
+      "rights_review": "pending",
+      "archived": false
+    }
+  ],
+  "historical_coverage_complete": false,
+  "report_path": "research/reports/2026/11/20/20261120T0511Z-live-first-discovery-and-actions-runner-blocker.md"
+}

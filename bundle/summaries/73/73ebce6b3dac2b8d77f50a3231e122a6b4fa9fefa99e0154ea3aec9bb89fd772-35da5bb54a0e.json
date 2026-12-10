@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6363,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "T.F.GST/INV/Instructions/21-22 GST-Investigation Wing РаНIФ 17 37, 2022 INSTRUCTION No. 03/2022-23 (GST-Investigation) SUBJECT: GUIDELINES ON ISSUANCE OF SUMMONS UNDER SECTION 70 OF THE CENTRAL GOODS & SERVICES TAX ACT, 2017 -REG. It has been brought to the notice of the Board that in certain instances, summons under Section 70 of the Central Goods and Services Tax Act, 2017 ('the CGST Act') have ",
+ "provenance": {
+  "bytes": 3179322,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-73ebce6b3dac2b8d",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instructuon-No-03-2022-23-INV.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/e9714a9e818d/73ebce6b3dac2b8d_Instructuon-No-03-2022-23-INV.pdf",
+  "sha256": "73ebce6b3dac2b8d77f50a3231e122a6b4fa9fefa99e0154ea3aec9bb89fd772",
+  "title": "Instructuon-No-03-2022-23-INV",
+  "url": "https://cbic-gst.gov.in/pdf/Instructuon-No-03-2022-23-INV.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instructuon-No-03-2022-23-INV. 3 of 3 page(s) carry searchable text (6,363 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1681,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-hncircular-18-2015-c77faef4-4b9625a9b8f6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "बैंकों की गैर-एसएलआर प्रतिभूतियों से ब्याज पररपत्र संख्या 18/2015 [एफ.सं.279/विविध/140/2015/आईटीजे], दिनांक 2-11-2015 बोर्ड के ध्यान में लाया गया है कक बैंकों के मामले में, क्षेत्रीय अधिकारियों का यह विचाि है कक, \"गैि- एसएलआि प्रतिभूतियों में तनिेश से संबंधिि व्यय को अधितनयम की िािा 57(i) के अंिगडि अस्िीकृ ि ककया जाना चाहहए क्योंकक गैि-एसएलआि प्रतिभूतियों पि ब्याज अन्य स्रोिों से आय है।\" 2. अधितनय",
+ "provenance": {
+  "bytes": 90336,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hncircular-18-2015-c77faef4",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular-18-2015.pdf/9840b81a-d432-e7e2-5d62-1719ccdd6792",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-hncircular-18-2015-c77faef4-4b9625a9b8f6.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "4b9625a9b8f6f4324568da07643e5087c1effae377a7740cc34288156bd2c7a6",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HnCircular-18-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnCircular-18-2015.pdf/9840b81a-d432-e7e2-5d62-1719ccdd6792"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: HnCircular-18-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 1 of 1 page(s) carry searchable text (1,681 characters). Historical reference copy: not the law in force after its consolidation date."
+}

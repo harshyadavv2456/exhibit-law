@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2099,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Corrigendum to Circular No. 102/21/2019-GST Page 1 of 2 CBEC/20/16/4/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 15th July, 2019 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/ Director G",
+ "provenance": {
+  "bytes": 92958,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-963fcc1de61eca31",
+  "document_type": "corrigendum",
+  "final_url": "https://cbic-gst.gov.in/pdf/Corrigendum-Circular-102-21-2019.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/9c2086e394d8/963fcc1de61eca31_Corrigendum_91_KB.pdf",
+  "sha256": "963fcc1de61eca3195b7e84c6742e90646e44db090a2736f881fc98eb112a858",
+  "title": "Corrigendum (91 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Corrigendum-Circular-102-21-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigendum: Corrigendum (91 KB). 2 of 2 page(s) carry searchable text (2,099 characters)."
+}

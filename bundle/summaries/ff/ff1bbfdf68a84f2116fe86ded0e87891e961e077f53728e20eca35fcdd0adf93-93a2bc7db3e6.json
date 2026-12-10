@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-70-central-tax-english-2018-48d8a49a-a131aa2b3e05.pdf",
+   "target_date": "2018-08-10",
+   "target_number": "34/2018 – Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notification-34-2018-central-tax-english-4aefcbcc-ff1bbfdf68a8.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1578,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-08-10",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "34/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notification-34-2018-central-tax-english-4aefcbcc-ff1bbfdf68a8.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 34/2018 – Central Tax New Delhi, the 10 th August, 2018 G.S.R…(E).- In exercise of the powers conferred by section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (",
+ "provenance": {
+  "bytes": 267187,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-34-2018-central-tax-english-4aefcbcc",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-34-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notification-34-2018-central-tax-english-4aefcbcc-ff1bbfdf68a8.pdf",
+  "publication_date": "2018-08-10",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "ff1bbfdf68a84f2116fe86ded0e87891e961e077f53728e20eca35fcdd0adf93",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "34/2018-Central Tax ,dt. 10-08-2018 View (261 KB) देखें (517 KB) Seeks to prescribe the due dates for filing FORM GSTR-3B for the months from July, 2018 to March, 2019",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-34-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 34/2018-Central Tax ,dt. 10-08-2018 View (261 KB) देखें (517 KB) Seeks to prescribe the due dates for filing FORM GSTR-3B for the months from July, 2018 to March, 2019. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-08-10. 1 of 1 page(s) carry searchable text (1,578 characters). Registered as Notification 34/2018-Central Tax dated 2018-08-10; status: amended_by_later_instrument. Later instruments: cbic-notfctn-70-central-tax-english-2018-48d8a49a-a131aa2b3e05.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

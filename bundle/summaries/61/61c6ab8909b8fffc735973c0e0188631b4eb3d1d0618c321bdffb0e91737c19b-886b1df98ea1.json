@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 70427,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 26,
+  "pages_with_text": 26,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/finance-act-2024-gazette-252143-61c6ab8909b8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MINISTRY OF LA W AND JUSTICE (Legislative Department) New Delhi, the 15th February, 2024/Magha 26, 1945 (Saka) The following Act of Parliament received the assent of the President on the 15th February, 2024 and is hereby published for general information:— THE FINANCE ACT, 2024 NO. 8 OF 2024 [15th February, 2024.] An Act to continue the existing rates of income-tax for the financial year 2024-2025",
+ "provenance": {
+  "bytes": 490926,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2024-gazette-252143",
+  "document_type": "Act",
+  "effective_date": "2024-04-01",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/252143.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Enacted Finance Act, 2024. Gazette ID from official indexing. Pair with commencement. Not a Bill.",
+  "path": "documents/official/income-tax/2024/finance-act-2024-gazette-252143-61c6ab8909b8.pdf",
+  "publication_date": "2024-02-15",
+  "publisher": "Ministry of Law and Justice / Gazette of India",
+  "sha256": "61c6ab8909b8fffc735973c0e0188631b4eb3d1d0618c321bdffb0e91737c19b",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "The Finance Act, 2024 (No. 8 of 2024) — official Gazette Extraordinary CG-DL-E-16022024-252143",
+  "url": "https://egazette.gov.in/WriteReadData/2024/252143.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: The Finance Act, 2024 (No. 8 of 2024) — official Gazette Extraordinary CG-DL-E-16022024-252143. Issued by Ministry of Law and Justice / Gazette of India. Published 2024-02-15, effective 2024-04-01. 26 of 26 page(s) carry searchable text (70,427 characters)."
+}

@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 28706,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2022/finance-act-2022-enacted-gazette-gstcouncil-040622fa8c7f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MINISTRY OF LAW AND JUSTICE (Legislative Department) New Delhi, the 30th March, 2022 / Chaitra 9, 1944 (Saka) The following Act of Parliament received the assent of the President on the 30th March, 2022 and is hereby published for general information:— THE FINANCE ACT, 2022 No. 6 OF 2022 [30th March, 2022.] An Act to give effect to the financial proposals of the Central Government for the financia",
+ "provenance": {
+  "bytes": 770567,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2022-enacted-gazette-gstcouncil",
+  "document_type": "Act",
+  "effective_date": "2022-04-01",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_of_2022.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official hosted copy of enacted Finance Act, 2022. Verify against Gazette if needed. Pair with commencement notifications.",
+  "path": "documents/official/income-tax/2022/finance-act-2022-enacted-gazette-gstcouncil-040622fa8c7f.pdf",
+  "publication_date": "2022-03-30",
+  "publisher": "Ministry of Law and Justice / GST Council, Government of India",
+  "sha256": "040622fa8c7f35fefc41b289c7a79ff3f018fff3f96ee28318594ee4f8cd94a8",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "The Finance Act, 2022 (No. 6 of 2022) — enacted text hosted by GST Council",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_of_2022.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: The Finance Act, 2022 (No. 6 of 2022) — enacted text hosted by GST Council. Issued by Ministry of Law and Justice / GST Council, Government of India. Published 2022-03-30, effective 2022-04-01. 8 of 8 page(s) carry searchable text (28,706 characters)."
+}

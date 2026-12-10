@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-10T11:31:00Z",
+  "checkpoint_local": "2026-11-10 17:01 IST",
+  "repository": "harshyadavv2456/NeuroTrom-legal",
+  "branch": "main",
+  "main_sha_at_run_start": "a2fcf066311d9e715e988eae3d2ee3989f560c08",
+  "tree_sha_at_run_start": "e7f5eb5c5c4fd016f96222f2d498f848e501d1a0",
+  "tree_entries": 4293,
+  "live_blob_shas_at_run_start": {
+    "research/download-queue.json": "2cc4a4129825f2b70fb07c206347d7538030032e",
+    "research/download-manifest.json": "e291daf9a9bcff871b3e5a8798bcc87e37bdb4f7",
+    "research/source-registry.json": "b1eb8e0ff0fb7168f3bd64d414f5279c96a04c6d",
+    "research/COVERAGE.md": "fcb964f5487721fd0e945ed28640db53925f8986",
+    "research/backfill-plan.md": "cfa2c21a1de8f5acde6b6ab2056ae9a36ed254bc",
+    "research/LATEST.md": "427edaf5b5edff74dc5d95ce6d2d874cf4296020",
+    ".github/workflows/ingest-official-pdfs.yml": "61c0968cde5001f7bba0e2ddeae02926a46642f3"
+  },
+  "queue": {
+    "records": 888,
+    "unique_ids": 888,
+    "duplicates": 0,
+    "direct_pdf_urls": 338,
+    "candidate_only_pdf_url_records": 53,
+    "no_direct_or_candidate_pdf_url": 497,
+    "blob_sha": "2cc4a4129825f2b70fb07c206347d7538030032e"
+  },
+  "manifest": {
+    "records": 2708,
+    "downloaded": 2707,
+    "pending_identity": 1,
+    "pdf_path_records": 2697,
+    "total_declared_bytes": 1816515074,
+    "downloaded_declared_bytes": 1815693206,
+    "pdf_path_declared_bytes": 1811249274,
+    "structured_media_verified_records": 33,
+    "structured_media_verified_actual_bytes": 36369157,
+    "blob_sha": "e291daf9a9bcff871b3e5a8798bcc87e37bdb4f7"
+  },
+  "last_manifest_run_summary": {
+    "time_utc": "2026-11-10T10:41:11Z",
+    "attempted_entries": 0,
+    "new_files": 0,
+    "bytes_downloaded": 0,
+    "bytes_archived": 0,
+    "failures_this_run": 0,
+    "permission_skips": 764,
+    "item_retry_cooldown_skips": 15,
+    "manual_source_cooldown_hosts": [
+      "www.incometaxindia.gov.in"
+    ],
+    "active_source_cooldowns": {
+      "www.incometaxindia.gov.in": {
+        "until_utc": "2026-11-10T18:38:49Z",
+        "reason": "11 prior HTTP 403 responses"
+      }
+    },
+    "item_retry_cooldown_hosts": [
+      "egazette.gov.in",
+      "www.naa.gov.in"
+    ]
+  },
+  "discovery": {
+    "previous_checkpoint_local": "2026-11-10 15:45 IST",
+    "new_in_scope_official_releases": 0,
+    "new_queue_ids": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "findings": [
+      {
+        "host": "egazette.gov.in",
+        "status": "search_index_responded_direct_binary_not_verified",
+        "finding": "10-Nov Ministry of Finance entry is a Government Securities auction/re-issue, not a tax-law instrument; other visible 10-Nov entries were outside tax scope."
+      },
+      {
+        "host": "incometaxindia.gov.in",
+        "status": "notifications_route_403",
+        "finding": "Official notifications route returned 403; previously represented 141/2026 (06-Nov) and 139/2026 (03-Nov) remain current known entries. 10-Nov help articles inspected were operational how-to material, not legal changes."
+      },
+      {
+        "host": "taxinformation.cbic.gov.in",
+        "status": "search_index_responded_direct_open_timed_out",
+        "finding": "Latest dated indexed item surfaced remains 28-Oct Notification 10/2026-Central Tax (Rate), already represented."
+      },
+      {
+        "host": "cbic-gst.gov.in",
+        "status": "search_result_responded",
+        "finding": "Visible HSNS Cess notices already represented."
+      },
+      {
+        "host": "gstcouncil.gov.in",
+        "status": "official_page_responded",
+        "finding": "57th GST Council press release and FAQ remain the 08-Oct meeting materials already represented; recommendations are nonbinding pending implementation."
+      },
+      {
+        "host": "sci.gov.in",
+        "status": "official_page_responded",
+        "finding": "Latest visible judgment list is dated 06-Nov; no new tax-specific body surfaced."
+      },
+      {
+        "host": "delhihighcourt.nic.in",
+        "status": "official_page_responded",
+        "finding": "CUSAA 132/2022 dated 06-Nov already queued; no 10-Nov tax judgment surfaced."
+      },
+      {
+        "host": "itat.gov.in",
+        "status": "search_result_responded_direct_open_timed_out",
+        "finding": "05/06-Nov pronouncement lists are indexes, not substantive decision bodies."
+      },
+      {
+        "host": "cestat.gov.in",
+        "status": "official_page_responded",
+        "finding": "Homepage last-updated marker is 14-Oct-2026; no new substantive order surfaced."
+      }
+    ],
+    "runner_side_host_tests": "not_run_actions_job_failed_before_steps"
+  },
+  "protected_records": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded",
+      "actual_byte_count": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "live_lfs_pointer_matched": true
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded",
+      "actual_byte_count": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "live_lfs_pointer_matched": true
+    }
+  ],
+  "actions": {
+    "run_id": 42757261042,
+    "run_number": 914,
+    "attempt": 4,
+    "status": "completed",
+    "conclusion": "failure",
+    "job_id": 129802288665,
+    "visible_steps": 0,
+    "job_logs_http_error": "404 BlobNotFound",
+    "collector_executed": false,
+    "authorized_rerun_attempted": true,
+    "html_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42757261042"
+  },
+  "tls_correction": {
+    "prior_report": "research/reports/2026/11/10/20261110T1036Z-verified-key-gazettes.md",
+    "status": "corrected",
+    "correction_commit_sha": "d53957d853cb5d34e44593a3f5c85928a1ce93d6",
+    "finding": "The report's Finance Act 2025 and Income-tax Act 2025 retrievals used insecure TLS and are not accepted as archive-grade official-source media. Finance Act 2025 pointer remains unmanifested; Income-tax Act 2025 as-enacted text/version history remains open.",
+    "current_downloader_tls": "ssl.create_default_context + certifi trust roots + hostname checking + CERT_REQUIRED; no bypass found in production downloader."
+  },
+  "historical_gaps": [
+    "Income-tax Act 1961 original text and amendment/commencement history",
+    "Income-tax Act 2025 original text and commencement/version history",
+    "Finance Acts/Bills/memoranda 2009-2014",
+    "Income-tax Rules 1962 and 2026, amendments/corrigenda/forms/schemas",
+    "Original GST Acts and complete CBIC notification/circular/order series",
+    "Treaty texts/protocols and effective dates",
+    "Substantive SC/HC/ITAT/CESTAT/GSTAT decision bodies",
+    "Full LFS payload/hash/first-page/final-URL audit"
+  ]
+}

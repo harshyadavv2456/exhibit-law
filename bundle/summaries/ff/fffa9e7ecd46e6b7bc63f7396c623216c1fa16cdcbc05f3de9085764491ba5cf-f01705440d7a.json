@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2965,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-38-aeef73aa-fffa9e7ecd46.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 38 – Guidance Note Certificate of foreign inward remittance Name of form as per I.T. Rules, 1962 Form 10H Name of form as per I.T. Rules, 2026 38 Corresponding section of I.T. Act, 1961 80QQB(4) Corresponding section of I.T. Act, 2025 152(6) Corresponding Rule of I.T. Rules, 1962 29A Corresponding Rule of I.T. Rules, 2026 72 Purpose : Form 38 is required to be filed along with the Return of I",
+ "provenance": {
+  "bytes": 450407,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-38-aeef73aa",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-38",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-38-aeef73aa-fffa9e7ecd46.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "fffa9e7ecd46e6b7bc63f7396c623216c1fa16cdcbc05f3de9085764491ba5cf",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "38 10H Certificate of foreign inward remittance click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-38"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 38 10H Certificate of foreign inward remittance click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,965 characters). Historical reference copy: not the law in force after its consolidation date."
+}

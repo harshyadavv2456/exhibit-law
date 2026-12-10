@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-12T20:10:56Z",
+  "previous_checkpoint_utc": "2026-11-12T19:10:00Z",
+  "timestamp_note": "The previous 19:10 checkpoint was 2026-11-12T19:10:00Z (2026-11-13 00:40 IST); its original report/addendum UTC date was one day too late. The existing path is retained for continuity.",
+  "main_sha_before_research_documentation": "eadc57ee2c71d78733b211a693d853aa7022cafa",
+  "main_tree_sha": "af554c38377c77efbb32f78eafac6637d170b563",
+  "blob_shas": {
+    "research/download-queue.json": {
+      "sha": "ece35fcf97e1fc85d2d0cea9a57ec2340080dc85",
+      "size": 4022961
+    },
+    "research/download-manifest.json": {
+      "sha": "a1b1f333f39c638b3a9ed61fb1ed36e64e292088",
+      "size": 5265965
+    },
+    "research/source-registry.json": {
+      "sha": "6f6de09419ed7735ab53edbf018a416b391e7c84",
+      "size": 3524862
+    },
+    "research/COVERAGE.md": {
+      "sha": "e86149d85b8e8c6081a2c41a95eb70ea7ead0da8",
+      "size": 601233
+    },
+    "research/backfill-plan.md": {
+      "sha": "cfd88ba57e395d44cfb53a9eddf45738743f7300",
+      "size": 160909
+    },
+    "research/LATEST.md": {
+      "sha": "59ba1f2ea8c14be1b1a871899e2f6c911e38fbf7",
+      "size": 50641
+    },
+    ".github/workflows/ingest-official-pdfs.yml": {
+      "sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+      "size": 19260
+    },
+    "scripts/ingest_official_pdfs.py": {
+      "sha": "0bea4f6a245ffe4257df69cff4cd38361c2d3a5d",
+      "size": 69742
+    }
+  },
+  "live_tree": {
+    "entries": 4348,
+    "pdf_paths": 2718,
+    "lfs_pointer_text_candidates": 2451,
+    "pointer_git_bytes": 321223,
+    "ordinary_git_pdf_paths": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "truncated": false
+  },
+  "read_limitations": {
+    "queue_and_manifest": "Live blob SHAs and sizes were fetched, but the connector returned empty content for these multi-megabyte JSON files. Counts are carried forward from the latest full inventory; the main diff confirms timestamp/summary-only changes, not a fresh JSON reparse.",
+    "source_registry": "Current blob SHA/size fetched; full 3.5 MB content not returned by the connector. New source observations are recorded in this addendum rather than rewriting the registry.",
+    "runner_probes": "No runner-side source connectivity test occurred because the latest Actions job exposed zero steps. Web retrieval status is not runner reachability."
+  },
+  "queue": {
+    "records": 908,
+    "unique_ids": 908,
+    "duplicate_ids": 0,
+    "direct_pdf_url_count": 358,
+    "candidate_or_alternate_pdf_url_count": 58,
+    "candidate_only_pdf_url_count": 53,
+    "without_any_pdf_url_count": 497,
+    "latest_summary_time_utc": "2026-11-12T19:16:56Z",
+    "latest_summary_queued_entries": 908,
+    "latest_summary_attempted_entries": 0,
+    "latest_summary_remaining_entries": 908
+  },
+  "manifest": {
+    "records": 2708,
+    "unique_document_ids": 2706,
+    "duplicate_document_ids": 2,
+    "downloaded_status": 2707,
+    "pending_identity_verification": 1,
+    "pdf_paths": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_path_declared_bytes": 1811249274,
+    "latest_summary_time_utc": "2026-11-12T19:16:56Z",
+    "note": "Counts carried forward from the latest full inventory; the current main diff shows only timestamp/summary metadata changes. Declared bytes are not a fresh payload rehash."
+  },
+  "lfs_crosswalk": {
+    "last_full_crosswalk_utc": "2026-11-12T17:36:00Z",
+    "manifest_matched_pointer_count": 2430,
+    "declared_payload_bytes": 1553106091,
+    "unmanifested_pointer_paths": 21,
+    "note": "Historical crosswalk carried forward; no fresh full LFS payload audit in this pass."
+  },
+  "protected_pointer_checks": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "pointer_path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf",
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size": 421278,
+      "requeued": false,
+      "note": "Pointer text checked live; OID/size match previously verified manifest record. Payload not freshly re-downloaded."
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "pointer_path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf",
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size": 929515,
+      "requeued": false,
+      "note": "Pointer text checked live; OID/size match previously verified manifest record. Payload not freshly re-downloaded."
+    }
+  ],
+  "source_checks": [
+    {
+      "host": "dgtr.gov.in",
+      "status": "official homepage opened",
+      "observation": "Homepage date widget shows 13-Nov-2026; latest dated What's New rows are four 12-Nov procedural items already represented in queue.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "status": "official Latest News page opened",
+      "observation": "Latest dated statutory items remain Notification 141/2026 (4-Nov instrument; 6-Nov portal listing) and Notification 139/2026 (30-Oct instrument; 3-Nov listing); 7th Amendment remains a proposal.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "status": "official search result responded; direct open timed out",
+      "observation": "Latest visible GST rate notification set dated 28-Oct-2026.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "www.gstcouncil.gov.in",
+      "status": "official homepage and linked 57th meeting PDF opened",
+      "observation": "Latest featured recommendations/FAQ; press release posted 8-Oct-2026; recommendations nonbinding pending operative instruments.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "gstat.gov.in",
+      "status": "official search result responded; direct detail opens timed out",
+      "observation": "BharatKosh circular and bench-reconstitution listing dated 12-Nov; both already known; no direct PDF/time resolved.",
+      "runner_reachability": "not tested; prior strict-TLS handshake failures remain historical"
+    },
+    {
+      "host": "itat.gov.in",
+      "status": "official homepage and notice-board search results opened",
+      "observation": "Latest visible uploads are 11-Nov pronouncement lists, cause lists and administrative notices; no new signed substantive order body.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "cestat.gov.in",
+      "status": "official homepage opened",
+      "observation": "Final Order (Search) remains CAPTCHA-gated; no bypass attempted.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "sci.gov.in",
+      "status": "direct judgment route unavailable in web reader",
+      "observation": "No new official tax judgment body identified.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "hcservices.ecourts.gov.in",
+      "status": "official order-search pages opened",
+      "observation": "Court-order search requires CAPTCHA; no bypass attempted.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "egazette.gov.in",
+      "status": "direct open timed out",
+      "observation": "Historical GitHub Actions certificate-verification failure remains; no TLS bypass and no runner retest.",
+      "runner_reachability": "not tested"
+    },
+    {
+      "host": "indiacode.gov.in",
+      "status": "official catalogue page opened; detail page timed out",
+      "observation": "Act-number catalogue lists Income-tax Act, 1961 as Act 43 of 1961, enacted 13-Sep-1961; no as-enacted PDF resolved.",
+      "runner_reachability": "not tested"
+    }
+  ],
+  "historical_backfill": {
+    "lead": "India Code official Act-number catalogue identifies Income-tax Act, 1961 as Act 43 of 1961, enactment date 13-Sep-1961.",
+    "blocker": "Exact official Act detail page timed out; no original/as-enacted binary PDF or final URL verified.",
+    "queued": false,
+    "archived": false
+  },
+  "actions": {
+    "run_number": 936,
+    "run_id": 43281359279,
+    "event": "workflow_dispatch",
+    "attempt": 2,
+    "run_started_at_utc": "2026-11-12T20:07:22Z",
+    "updated_at_utc": "2026-11-12T20:07:28Z",
+    "conclusion": "failure",
+    "job_id": 131458238040,
+    "visible_steps": 0,
+    "logs": "HTTP 404 BlobNotFound",
+    "collector_executed": false,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43281359279",
+    "latest_scheduled_run": {
+      "run_number": 935,
+      "run_id": 43221705551,
+      "latest_attempt": 5,
+      "updated_at_utc": "2026-11-12T19:09:37Z",
+      "conclusion": "failure before visible steps",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43221705551"
+    }
+  },
+  "archive_delta": {
+    "new_official_releases_verified": 0,
+    "new_queue_ids": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "collector_media_failures": 0
+  },
+  "workflow_schedule": "21 * * * * UTC; workflow_dispatch remains enabled; no disable/pause change.",
+  "coverage_status": "incomplete; no subject/year catalogue family declared complete",
+  "full_report": "research/reports/2026/11/12/20261112T2010Z-hourly-release-sweep-actions-936.md"
+}

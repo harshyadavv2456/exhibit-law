@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11391,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 37,
+  "pages_with_text": 37,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-advisoryno-08-of-2026-ce-declaration-change-addition-disposal-of-machines-2-37ed9e41fb74.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "ADVISORY NO. 08/2026 – Central Excise Amendment Declaration Filing Procedure Sub: Filing Procedure of Central Excise Amendment Declaration in Form CE DEC-01 for Central Excise Taxpayers –Regarding ***** Attention is invited to Chewing Tobacco, Jarda Scented Tobacco and Gutkha Packing Machines (Capacity Determination and Collection of Duty) Rules, 2025 (hereinafter referred as ‘The Rules’) issued v",
+ "provenance": {
+  "bytes": 4120956,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-advisoryno-08-of-2026-ce-declaration-change-addition-disposal-of-machines-249117fc",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/AdvisoryNo 08 of 2026_CE Declaration_Change _Addition_disposal of machines.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2026/cbic-advisoryno-08-of-2026-ce-declaration-change-addition-disposal-of-machines-2-37ed9e41fb74.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "37ed9e41fb748178c1680d6c8227624b7150be07d5e079c922a2ec5b5d06b4f8",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Please Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/AdvisoryNo 08 of 2026_CE Declaration_Change _Addition_disposal of machines.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Please Click here for Advisory.. Issued by Central Board of Indirect Taxes and Customs, Government of India. 37 of 37 page(s) carry searchable text (11,391 characters). Historical reference copy: not the law in force after its consolidation date."
+}

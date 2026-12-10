@@ -1,0 +1,108 @@
+{
+  "checked_at_utc": "2026-11-25T12:11:52Z",
+  "previous_checkpoint_utc": "2026-11-25T11:12:44Z",
+  "official_release_delta": {
+    "new_in_scope_publications_confirmed": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_bytes_added": 0,
+    "queue_ids_added": 0,
+    "manifest_records_added": 0
+  },
+  "source_observations": [
+    {
+      "host": "www.incometax.gov.in",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "status": "official page readable in web research",
+      "latest_visible_statutory_cards": [
+        {
+          "notification": "141/2026",
+          "date": "2026-11-04",
+          "posted": "2026-11-06"
+        },
+        {
+          "notification": "139/2026",
+          "date": "2026-10-30",
+          "posted": "2026-11-03"
+        }
+      ],
+      "note": "No later dated statutory card visible; not a runner-side check."
+    },
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/",
+      "status": "official Recent Uploads listing surfaced in web research",
+      "listing": "CG-DL-E-20112026-278085; CBIC Customs Wing section 7 bridge notification; publish date 2026-11-20",
+      "queue_document_id": "egazette-cg-dl-e-20112026-278085-customs-bridge-section-7-candidate",
+      "pdf_url": "https://egazette.gov.in/WriteReadData/2026/278085.pdf",
+      "pdf_identity": "not verified; direct PDF retrieval failed; keep pending"
+    },
+    {
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278098.pdf",
+      "status": "official PDF text extracted and identity matched in web research",
+      "instrument": "Notification No. 37/2026-Customs, S.O. 6337(E), dated 2026-11-20; Gazette CG-DL-E-20112026-278098",
+      "queue_document_id": "egazette-cg-dl-e-20112026-278098-cbic-notification-37-2026-customs-diamond-imprest",
+      "effective_date": "2026-11-20 (publication date)",
+      "media": "raw binary, final URL, bytes, SHA-256 and LFS payload not verified; not archived"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "url": "https://taxinformation.cbic.gov.in/view-pdf/1003360/ENG/Circulars",
+      "status": "official endpoint timed out in web reader",
+      "instrument_lead": "CBIC Circular No. 48/2026-Customs dated 2026-11-20 reported by secondary source linking to this exact CBIC endpoint",
+      "queue_document_id": "cbic-circular-48-2026-customs-dia-scheme",
+      "primary_identity": "unverified; keep pending"
+    },
+    {
+      "host": "github.com",
+      "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/45546210699",
+      "status": "latest scheduled workflow attempt 4 failed before runner assignment; runner_id 0 and no steps",
+      "runner_source_probes": "none"
+    }
+  ],
+  "queue": {
+    "count": 1038,
+    "unique": 1038,
+    "duplicates": 0,
+    "blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+    "last_updated_utc": "2026-11-23T11:39:52Z"
+  },
+  "manifest": {
+    "records": 2716,
+    "unique": 2714,
+    "duplicates": 2,
+    "downloaded_status": 2715,
+    "pending": 1,
+    "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "last_updated_utc": "2026-11-21T09:35:15Z",
+    "declared_downloaded_bytes": 1819847426,
+    "unique_document_declared_bytes": 1819348738,
+    "actual_lfs_bytes_added_this_run": 0
+  },
+  "actions": {
+    "run_number": 1016,
+    "run_id": 45546210699,
+    "attempt": 4,
+    "job_id": 139168958990,
+    "head_sha": "8c088e55002c8f131a58b2bb5a67b9aac6fb28ed",
+    "conclusion": "failure",
+    "runner_id": 0,
+    "steps": [],
+    "exact_platform_cause": "unavailable; authorized logs not returned"
+  },
+  "historical_backfill": {
+    "catalogue_families_reconciled": 0,
+    "highest_value_gaps": [
+      "original Income-tax Act 1961 and Rules 1962/S.O. 969(E) amendment chain",
+      "year-wise Finance Acts/Bills/memoranda, especially 2009–2014",
+      "Income-tax Act 2025 / Rules 2026 transition",
+      "post-2017 GST/CBIC and state GST instruments",
+      "treaty/protocol versions",
+      "substantive signed tax judgments",
+      "annual forms/schemas/validation rules",
+      "archive-wide LFS integrity and duplicate reconciliation"
+    ]
+  },
+  "report_path": "research/reports/2026/11/25/20261125T1211Z-live-first-official-release-check.md",
+  "tls_verification_disabled": false
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 18926,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular41-2016-f859ddc0-321d2b6d0827.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.41 of 2016 F.no. 500/43/2012-FT&TR Government of lndia Ministry of Finance Department of Revenue Central Board of Direct Taxes (FT&TR-Division) Clarifications on Indirect Transfer provisions under the lncome Tax Act. 1961 Under the indirect transfer provisions contained in section 9(1Xi) of the Income Tax Act, 1961 (.Act'), all income accruing or arising, whether directly or indirectly",
+ "provenance": {
+  "bytes": 1917882,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular41-2016-f859ddc0",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular41_2016.pdf/041a4f0b-524d-c2b4-e58c-f15845d8a9b2",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular41-2016-f859ddc0-321d2b6d0827.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "321d2b6d082780d489109ae7bad51357baab26c42fb45b38776f95e11e358dce",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular41_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular41_2016.pdf/041a4f0b-524d-c2b4-e58c-f15845d8a9b2"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular41_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 7 of 7 page(s) carry searchable text (18,926 characters). Historical reference copy: not the law in force after its consolidation date."
+}

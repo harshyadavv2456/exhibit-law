@@ -1,0 +1,9 @@
+{
+  "superseded": true,
+  "superseded_at_utc": "2026-11-08T03:31:00Z",
+  "reason": "The earlier 15/2020–66/2019 batch was incorrectly described as page 10. Current page 10 lists 49/2020–20/2020; page 11 lists 76/2019–48/2019.",
+  "corrected_by_report": "research/reports/2026/11/08/033100Z-corrected-naa-attribution-and-page10-backfill.md",
+  "corrected_by_addendum": "research/source-registry-addenda/2026-11-08-naa-detail-batches-correction.json",
+  "retained_for_audit": true,
+  "no_media_archived": true
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2019/cgst-circular-88-07-2019-52e7d4e16a5c.pdf",
+   "target_date": "2017-10-04",
+   "target_number": "8/8/2017",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 20659,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-02-01",
+  "kind": "Circular",
+  "note": "issued 2019-02-01",
+  "number": "88/07/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-88-07-2019-52e7d4e16a5c.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 88/07/2019-GST Page 1 of 8 F. No. CBEC-20/16/04/2018 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing *** New Delhi, Dated the 1st February, 2019 To, The Principal Chief Commissioners / The Principal Directors General / Chief Commissioners / Directors General (All) / Principal Commissioners / Commissioners ",
+ "provenance": {
+  "bytes": 485447,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-88-07-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-88.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-88-07-2019-52e7d4e16a5c.pdf",
+  "publication_date": "2019-02-01",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "52e7d4e16a5cd51de76f6c1723f18bb5d9606b21d1c8e404e48cdab020e420c5",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 88/07/2019-GST dated 2019-02-01 — Seeks to make amendments in the earlier issued circulars in wake of amendments in the CGST Act, 2017 (which shall come into force w.e.f. 01.02.2019).",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-88.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 88/07/2019-GST dated 2019-02-01 — Seeks to make amendments in the earlier issued circulars in wake of amendments in the CGST Act, 2017 (which shall come into force w.e.f. 01.02.2019).. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-02-01. 8 of 8 page(s) carry searchable text (20,659 characters). Registered as Circular 88/07/2019-GST dated 2019-02-01; status: issued_instrument. It amends 8/8/2017 of 2017-10-04. Historical reference copy: not the law in force after its consolidation date."
+}

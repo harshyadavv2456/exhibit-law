@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1942,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-india-kazakhstan-protocol-amend-double-taxation-avoidance-convention-6-1-20-0c8f-3899cb62f441.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 6th January, 2017. Press Release India and Kazakhstan sign Protocol to amend the Double Taxation Avoidance Convention (DTAC) India and Kazakhstan have signed today a Protocol to amend the existing Double Taxation Avoidance Convention (DTAC) between the two countries signed on 9th December, 1996 f",
+ "provenance": {
+  "bytes": 39247,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-india-kazakhstan-protocol-amend-double-taxation-avoidance-convention-6-1-20-0c8f9a60",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/India-Kazakhstan-Protocol-amend-Double-Taxation-Avoidance-Convention-6-1-2017.pdf/fa09e9f6-749c-5ac6-a174-f6862843ed66",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-india-kazakhstan-protocol-amend-double-taxation-avoidance-convention-6-1-20-0c8f-3899cb62f441.pdf",
+  "publication_date": "2017-01-06",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3899cb62f4410c3c36e7cb172cc3aad95e09a7f77418c78245cb4181373763fd",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "India-Kazakhstan-Protocol-amend-Double-Taxation-Avoidance-Convention-6-1-2017.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/India-Kazakhstan-Protocol-amend-Double-Taxation-Avoidance-Convention-6-1-2017.pdf/fa09e9f6-749c-5ac6-a174-f6862843ed66"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: India-Kazakhstan-Protocol-amend-Double-Taxation-Avoidance-Convention-6-1-2017.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2017-01-06. 1 of 1 page(s) carry searchable text (1,942 characters). Historical reference copy: not the law in force after its consolidation date."
+}

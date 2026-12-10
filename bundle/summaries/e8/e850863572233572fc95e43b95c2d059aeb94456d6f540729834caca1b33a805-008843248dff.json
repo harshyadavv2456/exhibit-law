@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1949,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2018/incometax-press-release-revised-double-taxation-avoidance-agreement-22-2-2018-e77acba9-e85086357223.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 22nd February, 2018. PRESS RELEASE Revised Double Taxation Avoidance Agreement (DTAA) between India and Kenya notified The Double Taxation Avoidance Agreement (DTAA) between India and Kenya was signed and notified in 1985. Subsequently, the DTAA was renegotiated and a revised DTAA was signed betw",
+ "provenance": {
+  "bytes": 30991,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-revised-double-taxation-avoidance-agreement-22-2-2018-e77acba9",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Revised-Double-Taxation-Avoidance-Agreement-22-2-2018.pdf/5d6c9e12-b852-3cb3-9030-98916df7397b",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2018/incometax-press-release-revised-double-taxation-avoidance-agreement-22-2-2018-e77acba9-e85086357223.pdf",
+  "publication_date": "2018-02-22",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e850863572233572fc95e43b95c2d059aeb94456d6f540729834caca1b33a805",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=dtaa)",
+  "title": "Press-Release-Revised-Double-Taxation-Avoidance-Agreement-22-2-2018.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Revised-Double-Taxation-Avoidance-Agreement-22-2-2018.pdf/5d6c9e12-b852-3cb3-9030-98916df7397b"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-Release-Revised-Double-Taxation-Avoidance-Agreement-22-2-2018.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2018-02-22. 1 of 1 page(s) carry searchable text (1,949 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5517,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-55-faqs-ee03edac-5bfb33eb2a48.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 55 – Frequently Asked Questions Form of application under section 159 of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 Form No. 34F Name of form as per I.T. Rules, 2026 Form No. 55 Corresponding section of I.T. Act, 1961 90/90A Corresponding section of I.T. Act, 2025 159 Corresponding Rule of I.T. Rules, 1962 44G Corresponding Rule of I.T. Rules, 2026 121 1. What is Form N",
+ "provenance": {
+  "bytes": 329111,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-55-faqs-ee03edac",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-55-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-55-faqs-ee03edac-5bfb33eb2a48.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "5bfb33eb2a48331fa93fb596f15611c002e3b6f8b63671cf568bbf55b25800c0",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "55 34F Form of application for an assessee, resident in India, seeking to invoke mutual agreement procedure provided for in agreements with other countries or specified territories click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-55-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 55 34F Form of application for an assessee, resident in India, seeking to invoke mutual agreement procedure provided for in agreements with other countries or specified territories click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (5,517 characters). Historical reference copy: not the law in force after its consolidation date."
+}

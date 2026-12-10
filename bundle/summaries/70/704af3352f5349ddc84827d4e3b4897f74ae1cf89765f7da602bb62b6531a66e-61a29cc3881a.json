@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 703,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-08-25",
+  "kind": "Notification",
+  "note": "issued 2020-08-25",
+  "number": "63/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-63-central-tax-english-2020-44e1a356-704af3352f53.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 63/2020 – Central Tax New Delhi, the 25th August, 2020 G.S.R. ….(E).— In exercise of the powers conferred by sub -section (2) of section 1 of the Finance (No. 2) Act, 2019 (23 of 2",
+ "provenance": {
+  "bytes": 201287,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-63-central-tax-english-2020-44e1a356",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-63-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-63-central-tax-english-2020-44e1a356-704af3352f53.pdf",
+  "publication_date": "2020-08-25",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "704af3352f5349ddc84827d4e3b4897f74ae1cf89765f7da602bb62b6531a66e",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "63/2020-Central Tax, dated. 25.08.2020 View (197 KB) View (318 KB) Seeks to notify the provisions of section 100 of the Finance (No. 2) Act, 2019 to amend section 50 of the CGST Act, 2017 w.e.f. 01.09.2020",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-63-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 63/2020-Central Tax, dated. 25.08.2020 View (197 KB) View (318 KB) Seeks to notify the provisions of section 100 of the Finance (No. 2) Act, 2019 to amend section 50 of the CGST Act, 2017 w.e.f. 01.09.2020. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-08-25. 1 of 1 page(s) carry searchable text (703 characters). Registered as Notification 63/2020-Central Tax dated 2020-08-25; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

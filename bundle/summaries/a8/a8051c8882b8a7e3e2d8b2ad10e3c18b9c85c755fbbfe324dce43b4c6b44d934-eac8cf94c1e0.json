@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 27726,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 14,
+  "pages_with_text": 14,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-notification-11-2017-central-tax-rate-a8051c8882b8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 11/2017-Central Tax (Rate) New Delhi, the 28th June, 2017 G.S.R......(E).- In exercise of the powers conferred by sub -section (1) of section 9 , sub- section (1) of section 11, sub-section (5) of section 15 and sub-section",
+ "provenance": {
+  "bytes": 408638,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-11-2017-central-tax-rate",
+  "document_type": "notification",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification-11-2017-central-tax-rate-a8051c8882b8.pdf",
+  "publication_date": "2017",
+  "publisher": "CBIC, Ministry of Finance",
+  "sha256": "a8051c8882b8a7e3e2d8b2ad10e3c18b9c85c755fbbfe324dce43b4c6b44d934",
+  "source_page_url": "https://cbic-gst.gov.in/",
+  "title": "Notification No. 11/2017-Central Tax (Rate), 28 June 2017 (rates of CGST on services)",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification No. 11/2017-Central Tax (Rate), 28 June 2017 (rates of CGST on services). Issued by CBIC, Ministry of Finance. Published 2017. 14 of 14 page(s) carry searchable text (27,726 characters)."
+}

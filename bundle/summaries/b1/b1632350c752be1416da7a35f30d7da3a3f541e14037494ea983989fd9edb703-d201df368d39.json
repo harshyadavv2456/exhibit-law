@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9759,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-dbr-aml-bc-no-3-b91fd25d-b1632350c752.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "REPORTING REQUIREMENT UNDER FOREIGN ACCOUNT TAX COMPLIANCE ACT (FATCA) AND COMMON REPORTING STANDARDS (CRS) CIRCULAR DBR.AML.BC.NO.36/14.01.001/2015-16, DATED 28-8-2015 As you are aware, India has signed the Inter -Governmental Agreement (IGA) with the USA on July 9, 2015, for Improving International Tax Compliance and implementing the Foreign Account Tax Compliance Act (FATCA). India has also sig",
+ "provenance": {
+  "bytes": 55119,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-dbr-aml-bc-no-3-b91fd25d",
+  "document_type": "circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-DBR-AML-BC-NO-3.pdf/cec17481-3576-43c0-8b56-948e2456e0fb",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-dbr-aml-bc-no-3-b91fd25d-b1632350c752.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b1632350c752be1416da7a35f30d7da3a3f541e14037494ea983989fd9edb703",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR-DBR-AML-BC-NO-3",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-DBR-AML-BC-NO-3.pdf/cec17481-3576-43c0-8b56-948e2456e0fb"
+ },
+ "schema": 1,
+ "summary": "Circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in): CIRCULAR-DBR-AML-BC-NO-3. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (9,759 characters). Historical reference copy: not the law in force after its consolidation date."
+}

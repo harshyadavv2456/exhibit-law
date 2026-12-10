@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1728,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-corrigendum-cpvc-anti-circumvention-ad-ac-006-2026-2026-09-17-c74f5797d65d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CORRIGENDUM SETU Case ID: AD/AC/006/2026 DGTR, Department of Commerce, Government of India Page 1 of 1 TO BE PUBLISHED IN THE GAZETTE OF INDIA, Extraordinary, Part I, Section 1 File No. 7/29/2026-DGTR Government of India Department of Commerce Ministry of Commerce & Industry Directorate General of Trade Remedies **** IV Floor, Jeevan Tara Building, Parliament Street, New Delhi Dated: 17th Septembe",
+ "provenance": {
+  "bytes": 208343,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-corrigendum-cpvc-anti-circumvention-ad-ac-006-2026-2026-09-17",
+  "document_type": "DGTR corrigendum to anti-circumvention initiation notification",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-09/CPVC_Corrigendum_English%20%281%29.pdf",
+  "path": "documents/official/official-law/2026/dgtr-corrigendum-cpvc-anti-circumvention-ad-ac-006-2026-2026-09-17-c74f5797d65d.pdf",
+  "publication_date": "2026-09-17",
+  "sha256": "c74f5797d65dd979a53619f7da7a193f202df21c48eac0312109359459d5ba1a",
+  "title": "Corrigendum to CPVC anti-circumvention initiation notification — provisional assessment recommendation",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-09/CPVC_Corrigendum_English%20%281%29.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR corrigendum to anti-circumvention initiation notification: Corrigendum to CPVC anti-circumvention initiation notification — provisional assessment recommendation. Published 2026-09-17. 1 of 1 page(s) carry searchable text (1,728 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 139430,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 77,
+  "pages_with_text": 77,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-17092025-266210-2e205f8a1635.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6168 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 17 जसतम्बर, 2025 सं. 10/2025-क े न्द्रीय कर (िर) सा.का.जन. 660(अ).–– क ेंरीय माल और सेिा कर अजधजनयम, 2017 (2017 का 12) की धा",
+ "provenance": {
+  "bytes": 1460162,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-17092025-266210",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/266210.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-17092025-266210-2e205f8a1635.pdf",
+  "publication_date": "17-Sep-2025",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "2e205f8a16358bda64609f54bb60376e23b83dd9c14a98ca9d283db19c5994d3",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification Number 10 of 2025 GST CT IT UT",
+  "url": "https://egazette.gov.in/WriteReadData/2025/266210.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Notification Number 10 of 2025 GST CT IT UT. Issued by Ministry of Finance / GST authorities, Government of India. Published 17-Sep-2025. 77 of 77 page(s) carry searchable text (139,430 characters). Historical reference copy: not the law in force after its consolidation date."
+}

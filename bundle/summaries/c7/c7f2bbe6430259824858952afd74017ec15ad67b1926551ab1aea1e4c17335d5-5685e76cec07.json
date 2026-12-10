@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5097,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-07-06",
+  "kind": "Circular",
+  "note": "issued 2022-07-06",
+  "number": "173/05/2022-GST",
+  "path": "documents/official/gst/circulars/2022/cgst-circular-173-05-2022-c7f2bbe64302.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 173/05/2022-GST Page 1 of 2 F.No. CBIC-20001/2/2022-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 6th July, 2022 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors General (A",
+ "provenance": {
+  "bytes": 241327,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-173-05-2022",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-173-05-2022-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2022/cgst-circular-173-05-2022-c7f2bbe64302.pdf",
+  "publication_date": "2022-07-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "c7f2bbe6430259824858952afd74017ec15ad67b1926551ab1aea1e4c17335d5",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 173/05/2022-GST dated 2022-07-06 — Clarification on issue of claiming refund under inverted duty structure where the supplier is supplying goods under some concessional notification.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-173-05-2022-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 173/05/2022-GST dated 2022-07-06 — Clarification on issue of claiming refund under inverted duty structure where the supplier is supplying goods under some concessional notification.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2022-07-06. 2 of 2 page(s) carry searchable text (5,097 characters). Registered as Circular 173/05/2022-GST dated 2022-07-06; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

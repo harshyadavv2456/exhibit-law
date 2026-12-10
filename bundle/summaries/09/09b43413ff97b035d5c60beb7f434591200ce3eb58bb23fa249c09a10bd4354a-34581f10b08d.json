@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4333,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-122-faqs-1e0c0f0d-09b43413ff97.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No 122 (Earlier Form Nos. 12B & 12BAA) Page 1 of 3 Form No. 122 – Frequently Asked Questions (FAQ) Form for furnishing details of income u/s 392(4)(a) of the Income-tax Act, 2025 Name of form s as per I.T. Rules, 1962 12B & 12BAA Name of form as per I.T. Rules, 2026 122 Corresponding section of I.T. Act, 1961 192 Corresponding section of I.T. Act, 2025 392(4)(a) Corresponding Rule of I.T. Rul",
+ "provenance": {
+  "bytes": 252650,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-122-faqs-1e0c0f0d",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-122-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-122-faqs-1e0c0f0d-09b43413ff97.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "09b43413ff97b035d5c60beb7f434591200ce3eb58bb23fa249c09a10bd4354a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "122 12B and 12BAA Form for furnishing details of income under section 392(4)(a) for the purposes of making deduction where income is chargeable under the head \"Salaries\" click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-122-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 122 12B and 12BAA Form for furnishing details of income under section 392(4)(a) for the purposes of making deduction where income is chargeable under the head \"Salaries\" click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,333 characters). Historical reference copy: not the law in force after its consolidation date."
+}

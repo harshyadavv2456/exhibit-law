@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2534,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-11-10",
+  "kind": "Notification",
+  "note": "issued 2020-11-10",
+  "number": "85/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-85-central-tax-english-2020-a0f5b6af-b334835ff773.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 85/2020 – Central Tax New Delhi, the 10th November, 2020 G.S.R………(E). — In exercise of the powers conferred by section 148 read with sub -section (7) of section 39 of the Central Go",
+ "provenance": {
+  "bytes": 384010,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-85-central-tax-english-2020-a0f5b6af",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-85-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-85-central-tax-english-2020-a0f5b6af-b334835ff773.pdf",
+  "publication_date": "2020-11-10",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b334835ff77369127c4e1644e5a8c0c5bd4631ce906c1707f16e9600f4f137f1",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "85/2020-Central Tax dated 10.11.2020 View (1256 KB) View (982 KB) Seeks to notify special procedure for making payment of 35% as tax liability in first two month",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-85-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 85/2020-Central Tax dated 10.11.2020 View (1256 KB) View (982 KB) Seeks to notify special procedure for making payment of 35% as tax liability in first two month. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-11-10. 1 of 1 page(s) carry searchable text (2,534 characters). Registered as Notification 85/2020-Central Tax dated 2020-11-10; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

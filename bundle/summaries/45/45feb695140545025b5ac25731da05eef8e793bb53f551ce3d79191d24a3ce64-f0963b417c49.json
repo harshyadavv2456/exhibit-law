@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2591,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-43-faqs-7f0cad27-45feb6951405.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 43 – Frequently Asked Questions Certificate of residence for the purposes of section 159 of the Act Name of form as per I.T. Rules, 1962 Form 10FB Name of form as per I.T. Rules, 2026 43 Corresponding section of I.T. Act, 1961 90 and 90A Corresponding section of I.T. Act, 2025 159(1) and (2) Corresponding Rule of I.T. Rules, 1962 21AB (4) Corresponding Rule of I.T. Rules, 2026 75(4) 1: What i",
+ "provenance": {
+  "bytes": 68557,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-43-faqs-7f0cad27",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-43-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-43-faqs-7f0cad27-45feb6951405.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "45feb695140545025b5ac25731da05eef8e793bb53f551ce3d79191d24a3ce64",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "43 10FB Certificate of residence for the purposes of section 159 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-43-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 43 10FB Certificate of residence for the purposes of section 159 click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,591 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11916,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faq-3rd-tfinal-6550e3d9eaf3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "S. No. Question Answer 1. What is the GST rate for rice bran? 1. Rice bran falls under HS code 2302. 2. Rice bran for use as aquatic feed including shrimp feed and prawn feed, poultry feed & cattle feed attracts Nil GST. 3. Rice bran for other uses attracts 5% GST. 2. What is the GST rate on “De - oiled rice bran” produced during extraction of vegetable oil from ‘Rice Bran’? 1. HS code 2306 includ",
+ "provenance": {
+  "bytes": 305707,
+  "collection_permission": "public_official_document",
+  "document_id": "faq-3rd-tfinal",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faq_3rd_tfinal.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faq-3rd-tfinal-6550e3d9eaf3.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "6550e3d9eaf3e28904838f7021be1d991d656ce3c26a966ce5117a0d4ca467e7",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST FAQs — GST Rate-III",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faq_3rd_tfinal.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST FAQs — GST Rate-III. Issued by GST Council Secretariat / CBIC. 6 of 6 page(s) carry searchable text (11,916 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 201828,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 84,
+  "pages_with_text": 84,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-1-2019-759b5e62-f6ba1f3f6ed5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF DIRECT TAXES DEDUCTION OF TAX AT SOURCE- INCOME-TAX DEDUCTION FROM SALARIES UNDER SECTION 192 OF THE INCOME-TAX ACT, 1961 DURING THE FINANCIAL YEAR 2018-19 CIRCULAR NO 01 /2019 NEW DELHI, the 1st January, 2019",
+ "provenance": {
+  "bytes": 1282907,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-1-2019-759b5e62",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_1_2019.pdf/32084fa9-506a-9f0f-b207-5a631e2190f3",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-1-2019-759b5e62-f6ba1f3f6ed5.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "f6ba1f3f6ed529ef22f5629cdaafc0ab6b9cf551f36e7585978e1416e4e5eb5b",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_1_2019.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_1_2019.pdf/32084fa9-506a-9f0f-b207-5a631e2190f3"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_1_2019.pdf. Issued by Income Tax Department / CBDT, Government of India. 84 of 84 page(s) carry searchable text (201,828 characters). Historical reference copy: not the law in force after its consolidation date."
+}

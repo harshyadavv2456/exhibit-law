@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8941,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-21072026-274687-623fef78ed66.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5539 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 21 िुलाई, 2026 का.आ. 3983(अ).— िबदक, आयकर अजधजनयम, 1961 (1961 का 43) की धारा 10 (46) में क ",
+ "provenance": {
+  "bytes": 623870,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-21072026-274687",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274687.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-21072026-274687-623fef78ed66.pdf",
+  "publication_date": "21-Jul-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "623fef78ed66b7f142cda0014dcf0516f6f932130642b73370bf67a20982e741",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification of District Legal Service Authority, Jind",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274687.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification of District Legal Service Authority, Jind. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 21-Jul-2026. 4 of 4 page(s) carry searchable text (8,941 characters). Historical reference copy: not the law in force after its consolidation date."
+}

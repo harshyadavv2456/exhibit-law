@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2891,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-265449-modification-of-form-no-7-relating-to-rule-15-of-the-income--fa570dd93c7b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5482 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 14 अगस्ट्त, 2025 सा.का.जन. 553(अ).— क ें द्रीय प्रत्यक्ष कर बोडड, आय-कर अजधजनयम, 1961 (1961 क",
+ "provenance": {
+  "bytes": 559815,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-14082025-265449",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/265449.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-14082025-265449, issued 14-Aug-2025. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2025/egazette-265449-modification-of-form-no-7-relating-to-rule-15-of-the-income--fa570dd93c7b.pdf",
+  "publication_date": "14-Aug-2025",
+  "publisher": "Central Board of Direct Taxes, Government of India (Gazette of India)",
+  "sha256": "fa570dd93c7bad15e18becfd8ed44c3236ff6536e3cc624df41c21e7e6b729ed",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Modification of Form No.7 relating to Rule 15 of the Income tax Rules, 1962 in consequence of amended Chapter XIV B of the Income tax Act, 1961",
+  "url": "https://egazette.gov.in/WriteReadData/2025/265449.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Modification of Form No.7 relating to Rule 15 of the Income tax Rules, 1962 in consequence of amended Chapter XIV B of the Income tax Act, 1961. Issued by Central Board of Direct Taxes, Government of India (Gazette of India). Published 14-Aug-2025. 2 of 2 page(s) carry searchable text (2,891 characters). Historical reference copy: not the law in force after its consolidation date."
+}

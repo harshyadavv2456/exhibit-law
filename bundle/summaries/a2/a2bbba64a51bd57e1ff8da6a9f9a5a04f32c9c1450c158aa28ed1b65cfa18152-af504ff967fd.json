@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 793,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना संख्या 21/2022-क ें द्रीय कर नई ददल्ली,तारीख 21 अक्टूबर,2022 सा.का.वन.......(अ).- क े न्द्द्रीय माल और सेिा कर अवधवनयम, 2017 (2017 का 12) की धारा 39 की उपधारा (6)क े द्वारा प्रद्त्त्त शवियों का प्रयोग करते हुए, आयुि, पररषद की वसफ़ाररशों पर",
+ "provenance": {
+  "bytes": 235554,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-a2bbba64a51bd57e",
+  "document_type": "notification",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-21-2022-Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/546d5c507aca/a2bbba64a51bd57e_21_2022-_-_2022_-3.pdf",
+  "sha256": "a2bbba64a51bd57e1ff8da6a9f9a5a04f32c9c1450c158aa28ed1b65cfa18152",
+  "title": "21/2022-केन्द्रीय कर- माह सितम्बर 2022 की प्ररूप जीएसटीआर-3ख में विवरणी प्रस्तुत करने की नितय तारीख का विस्तार करने के लिए।",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-21-2022-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: 21/2022-केन्द्रीय कर- माह सितम्बर 2022 की प्ररूप जीएसटीआर-3ख में विवरणी प्रस्तुत करने की नितय तारीख का विस्तार करने के लिए।. 1 of 1 page(s) carry searchable text (793 characters)."
+}

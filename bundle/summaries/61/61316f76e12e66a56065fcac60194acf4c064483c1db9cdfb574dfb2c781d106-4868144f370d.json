@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4923,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 166/22/2021-GST F.No. CBIC-20021/4/2021-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 17th Nov, 2021 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors General (All) Madam",
+ "provenance": {
+  "bytes": 120267,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-61316f76e12e66a5",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-166-22-2021-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/2296b020dfe0/61316f76e12e66a5_Circular-166-22-2021-GST.pdf",
+  "sha256": "61316f76e12e66a56065fcac60194acf4c064483c1db9cdfb574dfb2c781d106",
+  "title": "Circular-166-22-2021-GST",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-166-22-2021-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-166-22-2021-GST. 3 of 3 page(s) carry searchable text (4,923 characters)."
+}

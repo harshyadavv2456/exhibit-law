@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7487,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-89-0fec1145-09d029980921.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 89 – Furnishing Information under the Income-tax Act, 2025 Purpose: Form 89 is a statutory form used to furnish information by the Income-tax Department in response to an application made by an authorised public authority under Section 258(2)(a) of the Income-tax Act, 2025, in respect of a specific assessee and a specific tax year. 1. Section 258(2)(a) empowers specified public servants or au",
+ "provenance": {
+  "bytes": 363996,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-89-0fec1145",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-89",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-89-0fec1145-09d029980921.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "09d029980921a782703412f4a953f1fdf9a8f49ad2a3c32894a055bc8afb5049",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "89 47 Form for furnishing information under section 258(2) of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-89"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 89 47 Form for furnishing information under section 258(2) of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (7,487 characters). Historical reference copy: not the law in force after its consolidation date."
+}

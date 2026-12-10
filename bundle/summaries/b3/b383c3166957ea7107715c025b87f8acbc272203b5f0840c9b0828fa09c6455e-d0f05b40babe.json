@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 668,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/cbic-order1-gst-af2cee3c-b383c3166957.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 345/114/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing *** New Delhi, the 21st July, 2017 Order No. 01/2017-GST Subject: Extension of time limit for filing intimation for composition levy under sub- rule (1) of rule 3 of the CGST Rules, 2017 In exercise of the powers conferred by section 168 of the Central Goods and",
+ "provenance": {
+  "bytes": 5770,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-order1-gst-af2cee3c",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/order1-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-order1-gst-af2cee3c-b383c3166957.pdf",
+  "publication_date": "2017-07-21",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b383c3166957ea7107715c025b87f8acbc272203b5f0840c9b0828fa09c6455e",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "Order-01/2017 View (6 KB) 21-07-2017 Extension of date for filing option for composition scheme",
+  "url": "https://cbic-gst.gov.in/pdf/order1-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Order-01/2017 View (6 KB) 21-07-2017 Extension of date for filing option for composition scheme. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-07-21. 1 of 1 page(s) carry searchable text (668 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2449,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-hnnotification-22-2015-7fed9dd6-de0306bcfaef.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "आयकर अधिधियम, 1961 की िारा 43बी(b) के अिुसार कममचाररयों के कल्याण हेतु धिधियों में धियोक्ता के अंशदाि की अिुमधत पररपत्र संख्या 22/2015 [एफ.सं.279/धिधिि/140/2015-आईटीजे], धदिांक 17-12-2015 अधिधियम की िारा 43ख के अिुसार कु छ कटौधियााँ क े वल भुगिाि के आिार पर ही स्वीकायय हैं। बोर्य िे पाया है धक कु छ क्षेत्रीय अधिकारी, अधिधियम की िारा 43ख के प्राविािों का हवाला देकर, भधवष्य धिधि, सेवाधिवृधि धिधि, ग्",
+ "provenance": {
+  "bytes": 116409,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-hnnotification-22-2015-7fed9dd6",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnNotification-22-2015.pdf/942ce8ed-37b9-ff25-3569-53ce65f25a42",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-hnnotification-22-2015-7fed9dd6-de0306bcfaef.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "de0306bcfaefbb4e427fb0d2a9b5f62f3772791a1602094677910d24900da4b0",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "HnNotification-22-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507198/HnNotification-22-2015.pdf/942ce8ed-37b9-ff25-3569-53ce65f25a42"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: HnNotification-22-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 1 of 1 page(s) carry searchable text (2,449 characters). Historical reference copy: not the law in force after its consolidation date."
+}

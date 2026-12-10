@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3369,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-united-states-and-india-sign-agreement-to-share-tax-information-09-07-2015-95bbf-998c38d710bc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes PRESS RELEASE New Delhi, 9th July, 2015 Sub: United States and India Sien Agreement to Share Tax Information U.S. Ambassador to India Mr. Richard Verma and Indian Revenue Secretary Mr. Shaktikanta Das signed an Inter Governmental Agreement (IGA) to implement the Foreign Account Tax Compliance Act (FATCA) to",
+ "provenance": {
+  "bytes": 728687,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-united-states-and-india-sign-agreement-to-share-tax-information-09-07-2015-95bbfa2e",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/United-States-and-India-Sign-Agreement-to-Share-Tax-Information-09-07-2015.pdf/39c58710-3947-33e2-2793-9a58174f766e",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-united-states-and-india-sign-agreement-to-share-tax-information-09-07-2015-95bbf-998c38d710bc.pdf",
+  "publication_date": "2015-07-09",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "998c38d710bcb9e54fb3fa80dcd8f81a5e1a306d34cf492d37bd37a5d709bfc0",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "United-States-and-India-Sign-Agreement-to-Share-Tax-Information-09-07-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/United-States-and-India-Sign-Agreement-to-Share-Tax-Information-09-07-2015.pdf/39c58710-3947-33e2-2793-9a58174f766e"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: United-States-and-India-Sign-Agreement-to-Share-Tax-Information-09-07-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015-07-09. 1 of 1 page(s) carry searchable text (3,369 characters). Historical reference copy: not the law in force after its consolidation date."
+}

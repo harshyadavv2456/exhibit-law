@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "project": "NeuroTrom Reference Library",
+  "run_id": "2026-10-10T09:10Z",
+  "started_at_utc": "2026-10-10T09:10:19Z",
+  "archive_snapshot": {
+    "verified_downloaded_pdf_count": 22,
+    "total_bytes": 42554475,
+    "total_mib": 40.58,
+    "manifest_updated_at_utc": "2026-10-10T08:12:47Z",
+    "last_successful_ingestion_utc": "2026-10-10T08:12:47Z",
+    "new_files_this_research_pass": 0,
+    "download_attempts_this_pass": 0,
+    "failures_this_pass": 0,
+    "manifest_path": "research/download-manifest.json"
+  },
+  "findings": [
+    {
+      "id": "itat-practice-note-efiling-2026-09-30",
+      "kind": "official_procedural_guidance_metadata_only",
+      "publisher": "Income Tax Appellate Tribunal",
+      "publication_date": "2026-09-30",
+      "upload_date": "2026-10-07",
+      "source_page_url": "https://itat.gov.in/page/whatsnew",
+      "related_help_url": "https://itat.gov.in/efiling/help",
+      "status": "discovered_metadata_only_direct_pdf_unverified",
+      "path": null,
+      "bytes": null,
+      "sha256": null,
+      "confidence": "high for official listing title/upload date; low for operative scope/effective date",
+      "legal_status_note": "Secondary reporting claims mandatory e-filing from 2026-10-01, but the Practice Note PDF could not be retrieved."
+    },
+    {
+      "id": "supreme-court-mepco-industries-ca-8694-2012-upload-2026-10-07",
+      "kind": "tax_decision_metadata_candidate",
+      "publisher": "Supreme Court of India",
+      "case_name": "M/s Mepco Industries Ltd. v. Commissioner of Income Tax, Company Circle",
+      "case_number": "C.A. No. 8694/2012",
+      "diary_number": "35422/2012",
+      "upload_timestamp": "2026-10-07T17:16:04+05:30",
+      "source_page_url": "https://www.sci.gov.in/",
+      "judgment_date": null,
+      "status": "official_listing_found_decision_text_not_retrieved",
+      "path": null,
+      "bytes": null,
+      "sha256": null,
+      "confidence": "high for homepage listing; low for decision date/holding",
+      "legal_status_note": "Do not infer date, issue or ratio from the listing alone."
+    },
+    {
+      "id": "income-tax-act-1961-finance-act-2025",
+      "kind": "deferred_primary_source",
+      "publisher": "Income Tax Department / CBDT",
+      "pdf_url": "https://incometaxindia.gov.in/Documents/income-tax-act-1961-as-amended-by-finance-act-2025.pdf",
+      "status": "deferred_http_404",
+      "direct_open_result": "HTTP 404",
+      "search_index_conflict": "Search result exposed indexed text but direct open returned 404 again.",
+      "path": null,
+      "bytes": null,
+      "sha256": null,
+      "action": "Retain defer flag until an alternative direct official PDF URL is verified."
+    },
+    {
+      "id": "gstcouncil-57th-meeting-implementation-tracking",
+      "kind": "implementation_watch",
+      "publisher": "GST Council / CBIC",
+      "publication_date": "2026-10-08",
+      "source_page_url": "https://www.gstcouncil.gov.in/what-s-new",
+      "status": "no_new_implementing_instrument_verified_in_this_pass",
+      "confidence": "high for official recommendations/FAQ listing; not a claim that no instruments exist",
+      "legal_status_note": "Both PDFs already archived; stale/index-limited CBIC search results prevent establishing current completeness."
+    }
+  ],
+  "archived_documents_this_pass": [],
+  "last_prior_archive_addition": {
+    "document_id": "tola-amendment-bill-2026-faq",
+    "path": "documents/official/income-tax/2026/tola-amendment-bill-2026-faq-efd38e54f2d0.pdf",
+    "bytes": 163827,
+    "sha256": "efd38e54f2d026662ca4ba9322e0fcd7e0f4f2459e43a9829370f5cef4c8c253",
+    "downloaded_at_utc": "2026-10-10T08:12:47Z",
+    "status": "downloaded"
+  },
+  "failures_and_deferred": [
+    {
+      "document_id": "income-tax-act-1961-finance-act-2025",
+      "status": "http_error_404",
+      "deferred": true
+    },
+    {
+      "document_id": "union-of-india-v-mohit-minerals-2022-05-19",
+      "status": "prior_network_error_superseded_by_archived_alternate",
+      "deferred": false
+    }
+  ],
+  "source_areas_not_fully_searchable": [
+    {
+      "area": "ITAT Practice Note",
+      "limitation": "Official listing/help pages timed out on direct retrieval; direct PDF URL not identified."
+    },
+    {
+      "area": "Supreme Court Mepco Industries decision",
+      "limitation": "Official homepage listing accessible; decision text and judgment/order date not retrieved."
+    },
+    {
+      "area": "CBIC notifications/circulars",
+      "limitation": "Search results surfaced stale/index-limited pages; current completeness cannot be established."
+    },
+    {
+      "area": "e-Gazette/India Code",
+      "limitation": "No new relevant direct official PDF verified in this pass."
+    },
+    {
+      "area": "High Courts, ITAT, CESTAT/GSTAT",
+      "limitation": "No new substantive tax decision with verified primary text identified."
+    }
+  ],
+  "repository_reconciliation": {
+    "manifest_unchanged": true,
+    "registry_blob_prepared": true,
+    "coverage_updated": true,
+    "seed_sources_updated": true,
+    "latest_pointer_updated": true,
+    "queue_cleanup": true
+  },
+  "next_actions": [
+    "Retrieve and verify ITAT e-filing Practice Note and related physical-submission instruction.",
+    "Retrieve Supreme Court Mepco Industries decision text and record only verified holding/provisions.",
+    "Find replacement official direct PDF for Income-tax Act 1961 as amended by Finance Act 2025.",
+    "Trace GST Council 57th meeting recommendations to implementing instruments and effective dates.",
+    "Improve current CBIC index coverage and expand verified High Court/ITAT/CESTAT/GSTAT case law."
+  ],
+  "coverage_statement": "Growing corpus only; not exhaustive."
+}

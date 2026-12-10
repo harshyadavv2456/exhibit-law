@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 952,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2020/dgtr-gypsum-20extension-20letter-20-281-29-d86523fc-c21586a876ba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "No. 6/45/2020-DGTR Government of India Ministry of Commerce & Industry Department Of Commerce Directorate General of Trade Remedies Jeevan Tara Building, 4th Floor, [ADDRESS-1] Dated: 03rd December, 2020 Case No. AD (OI)-38/2020 To, All Interested Parties, Subject: Extension of time for filing questionnaire response in Anti-Dumping investigation concerning imports of Calcined Gypsum Powder origina",
+ "provenance": {
+  "bytes": 28548,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-gypsum-20extension-20letter-20-281-29-d86523fc",
+  "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2024-08/GYPSUM%20EXTension%20letter%20%281%29.pdf",
+  "path": "documents/official/official-law/2020/dgtr-gypsum-20extension-20letter-20-281-29-d86523fc-c21586a876ba.pdf",
+  "publication_date": "2020-12-03",
+  "sha256": "c21586a876ba8daba85a146aa65b0b094fc7817869e51a71af51027c0d29f1c2",
+  "title": "3 Second extension of time Download (27.88 KB) 03/12/2020 03/11/2020 3 Second extension of time Anti-dumping investigation concerning imports of Calcined Gypsum Powder originating in or exported from Iran, Oman, Saudi Arabia and UAE | Directorate General of Trade Remedies, MOCI, GOI Download (27.88 KB) GYPSUM%20EXTension%20letter%20%281%29.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2024-08/GYPSUM%20EXTension%20letter%20%281%29.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR procedural extension notice (not a duty-imposition notification): 3 Second extension of time Download (27.88 KB) 03/12/2020 03/11/2020 3 Second extension of time Anti-dumping investigation concerning imports of Calcined Gypsum Powder originating in or exported from Iran, Oman, Saudi Arabia and UAE | Directorate General of Trade Remedies, MOCI, GOI Download (27.88 KB) GYPSUM%20EXTension%20letter%20%281%29.pdf. Published 2020-12-03. 1 of 1 page(s) carry searchable text (952 characters)."
+}

@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-12T12:04:51Z",
+  "main_sha_at_start": "4ba21f8bcddf16d1db2e806102981ba41915cdc2",
+  "tree_sha_at_start": "5567fdc7ce38929566eab0dfa67d15d0f278b367",
+  "blob_shas_at_start": {
+    "research/download-queue.json": "87c0a2f54df97cee25db52b975dab80f7847fc4c",
+    "research/download-manifest.json": "3132fee5e4ea8504dcbe4aca9d32691913f13c26",
+    "research/source-registry.json": "6f6de09419ed7735ab53edbf018a416b391e7c84",
+    "research/COVERAGE.md": "9911b8cabb79fc338ddbb1983bdf21fc548b45de",
+    "research/backfill-plan.md": "b47093ee5b3495c7c4776c0090839a71fdff0c09",
+    "research/LATEST.md": "7ca797c1ac8364a2f02ddd141cac610547dad0c5",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "scripts/ingest_official_pdfs.py": "0bea4f6a245ffe4257df69cff4cd38361c2d3a5d"
+  },
+  "discovery_window_utc": {
+    "from": "2026-11-12T11:16:11Z",
+    "to": "2026-11-12T12:04:51Z"
+  },
+  "new_binding_tax_publications_verified": 0,
+  "new_queue_candidates": 0,
+  "historical_backfill_leads": [
+    {
+      "document_id": "itat-delhi-garima-showbiz-ita-4813-del-2025-co-169-del-2025-2026-11-11",
+      "court": "Income Tax Appellate Tribunal, Delhi Benches",
+      "case_numbers": [
+        "ITA 4813/DEL/2025",
+        "CO 169/DEL/2025"
+      ],
+      "party": "Garima Showbiz Private Limited",
+      "decision_date": "2026-11-11",
+      "subject": "Direct tax; reassessment under sections 147/148A and Explanation 3",
+      "discovery_source": "third-party Indian Kanoon search result; discovery only",
+      "discovery_url": "https://indiankanoon.org/doc/3050732/",
+      "official_catalogue_urls": [
+        "https://itat.gov.in/page/whatsnew",
+        "https://itat.gov.in/judicial/notice_board"
+      ],
+      "official_source_status": "unresolved",
+      "direct_official_pdf_url": null,
+      "official_order_body_verified": false,
+      "pdf_binary_verified": false,
+      "first_page_identity_verified": false,
+      "queued": false,
+      "archived": false,
+      "blocker": "Official ITAT pages surfaced 11-Nov pronouncement/cause lists but no signed order body or direct PDF; page opens timed out/returned 502. Third-party copy not used for archival."
+    },
+    {
+      "document_id": "cestat-chennai-lux-industries-excise-appeal-42394-2018-final-order-41177-2026",
+      "court": "Customs, Excise and Service Tax Appellate Tribunal, Chennai",
+      "case_numbers": [
+        "Excise Appeal 42394 of 2018",
+        "Final Order 41177/2026"
+      ],
+      "party": "Commissioner of Central Goods & Service Tax v. Lux Industries Limited",
+      "decision_date": "2026-11-11",
+      "subject": "Service Tax/CENVAT credit on broadcasting services",
+      "discovery_source": "third-party Indian Kanoon search result; discovery only",
+      "discovery_url": "https://indiankanoon.org/doc/39744471/",
+      "official_catalogue_urls": [
+        "https://cestat.gov.in/final-order-status",
+        "https://cestat.gov.in/final-order-status-all"
+      ],
+      "official_source_status": "search page accessible; result retrieval CAPTCHA-gated",
+      "direct_official_pdf_url": null,
+      "official_order_body_verified": false,
+      "pdf_binary_verified": false,
+      "first_page_identity_verified": false,
+      "queued": false,
+      "archived": false,
+      "blocker": "Official CESTAT final-order search requires CAPTCHA; no exact official PDF URL resolved. CAPTCHA not bypassed; third-party copy not used for archival."
+    }
+  ],
+  "official_release_screening": {
+    "income_tax": {
+      "latest_visible_date": "2026-11-06",
+      "latest_item": "Notification 141/2026 dated 2026-11-04; effective 2026-04-01",
+      "new_since_previous_check": false
+    },
+    "cbic": {
+      "latest_visible_date": "2026-10-28",
+      "latest_item": "10/2026-Central Tax (Rate) and corresponding rate notifications",
+      "browser_open": "timeout",
+      "new_since_previous_check": false
+    },
+    "gst_council": {
+      "latest_visible_date": "2026-10-08",
+      "latest_item": "57th Meeting recommendations; nonbinding pending implementation",
+      "new_since_previous_check": false
+    },
+    "egazette": {
+      "visible_2026_11_12_rows": [
+        "Railways",
+        "Ministry of Road Transport and Highways"
+      ],
+      "ministry_of_finance_2026_11_10_listing": "CG-DL-E-10112026-277819; direct official detail/PDF not retrieved; legal subject not classified",
+      "new_tax_instrument_verified": false
+    },
+    "supreme_court": {
+      "latest_visible_judgment_date": "2026-11-06",
+      "new_tax_judgment_identified": false
+    },
+    "itat": {
+      "latest_visible_upload_date": "2026-11-11",
+      "latest_official_items": "pronouncement/cause lists and administrative notices",
+      "new_official_order_body_verified": false
+    },
+    "dgtr": {
+      "new_candidates_since_previous_check": 0,
+      "prior_12_nov_procedural_records_remain_queued": 2,
+      "media_fetched": false
+    }
+  },
+  "queue_snapshot": {
+    "blob_sha": "87c0a2f54df97cee25db52b975dab80f7847fc4c",
+    "file_bytes": 4021141,
+    "records": 907,
+    "unique_ids": 907,
+    "duplicates": 0,
+    "direct_pdf_url_count": 357,
+    "candidate_or_alternate_url_count": 58,
+    "candidate_only_url_count": 53,
+    "no_url_count": 497,
+    "body_fetch_status": "connector rejected the 4.0 MB JSON body; counters carried from current live metadata and commit diff"
+  },
+  "manifest_snapshot": {
+    "blob_sha": "3132fee5e4ea8504dcbe4aca9d32691913f13c26",
+    "file_bytes": 5265970,
+    "records": 2708,
+    "downloaded_status": 2707,
+    "pending_identity_verification": 1,
+    "pdf_path_records": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_path_declared_bytes": 1811249274,
+    "latest_summary_at_utc": "2026-11-12T11:26:07Z",
+    "latest_summary": {
+      "queued_entries": 907,
+      "attempted_entries": 0,
+      "remaining_queue_entries": 907,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "permission_skips": 783
+    },
+    "body_fetch_status": "connector rejected the 5.3 MB JSON body; document counts carried from the latest unchanged-record checkpoint"
+  },
+  "media_delta": {
+    "pdf_paths_in_current_tree": 2718,
+    "lfs_pointer_text_pdfs": 2451,
+    "lfs_pointer_text_git_bytes": 321223,
+    "ordinary_git_pdf_blobs": 267,
+    "ordinary_git_pdf_bytes": 258143183,
+    "manifest_tracked_lfs_pointers": 2430,
+    "manifest_declared_lfs_payload_bytes": 1553106091,
+    "unmanifested_lfs_pointer_paths": 21,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "download_attempts": 0,
+    "download_failures_evidenced": 0
+  },
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "schedule_declared": "21 * * * * UTC",
+    "latest_run_number": 934,
+    "run_id": 43150991795,
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43150991795",
+    "attempt": 3,
+    "job_id": 131114392039,
+    "job_conclusion": "failure",
+    "visible_steps": 0,
+    "log_fetch": "404 BlobNotFound",
+    "collector_executed": false,
+    "runner_source_probes": false
+  },
+  "runner_source_failures_last_recorded_at_utc": "2026-11-12T11:25:39Z",
+  "runner_source_failures_last_recorded": [
+    {
+      "host": "cbic-gst.gov.in",
+      "blocker": "TLS handshake timeout"
+    },
+    {
+      "host": "courier.cbic.gov.in",
+      "blocker": "TLS handshake timeout"
+    },
+    {
+      "host": "gstat.gov.in",
+      "blocker": "SSLV3_ALERT_HANDSHAKE_FAILURE"
+    },
+    {
+      "host": "egazette.gov.in",
+      "blocker": "prior strict TLS certificate verification failure"
+    }
+  ],
+  "protected_notifications": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "actual_byte_count": 421278,
+      "sha256_lfs_oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "requeued": false,
+      "payload_rematerialized": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "actual_byte_count": 929515,
+      "sha256_lfs_oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "requeued": false,
+      "payload_rematerialized": false
+    }
+  ],
+  "historical_gaps": [
+    "Original/as-enacted Income-tax Act 1961 and amendment/commencement history",
+    "Original Income-tax Act 2025 Gazette text and commencement history",
+    "Finance Acts/Bills/memoranda by year, especially 2009-2014 and complete Finance Act 2010",
+    "Income-tax Rules 1962 and 2026 plus all amendments/corrigenda",
+    "Post-2017 GST statutes and CBIC notification/circular/instruction/order corpus",
+    "Indian-notified DTAAs, TIEAs, MoUs and protocols",
+    "Substantive SC/HC/ITAT/CESTAT/GSTAT judgment/order bodies",
+    "Annual forms, instructions, schemas and validation rules",
+    "21 unmanifested LFS pointer paths and 278 search-index gaps"
+  ],
+  "notes": [
+    "No new official tax-law candidate was added because the two tribunal-order leads lack a resolved official PDF URL/order body.",
+    "Third-party Indian Kanoon results were used only for discovery and are kept separate from the official archive.",
+    "No CAPTCHA or TLS restriction was bypassed.",
+    "Queue and manifest document records were not modified."
+  ]
+}

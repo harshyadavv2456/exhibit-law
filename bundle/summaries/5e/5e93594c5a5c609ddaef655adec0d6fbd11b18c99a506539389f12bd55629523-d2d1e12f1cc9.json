@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12827,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-120-faqs-2e1422c2-5e93594c5a5c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM NO. 120 – FREQUENTLY ASKED QUESTIONS (FAQS) Name of form as per I.T. Rules, 1962 Form 34C, 34D, 34DA, 34E & 34EA Name of form as per I.T. Rules, 2026 Form No. 120 Corresponding section of I.T. Act, 1961 245N to 245W Corresponding section of I.T. Act, 2025 380 to 389 Corresponding Rule of I.T. Rules, 1962 44E, 44F and 44FA Corresponding Rule of I.T. Rules, 2026 200 to 202 1. What is Form No. 1",
+ "provenance": {
+  "bytes": 290595,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-120-faqs-2e1422c2",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-120-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-120-faqs-2e1422c2-5e93594c5a5c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "5e93594c5a5c609ddaef655adec0d6fbd11b18c99a506539389f12bd55629523",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "120 34C,34D,34DA,34E and 34EA Form of application for obtaining an advance ruling section 383(1) of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-120-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 120 34C,34D,34DA,34E and 34EA Form of application for obtaining an advance ruling section 383(1) of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 6 of 6 page(s) carry searchable text (12,827 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10830,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 33,
+  "pages_with_text": 32,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "ADVISORY NO. 09 /2026 – HSNS INT 01 and INT 02 Filing Procedure Sub: HSNS Cess - HSNS INT 01 and INTO 02 Filing Procedure in the CBIC Taxpayer’s portal – Regarding. ***** Attention is invited to The Health Security se National Security Cess (HSNS Cess) 2025 Act, notified on 16.12.2025 and being introduced with effect from 01.02.2026. 2. The HSNS Cess Application functionalities are developed and h",
+ "provenance": {
+  "bytes": 7422971,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-18734fc8b400e82b",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Advisory No. 09_2026 dated 050626_HSNS_ for filing Sealing_De sealing request.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/fb81552f9d5a/18734fc8b400e82b_Please_Click_here_for_Advisory.pdf",
+  "sha256": "18734fc8b400e82be66979eaae11195680c3f8a9f718c71b5cc1e440278fa3bf",
+  "title": "Please Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/Advisory No. 09_2026 dated 050626_HSNS_ for filing Sealing_De sealing request.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Please Click here for Advisory.. 32 of 33 page(s) carry searchable text (10,830 characters)."
+}

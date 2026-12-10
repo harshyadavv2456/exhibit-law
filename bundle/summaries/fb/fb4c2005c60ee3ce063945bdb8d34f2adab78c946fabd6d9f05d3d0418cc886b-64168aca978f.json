@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 50487,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 20,
+  "pages_with_text": 20,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-28",
+  "kind": "Notification",
+  "note": "issued 2017-06-28",
+  "number": "11/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification11-cgst-annexure-02242e59-fb4c2005c60e.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Annexure: Scheme of Classification of Services S.No. Chapter, Section, Heading or Group Service Code (Tariff) Service Description (1) (2) (3) (4) 1 Chapter 99 All Services 2 Section 5 Construction Services 3 Heading 9954 Construction services 4 Group 99541 Construction services of buildings 5 995411 Construction services of single dwelling or multi dwelling or multi -storied residential building",
+ "provenance": {
+  "bytes": 619263,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification11-cgst-annexure-02242e59",
+  "document_type": "GST rate notification annexure (Notification No. 11/2017-Central Tax (Rate))",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST-Annexure.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification11-cgst-annexure-02242e59-fb4c2005c60e.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "fb4c2005c60ee3ce063945bdb8d34f2adab78c946fabd6d9f05d3d0418cc886b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "11/2017-Central Tax (Rate) ,dt. 28-06-2017 View (399 KB) Annexure (252KB) देखें (1.11 MB) Annexure (252KB) To notify the rates for supply of services under CGST Act",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST-Annexure.pdf"
+ },
+ "schema": 1,
+ "summary": "GST rate notification annexure (Notification No. 11/2017-Central Tax (Rate)): 11/2017-Central Tax (Rate) ,dt. 28-06-2017 View (399 KB) Annexure (252KB) देखें (1.11 MB) Annexure (252KB) To notify the rates for supply of services under CGST Act. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-28. 20 of 20 page(s) carry searchable text (50,487 characters). Registered as Notification 11/2017-Central Tax (Rate) dated 2017-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

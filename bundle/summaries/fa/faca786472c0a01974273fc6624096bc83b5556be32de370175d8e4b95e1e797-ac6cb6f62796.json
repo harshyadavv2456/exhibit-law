@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7708,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-01-23",
+  "kind": "Circular",
+  "note": "issued 2020-01-23",
+  "number": "131/01/2020-GST",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-131-01-2020-faca786472c0.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.131/1/2020-GST Page 1 of 5 CBEC-20/16/07/2020-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing ***** New Delhi, Dated the 23rd January, 2020 To The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners (All) Madam/Sir, Subject: Standard Operating Procedure (SOP) to be followe",
+ "provenance": {
+  "bytes": 229870,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-131-01-2020",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-131-new.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-131-01-2020-faca786472c0.pdf",
+  "publication_date": "2020-01-23",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "faca786472c0a01974273fc6624096bc83b5556be32de370175d8e4b95e1e797",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 131/01/2020-GST dated 2020-01-23 — Standard Operating Procedure (SOP) to be followed by exporters -reg.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-131-new.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 131/01/2020-GST dated 2020-01-23 — Standard Operating Procedure (SOP) to be followed by exporters -reg.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2020-01-23. 5 of 5 page(s) carry searchable text (7,708 characters). Registered as Circular 131/01/2020-GST dated 2020-01-23; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

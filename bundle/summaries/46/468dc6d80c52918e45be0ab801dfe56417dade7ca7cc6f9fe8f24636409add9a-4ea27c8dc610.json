@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 944,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-28",
+  "kind": "Notification",
+  "note": "issued 2017-06-28",
+  "number": "09/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-9-central-tax-english-fe06cec2-468dc6d80c52.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB - SECTION (i)] G overnment of India M inistry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 9 /2017 – Central Tax New Delhi, the 28 th June, 2017 7 Ashadha, 1939 Saka G.S.R. …..(E). — In exercise of the powers conferred by sub - section (3) of section 1 of the Central Goods and ",
+ "provenance": {
+  "bytes": 79099,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-9-central-tax-english-fe06cec2",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-9-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-9-central-tax-english-fe06cec2-468dc6d80c52.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "468dc6d80c52918e45be0ab801dfe56417dade7ca7cc6f9fe8f24636409add9a",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "09/2017-Central Tax,dt. 28-06-2017 View (77.2 KB) देखें (86.5 KB) Seeks to bring into force certain sections of the CGST Act, 2017 w.e.f 01.07.2017",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-9-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 09/2017-Central Tax,dt. 28-06-2017 View (77.2 KB) देखें (86.5 KB) Seeks to bring into force certain sections of the CGST Act, 2017 w.e.f 01.07.2017. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-28. 1 of 1 page(s) carry searchable text (944 characters). Registered as Notification 09/2017-Central Tax dated 2017-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3842,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-2-2020-e4acb690-4a648f5cf7aa.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 2/2020 [F. NO. 197/55/2018-ITA-I], DATED 3-1-2020 Under the provision of section 12A of Income-tax Act, 1961 (hereafter 'Act') where the total income of a trust or institution as computed under the Act without giving effect to the provisions of section 11 and section 12 exceeds the maximum amount which is not chargeable to inco me tax in any previous year, the accounts of the trust or",
+ "provenance": {
+  "bytes": 11570,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-2-2020-e4acb690",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_2_2020.pdf/ed15b343-d5d3-749d-0f20-2eff4de721a0",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-2-2020-e4acb690-4a648f5cf7aa.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "4a648f5cf7aabaf6b2007f8e75689f0f550343ddc670b08dfc22829bc20fce78",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_2_2020.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_2_2020.pdf/ed15b343-d5d3-749d-0f20-2eff4de721a0"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_2_2020.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (3,842 characters). Historical reference copy: not the law in force after its consolidation date."
+}

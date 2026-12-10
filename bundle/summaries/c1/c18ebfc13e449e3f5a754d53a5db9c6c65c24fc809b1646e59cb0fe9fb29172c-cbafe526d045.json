@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1218,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-03-28",
+  "kind": "Notification",
+  "note": "issued 2018-03-28",
+  "number": "19/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-ntfn-19-2018-77bbf406-c18ebfc13e44.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 19/2018 – Central Tax New Delhi, the 28th March, 2018 G.S.R....(E).- In exercise of the powers conferred by sub-section (6) of section 39 read with section 168 of the Central Goods and Servic",
+ "provenance": {
+  "bytes": 204911,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-ntfn-19-2018-77bbf406",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-19-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-ntfn-19-2018-77bbf406-c18ebfc13e44.pdf",
+  "publication_date": "2018-03-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c18ebfc13e449e3f5a754d53a5db9c6c65c24fc809b1646e59cb0fe9fb29172c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "19/2018-Central Tax ,dt. 28-03-2018 View (201 KB) देखें (729 KB) Extension of date for filing the return in FORM GSTR-6",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-19-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 19/2018-Central Tax ,dt. 28-03-2018 View (201 KB) देखें (729 KB) Extension of date for filing the return in FORM GSTR-6. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-03-28. 1 of 1 page(s) carry searchable text (1,218 characters). Registered as Notification 19/2018-Central Tax dated 2018-03-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

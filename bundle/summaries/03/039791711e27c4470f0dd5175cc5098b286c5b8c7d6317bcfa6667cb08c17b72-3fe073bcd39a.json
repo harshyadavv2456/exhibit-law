@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 25717,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 12,
+  "pages_with_text": 12,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-11-10",
+  "kind": "Notification",
+  "note": "issued 2025-11-10",
+  "number": "160/2025, S.O. 5074(E)",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-160-2025-india-belgium-protocol-039791711e27.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7459 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट् ि जिभाग) अजधसूचना नई दिल्ली, 10 निम् बर, 2025 (आय-कर) का.आ. 5074(अ).— ब्रुसेल्स में 26 अप्रैल, 1993 को हस्ट्ताक्षर दकए गए, आय पर करों क े संबंध में िो",
+ "provenance": {
+  "bytes": 1488420,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-160-2025-india-belgium-protocol",
+  "document_type": "notification-dtaa",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/267543.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1488420 bytes, SHA-256 039791711e27c4470f0dd5175cc5098b286c5b8c7d6317bcfa6667cb08c17b72; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-160-2025-india-belgium-protocol-039791711e27.pdf",
+  "publication_date": "2025-11-10",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "039791711e27c4470f0dd5175cc5098b286c5b8c7d6317bcfa6667cb08c17b72",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 160/2025, S.O. 5074(E) dated 10.11.2025 — Protocol amending India–Belgium DTAA (Gazette CG-DL-E-10112025-267543)",
+  "url": "https://egazette.gov.in/WriteReadData/2025/267543.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-dtaa: CBDT Notification No. 160/2025, S.O. 5074(E) dated 10.11.2025 — Protocol amending India–Belgium DTAA (Gazette CG-DL-E-10112025-267543). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2025-11-10. 12 of 12 page(s) carry searchable text (25,717 characters). Registered as Notification 160/2025, S.O. 5074(E) dated 2025-11-10; status: issued_instrument."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8629,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular14-2015-26476f9f-3d6a62a37241.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR No..4./ 2015 F.No.197/38/2015-ITA-I Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes North Block, New Delhi August 17th ,2015 Sub: Clarification on certain issues related to grant of approval and claim of exemption u/s 10(23C)(vi) of the Income-tax Act, 1961. income of any university or other educational institutions, existing solely for educatio",
+ "provenance": {
+  "bytes": 1835660,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular14-2015-26476f9f",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular14_2015.pdf/d471eef2-8754-9f4c-eb57-64771429e2a6",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular14-2015-26476f9f-3d6a62a37241.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3d6a62a37241db98df156035287933ee404fd7c3ad2020af635aaf2a2d54302a",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular14_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular14_2015.pdf/d471eef2-8754-9f4c-eb57-64771429e2a6"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular14_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (8,629 characters). Historical reference copy: not the law in force after its consolidation date."
+}

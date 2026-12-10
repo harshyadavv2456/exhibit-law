@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11256,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular30-2016-503c2f02-12aad61df104.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Dy. N0. 50(FT1TR-V)/2016/265. Circular No. 30/2016 F. No: 500/05/2014-FTD-I Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes Foreign Tax & Tax Research Division - I| FT & TR-V Section New Delhi, dated 26th of August, 2016 Subject : Streamlining the process of No Objection Certificate (NOC), Port Clearance Certificate (PCC), voyage return and voyage assess",
+ "provenance": {
+  "bytes": 1737723,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular30-2016-503c2f02",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular30_2016.pdf/0d113b3e-4202-1f7f-b3d2-ef2c311a847d",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular30-2016-503c2f02-12aad61df104.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "12aad61df10488ba3e0c41b6e8991544ec4be325535ee269d4c257a1da1d6be1",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular30_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular30_2016.pdf/0d113b3e-4202-1f7f-b3d2-ef2c311a847d"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular30_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 6 of 6 page(s) carry searchable text (11,256 characters). Historical reference copy: not the law in force after its consolidation date."
+}

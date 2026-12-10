@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 31551,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 18,
+  "pages_with_text": 18,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/itat-order-example-2026-01-13-mumbai-ad92f4bf182c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "आयकर अपीलीय अिधकरण, हैदराबाद पीठ IN THE INCOME TAX APPELLATE TRIBUNAL Hyderabad ‘B’ Bench, Hyderabad Before Shri Manjunatha G., Accountant Member and Shri Ravish Sood, Judicial Member आ.अपी .सं /ITA No.1628/Hyd/2025 (िनधाŊरण वषŊ/Assessment Year: 2020-21) Thilak Babu Boppana, Chittor. PAN: [PAN-1] Vs. Income Tax Officer, Ward-1(1), Tirupati. (Appellant) (Respondent) िनधाŊįरती Ȫारा/Assessee by: Shri",
+ "provenance": {
+  "bytes": 1268836,
+  "collection_permission": "public_official_document",
+  "document_id": "itat-order-example-2026-01-13-mumbai",
+  "document_type": "Judgment",
+  "final_url": "https://itat.gov.in/public/files/upload/1768303122-w6m8gk-1-TO.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official ITAT upload of merits order. Direct public/files/upload path. One of many; queueing selected recent examples for coverage expansion.",
+  "path": "documents/official/case-law/2026/itat-order-example-2026-01-13-mumbai-ad92f4bf182c.pdf",
+  "publication_date": "2026-01-13",
+  "publisher": "Income Tax Appellate Tribunal",
+  "sha256": "ad92f4bf182c843f6a076025015d4cc29fbfded601af02a750692dfb3b2bf729",
+  "source_page_url": "https://itat.gov.in/",
+  "title": "ITAT Mumbai order (example recent merits order from official upload)",
+  "url": "https://itat.gov.in/public/files/upload/1768303122-w6m8gk-1-TO.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: ITAT Mumbai order (example recent merits order from official upload). Issued by Income Tax Appellate Tribunal. Published 2026-01-13. 18 of 18 page(s) carry searchable text (31,551 characters)."
+}

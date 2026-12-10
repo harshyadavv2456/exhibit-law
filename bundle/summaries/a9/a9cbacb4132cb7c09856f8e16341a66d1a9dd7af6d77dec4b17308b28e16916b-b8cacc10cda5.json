@@ -1,0 +1,60 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-80-central-tax-english-2020-a06f808b-fdcc95b60695.pdf",
+   "target_date": "2020-05-05",
+   "target_number": "41/2020 - Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-41-central-tax-english-2020-be762449-a9cbacb4132c.pdf"
+  }
+ ],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-41-central-tax-english-2020-be762449-a9cbacb4132c.pdf",
+   "target_date": "2020-03-23",
+   "target_number": "15/2020-Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-15-central-tax-english-2020-788faf21-458939da56f3.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1334,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-05-05",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "41/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-41-central-tax-english-2020-be762449-a9cbacb4132c.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 41/2020 – Central Tax New Delhi, the 5th May, 2020 G.S.R.....(E).– In exercise of the powers conferred by sub-section (1) of section 44 of the Central Goods and Services Tax Act, 20",
+ "provenance": {
+  "bytes": 72204,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-41-central-tax-english-2020-be762449",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-41-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-41-central-tax-english-2020-be762449-a9cbacb4132c.pdf",
+  "publication_date": "2020-05-05",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "a9cbacb4132cb7c09856f8e16341a66d1a9dd7af6d77dec4b17308b28e16916b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "41/2020-Central Tax, dt. 05-05-2020 View (71 KB) View (513 KB) Seeks to extend the due date for furnishing of FORM GSTR 9/9C for FY 2018-19 till 30th September, 2020.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-41-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 41/2020-Central Tax, dt. 05-05-2020 View (71 KB) View (513 KB) Seeks to extend the due date for furnishing of FORM GSTR 9/9C for FY 2018-19 till 30th September, 2020.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-05-05. 1 of 1 page(s) carry searchable text (1,334 characters). Registered as Notification 41/2020-Central Tax dated 2020-05-05; status: amended_by_later_instrument. It supersedes 15/2020-Central Tax of 2020-03-23. Later instruments: cbic-notfctn-80-central-tax-english-2020-a06f808b-fdcc95b60695.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 272920,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 90,
+  "pages_with_text": 90,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/finance-act-2025-enacted-gazette-6eb45d58a185.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "REGISTERED NO. DL—(N)04/0007/2003—25jftLVªh lañ Mhñ ,yñ—¼,u½04@0007@2003—25 xxxGIDHxxx xxxGIDExxx vlk/kkj.k EXTRAORDINARY Hkkx II — [k.M 1 PART II — Section 1 izkf/kdkj ls izdkf'kr PUBLISHED BY AUTHORITY lañ 7] ubZ fnYyh] 'kfuokj] ekpZ 29] 2025@pS= 8] 1947 ¼'kd½ No. 7] NEW DELHI, SATURDAY, MARCH 29, 2025/CHAITRA 8, 1947 (Saka) bl Hkkx esa fHkUu i`\"B la[;k nh tkrh gS ftlls fd ;g vyx ladyu ds :i esa",
+ "provenance": {
+  "bytes": 1280178,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "finance-act-2025-enacted-gazette",
+  "document_type": "Enacted Finance Act — historical integrity recheck; pending fresh strict-TLS ingestion",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/262125.pdf",
+  "path": "documents/official/income-tax/2025/finance-act-2025-enacted-gazette-6eb45d58a185.pdf",
+  "publication_date": "2025-03-29",
+  "sha256": "6eb45d58a1859b5a25ab3d4ce9a56726121662d76b2ce3ee3b87b66274d42dd6",
+  "title": "Finance Act, 2025 (Act No. 7 of 2025) — official Gazette strict-TLS recheck",
+  "url": "https://egazette.gov.in/WriteReadData/2025/262125.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Finance Act — historical integrity recheck; pending fresh strict-TLS ingestion: Finance Act, 2025 (Act No. 7 of 2025) — official Gazette strict-TLS recheck. Published 2025-03-29. 90 of 90 page(s) carry searchable text (272,920 characters)."
+}

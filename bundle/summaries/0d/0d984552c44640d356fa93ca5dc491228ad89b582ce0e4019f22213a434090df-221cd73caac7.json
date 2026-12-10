@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2677,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2017/cbdt-notification-44-2017-cost-inflation-index-base-2001-02-0d984552c446.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3558 GI/2017 (1) jftLVªh laö Mhö ,yö&33004@99 REGD. NO. D. L.-33004/99 vlk/kj.k EXTRAORDINARY Hkkx II—[k.M 3—mi&[k.M (ii) PART II—Section 3—Sub-section (ii) izkf/dkj ls izdkf'kr PUBLISHED BY AUTHORITY la- 1584] ubZ fnYyh] lkseokj] twu 5] 2017@T;s\"B 15] 1939 No. 1584] NEW DELHI, MONDAY, JUNE 5, 2017/JYAISTHA 15, 1939 िवत् त मंᮢालय (राजस् व िवभाग) (कᱶᮤीय ᮧत् यक्ष कर बोडर्) अिधसूचना नई िदल् ली, 5 जून",
+ "provenance": {
+  "bytes": 1275508,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-44-2017-cost-inflation-index-base-2001-02",
+  "document_type": "notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2017/176464.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "CII under s.48 Explanation (v), IT Act 1961. Downloaded from the official eGazette on 2026-12-06T19:46:21Z; verified %PDF- header, 1275508 bytes, SHA-256 0d984552c44640d356fa93ca5dc491228ad89b582ce0e4019f22213a434090df; first-page identity read (S.O. and table rows).",
+  "path": "documents/official/notifications/income-tax/2017/cbdt-notification-44-2017-cost-inflation-index-base-2001-02-0d984552c446.pdf",
+  "publication_date": "2017-06-05",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "0d984552c44640d356fa93ca5dc491228ad89b582ce0e4019f22213a434090df",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "CBDT Notification No. 44/2017 (S.O. 1790(E), 5 June 2017) — Cost Inflation Index table 2001-02 to 2017-18",
+  "url": "https://egazette.gov.in/WriteReadData/2017/176464.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 44/2017 (S.O. 1790(E), 5 June 2017) — Cost Inflation Index table 2001-02 to 2017-18. Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2017-06-05. 3 of 3 page(s) carry searchable text (2,677 characters)."
+}

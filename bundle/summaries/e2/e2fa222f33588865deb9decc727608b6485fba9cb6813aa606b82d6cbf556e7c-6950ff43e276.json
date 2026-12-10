@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2264,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Instruction No. 2/1/2020-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 9th April, 2020 To All Principal Chief Commissioners/ Chief Commissioners of Central Tax & GST All Principal Chief Commissioners/ Chief Commissioners of Customs Madam/Sir, Sub: Implementation of decision to expedite pending",
+ "provenance": {
+  "bytes": 88282,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-e2fa222f33588865",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/GST-Refunds-Clarification-212020.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d1afdf826013/e2fa222f33588865_GST-Refunds-Clarification-212020.pdf",
+  "sha256": "e2fa222f33588865deb9decc727608b6485fba9cb6813aa606b82d6cbf556e7c",
+  "title": "GST-Refunds-Clarification-212020",
+  "url": "https://cbic-gst.gov.in/pdf/GST-Refunds-Clarification-212020.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: GST-Refunds-Clarification-212020. 1 of 1 page(s) carry searchable text (2,264 characters)."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-41-central-tax-english-2020-be762449-a9cbacb4132c.pdf",
+   "target_date": "2020-03-23",
+   "target_number": "15/2020-Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-15-central-tax-english-2020-788faf21-458939da56f3.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1010,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-03-23",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "15/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-15-central-tax-english-2020-788faf21-458939da56f3.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 15/2020 – Central Tax New Delhi, the 23rd March, 2020 G.S.R.....(E).– In exercise of the powers conferred by sub -section (1) of section 44 of the Central Goods and Services Tax Act,",
+ "provenance": {
+  "bytes": 341225,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-15-central-tax-english-2020-788faf21",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-15-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-15-central-tax-english-2020-788faf21-458939da56f3.pdf",
+  "publication_date": "2020-03-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "458939da56f3d58f7c7605e4c278181ce565d76609cd135819df279abecf20db",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "15/2020-Central Tax, dt. 23-03-2020 View (334 KB) View (92 KB) Seeks to extend the time limit for furnishing of the annual return specified under section 44 of CGST Act, 2017 for the financial year 2018-2019 till 30.06.2020.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-15-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 15/2020-Central Tax, dt. 23-03-2020 View (334 KB) View (92 KB) Seeks to extend the time limit for furnishing of the annual return specified under section 44 of CGST Act, 2017 for the financial year 2018-2019 till 30.06.2020.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-03-23. 1 of 1 page(s) carry searchable text (1,010 characters). Registered as Notification 15/2020-Central Tax dated 2020-03-23; status: amended_by_later_instrument. Later instruments: cbic-notfctn-41-central-tax-english-2020-be762449-a9cbacb4132c.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

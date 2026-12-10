@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1844,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-15",
+  "kind": "Notification",
+  "note": "issued 2017-11-15",
+  "number": "66/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-66-central-tax-english-586b801b-c4083ed04d5d.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) [Central Board of Excise and Customs] Notification No. 66/2017 – Central Tax New Delhi, the 15th November, 2017 G.S.R. (E):— In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017) (here",
+ "provenance": {
+  "bytes": 344701,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-66-central-tax-english-586b801b",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-66-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-66-central-tax-english-586b801b-c4083ed04d5d.pdf",
+  "publication_date": "2017-11-15",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "c4083ed04d5d0b03846b7cde9f6e9a88e5271bcbe13c3904008a1e509b2d9109",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "66/2017-Central Tax ,dt. 15-11-2017 View (337 KB) देखें (42 KB) Seeks to exempt all taxpayers from payment of tax on advances received in case of supply of goods",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-66-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 66/2017-Central Tax ,dt. 15-11-2017 View (337 KB) देखें (42 KB) Seeks to exempt all taxpayers from payment of tax on advances received in case of supply of goods. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-15. 1 of 1 page(s) carry searchable text (1,844 characters). Registered as Notification 66/2017-Central Tax dated 2017-11-15; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

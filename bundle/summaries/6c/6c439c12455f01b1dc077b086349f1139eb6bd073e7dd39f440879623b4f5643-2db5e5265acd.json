@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5848,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-09-30",
+  "kind": "Notification",
+  "note": "issued 2026-09-30",
+  "number": "Practice Note",
+  "path": "documents/official/income-tax/2026/itat-practice-note-2026-09-30-6c439c12455f.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "Byemaie Income-Tax Appellate Tribunal 15t, 2\"d & 3rd Floors, Tower-B, World Trade Centre, Nauroji Nagar [ADDRESS-1] F.31-AT/Gen. Adm./Central/Delhi/2025-26 | Dated the 30th Sept., 2026 To, The Deputy /Assistant Registrar, All Benches, Income-Tax Appellate Tribunal. Sub: Practice Note for E-filling of Appeals in the Income Tax Appellate Tribunal- Forwarding of - Regarding. With reference to the sub",
+ "provenance": {
+  "bytes": 1226640,
+  "collection_permission": "public_official_document",
+  "document_id": "itat-practice-note-2026-09-30",
+  "document_type": "Practice Note",
+  "final_url": "https://itat.gov.in/public/files/upload/1791358032-3k2PjFwG-CMS.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official ITAT Practice Note listed on What's New, uploaded 2026-10-07, displayed size 1,197.891 KB. Local sandbox verification 2026-10-14T09:38Z: 1,226,640 bytes, SHA-256 6c439c12455f01b1dc077b086349f1139eb6bd073e7dd39f440879623b4f5643, %PDF-. Actions runners continue URLError.",
+  "path": "documents/official/income-tax/2026/itat-practice-note-2026-09-30-6c439c12455f.pdf",
+  "publication_date": "2026-09-30",
+  "publisher": "Income Tax Appellate Tribunal, Government of India",
+  "sha256": "6c439c12455f01b1dc077b086349f1139eb6bd073e7dd39f440879623b4f5643",
+  "source_page_url": "https://itat.gov.in/page/whatsnew",
+  "title": "Practice Note dated 30.09.2026 for E-Filing of Appeals in the Income Tax Appellate Tribunal",
+  "url": "https://itat.gov.in/public/files/upload/1791358032-3k2PjFwG-CMS.pdf"
+ },
+ "schema": 1,
+ "summary": "Practice Note: Practice Note dated 30.09.2026 for E-Filing of Appeals in the Income Tax Appellate Tribunal. Issued by Income Tax Appellate Tribunal, Government of India. Published 2026-09-30. 3 of 3 page(s) carry searchable text (5,848 characters). Registered as Notification Practice Note dated 2026-09-30; status: issued_instrument."
+}

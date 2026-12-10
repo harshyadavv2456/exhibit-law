@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 20047,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-276402-income-tax-fifth-amendment-rules-2026-bbb6bf8e5d94.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7263 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल् ली, 22 जसतंबर, 2026 आयकर सा.का.जन. 830(अ).— क ें रीय प्रत्यक्ष कर बोडड, आयकर अजधजनयम, 2025 (202",
+ "provenance": {
+  "bytes": 860242,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-22092026-276402",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/276402.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-22092026-276402, issued 22-Sep-2026. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2026/egazette-276402-income-tax-fifth-amendment-rules-2026-bbb6bf8e5d94.pdf",
+  "publication_date": "22-Sep-2026",
+  "publisher": "Central Board of Direct Taxes, Government of India (Gazette of India)",
+  "sha256": "bbb6bf8e5d94dbb915665bc2fcb0383dd89191f56ff9b6ce08239502a972c7fd",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Income tax (Fifth Amendment) Rules, 2026",
+  "url": "https://egazette.gov.in/WriteReadData/2026/276402.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Income tax (Fifth Amendment) Rules, 2026. Issued by Central Board of Direct Taxes, Government of India (Gazette of India). Published 22-Sep-2026. 10 of 10 page(s) carry searchable text (20,047 characters). Historical reference copy: not the law in force after its consolidation date."
+}

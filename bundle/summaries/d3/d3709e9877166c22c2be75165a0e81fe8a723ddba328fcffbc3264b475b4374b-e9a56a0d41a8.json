@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1824,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-33-faqs-b1b8568a-d3709e987716.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 33 – Frequently Asked Questions Particulars to be furnished in respect of units established under SEZ for claiming deduction under section 144 of the Act Name of form as per I.T. Rules, 1962 Form 56FF Name of form as per I.T. Rules, 2026 33 Corresponding section of I.T. Act, 1961 10AA Corresponding section of I.T. Act, 2025 144 Corresponding Rule of I.T. Rules, 1962 16DD Corresponding Rule of",
+ "provenance": {
+  "bytes": 114959,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-33-faqs-b1b8568a",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-33-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-33-faqs-b1b8568a-d3709e987716.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d3709e9877166c22c2be75165a0e81fe8a723ddba328fcffbc3264b475b4374b",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "33 56FF Particulars to be furnished in respect of units established under Special Economic Zone for claiming deduction under section 144 of the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-33-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 33 56FF Particulars to be furnished in respect of units established under Special Economic Zone for claiming deduction under section 144 of the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (1,824 characters). Historical reference copy: not the law in force after its consolidation date."
+}

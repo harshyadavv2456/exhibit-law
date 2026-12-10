@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1857,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2017/incometax-revised-india-korea-dtaa-rollback-provision-bilateral-apa-17-3-2017-1af2c2a3-951379d18002.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, 17th March, 2017. PRESS RELEASE Revised India-Korea DTAA - Rollback provision under bilateral APA The existing Double Taxation Avoidance Agreement (DTAA ) between India and Korea was signed on 19 th July, 1985 and was notified on 26 th September 1986. A revised DTAA between India and Korea for th",
+ "provenance": {
+  "bytes": 6450,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-revised-india-korea-dtaa-rollback-provision-bilateral-apa-17-3-2017-1af2c2a3",
+  "document_type": "DTAA / tax treaty text",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Revised-India-Korea-DTAA-Rollback-provision-bilateral-APA-17-3-2017.pdf/bc917c1d-e339-c9c0-d0ea-00d8293b986a",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2017/incometax-revised-india-korea-dtaa-rollback-provision-bilateral-apa-17-3-2017-1af2c2a3-951379d18002.pdf",
+  "publication_date": "2017-03-17",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "951379d180022e2cbad32b96fa66d493d09ce08bf76086c1149718115a8894ab",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Revised-India-Korea-DTAA-Rollback-provision-bilateral-APA-17-3-2017.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Revised-India-Korea-DTAA-Rollback-provision-bilateral-APA-17-3-2017.pdf/bc917c1d-e339-c9c0-d0ea-00d8293b986a"
+ },
+ "schema": 1,
+ "summary": "DTAA / tax treaty text: Revised-India-Korea-DTAA-Rollback-provision-bilateral-APA-17-3-2017.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2017-03-17. 1 of 1 page(s) carry searchable text (1,857 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7747,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-10-11",
+  "kind": "Circular",
+  "note": "issued 2019-10-11",
+  "number": "115/34/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-115-34-2019-e1596e814403.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 115/34/2019-GST 1 F. No. 354/136/2019-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** Room No. 146G, North Block, New Delhi, the 11th October 2019 To, The Principal Chief Commissioners/ Chief Commissioners (All)/ The Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, ",
+ "provenance": {
+  "bytes": 134357,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-115-34-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-115.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-115-34-2019-e1596e814403.pdf",
+  "publication_date": "2019-10-11",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "e1596e81440302947c85dd2dd2421536b10507a0ac04543d6da35358d2beb048",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 115/34/2019-GST dated 2019-10-11 — Clarification on issue of GST on Airport levies.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-115.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 115/34/2019-GST dated 2019-10-11 — Clarification on issue of GST on Airport levies.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-10-11. 3 of 3 page(s) carry searchable text (7,747 characters). Registered as Circular 115/34/2019-GST dated 2019-10-11; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-11-21T03:25:23Z",
+  "checkpoint_local": "2026-11-21 08:55:23 IST",
+  "workstream": "live-first official Indian tax-law discovery; historical backfill secondary",
+  "previous_checkpoint_utc": "2026-11-21T02:16:47Z",
+  "repository": {
+    "full_name": "harshyadavv2456/NeuroTrom-legal",
+    "branch": "main",
+    "observed_head_commit": "632a1c55f33ed1fe5e47eee4ee6d5c289c842d50",
+    "root_tree_sha": "b9c50f29cf09acca5ccfa077afe0e6ed6287e72f",
+    "tree_entries": 4453,
+    "blob_shas": {
+      "research/download-queue.json": "a49133babaed99e7837a475bb12c6c19bb29dd9c",
+      "research/download-manifest.json": "66e9d68372efdd89abf30183679bfa7c59648fb8",
+      "research/source-registry.json": "e31f6e207f5636cdde82376f8b139c5f5766ab60",
+      "research/COVERAGE.md": "659726ae93562c67f90b5ab1a91b6b8b350b66ee",
+      "research/backfill-plan.md": "a318bb77c5036165e72e4663b64b2dd2116c1d9c",
+      "research/LATEST.md": "5ea0826c9c69dcb9eb1fa17309a347582211de46",
+      ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+      "scripts/queue_official_portal_backfill.py": "388955ea7e304e1122a63567e9411d33b7274dc5",
+      "tests/test_queue_official_portal_backfill.py": "4d9e189c64c989e6294d8c8919975f08261c88c8",
+      "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf": "3bc7db17bcd420a878545d2899ceeaee2df54d09"
+    }
+  },
+  "release_discovery": {
+    "window_start_utc": "2026-11-21T02:16:47Z",
+    "window_end_utc": "2026-11-21T03:25:23Z",
+    "newly_published_since_previous_checkpoint": 0,
+    "newly_discovered_official_documents": 4,
+    "documents": [
+      {
+        "document_id": "egazette-live-cgdle16112026277953-candidate",
+        "title": "CBDT Notification 142/2026, S.O. 6239(E)",
+        "publication_date": null,
+        "official_pdf_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-142-2026-pdf",
+        "pages": 2,
+        "identity_text_matched": true,
+        "media_binary_verified": false,
+        "rights_status": "terms_review_pending",
+        "queue_action": "enrich existing metadata candidate",
+        "document_date": "2026-11-16",
+        "publication_date_verified": false,
+        "publication_date_status": "instrument date is 16-Nov; existing Gazette metadata candidate ID retained, but direct Gazette PDF timed out and publication date is not revalidated"
+      },
+      {
+        "document_id": "income-tax-notification-143-2026-so-6240-e-joint-plant-committee",
+        "title": "CBDT Notification 143/2026, S.O. 6240(E)",
+        "publication_date": null,
+        "official_pdf_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-143-2026-pdf",
+        "pages": 1,
+        "identity_text_matched": true,
+        "media_binary_verified": false,
+        "rights_status": "terms_review_pending",
+        "queue_action": "new candidate staged in code",
+        "document_date": "2026-11-16",
+        "publication_date_verified": false,
+        "publication_date_status": "instrument date is 16-Nov on official PDF; separate Gazette publication date not verified"
+      },
+      {
+        "document_id": "income-tax-notification-144-2026-so-6241-e-tata-memorial-centre",
+        "title": "CBDT Notification 144 of 2026-CBDT, S.O. 6241(E)",
+        "publication_date": null,
+        "official_pdf_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-144-2026-pdf",
+        "pages": 1,
+        "identity_text_matched": true,
+        "media_binary_verified": false,
+        "rights_status": "terms_review_pending",
+        "queue_action": "new candidate staged in code",
+        "document_date": "2026-11-16",
+        "publication_date_verified": false,
+        "publication_date_status": "instrument date is 16-Nov on official PDF; separate Gazette publication date not verified"
+      },
+      {
+        "document_id": "income-tax-fast-ds-supplementary-faqs-2026-11-20",
+        "title": "FAST-DS Supplementary FAQs, Q.51 onwards",
+        "publication_date": null,
+        "official_pdf_url": "https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf",
+        "pages": 11,
+        "identity_text_matched": true,
+        "media_binary_verified": false,
+        "rights_status": "terms_review_pending",
+        "queue_action": "new candidate staged in code",
+        "document_date": "2026-11-20",
+        "publication_date_verified": false,
+        "publication_date_status": "20.11.2026 appears in official PDF filename/title; treat as document date only"
+      }
+    ],
+    "queue_staging": {
+      "candidate_records": 4,
+      "new_candidate_ids": 3,
+      "existing_metadata_candidates_enriched": 1,
+      "live_queue_mutation": "pending Actions runner execution; current queue blob unchanged"
+    }
+  },
+  "source_host_checks": [
+    {
+      "host": "www.incometaxindia.gov.in",
+      "observed_from": "web_reader",
+      "status": "official PDF URLs resolved; PDF text parsed",
+      "runner_test": "not_run",
+      "rights": "terms_review_pending"
+    },
+    {
+      "host": "www.incometax.gov.in",
+      "observed_from": "web_reader",
+      "status": "latest-news page responded; latest statutory entries 141/2026 and 139/2026",
+      "runner_test": "not_run"
+    },
+    {
+      "host": "www.gstcouncil.gov.in",
+      "observed_from": "web_reader",
+      "status": "press-release page responded; latest listed 08-Oct-2026",
+      "runner_test": "not_run"
+    },
+    {
+      "host": "egazette.gov.in",
+      "observed_from": "web_reader",
+      "status": "homepage and direct 277953 PDF timed out",
+      "runner_test": "not_run; last known runner TLS certificate verification failure"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "observed_from": "web_reader",
+      "status": "homepage/direct PDF requests timed out",
+      "runner_test": "not_run"
+    },
+    {
+      "host": "indiacode.gov.in",
+      "observed_from": "web_reader",
+      "status": "homepage inaccessible; no target Act/Rules binary resolved",
+      "runner_test": "not_run"
+    }
+  ],
+  "queue_snapshot": {
+    "blob_sha": "a49133babaed99e7837a475bb12c6c19bb29dd9c",
+    "bytes": 4496392,
+    "last_parsed_updated_at_utc": "2026-11-20T14:52:35Z",
+    "records": 1018,
+    "unique_document_ids": 1018,
+    "duplicate_document_ids": 0,
+    "direct_pdf_urls": 373,
+    "candidate_pdf_urls": 103,
+    "candidate_only_pdf_urls": 98,
+    "no_pdf_url": 547,
+    "live_fetch_note": "Oversized JSON content was blank in connector; blob SHA unchanged, counts are last parsed snapshot, not fresh parse."
+  },
+  "manifest_snapshot": {
+    "blob_sha": "66e9d68372efdd89abf30183679bfa7c59648fb8",
+    "bytes": 5309966,
+    "last_parsed_updated_at_utc": "2026-11-20T14:53:26Z",
+    "records": 2716,
+    "unique_document_ids": 2714,
+    "duplicate_document_ids": [
+      "tree-5a319ea84870e380",
+      "tree-62e34ef5e8c82fcd"
+    ],
+    "downloaded_status_records": 2715,
+    "pending_identity_verification_records": 1,
+    "declared_total_bytes": 1820669294,
+    "downloaded_status_bytes": 1819847426,
+    "pending_bytes": 821868,
+    "live_fetch_note": "Oversized JSON content was blank in connector; blob SHA unchanged, counts are last parsed snapshot; last_run_summary is stale."
+  },
+  "protected_records": {
+    "notification_121_2026": {
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "oid_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "pointer_size_bytes": 421278,
+      "requeued": false,
+      "payload_rehashed": false
+    },
+    "notification_3_2026": {
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "oid_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "pointer_size_bytes": 929515,
+      "requeued": false,
+      "payload_rehashed": false
+    }
+  },
+  "actions": {
+    "runs": [
+      {
+        "run_number": 990,
+        "run_id": 44855798600,
+        "event": "schedule",
+        "conclusion": "failure",
+        "job_id": 136697596726,
+        "runner_id": 0,
+        "steps": 0,
+        "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44855798600"
+      },
+      {
+        "run_number": 991,
+        "run_id": 44860825781,
+        "event": "push",
+        "conclusion": "failure",
+        "job_id": 136713555631,
+        "runner_id": 0,
+        "steps": 0,
+        "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44860825781"
+      },
+      {
+        "run_number": 992,
+        "run_id": 44861015623,
+        "event": "push",
+        "conclusion": "failure",
+        "job_id": 136714167045,
+        "runner_id": 0,
+        "steps": 0,
+        "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/44861015623"
+      }
+    ],
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "workflow_blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "cron": "21 * * * *",
+    "runner_failure": "all inspected jobs failed before runner allocation; runner_id=0 and zero steps; no collector started"
+  },
+  "run_disposition": {
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "collector_attempts": 0,
+    "collector_failures": 0,
+    "actions_jobs_failed_before_runner": 3,
+    "queue_write": "not executed",
+    "manifest_write": "not executed",
+    "media_writes": 0,
+    "note": "Priority candidates are staged in source code; queue mutation waits for a successful Actions runner. No schedule change."
+  },
+  "historical_backfill": {
+    "status": "incomplete",
+    "high_value_gaps": [
+      "Original/as-enacted Income-tax Act 1961 and full amendment/commencement/savings chain",
+      "Income-tax Act 2025 commencement and transition history",
+      "Original Income-tax Rules 1962, S.O. 969(E), amendments and corrigenda",
+      "Income-tax Rules 2026, forms, instructions, schemas and validation rules",
+      "Year-wise Finance Acts/Bills/memoranda, especially 2009-2014 and original Finance Act 2010",
+      "Post-2017 CGST/IGST/UTGST/Compensation Acts, Rules and CBIC instruments",
+      "Treaty texts/protocols with entry-into-force/effective-date history",
+      "Substantive signed SC/HC/ITAT/CESTAT/GSTAT judgments and orders",
+      "21 unmatched LFS pointers, unmanifested Finance Act 2025 PDF, pending Titanium Dioxide 277401, 278 unindexed records"
+    ],
+    "historical_batch_executed": false
+  },
+  "historical_catalogue_sources": {
+    "checked_at_utc": "2026-11-21T03:30:49Z",
+    "checkpoint_local": "2026-11-21 09:00:49 IST",
+    "source_catalogues": [
+      {
+        "url": "https://www.incometax.gov.in/iec/foportal/downloads",
+        "host": "www.incometax.gov.in",
+        "status": "responded; official AY 2026-27 downloads catalogue",
+        "note": "Lists ITR-1 through ITR-7 utilities, schemas, schema-change documents and validation PDFs with version/release dates."
+      },
+      {
+        "url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+        "host": "www.incometax.gov.in",
+        "status": "responded; same AY 2026-27 download catalogue",
+        "note": "ITR-2 Excel utility v1.5 latest release 12-Nov-2026; this is a ZIP utility, not a PDF legal publication."
+      },
+      {
+        "url": "https://www.incometaxindia.gov.in/income-tax-act-202511",
+        "host": "www.incometaxindia.gov.in",
+        "status": "official catalogue page responded; dynamic document list not visible to web reader",
+        "note": "Page links to Income-tax Act, 2025, Income-tax Rules, 2026, transition FAQs and forms guidance."
+      },
+      {
+        "url": "https://www.incometaxindia.gov.in/income-tax-rule-2026",
+        "host": "www.incometaxindia.gov.in",
+        "status": "official page responded; dynamic document list not visible to web reader",
+        "note": "Official Income-tax Rules, 2026 catalogue page."
+      },
+      {
+        "url": "https://www.incometaxindia.gov.in/income-tax-forms-2026",
+        "host": "www.incometaxindia.gov.in",
+        "status": "official page responded; dynamic document list not visible to web reader",
+        "note": "Official Income-tax Forms 2026 catalogue page."
+      },
+      {
+        "url": "https://www.incometaxindia.gov.in/income-tax-act",
+        "host": "www.incometaxindia.gov.in",
+        "status": "official page responded; dynamic document list not visible to web reader",
+        "note": "Official Income-tax Act, 1961 catalogue page."
+      },
+      {
+        "url": "https://www.incometaxindia.gov.in/income-tax-rules",
+        "host": "www.incometaxindia.gov.in",
+        "status": "403 Forbidden",
+        "note": "Rules 1962 catalogue page inaccessible in this check; do not bypass."
+      },
+      {
+        "url": "https://www.incometaxindia.gov.in/dtaa",
+        "host": "www.incometaxindia.gov.in",
+        "status": "official page responded; dynamic treaty list not visible to web reader",
+        "note": "DTAA catalogue links to utility and old treaties."
+      },
+      {
+        "url": "https://www.incometaxindia.gov.in/finance-acts",
+        "host": "www.incometaxindia.gov.in",
+        "status": "official page responded; dynamic document list not visible to web reader",
+        "note": "Finance Acts catalogue."
+      },
+      {
+        "url": "https://www.incometaxindia.gov.in/finance-bills",
+        "host": "www.incometaxindia.gov.in",
+        "status": "official page responded; dynamic document list not visible to web reader",
+        "note": "Finance Bills catalogue."
+      }
+    ],
+    "verified_pdf_catalogue_items": [
+      {
+        "title": "ITR 2 — Validation Rules for AY 2026-27",
+        "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-05/CBDT__e-Filing_ITR%202_Validation%20Rules_AY%202026-27_V1.0.pdf",
+        "pages": 51,
+        "version": "1.0",
+        "document_date": "2026-05-26",
+        "source_identity": "CBDT e-Filing Project; ITR 2 Validation Rules; Version 1.0; 26th May 2026",
+        "current_manifest_action": "Do not requeue without checking the live manifest; earlier audit records ITR-1 through ITR-7 validation PDFs as represented."
+      },
+      {
+        "title": "ITR 2 — Schema Change Document for AY 2026-27",
+        "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-08/ITR%202_Schema%20change%20document_AY2026-27_V1.2.pdf",
+        "pages": 5,
+        "version": "1.2",
+        "document_date": "2026-08-13",
+        "revision_history": [
+          "1.0 — 26-May-2026",
+          "1.1 — 26-Jun-2026",
+          "1.2 — 13-Aug-2026"
+        ],
+        "source_identity": "CBDT e-Filing Project; AY 2026-27 ITR 2 Schema Change Document; Version 1.2; 13 August 2026",
+        "current_manifest_action": "Prior audit lists ten additional ITR schema/validation pointers awaiting binary/first-page verification; reconcile existing manifest/pointer before any requeue."
+      }
+    ],
+    "permission": {
+      "host": "www.incometax.gov.in",
+      "collector_policy": "public_reproduction_licence_subject_to_third_party_exclusion",
+      "permission_granted_for_department_material": true,
+      "caveat": "Third-party material excluded; source attribution and accuracy required."
+    },
+    "collector_pipeline": {
+      "live_seed_pages_already_include": [
+        "https://www.incometax.gov.in/iec/foportal/downloads",
+        "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns"
+      ],
+      "code_change_needed": false,
+      "raw_binary_downloaded_this_run": false,
+      "collector_size_sha_lfs_verified": false
+    }
+  }
+}

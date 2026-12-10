@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3241,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-press-release-indo-maritius-protocol-29-08-2016-c4633386-d95e5f2ff954.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes PRESS RELEASE New Delhi, 29th August, 2016. Subject: Notification of Protocol for amendment of the Convention for the avoidance of double taxation and the prevention of fiscal evasion with respect to taxes on income and capital gains, and for the encouragement of mutual trade and investment between India an",
+ "provenance": {
+  "bytes": 54926,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-indo-maritius-protocol-29-08-2016-c4633386",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PRESS-RELEASE-Indo-Maritius-Protocol-29-08-2016.pdf/44a07541-1374-c02e-9dda-4ae5e47d86c5",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-press-release-indo-maritius-protocol-29-08-2016-c4633386-d95e5f2ff954.pdf",
+  "publication_date": "2016-08-29",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "d95e5f2ff954f1541b06565f3564ae8d6430e4502fc30831ead5806004d1df34",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "PRESS-RELEASE-Indo-Maritius-Protocol-29-08-2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PRESS-RELEASE-Indo-Maritius-Protocol-29-08-2016.pdf/44a07541-1374-c02e-9dda-4ae5e47d86c5"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): PRESS-RELEASE-Indo-Maritius-Protocol-29-08-2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016-08-29. 2 of 2 page(s) carry searchable text (3,241 characters). Historical reference copy: not the law in force after its consolidation date."
+}

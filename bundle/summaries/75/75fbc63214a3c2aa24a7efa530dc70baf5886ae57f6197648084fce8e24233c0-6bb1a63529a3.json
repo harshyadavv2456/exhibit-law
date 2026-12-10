@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 261718,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 137,
+  "pages_with_text": 135,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/finance-bill-2025-as-introduced-75fbc63214a3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 14 OF 2025 THE FINANCE BILL, 2025 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 1464754,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-bill-2025-as-introduced",
+  "document_type": "Finance Bill (introduced version; not enacted legislation)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6476586/Finance_Bill-2025.pdf/5bda25c6-4df2-44e7-a58d-1fc67aef3f0e?t=1762782727144",
+  "is_historical_reference": true,
+  "legal_status_note": "Official PDF states 'as introduced in Lok Sabha on 1 February 2025'. This is a bill version and must not be treated as the final Finance Act 2025. Preserve for legislative-history comparison only.",
+  "path": "documents/official/income-tax/2025/finance-bill-2025-as-introduced-75fbc63214a3.pdf",
+  "publication_date": "2025-02-01",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "75fbc63214a3c2aa24a7efa530dc70baf5886ae57f6197648084fce8e24233c0",
+  "source_page_url": "https://www.incometaxindia.gov.in/Pages/acts/finance-acts.aspx",
+  "title": "Finance Bill, 2025 — as introduced in Lok Sabha on 1 February 2025 (bill text; not the enacted Act)",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6476586/Finance_Bill-2025.pdf/5bda25c6-4df2-44e7-a58d-1fc67aef3f0e?t=1762782727144"
+ },
+ "schema": 1,
+ "summary": "Finance Bill (introduced version; not enacted legislation): Finance Bill, 2025 — as introduced in Lok Sabha on 1 February 2025 (bill text; not the enacted Act). Issued by Income Tax Department / CBDT, Government of India. Published 2025-02-01. 135 of 137 page(s) carry searchable text (261,718 characters). Historical reference copy: not the law in force after its consolidation date."
+}

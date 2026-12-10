@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-07T23:10:25Z",
+  "repository": "harshyadavv2456/NeuroTrom-legal",
+  "main_at_start": "6b00d9d2d2c59237999ed3b1a2eb065b07416b9b",
+  "queue_update_commit": "6f5a3ab7cf65b7bd25cb069445556572286f5048",
+  "queue_blob_sha": "c5bc50a3acc5cf7e07855eceda94a1a6a741fe33",
+  "official_release_check": {
+    "window_start_utc": "2026-11-07T21:38:50Z",
+    "window_end_utc": "2026-11-07T23:10:25Z",
+    "new_statutory_instruments": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_current_release_queue_ids": 0,
+    "new_verified_pdfs": 0,
+    "actual_new_lfs_payload_bytes": 0,
+    "runner_reached": false,
+    "sources": {
+      "income_tax_efiling": {
+        "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+        "status": "accessible",
+        "latest_notification": "141/2026",
+        "portal_publication_date": "2026-11-06",
+        "instrument_date": "2026-11-04",
+        "effective_date": "2026-04-01",
+        "already_in_manifest": true,
+        "proposal": "Seventh Amendment Rules 2026",
+        "proposal_only": true
+      },
+      "cbic_gst": {
+        "url": "https://cbic-gst.gov.in/",
+        "status": "accessible",
+        "latest_visible_hsns": [
+          "03/2026",
+          "02/2026",
+          "01/2026"
+        ],
+        "new_since_checkpoint": false
+      },
+      "cbic_tax_information_portal": {
+        "status": "HTTP 502"
+      },
+      "gst_council": {
+        "url": "https://www.gstcouncil.gov.in/press-release",
+        "status": "accessible",
+        "latest": "57th-meeting recommendations",
+        "date": "2026-10-08",
+        "nonbinding_until_implemented": true
+      },
+      "egazette": {
+        "url": "https://egazette.gov.in/",
+        "status": "direct_retrieval_timeout",
+        "new_tax_instrument_verified": false
+      },
+      "supreme_court": {
+        "url": "https://www.sci.gov.in/latest-orders/",
+        "status": "accessible",
+        "identified_tax_customs_gst_matches_already_queued": true
+      },
+      "itat": {
+        "url": "https://itat.gov.in/",
+        "status": "direct_retrieval_timeout",
+        "latest_index": "2026-11-06",
+        "individual_judgment_body_verified": false
+      },
+      "dgtr": {
+        "url": "https://setu.dgtr.gov.in/Notifications",
+        "status": "case_pages_accessible",
+        "recent_cases_already_queued": [
+          "AD/OI/049/2026",
+          "AD/OI/046/2026",
+          "AD/OI/057/2026",
+          "AD/OI/059/2026"
+        ]
+      },
+      "india_code": {
+        "status": "not_freshly_checked_in_window"
+      }
+    }
+  },
+  "supreme_court_case_enrichment": {
+    "document_id": "sc-order-diary-50871-2026-arbin-taj-a-dggi-2026-11-06",
+    "case_title": "Arbin Taj A v. Director General of GST Intelligence",
+    "case_number": "Crl.A. Nos. 5316-5319/2026",
+    "diary_number": "50871/2026",
+    "order_date": "2026-11-06",
+    "listing_uploaded_at_ist": "2026-11-07 13:18:35 IST",
+    "listing_url": "https://www.sci.gov.in/latest-orders/",
+    "official_viewer_url": "https://www.sci.gov.in/view-pdf/?diary_no=508712026&from=latest_judgements_order&order_date=2026-11-06&type=o",
+    "viewer_observation": "Official view-pdf route opened but rendered only a JavaScript loading shell; no PDF binary or first page exposed.",
+    "pdf_url": "",
+    "official_pdf_binary_verified": false,
+    "first_page_identity_verified": false,
+    "substantive_classification": "pending_official_order_body",
+    "do_not_infer_holding": true
+  },
+  "historical_gstat_page7": {
+    "catalogue_url": "https://www.naa.gov.in/news.php?cat=2&page=7&pagesize=30",
+    "catalogue_last_updated": "2026-10-16",
+    "records_listed": 30,
+    "records_added": 30,
+    "direct_pdf_candidate_urls": 10,
+    "detail_page_only_records": 20,
+    "official_posting_dates_verified": 20,
+    "third_party_copyright_review_required": 30,
+    "actual_pdf_binaries_downloaded": 0,
+    "verified_pdf_media": 0,
+    "lfs_payload_bytes": 0,
+    "ids": [
+      "gstat-naa-final-order-naa-36-2022-shriram-properties-pvt-ltd",
+      "gstat-naa-final-order-naa-35-2022-portronics-digital-pvt-ltd",
+      "gstat-naa-final-order-naa-34-2022-arihant-superstructures-ltd",
+      "gstat-naa-final-order-naa-33-2022-ny-cinemas-llp",
+      "gstat-naa-final-order-naa-32-2022-hcbs-promoters-and-developers-pvt-ltd",
+      "gstat-naa-final-order-naa-31-2022-myk-laticrete-india-pvt-ltd",
+      "gstat-naa-final-order-naa-30-2022-cloudtail-india-pvt-ltd",
+      "gstat-naa-final-order-naa-29-2022-perfect-buildwell-pvt-ltd",
+      "gstat-naa-final-order-naa-28-2022-indiabulls-real-estate-ltd",
+      "gstat-naa-final-order-naa-27-2022-lifeways-infrastate-pvt-ltd",
+      "gstat-naa-final-order-naa-26-2022-l-oreal-india-pvt-ltd",
+      "gstat-naa-final-order-naa-25-2022-sternal-buildcon-pvt-ltd",
+      "gstat-naa-final-order-naa-24-2022-forever-buildtech-pvt-ltd-the-roselia-sector-95-a",
+      "gstat-naa-final-order-naa-23-2022-pivotal-infrastructure-pvt-ltd-riddhi-siddhi",
+      "gstat-naa-final-order-naa-22-2022-lichfl-care-homes-ltd",
+      "gstat-naa-final-order-naa-21-2022-miraj-cinemas-pvt-ltd",
+      "gstat-naa-final-order-naa-20-2022-avenue-pvt-ltd",
+      "gstat-naa-final-order-naa-19-2022-forever-roselia",
+      "gstat-naa-final-order-naa-18-2022-sahej-realcon",
+      "gstat-naa-final-order-naa-17-2022-sri-laxmi-kala-mandir-70-mm",
+      "gstat-naa-final-order-naa-16-2022-jay-ambe-developers",
+      "gstat-naa-final-order-naa-15-2022-dlf-ltd-other-projects",
+      "gstat-naa-final-order-naa-14-2022-shree-infra",
+      "gstat-naa-final-order-naa-13-2022-jmd-limited",
+      "gstat-naa-final-order-naa-12-2022-prathima-multiplex-pvt-ltd",
+      "gstat-naa-final-order-naa-11-2022-total-environment-habitat-pvt-ltd",
+      "gstat-naa-final-order-naa-10-2022-savalia-procon",
+      "gstat-naa-final-order-naa-09-2022-mataji-paints",
+      "gstat-naa-final-order-naa-08-2022-dreamhome-infrastructures-pvt-ltd",
+      "gstat-naa-final-order-naa-07-2022-s-r-lifesciences"
+    ],
+    "identity_warning": "NAA order 20/2022 index title identifies Avenue Pvt Ltd but linked PDF filename identifies Suncity Projects; keep unresolved until first-page check."
+  },
+  "rights_policy": {
+    "url": "https://www.naa.gov.in/page.php?id=copyright-policy",
+    "rule": "Accurate reproduction with prominent source acknowledgement is allowed; third-party-copyright material is excluded and requires permission from the relevant holder.",
+    "action": "All 30 records retain item-level third-party-copyright review; no archival copy made."
+  },
+  "github_actions": {
+    "run_number": 852,
+    "run_id": 42421305439,
+    "url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42421305439",
+    "attempt": 2,
+    "conclusion": "failure",
+    "steps": [],
+    "logs_available": false,
+    "runner_reached": false,
+    "collector_attempts": 0,
+    "note": "Rerun accepted by GitHub but failed again before any step; log artifact retrieval returned 404 BlobNotFound."
+  },
+  "live_archive": {
+    "queue_records": 690,
+    "unique_queue_ids": 690,
+    "duplicate_queue_ids": 0,
+    "direct_pdf_urls": 319,
+    "candidate_only_pdf_urls": 46,
+    "no_pdf_url": 325,
+    "queue_utf8_bytes": 2893005,
+    "queue_unicode_code_points": 2890045,
+    "manifest_records": 2708,
+    "downloaded_status_records": 2707,
+    "pending_identity_verification": 1,
+    "manifest_declared_bytes": 1816515074,
+    "pending_manifest_item": "Titanium Dioxide Gazette 277401",
+    "pending_manifest_bytes": 821868
+  },
+  "protected_lfs_pointers": {
+    "notification_121_2026": {
+      "oid": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size": 421278
+    },
+    "dgit_systems_notification_3_2026": {
+      "oid": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size": 929515
+    },
+    "notification_141_2026": {
+      "oid": "384fa9068d15d5b67abf933f3e6b3b715a8cef7a5af8ca6a8a635fbd38a77061",
+      "size": 323675
+    }
+  }
+}

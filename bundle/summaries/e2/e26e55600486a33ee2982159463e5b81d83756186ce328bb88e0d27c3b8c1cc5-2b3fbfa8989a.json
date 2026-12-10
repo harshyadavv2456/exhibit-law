@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5179,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2023/cbdt-notification-15-2023-rule-114aaa-pan-aadhaar-e26e55600486.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] (2) िहां उपजनयम (1) में जनर्िडष्ट व्यजि ने धारा 139कक की उपधारा (2) क े अधीन 31 माचड, 2022 क े पश्चात् उसका आधार संखयांक जनयम 114 क े उपजनयम (5क) क े अनुसार फीस क े संिाय क े पश्चात् सूजचत दकया है, उसका स्ट्थायी लेखा संखयांक आधार संखया सूजचत करने की तारीख से तीस दिन क े भीतर प्रचालनीय हो िाएगा । (3) कोई व्यजि जिसका स्ट्थायी लेखा संखयांक अप",
+ "provenance": {
+  "bytes": 245988,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-15-2023-rule-114aaa-pan-aadhaar",
+  "document_type": "notification-rules",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-02/Notification.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "e-Filing portal copy (posted 01.02.2024). Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 245988 bytes, SHA-256 e26e55600486a33ee2982159463e5b81d83756186ce328bb88e0d27c3b8c1cc5; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2023/cbdt-notification-15-2023-rule-114aaa-pan-aadhaar-e26e55600486.pdf",
+  "publication_date": "2023",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "e26e55600486a33ee2982159463e5b81d83756186ce328bb88e0d27c3b8c1cc5",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 15/2023, G.S.R. 227(E) — Income-tax (Amendment) Rules 2023, rule 114AAA (PAN inoperative / Aadhaar)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-02/Notification.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-rules: CBDT Notification No. 15/2023, G.S.R. 227(E) — Income-tax (Amendment) Rules 2023, rule 114AAA (PAN inoperative / Aadhaar). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2023. 2 of 2 page(s) carry searchable text (5,179 characters)."
+}

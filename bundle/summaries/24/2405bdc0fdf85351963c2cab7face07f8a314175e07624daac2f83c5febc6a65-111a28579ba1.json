@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 624674,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 434,
+  "pages_with_text": 432,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": "2017-12-30",
+  "family": "central goods and services tax rules, 2017",
+  "issue_date": null,
+  "kind": null,
+  "note": "newest consolidation in the archive; later amendments may exist",
+  "number": null,
+  "path": "documents/official/gst/2017/cgst-rules-reference-2017-12-30-2405bdc0fdf8.pdf",
+  "status": "latest_archived_consolidation",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Goods and Services Tax (CGST) Rules, 2017 Notified vide Notification No. 3 /2017 -Central Tax (Dated 19 th June 2017) and further as amended by Notification No. 7/2017-Central Tax (Dated 27th June 2017), Notification No. 10/2017-Central Tax (Dated 28th June 2017) , Notification No. 15/2017 -Central Tax (Dated 1 st July 2017) , Notification No. 17/2017 - Central Tax (Dated 27 th July 2017) ",
+ "provenance": {
+  "bytes": 4045447,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-rules-reference-2017-12-30",
+  "document_type": "Historical Rules reference",
+  "final_url": "https://cbic-gst.gov.in/pdf/cgst-rules-30122017.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Very early reference copy; not current Rules. Collect the amending notifications and final/current text separately.",
+  "path": "documents/official/gst/2017/cgst-rules-reference-2017-12-30-2405bdc0fdf8.pdf",
+  "publication_date": "2017-12-30",
+  "publisher": "CBIC, Government of India",
+  "sha256": "2405bdc0fdf85351963c2cab7face07f8a314175e07624daac2f83c5febc6a65",
+  "source_page_url": "https://cbic-gst.gov.in/cgst-rules.html",
+  "title": "Central Goods and Services Tax Rules, 2017 — early reference copy as at 30 December 2017",
+  "url": "https://cbic-gst.gov.in/pdf/cgst-rules-30122017.pdf"
+ },
+ "schema": 1,
+ "summary": "Historical Rules reference: Central Goods and Services Tax Rules, 2017 — early reference copy as at 30 December 2017. Issued by CBIC, Government of India. Published 2017-12-30. 432 of 434 page(s) carry searchable text (624,674 characters). Historical reference copy: not the law in force after its consolidation date."
+}

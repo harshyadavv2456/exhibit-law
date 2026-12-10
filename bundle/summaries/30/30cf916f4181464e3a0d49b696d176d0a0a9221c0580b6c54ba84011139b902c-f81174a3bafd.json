@@ -1,0 +1,87 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-50-24-2018-30cf916f4181.pdf",
+   "target_date": "2017-06-28",
+   "target_number": "11/2017 - Central Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notification11-cgst-e3f5ad5e-a8051c8882b8.pdf"
+  },
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-50-24-2018-30cf916f4181.pdf",
+   "target_date": "2017-06-28",
+   "target_number": "11/2017 -Central Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notification11-cgst-e3f5ad5e-a8051c8882b8.pdf"
+  },
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-50-24-2018-30cf916f4181.pdf",
+   "target_date": "2018-03-31",
+   "target_number": "02/2018 - Central Tax",
+   "target_path": null
+  },
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-50-24-2018-30cf916f4181.pdf",
+   "target_date": "2018-03-31",
+   "target_number": "02/2018 -Central Tax",
+   "target_path": null
+  },
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-50-24-2018-30cf916f4181.pdf",
+   "target_date": "2018-03-31",
+   "target_number": "02/2018 –Central Tax",
+   "target_path": null
+  },
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-50-24-2018-30cf916f4181.pdf",
+   "target_date": "2018-07-26",
+   "target_number": "13/2018-Central Tax(Rate)",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2089,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-07-31",
+  "kind": "Circular",
+  "note": "issued 2018-07-31",
+  "number": "50/24/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-50-24-2018-30cf916f4181.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 50/24/2018-GST F. No. 354/03/2018-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** Room No. 146G, North Block, New Delhi, 31th July 2018 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Withdrawal o",
+ "provenance": {
+  "bytes": 245811,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-50-24-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.50.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-50-24-2018-30cf916f4181.pdf",
+  "publication_date": "2018-07-31",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "30cf916f4181464e3a0d49b696d176d0a0a9221c0580b6c54ba84011139b902c",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 50/24/2018-GST dated 2018-07-31 — Seeks to withdraw Circular No. 28/02/2018-GST dated 08.01.2018 as amended vide Corrigendum dated 18.01.2018 and Order No 02/2018-CT dated 31.03.2018-reg.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.50.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 50/24/2018-GST dated 2018-07-31 — Seeks to withdraw Circular No. 28/02/2018-GST dated 08.01.2018 as amended vide Corrigendum dated 18.01.2018 and Order No 02/2018-CT dated 31.03.2018-reg.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-07-31. 1 of 1 page(s) carry searchable text (2,089 characters). Registered as Circular 50/24/2018-GST dated 2018-07-31; status: issued_instrument. It amends 11/2017 - Central Tax (Rate) of 2017-06-28; amends 11/2017 -Central Tax (Rate) of 2017-06-28; amends 02/2018 - Central Tax of 2018-03-31; amends 02/2018 -Central Tax of 2018-03-31; amends 02/2018 –Central Tax of 2018-03-31; amends 13/2018-Central Tax(Rate) of 2018-07-26. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-12T11:16:11Z",
+  "run_id": 11,
+  "main_sha_at_start": "448026c75007970d834c07ceb7873a07f447ee17",
+  "blob_shas_at_start": {
+    "research/download-queue.json": "3bb49f9f00aca732cea34c4ddcd5239358602b12",
+    "research/download-manifest.json": "ce5d15cf936b1d61d5d5789b2280712fa23573a9",
+    "research/source-registry.json": "6f6de09419ed7735ab53edbf018a416b391e7c84",
+    "research/COVERAGE.md": "8859602d0da575eeba6b8e9f6031677edf0313d5",
+    "research/backfill-plan.md": "c820d80031ec7f68f405587098deddedd9b28815",
+    "research/LATEST.md": "62feb11fe4f6ca952d7901e70dbe1189fbabb3e8",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+  },
+  "discovery_window_utc": {
+    "from": "2026-11-12T09:02:00Z",
+    "to": "2026-11-12T11:16:11Z"
+  },
+  "new_official_queue_records_observed": [
+    {
+      "document_id": "dgtr-letter-regarding-clarification-of-pucpcn-and-extension-of-time-for-qr-filin-1a5db49e",
+      "publication_date": "2026-11-12",
+      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
+      "document_type": "procedural anti-subsidy/countervailing-duty investigation notice; not a duty-imposition notification",
+      "subject": "Internally Grooved Copper Tubes and Pipes from China PR, Thailand and Viet Nam",
+      "title": "Letter regarding clarification of PUC/PCNs and extension of time for QR filing (2)",
+      "source_page_url": "https://dgtr.gov.in/en",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Letter%20regarding%20clarification%20of%20PUCPCN%20and%20extension%20of%20time%20for%20QR%20filing%20%282%29.pdf",
+      "effective_date": null,
+      "collection_permission_status": "permission_required",
+      "permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "permission_granted": false,
+      "pdf_binary_verified": false,
+      "first_page_identity_verified": false,
+      "archived": false
+    },
+    {
+      "document_id": "dgtr-letter-regarding-clarification-of-pucpcn-and-extension-of-time-for-qr-filin-efb65c11",
+      "publication_date": "2026-11-12",
+      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
+      "document_type": "procedural anti-dumping investigation notice; not a duty-imposition notification",
+      "subject": "Internally Grooved Copper Tubes and Pipes from China PR, Thailand and Vietnam",
+      "title": "Letter regarding clarification of PUC/PCNs and extension of time for QR filing (1)",
+      "source_page_url": "https://dgtr.gov.in/en",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Letter%20regarding%20clarification%20of%20PUCPCN%20and%20extension%20of%20time%20for%20QR%20filing%20%281%29.pdf",
+      "effective_date": null,
+      "collection_permission_status": "permission_required",
+      "permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "permission_granted": false,
+      "pdf_binary_verified": false,
+      "first_page_identity_verified": false,
+      "archived": false
+    }
+  ],
+  "discovery_result": {
+    "binding_tax_instruments_verified": 0,
+    "substantive_tax_judgment_bodies_verified": 0,
+    "other_official_procedural_records_added_to_queue": 2,
+    "additional_queue_candidates_added_by_this_research_pass": 0,
+    "note": "Both DGTR records were already present in live main in commit 448026c75007970d834c07ceb7873a07f447ee17; this pass did not alter the queue. They are customs trade-remedy procedural notices, kept distinct from enacted tax law."
+  },
+  "other_live_candidates": {
+    "dgtr_ad_oi_063_2026_ipa": {
+      "publication_date": "2026-11-12",
+      "status": "already queued metadata-only",
+      "direct_pdf_url_verified": false,
+      "first_page_identity_verified": false
+    },
+    "dgtr_ad_ssr_011_2026_tdi": {
+      "displayed_publication_date": "2026-11-13",
+      "status": "future-dated relative to 2026-11-12; pending; not treated as published"
+    }
+  },
+  "queue_snapshot": {
+    "blob_sha": "3bb49f9f00aca732cea34c4ddcd5239358602b12",
+    "records": 907,
+    "unique_ids": 907,
+    "duplicate_ids": 0,
+    "direct_pdf_url_count": 357,
+    "candidate_pdf_url_count": 58,
+    "candidate_only_pdf_url_count": 53,
+    "no_pdf_url_count": 497,
+    "serialized_utf8_bytes": 4020794,
+    "body_fetch_status": "connector returned empty content for large JSON; counts taken from live commit diff and manifest metadata"
+  },
+  "manifest_snapshot": {
+    "blob_sha": "ce5d15cf936b1d61d5d5789b2280712fa23573a9",
+    "records": 2708,
+    "downloaded_status": 2707,
+    "pending_identity_verification": 1,
+    "pdf_path_records": 2697,
+    "pdf_path_declared_bytes": 1811249274,
+    "total_declared_bytes": 1816515074,
+    "last_run_summary_time_utc": "2026-11-12T10:19:15Z",
+    "last_run_summary": {
+      "queued_entries": 907,
+      "attempted_entries": 0,
+      "remaining_queue_entries": 907,
+      "new_files": 0,
+      "bytes_downloaded": 0,
+      "bytes_archived": 0,
+      "permission_skips": 783
+    },
+    "body_fetch_status": "connector returned empty content for large JSON; totals carried from current live LATEST.md and unchanged document-record section in the 10:19 metadata-only diff"
+  },
+  "media_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "pdf_download_attempts": 0,
+    "download_failures_evidenced": 0
+  },
+  "protected_priority_items": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded in latest live status record",
+      "actual_byte_count": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "pointer_oid_size_match_in_prior_live_audit": true,
+      "payload_rematerialized_this_run": false,
+      "requeued": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded in latest live status record",
+      "actual_byte_count": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "pointer_oid_size_match_in_prior_live_audit": true,
+      "payload_rematerialized_this_run": false,
+      "requeued": false
+    }
+  ],
+  "official_source_checks": {
+    "income_tax_efiling": {
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "latest_visible_date": "2026-11-06",
+      "latest_item": "Notification 141/2026; instrument dated 2026-11-04; effective 2026-04-01",
+      "browser_status": "opened",
+      "runner_probe_this_run": false
+    },
+    "cbic_tax_information": {
+      "url": "https://taxinformation.cbic.gov.in/",
+      "latest_visible_date": "2026-10-28",
+      "latest_items": [
+        "10/2026-Central Tax (Rate)",
+        "10/2026-Integrated Tax (Rate)",
+        "10/2026-UT Tax (Rate)",
+        "09/2026-Central Tax (Rate)"
+      ],
+      "browser_status": "search surfaced catalogue; open timed out",
+      "runner_probe_this_run": false
+    },
+    "gst_council": {
+      "url": "https://www.gstcouncil.gov.in/press-release",
+      "latest_visible_date": "2026-10-08",
+      "latest_item": "57th GST Council meeting recommendations; nonbinding until implemented",
+      "browser_status": "opened",
+      "runner_probe_this_run": false
+    },
+    "egazette": {
+      "url": "https://egazette.gov.in/",
+      "visible_recent_date": "2026-11-12",
+      "visible_recent_rows": "Railways and Ministry of Road Transport and Highways",
+      "browser_status": "open unavailable/disabled",
+      "runner_probe_this_run": false,
+      "prior_runner_blocker": "SSL: CERTIFICATE_VERIFY_FAILED; TLS verification must remain enabled"
+    },
+    "supreme_court": {
+      "url": "https://www.sci.gov.in/",
+      "latest_visible_judgment_date": "2026-11-06",
+      "tax_specific_new_judgment_found": false,
+      "browser_status": "opened",
+      "runner_probe_this_run": false
+    },
+    "itat": {
+      "url": "https://itat.gov.in/judicial/notice_board",
+      "latest_visible_upload_date": "2026-11-11",
+      "latest_items": "pronouncement/cause lists and administrative notices; no substantive signed order body verified",
+      "browser_status": "search surfaced; open returned 502",
+      "runner_probe_this_run": false
+    },
+    "setu": {
+      "url": "https://setu.dgtr.gov.in/Notifications",
+      "last_updated_displayed": "2026-11-12 10:11 AM IST",
+      "browser_status": "search surfaced official listing",
+      "runner_probe_this_run": false
+    }
+  },
+  "known_runner_blockers_from_prior_evidence": {
+    "egazette_gov_in": "strict TLS certificate verification failure",
+    "taxinformation_cbic_gov_in": "issuer-chain/HTTP 502/timeout observations",
+    "gstat": "TLS handshake failures",
+    "cestat": "CAPTCHA-gated final-order search"
+  },
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "schedule": "21 * * * * UTC",
+    "latest_available_run_number": 934,
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43150991795",
+    "run_id": 43150991795,
+    "job_id": 131114392039,
+    "job_status": "completed",
+    "conclusion": "failure",
+    "visible_steps": 0,
+    "log_fetch_result": "404 BlobNotFound at 2026-11-12T11:16:11Z",
+    "collector_executed": false,
+    "runner_source_probes": false
+  },
+  "historical_gaps": [
+    "Original/as-enacted Income-tax Act, 1961 and amendment/commencement history",
+    "Reconcile original Gazette and amended versions/commencement history of Income-tax Act, 2025",
+    "Finance Acts, Bills and memoranda by year, especially 2009-2014 and Finance Act 2010",
+    "Income-tax Rules 1962 and 2026 with amending notifications/corrigenda",
+    "Post-2017 CGST/IGST/UTGST/Compensation Acts and CBIC instruments",
+    "Indian-notified DTAA/TIEA/MoU treaties and protocols",
+    "Substantive SC/HC/ITAT/CESTAT/GSTAT decisions with year catalogue reconciliation",
+    "Annual forms, instructions, schemas and validation rules",
+    "21 unmanifested LFS pointer paths and 278 search-index gaps"
+  ],
+  "repository_writes_this_run": "Only this research report and this source-registry addendum plus derived documentation checkpoint updates; queue and manifest records were not changed."
+}

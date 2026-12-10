@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2702,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2023-10-31",
+  "kind": "Circular",
+  "note": "issued 2023-10-31",
+  "number": "205/17/2023-GST",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-205-17-2023-0d9f629dc4af.pdf",
+  "status": "issued_instrument",
+  "year": 2023
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Circular No. 205/17/2023-GST F. No. CBIC-190354/195/2023-TO(TRU-II) Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi Date: 31st October, 2023 To, Principal Chief Commissioners/ Principal Directors General, Chief Commissioners/ Directors General, Principal Commissioners/ Commissioners of Central Excise & Central Tax Madam/ Si",
+ "provenance": {
+  "bytes": 573026,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-205-17-2023",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-205-17-2023-updated.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2023/cgst-circular-205-17-2023-0d9f629dc4af.pdf",
+  "publication_date": "2023-10-31",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "0d9f629dc4af58d9e12de21ef073670079246d48728f1a0d6535efe3f8c8fd37",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 205/17/2023-GST dated 2023-10-31 — Clarification regarding GST rate on imitation zari thread or yarn based on the recommendation of the GST Council in its 52ndmeeting held on 7th October, 2023.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-205-17-2023-updated.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 205/17/2023-GST dated 2023-10-31 — Clarification regarding GST rate on imitation zari thread or yarn based on the recommendation of the GST Council in its 52ndmeeting held on 7th October, 2023.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2023-10-31. 2 of 2 page(s) carry searchable text (2,702 characters). Registered as Circular 205/17/2023-GST dated 2023-10-31; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

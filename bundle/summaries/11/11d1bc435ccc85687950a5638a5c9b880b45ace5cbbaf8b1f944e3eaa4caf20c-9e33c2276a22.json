@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7782,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-comprehensive-note-on-form-72-dd07a65f-11d1bc435ccc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Guidance note on Form 72 – Statement of Income Paid or Credited by Securitisation Trust Name of form as per I.T. Rules, 1962 Form 64E Name of form as per I.T. Rules, 2026 72 Corresponding section of I.T. Act, 1961 115TCA Corresponding section of I.T. Act, 2025 221 Corresponding Rule of I.T. Rules, 1962 12CC Corresponding Rule of I.T. Rules, 2026 145 Purpose Form 72 is a consolidated annual stateme",
+ "provenance": {
+  "bytes": 200385,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-comprehensive-note-on-form-72-dd07a65f",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/comprehensive-note-on-form-72",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-comprehensive-note-on-form-72-dd07a65f-11d1bc435ccc.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "11d1bc435ccc85687950a5638a5c9b880b45ace5cbbaf8b1f944e3eaa4caf20c",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "72 64E Statement of income paid or credited by a securitisation trust to be furnished under section 221 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/comprehensive-note-on-form-72"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 72 64E Statement of income paid or credited by a securitisation trust to be furnished under section 221 click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,782 characters). Historical reference copy: not the law in force after its consolidation date."
+}

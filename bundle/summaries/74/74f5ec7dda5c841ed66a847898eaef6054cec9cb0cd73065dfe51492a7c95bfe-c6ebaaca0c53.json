@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4592,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-68-ba33c36c-74f5ec7dda5c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GUIDANCE NOTE Form No.68 : Statement of exempt income under section 11 read with Schedule VI [Table: Sl. Nos. 1 to 4] of the Act Purpose: Form 68 is prescribed under Rule 139(2) and Rule 144(2) of Income-tax Rules and is required to be filed by specified funds for claiming exemption under Section 11 read with Schedule VI [Table: Sl. Nos. 1 to 4] of ITA 2025. Income of the specified fund (e.g. Cate",
+ "provenance": {
+  "bytes": 319208,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-68-ba33c36c",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-68",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-68-ba33c36c-74f5ec7dda5c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "74f5ec7dda5c841ed66a847898eaef6054cec9cb0cd73065dfe51492a7c95bfe",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "68 10-IG Statement of exempt income under Schedule VI [Table: Sl. Nos. 1 to 4] click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-68"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 68 10-IG Statement of exempt income under Schedule VI [Table: Sl. Nos. 1 to 4] click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,592 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11327,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2020/dgtr-initiation-20notification-4-e6712478-b9af07a09603.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part-I Section I of the Gazette of India Extraordinary File No. 4l I I 12020-DGTR Government of India Department of Commerce Ministry of Commerce & Industry (Directorate General of Trade Remedies) 4th Floor, Jeevan Tara Building, [ADDRESS-1] Dated: l5tl' September. 2020 INITIATION NOTIFICATION CASE NO. (AC) 07 t2020 Subject: Initiation of Anti-Circumvention investigation concern",
+ "provenance": {
+  "bytes": 3071607,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-initiation-20notification-4-e6712478",
+  "document_type": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2024-08/Initiation%20Notification_4.pdf",
+  "path": "documents/official/official-law/2020/dgtr-initiation-20notification-4-e6712478-b9af07a09603.pdf",
+  "publication_date": "2020-09-15",
+  "sha256": "b9af07a09603b869eb2725c5ba982e555dc2d7b97dbc2765bee7a304608727db",
+  "title": "4 Initiation Notification_Anti Circumvention Download (2.93 MB) 15/09/2020 30/09/2016 4 Initiation Notification_Anti Circumvention Axle for Trailers originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (2.93 MB) Initiation%20Notification_4.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2024-08/Initiation%20Notification_4.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument: 4 Initiation Notification_Anti Circumvention Download (2.93 MB) 15/09/2020 30/09/2016 4 Initiation Notification_Anti Circumvention Axle for Trailers originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (2.93 MB) Initiation%20Notification_4.pdf. Published 2020-09-15. 5 of 5 page(s) carry searchable text (11,327 characters)."
+}

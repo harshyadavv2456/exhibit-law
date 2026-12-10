@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1765,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/incometax-press-release-signing-of-7-unilateral-advance-pricing-agreements-22-01-2016-c446-e15773a0a804.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes PRESS RELEASE New Delhi, 22 January, 2016 Sub: Signing of 7 unilateral Advance Pricing Agreements on 22 January 2016- regarding The Central Board of Direct Taxes (CBDT) entered into 7 more unilateral Advance Pricing Agreements (APAs) with taxpayers today (22 nd January, 2016). This takes the tally of APAs s",
+ "provenance": {
+  "bytes": 94924,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-signing-of-7-unilateral-advance-pricing-agreements-22-01-2016-c44674eb",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Signing-of-7-unilateral-Advance-Pricing-Agreements-22-01-2016.pdf/a02aa8f8-ca7d-1bdc-8ab4-b6e1431f50cf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2016/incometax-press-release-signing-of-7-unilateral-advance-pricing-agreements-22-01-2016-c446-e15773a0a804.pdf",
+  "publication_date": "2016-01-22",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e15773a0a804652bdced4c8334bc9f59476335fa6816bf3616cf2bf967971a6b",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Press-Release-Signing-of-7-unilateral-Advance-Pricing-Agreements-22-01-2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-Signing-of-7-unilateral-Advance-Pricing-Agreements-22-01-2016.pdf/a02aa8f8-ca7d-1bdc-8ab4-b6e1431f50cf"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-Release-Signing-of-7-unilateral-Advance-Pricing-Agreements-22-01-2016.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2016-01-22. 1 of 1 page(s) carry searchable text (1,765 characters). Historical reference copy: not the law in force after its consolidation date."
+}

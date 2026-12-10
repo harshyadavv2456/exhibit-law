@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16686,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Frequently Asked Questions on Composition Levy Q 1. What is composition levy under GST? Ans. The composition levy is an alternative method of levy of tax designed for small taxpayers whose turnover is up to Rs. 75 lakhs ( Rs. 50 lakhs in case of few States ). The objective of composition scheme is to bring simplicity and to reduce the compliance cost for the small taxpayers. Moreover, it is option",
+ "provenance": {
+  "bytes": 527503,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-70efaabe44d2b0ea",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/faq-manual/faq-composition-levy-revised.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/f870662f7b06/70efaabe44d2b0ea_document.pdf",
+  "sha256": "70efaabe44d2b0ea02ac0510f44da93bd8e6c517429abbb01c6ea66aab279fa7",
+  "title": "कंपोजिशन लेवी संबंधी अक्सर पूछे जाने वाले प्रश्न",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/faq-manual/faq-composition-levy-revised.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: कंपोजिशन लेवी संबंधी अक्सर पूछे जाने वाले प्रश्न. 8 of 8 page(s) carry searchable text (16,686 characters)."
+}

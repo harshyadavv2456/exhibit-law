@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4301,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-act-2025-corrigenda-2026-01-30-275049ba56c9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MINISTRY OF LA W AND JUSTICE (Legislative Department) New Delhi, the 30th January, 2026/ Magha 10, 1947 (Saka) CORRIGENDA In the Income-tax Act, 2025 (30 of 2025) as published in the Gazette of India, Extraordinary, Part II, Section 1, Issue No. 35, dated the 21st August, 2025,— Page Line(s) For Read 5 13 “Institution” “Institutional” 80 4 “guidelines may be” “guidelines as may be” 100 7 “section ",
+ "provenance": {
+  "bytes": 290071,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-act-2025-corrigenda-2026-01-30",
+  "document_type": "Corrigenda",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/269669.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Gazette corrigenda to the original Income-tax Act, 2025 published 21 August 2025. Gazette ID CG-DL-E-30012026-269669. Corrects typographical and other errors in the enacted Act text. Distinct from the original Act, later amending Acts, and departmental consolidations. Local sandbox verification 2026-10-14T13:48Z: 290,071 bytes, SHA-256 275049ba56c93f2ef47232ff07e0822851dc2f63349843d206ab3c74e94108a2, %PDF-. Actions runners may hit transient URLError on egazette.",
+  "path": "documents/official/income-tax/2026/income-tax-act-2025-corrigenda-2026-01-30-275049ba56c9.pdf",
+  "publication_date": "2026-01-30",
+  "publisher": "Ministry of Law and Justice, Legislative Department, Government of India",
+  "sha256": "275049ba56c93f2ef47232ff07e0822851dc2f63349843d206ab3c74e94108a2",
+  "source_page_url": "https://egazette.gov.in/WriteReadData/2026/269669.pdf",
+  "title": "Corrigenda to the Income-tax Act, 2025 (Act No. 30 of 2025) — Gazette of India, Extraordinary, Part II, Section 1, Issue No. 2",
+  "url": "https://egazette.gov.in/WriteReadData/2026/269669.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigenda: Corrigenda to the Income-tax Act, 2025 (Act No. 30 of 2025) — Gazette of India, Extraordinary, Part II, Section 1, Issue No. 2. Issued by Ministry of Law and Justice, Legislative Department, Government of India. Published 2026-01-30. 3 of 3 page(s) carry searchable text (4,301 characters)."
+}

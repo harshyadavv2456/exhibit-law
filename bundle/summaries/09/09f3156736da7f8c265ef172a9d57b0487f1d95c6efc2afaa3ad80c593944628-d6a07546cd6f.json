@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2964,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-circular-7-of-2015-4aa7cb88-09f3156736da.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "No. 275150/2006-IT(B) Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes CIRCULAR No. 07/2015 North Block, New Delhi April, 23. 2015 Subject: Requirement of tax deduction at source in case of corporations whose income is exempted under Section I0(268B8) of the Income -tax Act, 1961 - Exemption thereof. The Central Board of Direct Taxes (the Board) had earli",
+ "provenance": {
+  "bytes": 305353,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-7-of-2015-4aa7cb88",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular-7-of-2015.pdf/2b19afbf-0c47-4bc4-cea3-aa82eb5b51b4",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-circular-7-of-2015-4aa7cb88-09f3156736da.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "09f3156736da7f8c265ef172a9d57b0487f1d95c6efc2afaa3ad80c593944628",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular-7-of-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular-7-of-2015.pdf/2b19afbf-0c47-4bc4-cea3-aa82eb5b51b4"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular-7-of-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 2 of 2 page(s) carry searchable text (2,964 characters). Historical reference copy: not the law in force after its consolidation date."
+}

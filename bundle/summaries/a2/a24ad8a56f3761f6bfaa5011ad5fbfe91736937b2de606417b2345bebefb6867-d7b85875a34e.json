@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3423,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular342016-c1df2cdd-a24ad8a56f37.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 34 of 2016 F.No.282/227/2016-IT(Inv.V)/26/2016 Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (Investigation Division) New Delhi, dated 21st September, 2016 Order under section 119 of the Income-tax Act, 1961 Circular No.17 of 2016 dated 20.05.2016 relating to the Income Declaration Scheme, 2016 (the Scheme) clarifies that a person shall be",
+ "provenance": {
+  "bytes": 89005,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular342016-c1df2cdd",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular342016.pdf/e3e90307-7da0-15ac-1e45-cf8533367b6f",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular342016-c1df2cdd-a24ad8a56f37.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "a24ad8a56f3761f6bfaa5011ad5fbfe91736937b2de606417b2345bebefb6867",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular342016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular342016.pdf/e3e90307-7da0-15ac-1e45-cf8533367b6f"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular342016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,423 characters). Historical reference copy: not the law in force after its consolidation date."
+}

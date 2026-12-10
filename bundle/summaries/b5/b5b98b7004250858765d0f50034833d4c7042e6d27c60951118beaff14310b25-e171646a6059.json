@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1438,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-03-31",
+  "kind": "Notification",
+  "note": "issued 2022-03-31",
+  "number": "03/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-03-2022-ct-eng-1347767e-b5b98b700425.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Notification No. 03/2022-Central Tax New Delhi, the 31st March, 2022 G.S.R (E). - In exercise of the powers conferred by sub -section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central Government, o n the recommendations of the Council, hereby makes the following amendments in the notification of the Government of India in the Ministry of Finance (Departmen",
+ "provenance": {
+  "bytes": 122865,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-03-2022-ct-eng-1347767e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/03-2022-CT-Eng.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-03-2022-ct-eng-1347767e-b5b98b700425.pdf",
+  "publication_date": "2022-03-31",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b5b98b7004250858765d0f50034833d4c7042e6d27c60951118beaff14310b25",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "03/2022- Central Tax dated 31.03.2022 View (120 KB) View (503 KB) Seeks to amend notification no. 10/2019-Central Tax to implement special composition scheme for Brick Kilns, as recommended by 45 GSTC",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/03-2022-CT-Eng.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 03/2022- Central Tax dated 31.03.2022 View (120 KB) View (503 KB) Seeks to amend notification no. 10/2019-Central Tax to implement special composition scheme for Brick Kilns, as recommended by 45 GSTC. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-03-31. 1 of 1 page(s) carry searchable text (1,438 characters). Registered as Notification 03/2022- Central Tax dated 2022-03-31; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 170929,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 112,
+  "pages_with_text": 112,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2024/uoi-v-rajeev-bansal-2024-10-03-b4c697a4e5cd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2024 INSC 754 Page 1 of 112 Reportable IN THE SUPREME COURT OF INDIA CIVIL APPELLATE/ORIGINAL JURISDICTION Civil Appeal No 8629 of 2024 Union of India & Ors. … Appellants Versus Rajeev Bansal …Respondent WITH C.A. No. 8631/2024 C.A. No. 9270/2024 C.A. No. 8632/2024 C.A. No. 10238/2024 C.A. No. 8640/2024 C.A. No. 10239/2024 C.A. No. 10240/2024 C.A. No. 8644/2024 C.A. No. 8641/2024 C.A. No. 8650/202",
+ "provenance": {
+  "bytes": 637816,
+  "collection_permission": "public_official_document",
+  "document_id": "uoi-v-rajeev-bansal-2024-10-03",
+  "document_type": "Judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2023/12064/12064_2023_1_1501_56228_Judgement_03-Oct-2024.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Supreme Court judgment as uploaded by the Court (official copy). Check later larger-bench rulings, reviews and statutory amendments before relying on it.",
+  "path": "documents/official/case-law/2024/uoi-v-rajeev-bansal-2024-10-03-b4c697a4e5cd.pdf",
+  "publication_date": "2024-10-03",
+  "publisher": "Supreme Court of India",
+  "sha256": "b4c697a4e5cdd638ba266666b836a5e1f54115cedc7ac505fe8dfa18d5b40459",
+  "source_page_url": "https://www.sci.gov.in/judgements-judgement-date/",
+  "title": "Union of India & Ors. v. Rajeev Bansal — Supreme Court judgment (reassessment, TOLA and Finance Act 2021), 2024 INSC 754",
+  "url": "https://api.sci.gov.in/supremecourt/2023/12064/12064_2023_1_1501_56228_Judgement_03-Oct-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Union of India & Ors. v. Rajeev Bansal — Supreme Court judgment (reassessment, TOLA and Finance Act 2021), 2024 INSC 754. Issued by Supreme Court of India. Published 2024-10-03. 112 of 112 page(s) carry searchable text (170,929 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 355090,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 114,
+  "pages_with_text": 114,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/undated/thc-finance-no2-act-2019-no-23-of-2019-90a4a84c17a7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: High Court",
+ "opening_text": "Short title and commencement. THE FINANCE (NO. 2) ACT, 2019 NO. 23 OF 2019 [1st August, 2019.] An Act to give effect to the financial proposals of the Central Government for the financial year 2019-2020. BE it enacted by Parliament in the Seventieth Year of the Republic of India as follows:— CHAPTER I PRELIMINARY 1. (1) This Act may be called the Finance (No. 2) Act, 2019. (2) Save as otherwise pr",
+ "provenance": {
+  "bytes": 1450193,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host thc.nic.in (reviewed 2026-12-10)",
+  "document_id": "thc-finance-no2-act-2019-no-23-of-2019",
+  "document_type": "enacted Act (Gazette of India Extraordinary, Part II Section 1)",
+  "final_url": "https://thc.nic.in/Central%20Governmental%20Acts/Finance%20Act%20(No.%202),%202019.pdf",
+  "path": "documents/official/income-tax/undated/thc-finance-no2-act-2019-no-23-of-2019-90a4a84c17a7.pdf",
+  "sha256": "90a4a84c17a74cc73fbf862014bdfb3b4dc80a6047323167e4c958af710ae212",
+  "title": "The Finance (No. 2) Act, 2019 (No. 23 of 2019) — enacted Gazette copy hosted on Tripura High Court (nic.in) site",
+  "url": "https://thc.nic.in/Central%20Governmental%20Acts/Finance%20Act%20(No.%202),%202019.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Act (Gazette of India Extraordinary, Part II Section 1): The Finance (No. 2) Act, 2019 (No. 23 of 2019) — enacted Gazette copy hosted on Tripura High Court (nic.in) site. 114 of 114 page(s) carry searchable text (355,090 characters)."
+}

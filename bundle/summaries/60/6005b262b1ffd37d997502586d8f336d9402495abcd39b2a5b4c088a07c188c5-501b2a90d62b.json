@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1981,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-04-03",
+  "kind": "Notification",
+  "note": "issued 2020-04-03",
+  "number": "34/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-34-central-tax-english-2020-5c3d5ce2-6005b262b1ff.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 34/2020 – Central Tax New Delhi, the 3rd April, 2020 G.S.R.....(E).— In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 211233,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-34-central-tax-english-2020-5c3d5ce2",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-34-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-34-central-tax-english-2020-5c3d5ce2-6005b262b1ff.pdf",
+  "publication_date": "2020-04-03",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "6005b262b1ffd37d997502586d8f336d9402495abcd39b2a5b4c088a07c188c5",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "34/2020-Central Tax, dt. 03-04-2020 View (206 KB) View (244 KB) Seeks to extend due date of furnishing FORM GST CMP-08 for the quarter ending March, 2020 till 07.07.2020 and filing FORM GSTR-4 for FY 2020-21 till 15.07.2020.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-34-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 34/2020-Central Tax, dt. 03-04-2020 View (206 KB) View (244 KB) Seeks to extend due date of furnishing FORM GST CMP-08 for the quarter ending March, 2020 till 07.07.2020 and filing FORM GSTR-4 for FY 2020-21 till 15.07.2020.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-04-03. 1 of 1 page(s) carry searchable text (1,981 characters). Registered as Notification 34/2020-Central Tax dated 2020-04-03; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1566,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-notification-40-2023-central-tax-b117aefbd482.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB- SECTION (ii)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 40/2023-Central Tax New Delhi, the 17th August, 2023 S.O…..In exercise of the powers conferred by section 5 of the Central Goods and Services Tax Act, 2017 (12 of 2017) and sectio",
+ "provenance": {
+  "bytes": 389684,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-40-2023-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-40-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-notification-40-2023-central-tax-b117aefbd482.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "b117aefbd482485e15a6e776545ff5098092fff0426203dfb75334bd2c619e86",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 40/2023-Central Tax — Seeks to appoint common adjudicating authority in respect of show cause notice issued in favour of M/s United Spirits Ltd.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-40-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 40/2023-Central Tax — Seeks to appoint common adjudicating authority in respect of show cause notice issued in favour of M/s United Spirits Ltd.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 1 of 1 page(s) carry searchable text (1,566 characters). Historical reference copy: not the law in force after its consolidation date."
+}

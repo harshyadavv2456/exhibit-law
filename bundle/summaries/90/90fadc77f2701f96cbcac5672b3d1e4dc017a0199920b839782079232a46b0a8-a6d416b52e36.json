@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 58172,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 21,
+  "pages_with_text": 21,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-17012025-260281-90fadc77f270.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "455 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट् ि जिभाग) अजधसूचना नई दिल् ली, 16 िनिरी, 2025 सं. 01/2025-क े न्‍द रीय कर (िर) सा.का.जन. 50(अ).—क े न्‍द रीय माल एिं सेिा कर अजधजनयम, 2017 (2017 का 12) की",
+ "provenance": {
+  "bytes": 2049665,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-17012025-260281",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/260281.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2025/egazette-cg-dl-e-17012025-260281-90fadc77f270.pdf",
+  "publication_date": "17-Jan-2025",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "90fadc77f2701f96cbcac5672b3d1e4dc017a0199920b839782079232a46b0a8",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "GST rate notifications to implement recommendations of 55th GST Council (Goods)",
+  "url": "https://egazette.gov.in/WriteReadData/2025/260281.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: GST rate notifications to implement recommendations of 55th GST Council (Goods). Issued by Ministry of Finance / GST authorities, Government of India. Published 17-Jan-2025. 21 of 21 page(s) carry searchable text (58,172 characters). Historical reference copy: not the law in force after its consolidation date."
+}

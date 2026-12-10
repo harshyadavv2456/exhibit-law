@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2762,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-26022024-252375-107904a10cd1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1267 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मत्ांलय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 26 फरिरी, 2024 सं. 23/2024 का.आ. 859(अ).—आयकर जनयमािली, 1962 क े जनयम 5ग तथा 5ङ क े साथ पठि",
+ "provenance": {
+  "bytes": 1054723,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-26022024-252375",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/252375.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2024/egazette-cg-dl-e-26022024-252375-107904a10cd1.pdf",
+  "publication_date": "26-Feb-2024",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "107904a10cd17c9ffbb9440b89e398b08da34a8c61034585f253723d2e458155",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification under section 35 of the Income tax Act 1961 in case of Panjab University Chandigarh",
+  "url": "https://egazette.gov.in/WriteReadData/2024/252375.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification under section 35 of the Income tax Act 1961 in case of Panjab University Chandigarh. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 26-Feb-2024. 2 of 2 page(s) carry searchable text (2,762 characters). Historical reference copy: not the law in force after its consolidation date."
+}

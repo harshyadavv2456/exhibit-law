@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 648,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-09-28",
+  "kind": "Notification",
+  "note": "issued 2022-09-28",
+  "number": "20/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-corrigendum-20-2022-hindi-7179dfab-650bef7ec73c.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग 2, खंड 3, उऩखंड (i) में प्रकाशनाथथ] भारत सरकार वित् त मंत्राऱय (राजस् ि विभाग) केन्‍द रीय अप्रत् यक्ष कर और सीमा शुल् क ोरडथ शुद्धध ऩत्र नई ददल् ऱी, 29 ससतम्ोर, 2022 सा.का.नन. . . . . (अ) बायत सयकाय, वित्त भंत्रारम (याजस्ि विबाग) की अधधसूचना संख्मा 20/2022- केन्द्रीम कय, ददनांक 28 ससतम्फय, 2022, जजसे सा.का.नन. 735(अ), ददनांक 28 ससतम्फय, 2022, के तहत, बायत के याजऩत्र,",
+ "provenance": {
+  "bytes": 228176,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-corrigendum-20-2022-hindi-7179dfab",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/corrigendum-20-2022-hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-corrigendum-20-2022-hindi-7179dfab-650bef7ec73c.pdf",
+  "publication_date": "2022-09-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "650bef7ec73ce3fa289c7d32ea491f8acbd820de1b5c11378938889fcb746cca",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "20/2022- Central Tax dated 28.09.2022 View (195 KB) Corrigenda (196 KB) View (160 KB) शुद्धिपत्र (223 KB) Seeks to rescind Notification No. 20/2018-CT dated 28th March, 2018.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/corrigendum-20-2022-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 20/2022- Central Tax dated 28.09.2022 View (195 KB) Corrigenda (196 KB) View (160 KB) शुद्धिपत्र (223 KB) Seeks to rescind Notification No. 20/2018-CT dated 28th March, 2018.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-09-28. 1 of 1 page(s) carry searchable text (648 characters). Registered as Notification 20/2022- Central Tax dated 2022-09-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

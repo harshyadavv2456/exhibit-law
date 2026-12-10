@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4116,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत्र संख्या. 103/22/2019-जीएसटी P a g e 1 of 4 फा.न. सीबीईसी-20/16/04/2018-जीएसटी भाित सिकाि वित्त मंत्रालय, िाजस्ि विभाग क ें द्रीय अप्रत्यक्ष कि औि सीमा शुल्क बोर्ड (जीएसटी पॉललसी विंग) **** नई दिल्ली दिनांक 28 जून, 2019 सेवा में प्रधान मुख्य आयुक्त / मुख्य आयुक्त प्रधान आयुक्त/ केन्द्रीय कर आयुक्त (सभी) प्रधान महाननदेशक/महाननदेशक (सभी) महोदय/महोदया, विषय: कततपय मामलों में आपूततड के स्थल तनर्",
+ "provenance": {
+  "bytes": 154408,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-323284c2f77489c6",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-103-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/92aece2a63aa/323284c2f77489c6_15_KB.pdf",
+  "sha256": "323284c2f77489c68d23badd6656f5be910ebd3c583fba07b558e326aa5e39c1",
+  "title": "देखें (15 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-103-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: देखें (15 KB). 4 of 4 page(s) carry searchable text (4,116 characters)."
+}

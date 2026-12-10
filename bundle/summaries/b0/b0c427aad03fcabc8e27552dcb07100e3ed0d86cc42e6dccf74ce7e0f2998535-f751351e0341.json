@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11540,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 40,
+  "pages_with_text": 39,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/cbic-advisoryno-06of2026dated12-03-26onfilingofhsnsreturns-ret-01-97a746d0-b0c427aad03f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "File No: DGSYS/APP/CZU/RGMO/1/2025-ACES/GST O/o-ADG-DGS-ZU-CHENNAI-Part(1) Date: as e-signed ADVISORY No. 06/2026 – Procedure for filing HSNS Returns in Form HSNS RET-01 Sub: HSNS Cess - HSNS Returns Filing Procedure on CBIC Taxpayer’s portal – Regarding. ***** Attention is invited to The Health Security se National Security Cess (HSNS Cess) Act, 2025 notified on 16.12.2025 and introduced with eff",
+ "provenance": {
+  "bytes": 4739816,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-advisoryno-06of2026dated12-03-26onfilingofhsnsreturns-ret-01-97a746d0",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/AdvisoryNo.06of2026dated12.03.26onfilingofHSNSReturns_RET-01.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2026/cbic-advisoryno-06of2026dated12-03-26onfilingofhsnsreturns-ret-01-97a746d0-b0c427aad03f.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "b0c427aad03fcabc8e27552dcb07100e3ed0d86cc42e6dccf74ce7e0f2998535",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/AdvisoryNo.06of2026dated12.03.26onfilingofHSNSReturns_RET-01.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Click here for Advisory.. Issued by Central Board of Indirect Taxes and Customs, Government of India. 39 of 40 page(s) carry searchable text (11,540 characters). Historical reference copy: not the law in force after its consolidation date."
+}

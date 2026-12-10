@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1914,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2025/cbic-advisory-no-08-sys-wzu-2025-dated-06-05-2025-94e3e368-3391354e5a8b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "कार्याा लर्या, अपर महानि देशक (प्रणाली), पश्चि मी क्षेत्र इकाई OFFICE OF THE ADDITIONAL DIRECTOR GENERAL (SYSTEMS), WZU वी सीमाशुल्क भव , बैलार्ड एस्टेट, मुंबई- 400 001. NEW CUSTOM HOUSE, BALLARD ESTATE, MUMBAI- 400 001. दूरभाष- [PHONE-1], फैक्स- 022-220825148 Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in Date: 06-05-2025 Advisory No. 08 /SYS/WZU/2025 Subject : Enabling Volunta",
+ "provenance": {
+  "bytes": 126178,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-08-sys-wzu-2025-dated-06-05-2025-94e3e368",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2025/advisory%20no.%2008%20sys%20wzu%202025%20dated%2006.05.2025.pdf",
+  "path": "documents/official/official-law/2025/cbic-advisory-no-08-sys-wzu-2025-dated-06-05-2025-94e3e368-3391354e5a8b.pdf",
+  "publication_date": "2025-05-06",
+  "sha256": "3391354e5a8b5088c569f159c6108b440befba0fa9a3dae1a6000332138da478",
+  "title": "16 08/SYS/WZU/2025 06.05.2025 2025 Enabling Voluntary Payment electronically on ICEGATE e-Payment Platform for Authorized Courier & ICT Custodian View",
+  "url": "https://courier.cbic.gov.in/advisory/2025/advisory no. 08 sys wzu 2025 dated 06.05.2025.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 16 08/SYS/WZU/2025 06.05.2025 2025 Enabling Voluntary Payment electronically on ICEGATE e-Payment Platform for Authorized Courier & ICT Custodian View. Published 2025-05-06. 1 of 1 page(s) carry searchable text (1,914 characters)."
+}

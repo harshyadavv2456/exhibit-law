@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5476,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/egazette-cg-dl-e-06052026-272279-e4de7df372f7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "3172 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) िुजि पत्र नई दिल्ली, 6 मई, 2026 सा.का.जन. 336(अ).— भारत सरकार, जित्त मंत्रालय (राजस्व जिभाग) की अजधसूचना संख्या 01/2026-एकीक ृ त कर (िर) दिनांक ",
+ "provenance": {
+  "bytes": 732165,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-06052026-272279",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/272279.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2026/egazette-cg-dl-e-06052026-272279-e4de7df372f7.pdf",
+  "publication_date": "06-May-2026",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "e4de7df372f7aedef92207cdf5f2279152347ba0a353969c078c134e12d287ef",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigenda to GST notifications dated 30th April 2026",
+  "url": "https://egazette.gov.in/WriteReadData/2026/272279.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Corrigenda to GST notifications dated 30th April 2026. Issued by Ministry of Finance / GST authorities, Government of India. Published 06-May-2026. 3 of 3 page(s) carry searchable text (5,476 characters). Historical reference copy: not the law in force after its consolidation date."
+}

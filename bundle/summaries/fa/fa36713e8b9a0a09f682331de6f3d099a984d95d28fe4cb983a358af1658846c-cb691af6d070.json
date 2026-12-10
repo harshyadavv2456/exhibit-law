@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14794,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/cbic-uin-circular-14092018-6ca0faac-fa36713e8b9a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 63/37/2018 - GST Page 1 of 10 F. No. 349/48/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 14th September, 2018 To The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/Commissioner of Central Tax (All) / The Principal Directors General/ Directors Gen",
+ "provenance": {
+  "bytes": 165418,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-uin-circular-14092018-6ca0faac",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/UIN_Circular_14092018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-uin-circular-14092018-6ca0faac-fa36713e8b9a.pdf",
+  "publication_date": "2018",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "fa36713e8b9a0a09f682331de6f3d099a984d95d28fe4cb983a358af1658846c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "63/37/2018-GST View (162 KB) 14-09-2018 Clarification regarding processing of refund claims filed by UIN entities - reg.",
+  "url": "https://cbic-gst.gov.in/pdf/UIN_Circular_14092018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 63/37/2018-GST View (162 KB) 14-09-2018 Clarification regarding processing of refund claims filed by UIN entities - reg.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018. 10 of 10 page(s) carry searchable text (14,794 characters). Historical reference copy: not the law in force after its consolidation date."
+}

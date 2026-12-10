@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 44563,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 16,
+  "pages_with_text": 16,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2019/finance-act-2019-gst-council-a1c0ff149b2b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "THE FINANCE ACT, 2019 NO. 7 OF 2019 [21st February, 2019.] An Act to continue the existing rates of income-tax for the financial year 2019-2020 and to provide for certain relief to taxpayers and to make amendments in certain enactments. BE it enacted by Parliament in the Seventieth Year of the Republic of India as follows:— CHAPTER I PRELIMINARY 1. (1) This Act may be called the Finance Act, 2019.",
+ "provenance": {
+  "bytes": 1361025,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2019-gst-council",
+  "document_type": "Act",
+  "effective_date": "2019-04-01",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Enacted Finance Act, 2019. Official copy hosted by GST Council. Prefer Gazette when available. Not a Bill. Historical reference for past-to-date coverage.",
+  "path": "documents/official/income-tax/2019/finance-act-2019-gst-council-a1c0ff149b2b.pdf",
+  "publication_date": "2019-02-21",
+  "publisher": "Ministry of Law and Justice / GST Council",
+  "sha256": "a1c0ff149b2bbaa8f9feb4d1824c626fad5f52d9d23be3d1b6c3af924a412065",
+  "source_page_url": "https://www.gstcouncil.gov.in/en/finance-act",
+  "title": "The Finance Act, 2019 (No. 7 of 2019) — official copy via GST Council",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-04/finance_act_2019.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: The Finance Act, 2019 (No. 7 of 2019) — official copy via GST Council. Issued by Ministry of Law and Justice / GST Council. Published 2019-02-21, effective 2019-04-01. 16 of 16 page(s) carry searchable text (44,563 characters). Historical reference copy: not the law in force after its consolidation date."
+}

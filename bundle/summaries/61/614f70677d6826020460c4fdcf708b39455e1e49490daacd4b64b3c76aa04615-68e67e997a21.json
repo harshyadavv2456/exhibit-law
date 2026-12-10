@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 23118,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 11,
+  "pages_with_text": 11,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-03-26",
+  "kind": "Circular",
+  "note": "issued 2018-03-26",
+  "number": "38/12/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-38-12-2018-614f70677d68.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Circular No.38/12/2018 F. No. 20/16/03/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, Dated the 26th March, 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/Commissioners of Central Tax (All)/The Principal Directors General/ Directors General (All) Madam/Sir, Subject: Clar",
+ "provenance": {
+  "bytes": 413550,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-38-12-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/jobwork_circular_38_of_2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-38-12-2018-614f70677d68.pdf",
+  "publication_date": "2018-03-26",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "614f70677d6826020460c4fdcf708b39455e1e49490daacd4b64b3c76aa04615",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 38/12/2018-GST dated 2018-03-26 — Clarifications on issues related to Job Work.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/jobwork_circular_38_of_2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 38/12/2018-GST dated 2018-03-26 — Clarifications on issues related to Job Work.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-03-26. 11 of 11 page(s) carry searchable text (23,118 characters). Registered as Circular 38/12/2018-GST dated 2018-03-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

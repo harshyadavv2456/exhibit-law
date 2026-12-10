@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 33541,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 14,
+  "pages_with_text": 14,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 182/14/ 2022 - GST Page 1 of 14 F. No. CB I C - 20021/04/2021 - GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** N ew Delhi, Dated the 10 th of November , 2022 To, Th e Principal Chief Commissioners / Chief Commissioners/ Principal Commissioners /Commissioners of Central Tax (All) Madam/Sir, Subject: Gui",
+ "provenance": {
+  "bytes": 249176,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-54e10ef5dfa78ea2",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular-182-14-2022-GST-10th-November-2022.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/131f0231bc9c/54e10ef5dfa78ea2_Circular-182-14-2022-GST-10th-November-2022.pdf",
+  "sha256": "54e10ef5dfa78ea20523b91756a8fcdb14f819ec4575b26e0eab04b6e0663488",
+  "title": "Circular-182-14-2022-GST-10th-November-2022",
+  "url": "https://cbic-gst.gov.in/pdf/Circular-182-14-2022-GST-10th-November-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular-182-14-2022-GST-10th-November-2022. 14 of 14 page(s) carry searchable text (33,541 characters)."
+}

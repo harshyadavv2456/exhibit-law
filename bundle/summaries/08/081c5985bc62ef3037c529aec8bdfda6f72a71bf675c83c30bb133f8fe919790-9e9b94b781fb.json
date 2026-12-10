@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 17314,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2021/dgtr-initiation-20notification-ssr-9f120c15-081c5985bc62.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part-I Section I of the Gazette of India Extraordinary F. No. 7/7/2021-DGTR Government of India Department of Commerce Ministry of Commerce & Industry (Directorate General of Trade Remedies) 4th Floor, Jeevan Tara Building, [ADDRESS-1] Dated: 19 April, 2021 INITIATION NOTIFICATION Case No. AD (SSR) -7/2021 Subject: Initiation of Sunset Review investigation concerning imports of ",
+ "provenance": {
+  "bytes": 1108883,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-initiation-20notification-ssr-9f120c15",
+  "document_type": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2024-08/Initiation%20Notification_SSR.pdf",
+  "path": "documents/official/official-law/2021/dgtr-initiation-20notification-ssr-9f120c15-081c5985bc62.pdf",
+  "publication_date": "2021-04-19",
+  "sha256": "081c5985bc62ef3037c529aec8bdfda6f72a71bf675c83c30bb133f8fe919790",
+  "title": "9 Initiation Notification_Sunset Review Investigation Download (1.06 MB) 19/04/2021 09/02/2021 9 Initiation Notification_Sunset Review Investigation Axle for Trailers originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (1.06 MB) Initiation%20Notification_SSR.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2024-08/Initiation%20Notification_SSR.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument: 9 Initiation Notification_Sunset Review Investigation Download (1.06 MB) 19/04/2021 09/02/2021 9 Initiation Notification_Sunset Review Investigation Axle for Trailers originating in or exported from China PR | Directorate General of Trade Remedies, MOCI, GOI Download (1.06 MB) Initiation%20Notification_SSR.pdf. Published 2021-04-19. 7 of 8 page(s) carry searchable text (17,314 characters)."
+}

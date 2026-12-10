@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 28385,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 14,
+  "pages_with_text": 14,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-is-eng-noi-a3e22ab2-4500a36c75aa.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 To be published in Part-I Section I of the Gazette of India Extraordinary F. No. 6/48/2026-DGTR Government of India Ministry of Commerce & Industry Directorate General of Trade Remedies (DGTR) [ADDRESS-1] Dated: 30th September 2026 INITIATION NOTIFICATION Case No. - CVD/OI/008/2026 Subject: Initiation of countervailing duty investigation concerning imports of “Insoluble Sulphur” originating in o",
+ "provenance": {
+  "bytes": 238881,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-is-eng-noi-a3e22ab2",
+  "document_type": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/IS%20Eng%20NOI.pdf",
+  "path": "documents/official/official-law/2026/dgtr-is-eng-noi-a3e22ab2-4500a36c75aa.pdf",
+  "publication_date": "2026",
+  "sha256": "4500a36c75aaab65900d6b587b8c8f85906ee75dcccfe97bedc3fd7149aaff0f",
+  "title": "30 Sep 2026 Initiation of countervailing duty investigation concerning imports of “Insoluble Sulphur” originating in or exported from China PR. Initiation Notification Download IS Eng NOI.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/IS Eng NOI.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument: 30 Sep 2026 Initiation of countervailing duty investigation concerning imports of “Insoluble Sulphur” originating in or exported from China PR. Initiation Notification Download IS Eng NOI.pdf. Published 2026. 14 of 14 page(s) carry searchable text (28,385 characters)."
+}

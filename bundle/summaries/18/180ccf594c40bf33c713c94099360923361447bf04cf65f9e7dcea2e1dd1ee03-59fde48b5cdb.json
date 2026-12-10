@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4062,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. GST/INV/Instructions/2022-23 GST-Investigation Wing РчIф 25th May,2022 Instruction No. 01/2022-23 [GST - Investigation] Subject: Deposit of tax during the course of search, inspection or investigation -reg. During the course of search, inspection or investigation, sometimes the taxpayers opt for deposit of their partial or full GST liability arising out of the issue pointed out by the depar",
+ "provenance": {
+  "bytes": 6160379,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-180ccf594c40bf33",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instructuon-01-2022-23.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/90f66a00f434/180ccf594c40bf33_Instructuon-01-2022-23.pdf",
+  "sha256": "180ccf594c40bf33c713c94099360923361447bf04cf65f9e7dcea2e1dd1ee03",
+  "title": "Instructuon-01-2022-23",
+  "url": "https://cbic-gst.gov.in/pdf/Instructuon-01-2022-23.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instructuon-01-2022-23. 2 of 2 page(s) carry searchable text (4,062 characters)."
+}

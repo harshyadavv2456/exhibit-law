@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10788,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular7-2017-2a74d564-92ad11106a0c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 7 of 2017 F.no. 500/43/2016-FT&TR-IV Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes Date 27/01/2017 Clarifications on implementation of GAAR provisions under the Income Tax Act, 1961 The provisions of Chapter X-A of the Income Tax Act, 1961 relating to General Anti- Avoidance Rule will come into force from 1s April, 2017. Certain queries ha",
+ "provenance": {
+  "bytes": 1941625,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular7-2017-2a74d564",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular7_2017.pdf/45c63c34-f6b7-b46b-1614-0b52c84299e4",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular7-2017-2a74d564-92ad11106a0c.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "92ad11106a0c996a21c5148ff128d7e2093be70d32de131a78bbdea2d13af834",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular7_2017.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular7_2017.pdf/45c63c34-f6b7-b46b-1614-0b52c84299e4"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular7_2017.pdf. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (10,788 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4538,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "F. NO. GST/INV/DISPUTE RESOLUTION /03/21-22 Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST-Investigation Wing Room No.01, 10h Floor, Tower-2, 124, Jeevan Bharti Building, Connaught Circus, Nesw Delhi- 110001. Dated the 22 September, 2021 INSTRUCTION NO. 02/2021-22 IGST-Investigationl SUBJECT -ISSUANCEOFSCNS IN TIME BOUND MANNER-REGARDING. A detailed analy",
+ "provenance": {
+  "bytes": 913922,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-e71ebbd480c7af7c",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instructions-02-2020-21.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/d09b157187b5/e71ebbd480c7af7c_Instructions-02-2020-21.pdf",
+  "sha256": "e71ebbd480c7af7c176a7694e67b84153cb129f8c9eb1305f9011299b21614d4",
+  "title": "Instructions-02-2020-21",
+  "url": "https://cbic-gst.gov.in/pdf/Instructions-02-2020-21.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instructions-02-2020-21. 2 of 2 page(s) carry searchable text (4,538 characters)."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 234158,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 164,
+  "pages_with_text": 164,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/sc-2025-insc-946-shelf-drilling-69bf8a02ca03.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2025 INSC 946 Page 1 of 112 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NOS.________OF 2025 (Arising out of SLP (Civil) Nos.20569-20572 of 2023) Assistant Commissioner of Income Tax (International Taxation) & Others … Appellants Versus Shelf Drilling Ron Tappmeyer Ltd. Etc. … Respondent(s) WITH SPECIAL LEAVE PETITION (CIVIL) NO.25798 OF 2024 I N D E X 1. Fact",
+ "provenance": {
+  "bytes": 1207880,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2025-insc-946-shelf-drilling",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2023/35225/35225_2023_5_1501_63205_Judgement_08-Aug-2025.pdf",
+  "path": "documents/official/income-tax/2025/sc-2025-insc-946-shelf-drilling-69bf8a02ca03.pdf",
+  "publication_date": "2025-08-08",
+  "sha256": "69bf8a02ca038ebe9079b8765b2e596a2cc1a259dce122e354194c370eaba4b2",
+  "title": "ACIT (International Taxation) v. Shelf Drilling Ron Tappmeyer Ltd, 2025 INSC 946",
+  "url": "https://api.sci.gov.in/supremecourt/2023/35225/35225_2023_5_1501_63205_Judgement_08-Aug-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: ACIT (International Taxation) v. Shelf Drilling Ron Tappmeyer Ltd, 2025 INSC 946. Published 2025-08-08. 164 of 164 page(s) carry searchable text (234,158 characters)."
+}

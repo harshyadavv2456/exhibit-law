@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-03-central-tax-english-2020-5291be3a-e5bc03856cd3.pdf",
+   "target_date": "2019-11-26",
+   "target_number": "62/2019 –Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-62-central-tax-english-2019-44871978-0298dfe3a1cd.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3413,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-11-26",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "62/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-62-central-tax-english-2019-44871978-0298dfe3a1cd.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 62/2019 – Central Tax New Delhi, the 26th November, 2019 G.S.R......(E). - In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of ",
+ "provenance": {
+  "bytes": 214481,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-62-central-tax-english-2019-44871978",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-62-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-62-central-tax-english-2019-44871978-0298dfe3a1cd.pdf",
+  "publication_date": "2019-11-26",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "0298dfe3a1cdbfbad5af9e8fac50693008326a8480123c25ce3367a91fca40ed",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "62/2019-Central Tax, dt. 26-11-2019 View (210 KB) View (172 KB) Seeks to notify the transition plan with respect to J&K reorganization w.e.f. 31.10.2019",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-62-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 62/2019-Central Tax, dt. 26-11-2019 View (210 KB) View (172 KB) Seeks to notify the transition plan with respect to J&K reorganization w.e.f. 31.10.2019. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-11-26. 2 of 2 page(s) carry searchable text (3,413 characters). Registered as Notification 62/2019-Central Tax dated 2019-11-26; status: amended_by_later_instrument. Later instruments: cbic-notfctn-03-central-tax-english-2020-5291be3a-e5bc03856cd3.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

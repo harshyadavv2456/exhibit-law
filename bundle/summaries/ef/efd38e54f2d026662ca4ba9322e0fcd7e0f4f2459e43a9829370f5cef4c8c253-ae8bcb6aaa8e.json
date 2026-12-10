@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16371,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/tola-amendment-bill-2026-faq-efd38e54f2d0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 FAQs -- The Taxation and Other Laws (Amendment) Bill, 2026 I. Extension of exemption period provided to foreign company providing capital goods, equipment or tooling equipment to a contract manufacturer. Q.1 What are the present provisions of exemption in respect of income of foreign company arising on account of providing capital goods, equipment or tooling equipment to a contract manufacturer?",
+ "provenance": {
+  "bytes": 163827,
+  "collection_permission": "public_official_document",
+  "document_id": "tola-amendment-bill-2026-faq",
+  "document_type": "Official explanatory FAQ",
+  "final_url": "https://www.incometaxindia.gov.in/documents/81799/15520974/FAQs-TOLA-2026%2B%281%29.pdf/e77ad21b-77b1-e373-5870-f39d9cd04c8e",
+  "is_historical_reference": true,
+  "legal_status_note": "The official Income Tax Department tax-services page links this PDF under FAQs for the Taxation and Other Laws (Amendment) Bill, 2026. Exact issue date is not displayed in the retrieved page. Explanatory material only; compare against the Gazette-published enacted text and do not treat the FAQ as law.",
+  "path": "documents/official/income-tax/2026/tola-amendment-bill-2026-faq-efd38e54f2d0.pdf",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "efd38e54f2d026662ca4ba9322e0fcd7e0f4f2459e43a9829370f5cef4c8c253",
+  "source_page_url": "https://www.incometaxindia.gov.in/Pages/tax-services.aspx",
+  "title": "Official FAQ on the Taxation and Other Laws (Amendment) Bill, 2026",
+  "url": "https://www.incometaxindia.gov.in/documents/81799/15520974/FAQs-TOLA-2026%2B%281%29.pdf/e77ad21b-77b1-e373-5870-f39d9cd04c8e"
+ },
+ "schema": 1,
+ "summary": "Official explanatory FAQ: Official FAQ on the Taxation and Other Laws (Amendment) Bill, 2026. Issued by Income Tax Department / CBDT, Government of India. Published 2026. 10 of 10 page(s) carry searchable text (16,371 characters). Historical reference copy: not the law in force after its consolidation date."
+}

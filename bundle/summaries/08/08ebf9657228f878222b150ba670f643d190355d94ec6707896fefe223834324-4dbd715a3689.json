@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5956,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2012/incometax-cbdt-circular-7-2012-section-194lc-2012-09-21-08ebf9657228.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 3 CIRCULAR NO. 07/2012 F.No. 142/17/2012-SO(TPL) Government of India Ministry of Finance Department of Revenue (Central Board of Direct Taxes) --------- Dated: September 21, 2012 Subject: Approval of loan agreements/ long term infrastructure bonds and rate of interest for the purpose of Section 194LC of the Income-tax Act, 1961- regarding. The Finance Act, 2012 has introduced section 194",
+ "provenance": {
+  "bytes": 164012,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-cbdt-circular-7-2012-section-194lc-2012-09-21",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/910110000000000548.pdf/c843865a-1389-efc7-0b6c-73e1bea63e38?t=1762865501681",
+  "is_historical_reference": true,
+  "legal_status_note": "Official CBDT Circular No. 07/2012 dated 2012-09-21, distinct from the Ministry of Finance press release on the same subject. Confirm first-page identity, source/final URL, PDF signature, size and SHA-256 before archival.",
+  "path": "documents/official/income-tax/2012/incometax-cbdt-circular-7-2012-section-194lc-2012-09-21-08ebf9657228.pdf",
+  "publication_date": "2012-09-21",
+  "publisher": "Central Board of Direct Taxes, Government of India",
+  "sha256": "08ebf9657228f878222b150ba670f643d190355d94ec6707896fefe223834324",
+  "source_page_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/910110000000000548.pdf/c843865a-1389-efc7-0b6c-73e1bea63e38?t=1762865501681",
+  "title": "CBDT Circular No. 07/2012 — Approval of loan agreements/long-term infrastructure bonds and rate of interest for section 194LC",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/910110000000000548.pdf/c843865a-1389-efc7-0b6c-73e1bea63e38?t=1762865501681"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: CBDT Circular No. 07/2012 — Approval of loan agreements/long-term infrastructure bonds and rate of interest for section 194LC. Issued by Central Board of Direct Taxes, Government of India. Published 2012-09-21. 3 of 3 page(s) carry searchable text (5,956 characters). Historical reference copy: not the law in force after its consolidation date."
+}

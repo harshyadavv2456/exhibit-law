@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 23477,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-initiation-notification-tdi-ssr-english-06c34f00-9aec0b11fc63.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part-I Section I of the Gazette of India Extraordinary F. No. 7/24/2026-DGTR Government of India Department of Commerce Ministry of Commerce and Industry (Directorate General of Trade Remedies) [ADDRESS-1] Dated: 30.09.2026 INITIATION NOTIFICATION SETU CASE ID - AD/SSR/011/2026 Subject: Initiation of sunset review anti-dumping investigation concerning imports of Toluene Di-Isocy",
+ "provenance": {
+  "bytes": 3769117,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-initiation-notification-tdi-ssr-english-06c34f00",
+  "document_type": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-09/Initiation%20Notification_TDI_SSR_English.pdf",
+  "path": "documents/official/official-law/2026/dgtr-initiation-notification-tdi-ssr-english-06c34f00-9aec0b11fc63.pdf",
+  "publication_date": "2026",
+  "sha256": "9aec0b11fc63e7752d41b96dad0879363ea9d829698d06604a460672bc5eea27",
+  "title": "30 Sep 2026 Anti-dumping investigation concerning imports of Toluene DiIsocyanate-(TDI) originating in or exported from China PR, Japan and Korea RP Initiation Notification-2nd SSR Download Initiation Notification_TDI_SSR_English.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-09/Initiation Notification_TDI_SSR_English.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument: 30 Sep 2026 Anti-dumping investigation concerning imports of Toluene DiIsocyanate-(TDI) originating in or exported from China PR, Japan and Korea RP Initiation Notification-2nd SSR Download Initiation Notification_TDI_SSR_English.pdf. Published 2026. 8 of 8 page(s) carry searchable text (23,477 characters)."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1895,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No 9/9/2017- GST F. No. 349/75/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs (GST Policy Wing) *** New Delhi, Dated the 18th October, 2017 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central tax (All)/ Commissioners of Central tax (Audit)/ Principal Director General of Good",
+ "provenance": {
+  "bytes": 106209,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9ddccd71c6d2fdac",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular9_2017_GSTP.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/a8fda6761ef6/9ddccd71c6d2fdac_Circular9_2017_GSTP.pdf",
+  "sha256": "9ddccd71c6d2fdac6bc1850c2a36e3b12329b70a6c215218b929860dbaebc9b8",
+  "title": "Circular9_2017_GSTP",
+  "url": "https://cbic-gst.gov.in/pdf/Circular9_2017_GSTP.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular9_2017_GSTP. 1 of 1 page(s) carry searchable text (1,895 characters)."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 53497,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 17,
+  "pages_with_text": 17,
+  "section_index": {
+   "code": "IGST",
+   "expected": 25,
+   "found": 24,
+   "headed": 5,
+   "ok": 1,
+   "path": "documents/official/acts/gst/2017/igst-act-2017-as-enacted-gazette-7f7d29cc82f8.pdf",
+   "title": "Integrated Goods and Services Tax Act, 2017"
+  }
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/acts/gst/2017/igst-act-2017-as-enacted-gazette-7f7d29cc82f8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "THE INTEGRATED GOODS AND SERVICES TAX ACT, 2017 NO. 13 OF 2017 [12th April, 2017.] An Act to make a provision for levy and collection of tax on inter-State supply of goods or services or both by the Central Government and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Sixty-eighth Year of the Republic of India as follows:— CHAPTER I PRELIMINARY 1. (1) Thi",
+ "provenance": {
+  "bytes": 1146116,
+  "collection_permission": "public_official_document",
+  "document_id": "igst-act-2017-as-enacted-gazette",
+  "document_type": "Enacted Act",
+  "final_url": "https://cbic-gst.gov.in/aces/Documents/IGST-bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Original enacted Act text as published in Gazette (file named -bill on CBIC but content is the assented Act). Not consolidated; later amendments not included.",
+  "path": "documents/official/acts/gst/2017/igst-act-2017-as-enacted-gazette-7f7d29cc82f8.pdf",
+  "publication_date": "2017",
+  "publisher": "CBIC / Ministry of Law and Justice (Legislative Department)",
+  "sha256": "7f7d29cc82f858653510cf181f6e54a9864a076aed0a3dc7f88c0ac538a3cf75",
+  "source_page_url": "https://cbic-gst.gov.in/gst-acts.html",
+  "title": "Integrated Goods and Services Tax Act, 2017 (Act No. 13 of 2017) (as enacted, Gazette text)",
+  "url": "https://cbic-gst.gov.in/aces/Documents/IGST-bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Act: Integrated Goods and Services Tax Act, 2017 (Act No. 13 of 2017) (as enacted, Gazette text). Issued by CBIC / Ministry of Law and Justice (Legislative Department). Published 2017. 17 of 17 page(s) carry searchable text (53,497 characters). Section index: 24 of 25 expected provisions parsed (IGST)."
+}

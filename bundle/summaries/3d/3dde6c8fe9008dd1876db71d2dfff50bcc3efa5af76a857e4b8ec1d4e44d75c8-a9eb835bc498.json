@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5451,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-91-fc1d8bd8-3dde6c8fe900.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 91 – Refusal to Furnish Information Purpose: Form 91 is a statutory form used by the Income-tax Department to formally refuse the furnishing of information requested under section 258(2)(a) of the Income-tax Act, 2025, where the designated authority is not satisfied that disclosure of such information is in the public interest. Who should Furnish Form 91: Form 91 is furnished only by the desi",
+ "provenance": {
+  "bytes": 285047,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-91-fc1d8bd8",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-91",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-91-fc1d8bd8-3dde6c8fe900.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3dde6c8fe9008dd1876db71d2dfff50bcc3efa5af76a857e4b8ec1d4e44d75c8",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "91 49 Refusal to supply information under section 258(2)(a) of the Act. click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-91"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 91 49 Refusal to supply information under section 258(2)(a) of the Act. click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (5,451 characters). Historical reference copy: not the law in force after its consolidation date."
+}

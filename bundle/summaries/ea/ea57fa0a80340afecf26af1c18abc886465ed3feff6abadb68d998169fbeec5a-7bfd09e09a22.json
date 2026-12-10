@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3139,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-187-02ad5d02-ea57fa0a8034.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM NO. 187 [See rule 300, 315, 329] Appeal against refusal to recognise or withdrawal of recognition from a recognised provident fund/ refusal to approve or withdrawal of approval from a superannuation fund or from a gratuity fund. 1. Purpose Form 187 is used to file an appeal against an order by the prescribed Income-tax Authrotiy against refusal to recognise or withdrawal of recognition from a",
+ "provenance": {
+  "bytes": 517195,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-187-02ad5d02",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-187",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-187-02ad5d02-ea57fa0a8034.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ea57fa0a80340afecf26af1c18abc886465ed3feff6abadb68d998169fbeec5a",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "187 42, 43, 44 Appeal against refusal to recognize or withdrawal of recognition from a provident fund/refusal to approve or withdrawal of approval from a superannuation fund or from a gratuity fund click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-187"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 187 42, 43, 44 Appeal against refusal to recognize or withdrawal of recognition from a provident fund/refusal to approve or withdrawal of approval from a superannuation fund or from a gratuity fund click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,139 characters). Historical reference copy: not the law in force after its consolidation date."
+}

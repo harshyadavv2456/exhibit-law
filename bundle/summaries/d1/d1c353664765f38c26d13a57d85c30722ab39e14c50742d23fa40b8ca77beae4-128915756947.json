@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 312611,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 75,
+  "pages_with_text": 75,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2014/indiabudget-budget2014-2015-ub2014-15-fb-bill1-d1c353664765.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 35 OF 2014 THE FINANCE (No. 2) BILL, 2014 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 296706,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2014-2015-ub2014-15-fb-bill1",
+  "document_type": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act)",
+  "final_url": "https://www.indiabudget.gov.in/budget2014-2015/ub2014-15/fb/bill1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Introduced Bill text, not the enacted Finance Act; provisions may have been amended before enactment. The enacted Finance Act (Gazette/India Code) remains a separate gap.",
+  "path": "documents/official/income-tax/2014/indiabudget-budget2014-2015-ub2014-15-fb-bill1-d1c353664765.pdf",
+  "publication_date": "2014",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "d1c353664765f38c26d13a57d85c30722ab39e14c50742d23fa40b8ca77beae4",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2014-2015/bill.asp",
+  "title": "The Finance (No. 2) Bill, 2014 (Bill No. 35 of 2014) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2014-2015/ub2014-15/fb/bill1.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act): The Finance (No. 2) Bill, 2014 (Bill No. 35 of 2014) as introduced in Lok Sabha. Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2014. 75 of 75 page(s) carry searchable text (312,611 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2785,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-eccs-advisory-11-sys-wzu-2026-20261005-ce4791eb49c1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "काया लय काया लय , अपर अपर महािनदेशक महािनदेशक ( णाली णाली ) , पि मी पि मी े े इकाई इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन नवीन सीमाशु क सीमाशु क भवन भवन , बैलाड बैलाड ए!टेट ए!टेट , मुंबई मुंबई 400001 - [ADDRESS-1] दूरभाष दूरभाष [PHONE-1] - , Phone: [PHONE-1], Email: systems.wzumumbai@gov.in ECCS Advisory No. 11/SYS/WZU/2026 Dated: 05.10.2026 Sub: Implementat",
+ "provenance": {
+  "bytes": 244310,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-eccs-advisory-11-sys-wzu-2026-20261005",
+  "document_type": "CBIC Customs operational advisory (non-statutory guidance)",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Advisory%20No%2011-SYS-WZU-2026.pdf",
+  "path": "documents/official/official-law/2026/cbic-eccs-advisory-11-sys-wzu-2026-20261005-ce4791eb49c1.pdf",
+  "publication_date": "2026-10-05",
+  "sha256": "ce4791eb49c197008ddbbb7ef6bfc59a1c21fd7dbabc56f930615780574b8605",
+  "title": "ECCS Advisory No. 11/SYS/WZU/2026 — NGINX-based API Gateway for ECCS Bulk Upload",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Advisory%20No%2011-SYS-WZU-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory (non-statutory guidance): ECCS Advisory No. 11/SYS/WZU/2026 — NGINX-based API Gateway for ECCS Bulk Upload. Published 2026-10-05. 1 of 1 page(s) carry searchable text (2,785 characters)."
+}

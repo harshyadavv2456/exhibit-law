@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13256,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 47,
+  "pages_with_text": 47,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "ADVISORY No. 04/2026 – Procedure for filing HSNS Declaration in Form HSNS DEC-01 Sub: HSNS Cess - HSNS Declaration Filing Procedure in the CBIC Taxpayer’s portal – Regarding. ***** Attention is invited to The Health Security se National Security Cess (HSNS Cess) Act, 2025 notified on 16.12.2025 and introduced with effect from 01.02.2026. 2. The HSNS Cess Application functionalities are developed a",
+ "provenance": {
+  "bytes": 5301169,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-35a77257a2999e68",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/HSNS_Declaration_filing_procedure.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/ddf591932ce2/35a77257a2999e68_HSNS_Declaration_filing_procedure.pdf",
+  "sha256": "35a77257a2999e6835aa1441dfe7367cb82499db8b94673b297b8e9806be4fa1",
+  "title": "HSNS_Declaration_filing_procedure",
+  "url": "https://cbic-gst.gov.in/pdf/HSNS_Declaration_filing_procedure.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: HSNS_Declaration_filing_procedure. 47 of 47 page(s) carry searchable text (13,256 characters)."
+}

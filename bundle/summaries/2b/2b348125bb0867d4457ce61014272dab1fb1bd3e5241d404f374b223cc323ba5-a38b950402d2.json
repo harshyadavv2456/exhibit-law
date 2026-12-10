@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8704,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-52-2026-itr-u-ay-2026-27-2b348125bb08.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] 140ख क े अधीन कर क्र.सं. बीएसआर कोड िमा करने की तारीख (दिन/माह/िषड)) चालान रकम की क्रम संख्या रकम(रु.) (1) (2) (3) (4) (5) i ii iii iv ठट‍पण► भाग ख-अजत क े क्र. सं.11पर धारा 140ख क े अधीन संिेय कर का योग ख अजग्रम कर/स्ट्ि-जनधाडरण कर/जनयजमत जनधाडरण कर क े भुगतान का जििरण, जिसक े जलए िमा नहीं दकया गया है पहले क े जििरणी में िािा दकया गया है ",
+ "provenance": {
+  "bytes": 454891,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-52-2026-itr-u-ay-2026-27",
+  "document_type": "notification-forms",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.52_2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 454891 bytes, SHA-256 2b348125bb0867d4457ce61014272dab1fb1bd3e5241d404f374b223cc323ba5; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-52-2026-itr-u-ay-2026-27-2b348125bb08.pdf",
+  "publication_date": "2026-03",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "2b348125bb0867d4457ce61014272dab1fb1bd3e5241d404f374b223cc323ba5",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 52/2026, G.S.R. 233(E) — ITR-U (s.139(8A)) for AY 2026-27",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.52_2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-forms: CBDT Notification No. 52/2026, G.S.R. 233(E) — ITR-U (s.139(8A)) for AY 2026-27. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-03. 3 of 3 page(s) carry searchable text (8,704 characters)."
+}

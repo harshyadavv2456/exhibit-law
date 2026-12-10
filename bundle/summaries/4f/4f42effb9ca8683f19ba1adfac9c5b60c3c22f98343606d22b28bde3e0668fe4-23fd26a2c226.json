@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2022/cgst-circular-188-20-2022-ea48ff398576.pdf",
+   "target_date": "2022-12-26",
+   "target_number": "26/2022-Central Tax",
+   "target_path": "documents/official/gst/2022/cbic-ct26h-2022-fa25dea4-4f42effb9ca8.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 37575,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 23,
+  "pages_with_text": 23,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-12-26",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "26/2022 - Central Tax",
+  "path": "documents/official/gst/2022/cbic-ct26h-2022-fa25dea4-4f42effb9ca8.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (i) भें प्रकाशनाथथ] बायत सयकाय वित्त भंत्रारम (याजस्ि विबाग) केंद्रीम अप्रत्मऺ कय औय सीभा शुल्क फोडथ अधधसूचना संख्मा 26/2022 - क ें द्रीम कय नई ददल् री, 26 ददसॊफय, 2022 सा.का.नन.... (अ). - क ें द्रीम भार औय सेवा कय अधधननमभ, 2017 (2017 का 12) की धाया 164 द्वाया प्रदत्त शक्ततमों का प्रमोग कयते हुए, केन्‍द द्रीम सयकाय, ऩरयषद की ससपारयशों ऩय , क ें द्रीम ",
+ "provenance": {
+  "bytes": 492489,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-ct26h-2022-fa25dea4",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/ct26h-2022.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-ct26h-2022-fa25dea4-4f42effb9ca8.pdf",
+  "publication_date": "2022-12-26",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "4f42effb9ca8683f19ba1adfac9c5b60c3c22f98343606d22b28bde3e0668fe4",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "26/2022 - Central Tax dated 26.12.2022 View (325 KB) View (481 KB) Seeks to make fifth amendment (2022) to CGST Rules",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/ct26h-2022.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 26/2022 - Central Tax dated 26.12.2022 View (325 KB) View (481 KB) Seeks to make fifth amendment (2022) to CGST Rules. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-12-26. 23 of 23 page(s) carry searchable text (37,575 characters). Registered as Notification 26/2022 - Central Tax dated 2022-12-26; status: amended_by_later_instrument. Later instruments: cgst-circular-188-20-2022-ea48ff398576.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

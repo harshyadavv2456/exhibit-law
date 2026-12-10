@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4530,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-137-pb-2025-2026-01-14-17f3fc8c1fcd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GSTAT Division Bench Court No. 2 NAPA/137/PB/2025 DGAP .............Appellant Versus PIVOTAL INFRASTRUCTURE PVT. LTD. .............Respondent Counsel for Appellant Counsel for Respondent Hon’ble Justice Sh. Mayank Kumar Jain, Member(Judicial) Hon’ble Sh. Anil Kumar Gupta, Member (Technical) Form GST APL-04A [See rules 113(1) & 115] Summary of the order and demand after issue of order by the GST Ap",
+ "provenance": {
+  "bytes": 519313,
+  "category": "case-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.naa.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstat-naa-final-order-napa-137-pb-2025-2026-01-14",
+  "document_type": "Substantive GSTAT final order — anti-profiteering jurisdiction",
+  "final_url": "https://www.naa.gov.in/docs/1768483039Final%20Order%20NAPA137PB2025%20dated%2014.01.2026%20in%20Pivotal%20Infrasturcture%20Pvt.%20Ltd..pdf",
+  "path": "documents/official/case-law/2026/gstat-naa-final-order-napa-137-pb-2025-2026-01-14-17f3fc8c1fcd.pdf",
+  "publication_date": "2026-01-14",
+  "sha256": "17f3fc8c1fcdf5cc2362c77b96a34e7204b5cc583197bce479b0ba5ce5bb23ae",
+  "title": "GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA137PB2025 for Pivotal Infrastructure Pvt. Ltd., dated 2026-01-14 (official order-body PDF unresolved)",
+  "url": "https://www.naa.gov.in/docs/1768483039Final%20Order%20NAPA137PB2025%20dated%2014.01.2026%20in%20Pivotal%20Infrasturcture%20Pvt.%20Ltd..pdf"
+ },
+ "schema": 1,
+ "summary": "Substantive GSTAT final order — anti-profiteering jurisdiction: GSTAT Principal Bench Anti-Profiteering Division — Final order in Case No. NAPA137PB2025 for Pivotal Infrastructure Pvt. Ltd., dated 2026-01-14 (official order-body PDF unresolved). Published 2026-01-14. 4 of 4 page(s) carry searchable text (4,530 characters)."
+}

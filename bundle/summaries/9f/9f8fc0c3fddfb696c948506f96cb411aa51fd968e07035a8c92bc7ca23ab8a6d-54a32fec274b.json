@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9444,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/undated/incometax-faq-top-10-issues-taxpayers-pdf-2024-06-9f8fc0c3fddf.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FAQs on top ten clarifications sought by the Taxpayers while filing their Income-tax returns. Question 1: Self-assessment tax paid but not reflecting in prefilled details. Resolution: As per the normal process, it takes 3 to 4 days for different banks to provide information to the department. Post that, it gets prefilled in the Tax-returns/Pre-filled JSON. Taxpayer may opt to wait for required tim",
+ "provenance": {
+  "bytes": 231539,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "incometax-faq-top-10-issues-taxpayers-pdf-2024-06",
+  "document_type": "Official taxpayer FAQ and operational guidance PDF",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-06/Top%2010%20issues%20of%20taxpayers%20updated.pdf",
+  "path": "documents/official/income-tax/undated/incometax-faq-top-10-issues-taxpayers-pdf-2024-06-9f8fc0c3fddf.pdf",
+  "sha256": "9f8fc0c3fddfb696c948506f96cb411aa51fd968e07035a8c92bc7ca23ab8a6d",
+  "title": "FAQs on top ten clarifications sought by taxpayers while filing their Income-tax returns",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-06/Top%2010%20issues%20of%20taxpayers%20updated.pdf"
+ },
+ "schema": 1,
+ "summary": "Official taxpayer FAQ and operational guidance PDF: FAQs on top ten clarifications sought by taxpayers while filing their Income-tax returns. 4 of 4 page(s) carry searchable text (9,444 characters)."
+}

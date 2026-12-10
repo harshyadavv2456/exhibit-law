@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 294663,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 135,
+  "pages_with_text": 135,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/circular-1-2024-cbdt-8f9cc2e8152b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 CIRCULAR NO. 1/2024 F. No. 370142/38/2023 Government of India Ministry of Finance Department of Revenue (Central Board of Direct Taxes) **** Dated the 23rd of January, 2024 EXPLANATORY CIRCULAR CIRCULAR EXPLAINING THE PROVISIONS OF THE FINANCE ACT, 2023",
+ "provenance": {
+  "bytes": 1290531,
+  "collection_permission": "public_official_document",
+  "document_id": "circular-1-2024-cbdt",
+  "document_type": "Circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-1-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official explanatory circular on provisions of Finance Act 2023. Not itself enacted law.",
+  "path": "documents/official/income-tax/2024/circular-1-2024-cbdt-8f9cc2e8152b.pdf",
+  "publication_date": "2024-01",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "8f9cc2e8152bfd57ff9977a2e3dae83b76d16f022b4ea862284e701e7224a7ce",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 1/2024 — Explanatory notes to Finance Act 2023 amendments",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-1-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 1/2024 — Explanatory notes to Finance Act 2023 amendments. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2024-01. 135 of 135 page(s) carry searchable text (294,663 characters)."
+}

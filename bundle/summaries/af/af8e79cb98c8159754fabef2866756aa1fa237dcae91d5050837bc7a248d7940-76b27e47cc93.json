@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3174,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "- OFFICE OF THE PRINCIPAL ADDITIONAL DIRECTOR GENERAL OF SYSTEMS & DATA MANAGEMENT प्रणालीएवंआंकड़ाप्रबंधनप्रधाननिनदेशालयक े प्रमुखअनि रि क्तमहानिनदेशककाकाया लय GST & CENTRAL EXCISE, GST BHAVAN, जीएसटीऔ क ें द्रीयउत्पादशुल्क, जीएसटीभवन NO. 26/1, MAHATHMA GANDHI ROAD, NUNGAMBAKKAM, CHENNAI - 34 26/1 महात्मागाँधी ोड, नुगंबक्कम,चेन्नई-34 Tele: [PHONE-1]; Fax:[PHONE-2] Mail: dgschennai@icegate.gov.in A",
+ "provenance": {
+  "bytes": 245570,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-af8e79cb98c81597",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Helpdesk-Advisory-8-2025-29072025.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/7f39f58ab49b/af8e79cb98c81597_Helpdesk-Advisory-8-2025-29072025.pdf",
+  "sha256": "af8e79cb98c8159754fabef2866756aa1fa237dcae91d5050837bc7a248d7940",
+  "title": "Helpdesk-Advisory-8-2025-29072025",
+  "url": "https://cbic-gst.gov.in/pdf/Helpdesk-Advisory-8-2025-29072025.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Helpdesk-Advisory-8-2025-29072025. 2 of 2 page(s) carry searchable text (3,174 characters)."
+}

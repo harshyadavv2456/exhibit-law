@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1923,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (ii) भें प्रकाशनाथथ] बायत सयकाय वित् त भंत्रारम (याजस् ि विबाग अधधसूचना सं. 1/2018-क ें द्रीम कय नई ददल्री, तायीख 11 ददसंफय, 2018 सा.का.नन. (अ .-- क ें द्रीम भार औय सेिा कय अधधननमभ, 2017 (2017 का 12 (जजसे इस आदेश भें इसके ऩश् चातउ उ‍ त अधधननमभ काा गमा ा) क धाया 44 क उऩधाया (1) िा उऩफंधीत कयती ा) क इनऩुट सेिा वितयक से भबन् न, प्रत् मेक यजजस् रीक्त मज‍ ",
+ "provenance": {
+  "bytes": 105516,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f71db87cbbefba1f",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD_1 of 2018_CT_Hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/7ff078cfdb59/f71db87cbbefba1f_ROD_1_of_2018_CT_Hindi.pdf",
+  "sha256": "f71db87cbbefba1f46bf1464bfce2589240b3703ec163755eef5cb285eed2c4f",
+  "title": "ROD_1 of 2018_CT_Hindi",
+  "url": "https://cbic-gst.gov.in/pdf/ROD_1 of 2018_CT_Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD_1 of 2018_CT_Hindi. 1 of 1 page(s) carry searchable text (1,923 characters)."
+}

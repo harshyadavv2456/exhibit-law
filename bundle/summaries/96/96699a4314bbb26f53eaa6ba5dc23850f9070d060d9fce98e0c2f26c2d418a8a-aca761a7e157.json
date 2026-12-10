@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1047,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 16,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/undated/gstcouncil-vacancy-circular-gstat-jk-0-34802e51-96699a4314bb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "---- - --- Joint Secretary, Government of Jammu and Kashmir Finance Department Civil Secretariat, Jammu/Srinagar ***** Goods and Services Tax Council, Government of India, 5th Floor, Tower-II, Jeevan Bharti Building, Janpath Road, Connaught Place, New Delhi - 110001. No.: FD-ET/64/2021-03-FD (7642815) Dated: .07.2026 Subject: Issuance of Vacancy Circular for appointment of Technical Member (State/",
+ "provenance": {
+  "bytes": 6195678,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host gstcouncil.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstcouncil-vacancy-circular-gstat-jk-0-34802e51",
+  "document_type": "GST Council official explanatory material (check legal status)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2026-07/vacancy_circular_gstat_jk_0.pdf",
+  "path": "documents/official/gst/undated/gstcouncil-vacancy-circular-gstat-jk-0-34802e51-96699a4314bb.pdf",
+  "sha256": "96699a4314bbb26f53eaa6ba5dc23850f9070d060d9fce98e0c2f26c2d418a8a",
+  "title": "Appointment of Technical Member (State/UT) in the Goods and Services Tax Appellate Tribunal for the Union Territory of Jammu & Kashmir",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2026-07/vacancy_circular_gstat_jk_0.pdf"
+ },
+ "schema": 1,
+ "summary": "GST Council official explanatory material (check legal status): Appointment of Technical Member (State/UT) in the Goods and Services Tax Appellate Tribunal for the Union Territory of Jammu & Kashmir. 1 of 16 page(s) carry searchable text (1,047 characters)."
+}

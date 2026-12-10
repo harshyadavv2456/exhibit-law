@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 153747,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 61,
+  "pages_with_text": 61,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-final-findings-natural-mica-pearl-pigments-ssr-15-2025-2026-10-21-a7337d08fb60.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. N o . 7 / 3 1 / 2 0 2 5-DGTR – Final 7indings non-con7idential DGTR, Department of Commerce, Government of India Page 1 of 61 CASE No. AD (SSR)-15/2025 Government of India Department of Commerce Ministry of Commerce & Industry Directorate General of Trade Remedies FINAL FINDINGS Sunset review investigation of anti-dumping duty on imports of Natural Mica based Pearl Industrial Pigments excluding",
+ "provenance": {
+  "bytes": 1683266,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-final-findings-natural-mica-pearl-pigments-ssr-15-2025-2026-10-21",
+  "document_type": "DGTR final findings — official administrative findings; not the binding Customs anti-dumping-duty notification",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/FF%20Mica%20NCV%2021.10.26.pdf",
+  "path": "documents/official/official-law/2026/dgtr-final-findings-natural-mica-pearl-pigments-ssr-15-2025-2026-10-21-a7337d08fb60.pdf",
+  "publication_date": "2026-10-21",
+  "sha256": "a7337d08fb6084bfb365ddafec83d774f09aaf9dd78cc265c6f2834fc73cefbb",
+  "title": "DGTR Final Findings — Sunset Review of Anti-Dumping Duty on Natural Mica Based Pearl Industrial Pigments (excluding Cosmetic Grade) from China PR (Case AD (SSR)-15/2025; binary validation pending)",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/FF%20Mica%20NCV%2021.10.26.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR final findings — official administrative findings; not the binding Customs anti-dumping-duty notification: DGTR Final Findings — Sunset Review of Anti-Dumping Duty on Natural Mica Based Pearl Industrial Pigments (excluding Cosmetic Grade) from China PR (Case AD (SSR)-15/2025; binary validation pending). Published 2026-10-21. 61 of 61 page(s) carry searchable text (153,747 characters)."
+}

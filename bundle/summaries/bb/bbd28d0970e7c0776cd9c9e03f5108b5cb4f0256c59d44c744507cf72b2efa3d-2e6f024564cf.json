@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2031,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/egazette-253230-corrigendum-to-notification-no-27-of-2024-bbd28d0970e7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2117 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) िुजिपत्र नई दिल् ली, 19 मार्ड, 2024 आय-कर सा.का.जन. 223(अ).—सा.का.जन. 155 (अ) दिनांक 5 मार्ड, 2024 क े तहत भारत ",
+ "provenance": {
+  "bytes": 899325,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-19032024-253230",
+  "document_type": "CBDT Gazette corrigendum",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/253230.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-19032024-253230, issued 19-Mar-2024. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2024/egazette-253230-corrigendum-to-notification-no-27-of-2024-bbd28d0970e7.pdf",
+  "publication_date": "19-Mar-2024",
+  "publisher": "Central Board of Direct Taxes, Government of India (Gazette of India)",
+  "sha256": "bbd28d0970e7c0776cd9c9e03f5108b5cb4f0256c59d44c744507cf72b2efa3d",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigendum to notification no 27 of 2024",
+  "url": "https://egazette.gov.in/WriteReadData/2024/253230.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette corrigendum: Corrigendum to notification no 27 of 2024. Issued by Central Board of Direct Taxes, Government of India (Gazette of India). Published 19-Mar-2024. 2 of 2 page(s) carry searchable text (2,031 characters). Historical reference copy: not the law in force after its consolidation date."
+}

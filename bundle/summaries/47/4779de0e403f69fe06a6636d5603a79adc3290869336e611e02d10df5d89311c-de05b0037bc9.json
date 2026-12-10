@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1134,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-02-28",
+  "kind": "Notification",
+  "note": "issued 2021-02-28",
+  "number": "04/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-04-central-tax-hindi-2021-2fd573d2-4779de0e403f.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क ें द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना संख्या. 04/2021-क ें द्रीय कर नई वदल्ली, तारीख 28 फरवरी, 2021 सा.का.नन.......(अ)- आयुक्त, क ें द्रीय माल और सेवाकर अनधननयम, 2017 (2017 का 12) की धारा 44 की उपधारा (1) के साथ पनित क ें द्रीय माल और सेवा कर ननयम के ननयम 80 द्वारा प्रदत् त श",
+ "provenance": {
+  "bytes": 592737,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-04-central-tax-hindi-2021-2fd573d2",
+  "document_type": "GST notification/corrigendum — official Hindi version (CBIC)",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-04-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-04-central-tax-hindi-2021-2fd573d2-4779de0e403f.pdf",
+  "publication_date": "2021-02-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "4779de0e403f69fe06a6636d5603a79adc3290869336e611e02d10df5d89311c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "04/2021-Central Tax dated 28.02.2021 View (217 KB) View (579 KB) Seeks to extend the time limit for furnishing of the annual return specified under section 44 of CGST Act, 2017 for the financial year 2019-20 till 31.03.2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-04-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification/corrigendum — official Hindi version (CBIC): 04/2021-Central Tax dated 28.02.2021 View (217 KB) View (579 KB) Seeks to extend the time limit for furnishing of the annual return specified under section 44 of CGST Act, 2017 for the financial year 2019-20 till 31.03.2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-02-28. 1 of 1 page(s) carry searchable text (1,134 characters). Registered as Notification 04/2021-Central Tax dated 2021-02-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

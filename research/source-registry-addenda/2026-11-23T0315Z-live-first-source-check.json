@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "discovery_id": "hourly-live-first-official-release-sweep-20261123T0315Z",
+  "checked_at_utc": "2026-11-23T03:15:00Z",
+  "checked_at_ist": "2026-11-23 08:45:00 IST",
+  "method": "Official government/court/tribunal search results and web-reader inspection. No GitHub Actions runner-side DNS, TLS or HTTP probe occurred.",
+  "repository": {
+    "main_sha_at_check_start": "e71926d2b2e3e08c01a4c3aa37795c32ad768220",
+    "queue_blob_sha_at_check_start": "864661bd2dea67268af86c28be541e8707d8ec65",
+    "manifest_blob_sha_at_check_start": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+    "source_registry_blob_sha_at_check_start": "7b164880eb5a55d87ef77d8dd49fad4a789867f4",
+    "workflow_blob_sha_at_check_start": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "recursive_tree_snapshot_available": false
+  },
+  "discovery_window": {
+    "start_utc": "2026-11-23T02:12:53Z",
+    "end_utc": "2026-11-23T03:15:00Z",
+    "new_verified_in_scope_publications": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_queue_ids": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0
+  },
+  "hosts": {
+    "www.incometax.gov.in": {
+      "method": "web search and reader",
+      "status": "accessible",
+      "finding": "Latest dated statutory items surfaced were CBDT Notifications 141/2026 (04-Nov; listed 06-Nov) and 139/2026 (30-Oct; listed 03-Nov). No later dated statutory item found.",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    "gstcouncil.gov.in": {
+      "method": "web reader",
+      "status": "accessible",
+      "finding": "57th GST Council recommendations dated 08-Oct-2026 remain the latest identified substantive press release; recommendations are nonbinding until implemented. SGST Tax Notifications page links state tax departments.",
+      "urls": [
+        "https://gstcouncil.gov.in/press-release",
+        "https://gstcouncil.gov.in/sgst-tax-notifications"
+      ]
+    },
+    "egazette.gov.in": {
+      "method": "web search and reader",
+      "status": "homepage_index_visible_direct_pdf_reader_unavailable",
+      "finding": "Homepage search result surfaced 20-Nov Gazette 278098 already queued and 21-Nov weekly bundles 278104/278103/278102. Weekly bundle contents were not identified as tax-related; direct PDF URLs were inaccessible in the web reader. Official PDF text for Gazette 278058 identifies CBIC Notification 94/2026-Customs (N.T.), already queued.",
+      "urls": [
+        "https://egazette.gov.in/",
+        "https://egazette.gov.in/WriteReadData/2026/278058.pdf"
+      ],
+      "prior_runner_blocker": "SSL: CERTIFICATE_VERIFY_FAILED on GitHub Actions; strict TLS must remain enabled."
+    },
+    "taxinformation.cbic.gov.in": {
+      "method": "web reader",
+      "status": "direct_open_timeout",
+      "finding": "Direct portal opening timed out; no new official CBIC notification, circular or order verified.",
+      "url": "https://taxinformation.cbic.gov.in/"
+    },
+    "gstat.gov.in": {
+      "method": "web search and reader",
+      "status": "search_index_date_conflict_detail_pages_timeout",
+      "finding": "Search-indexed Latest Updates results inconsistently show 22-Nov or 23-Nov for the two existing BharatKosh/bench-reconstitution candidates. Homepage tiles retain 03-Nov and 01-Aug; Public Announcements archive retains 01-Aug and a 749 KB attachment. Detail pages timed out; no new instrument/version or attachment identity verified.",
+      "urls": [
+        "https://gstat.gov.in/Whats-new",
+        "https://gstat.gov.in/whats-new/35",
+        "https://gstat.gov.in/whats-new/36",
+        "https://www.gstat.gov.in/announcements"
+      ]
+    },
+    "www.sci.gov.in": {
+      "method": "web reader",
+      "status": "latest_orders_page_accessible_no_records",
+      "finding": "Latest Orders page responded with 'No records found'. Search results still surfaced 20-Nov tax/customs order listings already queued; no signed order body verified.",
+      "url": "https://www.sci.gov.in/latest-orders/"
+    },
+    "itat.gov.in": {
+      "method": "web search",
+      "status": "schedule_listings_visible_no_new_signed_decision",
+      "finding": "23-Nov schedules/pronouncement listings surfaced; no new signed substantive tax order body verified."
+    },
+    "cis.cestat.gov.in": {
+      "method": "web search",
+      "status": "notice_index_accessible_final_order_search_captcha_gated",
+      "finding": "20-Nov adjournment notice covers matters listed 23-27 Nov; procedural only. Final-order search remains CAPTCHA-gated and was not bypassed.",
+      "url": "https://cis.cestat.gov.in/noticestatus"
+    },
+    "commercialtax.gujarat.gov.in": {
+      "method": "web search",
+      "status": "official_listing_accessible",
+      "finding": "Official notification listing's latest identified GST rate entries tied to the 57th Council were dated 30-Oct-2026; no 23-Nov state tax notification surfaced.",
+      "url": "https://commercialtax.gujarat.gov.in/vatwebsite/circular.do?strActionType=LIST&strType=NOTI"
+    },
+    "www.mahagst.gov.in": {
+      "method": "web search",
+      "status": "no_new_23_nov_notification_surfaced",
+      "finding": "Search results surfaced older 2025/2026 state tax notifications, not a new 23-Nov publication."
+    }
+  },
+  "runner_connectivity": {
+    "tested_hosts": [],
+    "worked_hosts": [],
+    "failed_hosts": [],
+    "note": "No Actions runner was allocated. Web-reader accessibility is not runner connectivity."
+  },
+  "actions": {
+    "run_number": 1006,
+    "run_id": 45074515978,
+    "latest_attempt": 4,
+    "job_id": 137463171208,
+    "conclusion": "failure",
+    "steps": 0,
+    "logs": "404 BlobNotFound",
+    "exact_pre_step_cause": "not exposed",
+    "rerun_accepted": true
+  },
+  "collection_and_rights": {
+    "tls_verification_weakened": false,
+    "third_party_mirrors_used": false,
+    "unverified_weekly_gazette_bundles_added_as_tax_candidates": false,
+    "new_media_uploaded": false
+  },
+  "report_path": "research/reports/2026/11/23/20261123T0315Z-live-first-gstat-date-observation-and-actions-retry-failure.md"
+}

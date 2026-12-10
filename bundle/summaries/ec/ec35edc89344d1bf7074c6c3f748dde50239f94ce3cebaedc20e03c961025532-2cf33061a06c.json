@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4093,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-5-2016-0b0496cc-ec35edc89344.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 05/2016 F.No. 275/06/2016-IT(B) Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (CBDT) New Delhi, Dated: 29t* February, 2016 Sub: Tax Deduction at Source (TDS) on payments by television channels and publishing houses to advertisement companies for procuring or canvassing for advertisements. The issue of applicability of TDS provisions on pay",
+ "provenance": {
+  "bytes": 829126,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-5-2016-0b0496cc",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_5_2016.pdf/5fb96846-93af-a4c7-c8f5-2449a33e6c00",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-5-2016-0b0496cc-ec35edc89344.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "ec35edc89344d1bf7074c6c3f748dde50239f94ce3cebaedc20e03c961025532",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_5_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_5_2016.pdf/5fb96846-93af-a4c7-c8f5-2449a33e6c00"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_5_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (4,093 characters). Historical reference copy: not the law in force after its consolidation date."
+}

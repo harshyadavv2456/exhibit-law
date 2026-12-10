@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4430,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-27",
+  "kind": "Notification",
+  "note": "issued 2017-06-27",
+  "number": "07/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-7-central-tax-english-231173db-d7e948e073b9.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[ TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY , PART II, SECTION 3, SUB - SECTION (i) ] G overnment of India M inistry of Finance D epartment of Revenue Central Board of Excise and Customs Notification No. 7 /2017 – Central Tax New Delhi, the 27 th June, 2017 6 Ashadha , 1939 Saka G.S.R. (E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act,",
+ "provenance": {
+  "bytes": 91517,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-7-central-tax-english-231173db",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-7-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-7-central-tax-english-231173db-d7e948e073b9.pdf",
+  "publication_date": "2017-06-27",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d7e948e073b9cc2b78d9026cbaa8bf806f4113735106ff58e84415506c28e525",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "07/2017-Central Tax,dt. 27-06-2017 View (89.3 KB) देखें (100 KB) Notification No. 7/2017- Central Tax amending Notification No. 3/2017- Central Tax has been issued",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-7-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 07/2017-Central Tax,dt. 27-06-2017 View (89.3 KB) देखें (100 KB) Notification No. 7/2017- Central Tax amending Notification No. 3/2017- Central Tax has been issued. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-27. 2 of 2 page(s) carry searchable text (4,430 characters). Registered as Notification 07/2017-Central Tax dated 2017-06-27; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

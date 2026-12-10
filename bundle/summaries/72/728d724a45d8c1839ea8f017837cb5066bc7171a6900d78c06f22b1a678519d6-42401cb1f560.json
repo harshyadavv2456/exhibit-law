@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2018/cbic-notfctn-74-central-tax-english-2018-ea1f6d3d-728d724a45d8.pdf",
+   "target_date": "2018-10-23",
+   "target_number": "56/2018-Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-56-central-tax-english-2018-f2247ab9-e8c07cf37860.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 88759,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 52,
+  "pages_with_text": 52,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-12-31",
+  "kind": "Notification",
+  "note": "issued 2018-12-31",
+  "number": "74/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notfctn-74-central-tax-english-2018-ea1f6d3d-728d724a45d8.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 74/2018 – Central Tax New Delhi, 31st December, 2018 G.S.R……(E). - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017), t",
+ "provenance": {
+  "bytes": 966227,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-74-central-tax-english-2018-ea1f6d3d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-74-central-tax-english-2018.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notfctn-74-central-tax-english-2018-ea1f6d3d-728d724a45d8.pdf",
+  "publication_date": "2018-12-31",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "728d724a45d8c1839ea8f017837cb5066bc7171a6900d78c06f22b1a678519d6",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "74/2018-Central Tax ,dt. 31-12-2018 View (944 KB) Fourteenth amendment to the CGST Rules, 2017",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-74-central-tax-english-2018.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 74/2018-Central Tax ,dt. 31-12-2018 View (944 KB) Fourteenth amendment to the CGST Rules, 2017. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-12-31. 52 of 52 page(s) carry searchable text (88,759 characters). Registered as Notification 74/2018-Central Tax dated 2018-12-31; status: issued_instrument. It supersedes 56/2018-Central Tax of 2018-10-23. Historical reference copy: not the law in force after its consolidation date."
+}

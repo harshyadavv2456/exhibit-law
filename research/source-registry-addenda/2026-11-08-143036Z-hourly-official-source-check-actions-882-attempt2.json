@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-08T14:40:29Z",
+  "observation_type": "hourly live-first official source sweep, queue integrity repair, and Actions run #882 attempt 2 recheck",
+  "main_sha_at_start": "3d35d73824dd96c933ff7ebc13bd124de4882e81",
+  "tree_sha_at_start": "58edd364acbb7c312ee0d9f94446bd34d3c47e06",
+  "blob_shas_at_start": {
+    "tree": "58edd364acbb7c312ee0d9f94446bd34d3c47e06",
+    "queue": "3e7829e1dcdb8e42a3471d53833ec96b58b3173c",
+    "manifest": "68234aa4eaa1efd5788f6c3ee53cd10062244682",
+    "source_registry": "c463e341720c641dd37a8561b2fe20624280edd3",
+    "workflow": "61c0968cde5001f7bba0e2ddeae02926a46642f3",
+    "latest": "46f59bb7405c047d87ff12acbbeef829d12b69c0",
+    "coverage": "b649d4f183ba57cb55e0ed5249c15ab61ed23fca",
+    "backfill": "9c4e5883ffbf4d0f9ab54fed836121a0755bad42"
+  },
+  "official_release_sweep": {
+    "checked_at_utc": "2026-11-08T14:40:29Z",
+    "window_start_utc": "2026-11-08T09:32:58.494Z",
+    "window_end_utc": "2026-11-08T14:40:29Z",
+    "new_binding_tax_instruments": 0,
+    "new_current_release_queue_ids": 0,
+    "new_substantive_tax_judgment_bodies": 0,
+    "new_guidance_candidates": 0,
+    "historical_candidates_added": 0,
+    "historical_alternate_official_urls_resolved": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_uploaded": 0,
+    "collector_attempts": 0,
+    "collector_failures": 0,
+    "runner_reachability_updated": false,
+    "findings": "No new, previously unrepresented binding tax instrument or substantive tax judgment body was confirmed in this window. Newly surfaced 08-Nov Supreme Court orders were non-tax and excluded. Existing CBDT, CBIC, GST Council and DGTR releases remain represented. No historical candidate could be safely added because the next NAA/GSTAT catalogue page was inaccessible and other leads were already queued or rights-gated.",
+    "official_source_checks": [
+      {
+        "source": "Income Tax Department e-Filing Latest News",
+        "host": "www.incometax.gov.in",
+        "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+        "access": "web",
+        "status": "responded",
+        "finding": "Latest dated items remain Notification 141/2026 (published 06-Nov; already downloaded), Notification 139/2026 (03-Nov; already represented), and the 27-Oct Seventh Amendment Rules proposal. No later binding instrument."
+      },
+      {
+        "source": "CBIC-GST",
+        "host": "cbic-gst.gov.in",
+        "url": "https://cbic-gst.gov.in/",
+        "access": "web",
+        "status": "responded",
+        "finding": "What's New lists HSNS Notification 03/2026, Advisory 09/2026, Notifications 02/2026 and 01/2026, and HSNS Act 35/2025; all are already represented. No newer tax instrument surfaced."
+      },
+      {
+        "source": "CBIC Tax Information Portal",
+        "host": "taxinformation.cbic.gov.in",
+        "url": "https://taxinformation.cbic.gov.in/",
+        "access": "web",
+        "status": "direct_open_timeout",
+        "finding": "Direct page fetch timed out. Last surfaced dated GST-rate batch remains 28-Oct-2026; no later instrument was primary-verified."
+      },
+      {
+        "source": "GST Council What's New",
+        "host": "gstcouncil.gov.in",
+        "url": "https://gstcouncil.gov.in/what-s-new",
+        "access": "web",
+        "status": "responded",
+        "finding": "Latest substantive entries remain the 57th Meeting recommendations and related FAQs for 08-Oct-2026. Recommendations remain nonbinding until implemented by operative instruments."
+      },
+      {
+        "source": "DGTR",
+        "host": "www.dgtr.gov.in",
+        "url": "https://www.dgtr.gov.in/en",
+        "access": "web",
+        "status": "responded",
+        "finding": "The latest visible dated substantive documents remain 06-Nov-2026 Rubber Gloves and Untreated Fumed Silica final findings and related procedural notices for Isopropyl Alcohol, Pentaerythritol and Ceramic Tablewares. These were already queued; final findings are recommendations, not duty-imposition notifications. Reproduction permission remains required."
+      },
+      {
+        "source": "eGazette",
+        "host": "egazette.gov.in",
+        "url": "https://egazette.gov.in/",
+        "access": "web",
+        "status": "direct_open_timeout",
+        "finding": "Search results show 07-Nov Extraordinary Gazette entries for Road Transport and 06-Nov weekly issue 277718. No tax instrument identity was verified from those issue-level entries. Prior GitHub Actions runner TLS error remains SSL: CERTIFICATE_VERIFY_FAILED; no TLS bypass."
+      },
+      {
+        "source": "Supreme Court of India",
+        "host": "www.sci.gov.in",
+        "url": "https://www.sci.gov.in/latest-orders/",
+        "access": "web",
+        "status": "responded_no_tax_nexus",
+        "finding": "Latest Orders now shows 06-Nov orders uploaded 08-Nov, including A. Tamilarasi and an air-pollution matter; none of the newly surfaced orders has a tax/customs/GST nexus. Arjun Flour Mills (2026 INSC 1192; 04-Nov) is already queued; its official viewer still returns a loading shell, with no PDF binary."
+      },
+      {
+        "source": "High Courts",
+        "host": "delhihighcourt.nic.in;bombayhighcourt.gov.in;allahabadhighcourt.in",
+        "url": "https://www.delhihighcourt.nic.in/web/;https://bombayhighcourt.gov.in/bhc/front/recentjudgment?page=1;https://www.allahabadhighcourt.in/apps/status_ccms/",
+        "access": "web",
+        "status": "previously_discovered_records_already_queued",
+        "finding": "Delhi CUSAA 132/2022 (06-Nov) and Bombay ITXAL/39/2026 (05-Nov) are already queued. Delhi media is permission-blocked by court terms; Bombay direct order PDF remains unresolved. No new substantive tax judgment body confirmed."
+      },
+      {
+        "source": "ITAT",
+        "host": "itat.gov.in",
+        "url": "https://itat.gov.in/judicial/notice_board",
+        "access": "web",
+        "status": "search_listing_responded_direct_open_timeout",
+        "finding": "06-Nov pronouncement/cause-list leads remain index-level only; no individual substantive order body or binary resolved."
+      },
+      {
+        "source": "CESTAT",
+        "host": "cestat.gov.in",
+        "url": "https://cestat.gov.in/",
+        "access": "web",
+        "status": "captcha_gated",
+        "finding": "No CAPTCHA bypass; no new substantive tax order verified."
+      },
+      {
+        "source": "NAA/GSTAT",
+        "host": "www.naa.gov.in",
+        "url": "https://www.naa.gov.in/news.php?cat=2&page=14&pagesize=30",
+        "access": "web",
+        "status": "page_14_inaccessible",
+        "finding": "Page 14 could not be fetched; no order IDs, parties or PDF URLs inferred. Existing page-6 and page-13 inventories remain metadata candidates."
+      },
+      {
+        "source": "India Code upload host",
+        "host": "upload.indiacode.nic.in",
+        "url": "https://upload.indiacode.nic.in/",
+        "access": "web",
+        "status": "text_resolved_terms_pending",
+        "finding": "Existing Circular 01/2011 and Circular 03/2014 alternate official PDF pages yield matching first-page text; both remain terms-review pending. No raw binary, PDF signature, byte count, SHA-256 or LFS pointer."
+      },
+      {
+        "source": "GSTAT",
+        "host": "gstat.gov.in",
+        "url": "https://gstat.gov.in/",
+        "access": "prior_runner_observation",
+        "status": "prior_strict_tls_chain_failure",
+        "finding": "Prior strict-TLS certificate-chain failure remains documented; no runner was allocated in the current Actions attempt, so no fresh runner probe."
+      }
+    ],
+    "actions_latest": {
+      "run_number": 882,
+      "run_id": 42486944353,
+      "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42486944353",
+      "attempt": 2,
+      "job_id": 128756799134,
+      "conclusion": "failure_before_steps",
+      "runner_id": 0,
+      "steps": 0,
+      "log_error": "404 BlobNotFound",
+      "collector_executed": false
+    },
+    "report_path": "research/reports/2026/11/08/20261108T143036Z-live-first-release-sweep-actions-882-attempt2.md",
+    "historical_coverage_complete": false
+  },
+  "archive_snapshot": {
+    "queue_records": 885,
+    "queue_unique_ids": 885,
+    "queue_duplicate_ids": 0,
+    "queue_blank_ids": 0,
+    "direct_pdf_urls": 336,
+    "candidate_pdf_urls": 58,
+    "candidate_only_pdf_urls": 53,
+    "no_direct_or_candidate_pdf_url": 496,
+    "manifest_records": 2708,
+    "manifest_statuses": {
+      "downloaded": 2707,
+      "pending_identity_verification": 1
+    },
+    "manifest_pdf_records": 2697,
+    "manifest_declared_bytes": 1816515074,
+    "manifest_pdf_declared_bytes": 1811249274,
+    "manifest_updated_at_utc": "2026-11-08T05:25:05Z",
+    "manifest_blob_sha": "68234aa4eaa1efd5788f6c3ee53cd10062244682",
+    "pending_identity_records": [
+      {
+        "document_id": "egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate",
+        "title": "ADD on Titanium Dioxide — official Gazette candidate (identity pending PDF verification)",
+        "bytes": 821868,
+        "sha256": "0dc23928c1062e5bedf1d42f9faa8f13b56231050b0f79cec8f314ab320b3c84",
+        "path": "documents/official/official-law/2026/egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate-0dc23928c106.pdf"
+      }
+    ]
+  },
+  "protected_media_reconciliation": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-121-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-121-2026.pdf",
+      "actual_pdf_signature": "%PDF-",
+      "first_page_identity": "CBDT Notification No. 121/2026, G.S.R. 830(E)",
+      "actual_byte_count": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "lfs_pointer_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "lfs_pointer_size_bytes": 421278,
+      "verified_at_utc": "2026-11-01T23:17:11Z",
+      "queue_presence": false
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-3-of-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-3-of-2026.pdf",
+      "actual_pdf_signature": "%PDF-",
+      "first_page_identity": "DGIT(Systems) Notification No. 3 of 2026, Form 98",
+      "actual_byte_count": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "lfs_pointer_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "lfs_pointer_size_bytes": 929515,
+      "verified_at_utc": "2026-11-01T23:17:11Z",
+      "queue_presence": false
+    },
+    {
+      "document_id": "incometax-notification-no-141-2026-50653d77",
+      "status": "downloaded",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
+      "actual_byte_count": 323675,
+      "sha256": "384fa9068d15d5b67abf933f3e6b3b715a8cef7a5af8ca6a8a635fbd38a77061",
+      "first_page_identity_verified": true,
+      "archived_at_utc": "2026-11-07T09:50:55Z",
+      "lfs_pointer_matches": true,
+      "queue_presence": false
+    }
+  ],
+  "queue_integrity_repair": {
+    "before": {
+      "queue_count": 874,
+      "stored_direct_pdf_urls": 325
+    },
+    "after": {
+      "queue_count": 885,
+      "unique_candidate_count": 885,
+      "duplicate_id_count": 0,
+      "direct_pdf_urls": 336,
+      "candidate_pdf_urls": 58,
+      "candidate_only": 53,
+      "no_pdf_url": 496,
+      "queue_utf8_bytes": 3945947
+    },
+    "note": "No candidate IDs were added or removed; stale counters and timestamp fields were reconciled against the live documents array."
+  },
+  "media_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_uploaded": 0,
+    "collector_attempts": 0,
+    "collector_failures": 0
+  },
+  "actions": {
+    "run_number": 882,
+    "run_id": 42486944353,
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/42486944353",
+    "attempts_observed": 2,
+    "latest_attempt": 2,
+    "job_id": 128756799134,
+    "conclusion": "failure_before_steps",
+    "runner_id": 0,
+    "steps": 0,
+    "log_error": "404 BlobNotFound",
+    "collector_executed": false
+  },
+  "historical_backfill": {
+    "new_candidates_added": 0,
+    "priority_gaps": [
+      "NAA/GSTAT page 14 and earlier catalogue years; page 14 inaccessible",
+      "original/as-enacted Income-tax Acts 1961 and 2025 and amendment/commencement history",
+      "year-wise Finance Acts, Bills, memoranda, Income-tax Rules 1962/2026 and corrigenda",
+      "post-2017 GST Acts, Rules and CBIC instruments",
+      "treaties, DTAA/TIEA and protocols",
+      "substantive SC/HC/ITAT/CESTAT/GSTAT judgment/order corpus",
+      "official Arjun Flour Mills judgment PDF",
+      "Titanium Dioxide Gazette 277401 pending identity",
+      "267 legacy ordinary-Git PDF blobs and full LFS payload audit"
+    ],
+    "coverage_complete": false
+  },
+  "source_observations": [
+    {
+      "source": "Income Tax Department e-Filing Latest News",
+      "host": "www.incometax.gov.in",
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+      "access": "web",
+      "status": "responded",
+      "finding": "Latest dated items remain Notification 141/2026 (published 06-Nov; already downloaded), Notification 139/2026 (03-Nov; already represented), and the 27-Oct Seventh Amendment Rules proposal. No later binding instrument."
+    },
+    {
+      "source": "CBIC-GST",
+      "host": "cbic-gst.gov.in",
+      "url": "https://cbic-gst.gov.in/",
+      "access": "web",
+      "status": "responded",
+      "finding": "What's New lists HSNS Notification 03/2026, Advisory 09/2026, Notifications 02/2026 and 01/2026, and HSNS Act 35/2025; all are already represented. No newer tax instrument surfaced."
+    },
+    {
+      "source": "CBIC Tax Information Portal",
+      "host": "taxinformation.cbic.gov.in",
+      "url": "https://taxinformation.cbic.gov.in/",
+      "access": "web",
+      "status": "direct_open_timeout",
+      "finding": "Direct page fetch timed out. Last surfaced dated GST-rate batch remains 28-Oct-2026; no later instrument was primary-verified."
+    },
+    {
+      "source": "GST Council What's New",
+      "host": "gstcouncil.gov.in",
+      "url": "https://gstcouncil.gov.in/what-s-new",
+      "access": "web",
+      "status": "responded",
+      "finding": "Latest substantive entries remain the 57th Meeting recommendations and related FAQs for 08-Oct-2026. Recommendations remain nonbinding until implemented by operative instruments."
+    },
+    {
+      "source": "DGTR",
+      "host": "www.dgtr.gov.in",
+      "url": "https://www.dgtr.gov.in/en",
+      "access": "web",
+      "status": "responded",
+      "finding": "The latest visible dated substantive documents remain 06-Nov-2026 Rubber Gloves and Untreated Fumed Silica final findings and related procedural notices for Isopropyl Alcohol, Pentaerythritol and Ceramic Tablewares. These were already queued; final findings are recommendations, not duty-imposition notifications. Reproduction permission remains required."
+    },
+    {
+      "source": "eGazette",
+      "host": "egazette.gov.in",
+      "url": "https://egazette.gov.in/",
+      "access": "web",
+      "status": "direct_open_timeout",
+      "finding": "Search results show 07-Nov Extraordinary Gazette entries for Road Transport and 06-Nov weekly issue 277718. No tax instrument identity was verified from those issue-level entries. Prior GitHub Actions runner TLS error remains SSL: CERTIFICATE_VERIFY_FAILED; no TLS bypass."
+    },
+    {
+      "source": "Supreme Court of India",
+      "host": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/latest-orders/",
+      "access": "web",
+      "status": "responded_no_tax_nexus",
+      "finding": "Latest Orders now shows 06-Nov orders uploaded 08-Nov, including A. Tamilarasi and an air-pollution matter; none of the newly surfaced orders has a tax/customs/GST nexus. Arjun Flour Mills (2026 INSC 1192; 04-Nov) is already queued; its official viewer still returns a loading shell, with no PDF binary."
+    },
+    {
+      "source": "High Courts",
+      "host": "delhihighcourt.nic.in;bombayhighcourt.gov.in;allahabadhighcourt.in",
+      "url": "https://www.delhihighcourt.nic.in/web/;https://bombayhighcourt.gov.in/bhc/front/recentjudgment?page=1;https://www.allahabadhighcourt.in/apps/status_ccms/",
+      "access": "web",
+      "status": "previously_discovered_records_already_queued",
+      "finding": "Delhi CUSAA 132/2022 (06-Nov) and Bombay ITXAL/39/2026 (05-Nov) are already queued. Delhi media is permission-blocked by court terms; Bombay direct order PDF remains unresolved. No new substantive tax judgment body confirmed."
+    },
+    {
+      "source": "ITAT",
+      "host": "itat.gov.in",
+      "url": "https://itat.gov.in/judicial/notice_board",
+      "access": "web",
+      "status": "search_listing_responded_direct_open_timeout",
+      "finding": "06-Nov pronouncement/cause-list leads remain index-level only; no individual substantive order body or binary resolved."
+    },
+    {
+      "source": "CESTAT",
+      "host": "cestat.gov.in",
+      "url": "https://cestat.gov.in/",
+      "access": "web",
+      "status": "captcha_gated",
+      "finding": "No CAPTCHA bypass; no new substantive tax order verified."
+    },
+    {
+      "source": "NAA/GSTAT",
+      "host": "www.naa.gov.in",
+      "url": "https://www.naa.gov.in/news.php?cat=2&page=14&pagesize=30",
+      "access": "web",
+      "status": "page_14_inaccessible",
+      "finding": "Page 14 could not be fetched; no order IDs, parties or PDF URLs inferred. Existing page-6 and page-13 inventories remain metadata candidates."
+    },
+    {
+      "source": "India Code upload host",
+      "host": "upload.indiacode.nic.in",
+      "url": "https://upload.indiacode.nic.in/",
+      "access": "web",
+      "status": "text_resolved_terms_pending",
+      "finding": "Existing Circular 01/2011 and Circular 03/2014 alternate official PDF pages yield matching first-page text; both remain terms-review pending. No raw binary, PDF signature, byte count, SHA-256 or LFS pointer."
+    },
+    {
+      "source": "GSTAT",
+      "host": "gstat.gov.in",
+      "url": "https://gstat.gov.in/",
+      "access": "prior_runner_observation",
+      "status": "prior_strict_tls_chain_failure",
+      "finding": "Prior strict-TLS certificate-chain failure remains documented; no runner was allocated in the current Actions attempt, so no fresh runner probe."
+    }
+  ],
+  "no_tls_bypass": true,
+  "no_third_party_mirror_archival": true,
+  "report_path": "research/reports/2026/11/08/20261108T143036Z-live-first-release-sweep-actions-882-attempt2.md"
+}

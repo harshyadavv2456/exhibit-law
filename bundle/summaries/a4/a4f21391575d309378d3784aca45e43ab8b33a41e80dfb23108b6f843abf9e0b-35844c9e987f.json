@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2017/cbic-notification25-cgst-4c4b321b-9526166b0fda.pdf",
+   "target_date": "2017-08-22",
+   "target_number": "21/2017 - Central Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notification21-cgst-a5759bd3-a4f21391575d.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3303,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-08-22",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "21/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification21-cgst-a5759bd3-a4f21391575d.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 21/2017- Central Tax (Rate) New Delhi, the 22nd August, 2017 G.S.R......(E).- In exercise of the powers conferred by sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017), the Central Go",
+ "provenance": {
+  "bytes": 273017,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification21-cgst-a5759bd3",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification21-CGST.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification21-cgst-a5759bd3-a4f21391575d.pdf",
+  "publication_date": "2017-08-22",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "a4f21391575d309378d3784aca45e43ab8b33a41e80dfb23108b6f843abf9e0b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "21/2017-Central Tax (Rate) ,dt. 22-08-2017 View (267 KB) देखें (255 KB) Seeks to amend notification No. 12/2017-CT(R) to exempt services provided by Fair Price Shops to Government and those provided by and to FIFA for FIFA U-17. Also to substitute RWCIS & PMFBY for MNAIS & NAIS, and insert explanation for LLP.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification21-CGST.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 21/2017-Central Tax (Rate) ,dt. 22-08-2017 View (267 KB) देखें (255 KB) Seeks to amend notification No. 12/2017-CT(R) to exempt services provided by Fair Price Shops to Government and those provided by and to FIFA for FIFA U-17. Also to substitute RWCIS & PMFBY for MNAIS & NAIS, and insert explanation for LLP.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-08-22. 2 of 2 page(s) carry searchable text (3,303 characters). Registered as Notification 21/2017-Central Tax (Rate) dated 2017-08-22; status: amended_by_later_instrument. Later instruments: cbic-notification25-cgst-4c4b321b-9526166b0fda.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

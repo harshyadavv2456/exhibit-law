@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4405,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-265864-amendment-of-the-rule-2dca-of-the-income-tax-rules-1962-to-a-f1ab91ef112c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5837 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 1 जसतम् बर, 2025 (आय-कर) सा.का.जन. 598(अ).— क ेंद्रीय प्रत्यक्ष कर बोडड, आय-कर अजधजनयम, 1961 ",
+ "provenance": {
+  "bytes": 588821,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-01092025-265864",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/265864.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-01092025-265864, issued 01-Sep-2025. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2025/egazette-265864-amendment-of-the-rule-2dca-of-the-income-tax-rules-1962-to-a-f1ab91ef112c.pdf",
+  "publication_date": "01-Sep-2025",
+  "publisher": "Central Board of Direct Taxes, Government of India (Gazette of India)",
+  "sha256": "f1ab91ef112ca6ed673c7d5afc0a404dadb4b6dfb2aa32058d0194d0d4c4dbf4",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Amendment of the Rule 2DCA of the Income Tax Rules, 1962 to align it with the amended provisions of section 10(23FE) of the Income Tax Act, 1961",
+  "url": "https://egazette.gov.in/WriteReadData/2025/265864.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Amendment of the Rule 2DCA of the Income Tax Rules, 1962 to align it with the amended provisions of section 10(23FE) of the Income Tax Act, 1961. Issued by Central Board of Direct Taxes, Government of India (Gazette of India). Published 01-Sep-2025. 3 of 3 page(s) carry searchable text (4,405 characters). Historical reference copy: not the law in force after its consolidation date."
+}

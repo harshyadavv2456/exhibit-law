@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9573,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/guides-faqs/income-tax/2024/efiling-faqs-new-vs-old-tax-regime-ay-2024-25-414ec2db16ec.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 1. Overview The Finance Act 2023 has amended the provisions of Section 115BAC w.e.f AY 2024-25 to make new tax regime the default tax regime for the assessees being Individual, HUF, AOP (not being co- operative societies), BOI or Artificial Juridical Person. However, the eligible taxpayers have the option to opt out of new tax regime and choose to be taxed under old tax regime. The old tax regim",
+ "provenance": {
+  "bytes": 242830,
+  "collection_permission": "public_official_document",
+  "document_id": "efiling-faqs-new-vs-old-tax-regime-ay-2024-25",
+  "document_type": "faq",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-07/New%20vs%20Old%20Regime%20FAQs.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official FAQ; not law. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 242830 bytes, SHA-256 414ec2db16ec78771ce07e3d1319324f592cea2713e4692a6891f2c743f9b15d; committed via Git LFS.",
+  "path": "documents/official/guides-faqs/income-tax/2024/efiling-faqs-new-vs-old-tax-regime-ay-2024-25-414ec2db16ec.pdf",
+  "publication_date": "2024-06-21",
+  "publisher": "Income Tax Department e-Filing portal",
+  "sha256": "414ec2db16ec78771ce07e3d1319324f592cea2713e4692a6891f2c743f9b15d",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "FAQs on New vs Old Tax Regime (AY 2024-25) — e-Filing portal",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-07/New%20vs%20Old%20Regime%20FAQs.pdf"
+ },
+ "schema": 1,
+ "summary": "Faq: FAQs on New vs Old Tax Regime (AY 2024-25) — e-Filing portal. Issued by Income Tax Department e-Filing portal. Published 2024-06-21. 5 of 5 page(s) carry searchable text (9,573 characters)."
+}

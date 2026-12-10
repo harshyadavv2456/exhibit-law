@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-26-central-tax-english-2021-c978cf33-460509276c4f.pdf",
+   "target_date": "2021-05-01",
+   "target_number": "11/2021- Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-11-central-tax-hindi-2021-30d123db-5ef425e01601.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 890,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-05-01",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "11/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-11-central-tax-hindi-2021-30d123db-5ef425e01601.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग II, खंड 3, उपखंड (i) प्रकाशनार्थ] भारत सरकार वित्त मंत्रालय राजस्व विभाग क े न्द्रीय अप्रत्यक्ष कर और सीमा सुल्क बोडथ अवधसूचना सं 11/2021-क े न्द्रीय कर नई विल्ली, तारीख 1 मई, 2021 सा॰ का॰नि॰............ (अ) -आयुक्त, क ें द्रीय माल और सेवा कर अनिनियम , 2017 (2017 का 12) की िारा 168 और क े न्द्रीय माल और सेवा कर नियम 2017 क े नियम 45 क े उपनियम (3) क े अिुसरण में, बो",
+ "provenance": {
+  "bytes": 491572,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-11-central-tax-hindi-2021-30d123db",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-11-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-11-central-tax-hindi-2021-30d123db-5ef425e01601.pdf",
+  "publication_date": "2021-05-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "5ef425e0160101923c79877596518c7a22ffede9b372e20a2ebf1c9b67c6b682",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "11/2021-Central Tax dated 01.05.2021 View (197 KB) View (481 KB) Seeks to extend the due date for furnishing of FORM ITC-04 for the period Jan-March, 2021 till 31st May, 2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-11-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 11/2021-Central Tax dated 01.05.2021 View (197 KB) View (481 KB) Seeks to extend the due date for furnishing of FORM ITC-04 for the period Jan-March, 2021 till 31st May, 2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-05-01. 1 of 1 page(s) carry searchable text (890 characters). Registered as Notification 11/2021-Central Tax dated 2021-05-01; status: amended_by_later_instrument. Later instruments: cbic-notfctn-26-central-tax-english-2021-c978cf33-460509276c4f.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

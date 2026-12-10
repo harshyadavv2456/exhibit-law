@@ -1,0 +1,59 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2017/cbic-52-2017-ct-6ffaf18f-7bbc3104e736.pdf",
+   "target_date": "2017-10-13",
+   "target_number": "44/2017-Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-44-2017-ct-e6e93461-9a7a74b27719.pdf"
+  },
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2017/cbic-notfctn-67-central-tax-english-242e047a-e87ac2869470.pdf",
+   "target_date": "2017-10-13",
+   "target_number": "44/2017 - Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-44-2017-ct-e6e93461-9a7a74b27719.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1050,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-13",
+  "kind": "Notification",
+  "note": "amended or superseded by 2 later instrument(s) in the archive",
+  "number": "44/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-44-2017-ct-e6e93461-9a7a74b27719.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 44 /2017 – Central Tax New Delhi, the 13 th October, 2017 G.S.R. …..(E). — In pursuance of section 168 of the Central Goods and Servi ces Tax Act, 2017 (12 of 2017) (hereafter referred to a",
+ "provenance": {
+  "bytes": 79684,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-44-2017-ct-e6e93461",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/44_2017_CT.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-44-2017-ct-e6e93461-9a7a74b27719.pdf",
+  "publication_date": "2017-10-13",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9a7a74b27719386a24dd116c03e889b402f97832d5e265618d536068068c8790",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "44/2017-Central Tax,dt. 13-10-2017 View (78 KB) देखें (73 KB) Seeks to extend the time limit for submission of FORM GST ITC-01",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/44_2017_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 44/2017-Central Tax,dt. 13-10-2017 View (78 KB) देखें (73 KB) Seeks to extend the time limit for submission of FORM GST ITC-01. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-13. 1 of 1 page(s) carry searchable text (1,050 characters). Registered as Notification 44/2017-Central Tax dated 2017-10-13; status: amended_by_later_instrument. Later instruments: cbic-52-2017-ct-6ffaf18f-7bbc3104e736.pdf supersedes it; cbic-notfctn-67-central-tax-english-242e047a-e87ac2869470.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

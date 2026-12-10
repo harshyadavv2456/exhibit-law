@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3867,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-267108-seeks-to-amend-notification-no-27-of-2018-integrated-tax-c53df8e640ba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7115 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 24 अक् तूबर, 2025 सं. 18/2025- एकीक ृ त कर (िर) सा.का.जन. 784(अ).— एकीक ृ त माल एिं सेिा कर अजधजनयम, 2017 (2017 का 13) की धा",
+ "provenance": {
+  "bytes": 624064,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-24102025-267108",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/267108.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette Part II-Section 3-Sub-Section (i), CG-DL-E-24102025-267108, issued 24-Oct-2025. Fetched from box with curl -k (egazette cert issue); integrity verified via %PDF- header, byte count and SHA-256. Confirm legal effect from contents.",
+  "path": "documents/official/income-tax/2025/egazette-267108-seeks-to-amend-notification-no-27-of-2018-integrated-tax-c53df8e640ba.pdf",
+  "publication_date": "24-Oct-2025",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India (Gazette of India)",
+  "sha256": "c53df8e640bac3d893253d12df8ff6a1f93c1416e76e40c3371ab6de56b39295",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Seeks to amend Notification No 27 of 2018 Integrated tax",
+  "url": "https://egazette.gov.in/WriteReadData/2025/267108.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Seeks to amend Notification No 27 of 2018 Integrated tax. Issued by Central Board of Indirect Taxes and Customs, Government of India (Gazette of India). Published 24-Oct-2025. 2 of 2 page(s) carry searchable text (3,867 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1832,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-12-30",
+  "kind": "Circular",
+  "note": "issued 2024-12-30",
+  "number": "20/2024",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-20-2024-dtvsv-due-date-extension-30e94b59cf5d.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 370149/213/2024-TI'L Government of India Ministry of Finance Department of Revenue Centra l Board of Direct Taxes ***** Circular No. 20/2024 New Delhi, dated 30th December, 2024 Subject: - ~: xtension of due date for determining amount payablc as per column (3) of Ta ble specificd in section 90 of Direct Tax Vivad Se Vishwas Scheme, 2024 - reg. The Central Board of Direct Taxes (CBDT ), in ",
+ "provenance": {
+  "bytes": 131703,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-20-2024-dtvsv-due-date-extension",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-12/circular-no-20-2024-DTVSV.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 131703 bytes, SHA-256 30e94b59cf5d6f2559742170eef71bd675e2ce310d6dc88dcd2dc04672c00725; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2024/cbdt-circular-20-2024-dtvsv-due-date-extension-30e94b59cf5d.pdf",
+  "publication_date": "2024-12-30",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "30e94b59cf5d6f2559742170eef71bd675e2ce310d6dc88dcd2dc04672c00725",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 20/2024 dated 30.12.2024 — extension of due date under DTVSV Scheme 2024",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2024-12/circular-no-20-2024-DTVSV.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 20/2024 dated 30.12.2024 — extension of due date under DTVSV Scheme 2024. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2024-12-30. 1 of 1 page(s) carry searchable text (1,832 characters). Registered as Circular 20/2024 dated 2024-12-30; status: issued_instrument."
+}

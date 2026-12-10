@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 45419,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 32,
+  "pages_with_text": 32,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faqs-registration-part2-f741eb71a2f2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Ver.Rev.2.0 “GSTN Internal & Confidential” Page 1 of 32 GST System Project: FAQs: Registration Goods and Services Tax Network 3/20/2017 Version No. 2.0 Authorized by Snigdha Tayal",
+ "provenance": {
+  "bytes": 856358,
+  "collection_permission": "public_official_document",
+  "document_id": "faqs-registration-part2",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://cbic-gst.gov.in/pdf/faq-manual/faqs-registration-part2.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faqs-registration-part2-f741eb71a2f2.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "f741eb71a2f234db245d0142d8779e377273112e5c58fccacaf7ec1d71ebb3e4",
+  "source_page_url": "https://cbic-gst.gov.in/faqs-user-manual-new-gst-registration.html",
+  "title": "FAQs Registration Part II",
+  "url": "https://cbic-gst.gov.in/pdf/faq-manual/faqs-registration-part2.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs Registration Part II. Issued by GST Council Secretariat / CBIC. 32 of 32 page(s) carry searchable text (45,419 characters). Historical reference copy: not the law in force after its consolidation date."
+}

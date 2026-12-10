@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8950,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2021/cbic-instruction-02-21-22-ebdf10c9-f0700c6c8868.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F No. GST/INV/ISP/19-20 Ministry of Finance Department of Revenue Central Boardof Indirect Taxes and Customs GST-Investigation Wing Room No.01, 10th Floor, Tower-2, 124, Jeevan Bharti Building, Connaught Circus, New Delhi- 110001. Dated the 16* August, 2021 INSTRUCTIONS No.2/2021-22 GST-Investigation] Subject: Protocol for sharingofInformationby Law and Enforcement Agencies & Department with Centr",
+ "provenance": {
+  "bytes": 1343566,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-instruction-02-21-22-ebdf10c9",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-02-21-22.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-instruction-02-21-22-ebdf10c9-f0700c6c8868.pdf",
+  "publication_date": "2021-08-16",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "f0700c6c8868a2362b24276c5813f3d40f45a171c8245aabfd53f75e90f3a8f6",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "02/2021-22 View (1313 KB) View (743 KB) 16-08-2021 Protocal for sharing of information by Law and Enforcement Agencies & Department with Central Economic Intelligence Bureau.",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-02-21-22.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 02/2021-22 View (1313 KB) View (743 KB) 16-08-2021 Protocal for sharing of information by Law and Enforcement Agencies & Department with Central Economic Intelligence Bureau.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-08-16. 5 of 5 page(s) carry searchable text (8,950 characters). Historical reference copy: not the law in force after its consolidation date."
+}

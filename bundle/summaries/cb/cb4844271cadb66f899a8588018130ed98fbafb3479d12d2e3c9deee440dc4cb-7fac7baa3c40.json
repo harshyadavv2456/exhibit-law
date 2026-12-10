@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 19916,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 29,
+  "pages_with_text": 29,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/project-manual-registration-taxdeductor-cb4844271cad.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Ver.Rev.0.01 “GSTN Internal & Confidential” Page 1 of 29 GST System Project: User Manua l: Registration as Tax Deductor Goods and Services Tax Network 6/16/2017 Version No. 1.0 Authorized by Snigdha Tayal",
+ "provenance": {
+  "bytes": 1395471,
+  "collection_permission": "public_official_document",
+  "document_id": "project-manual-registration-taxdeductor",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://cbic-gst.gov.in/pdf/faq-manual/project-manual-registration-taxdeductor.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/project-manual-registration-taxdeductor-cb4844271cad.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "cb4844271cadb66f899a8588018130ed98fbafb3479d12d2e3c9deee440dc4cb",
+  "source_page_url": "https://cbic-gst.gov.in/faqs-user-manual-new-gst-registration.html",
+  "title": "Project Manual Registration as Tax Deductor",
+  "url": "https://cbic-gst.gov.in/pdf/faq-manual/project-manual-registration-taxdeductor.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): Project Manual Registration as Tax Deductor. Issued by GST Council Secretariat / CBIC. 29 of 29 page(s) carry searchable text (19,916 characters). Historical reference copy: not the law in force after its consolidation date."
+}

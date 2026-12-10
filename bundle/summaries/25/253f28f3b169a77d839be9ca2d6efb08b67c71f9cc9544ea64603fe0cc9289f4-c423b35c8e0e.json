@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10030,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-12072024-255385-253f28f3b169.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4226 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 12 िुलाई, 2024 संख् या 27/2024-सीमा िुल्क सा.का.जन. 394(अ).—सीमा िुल्क अजधजनयम, 1962 (1962 का 52) की धारा 25 की उप-धारा ( 1)",
+ "provenance": {
+  "bytes": 1774375,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-12072024-255385",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/255385.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-12072024-255385-253f28f3b169.pdf",
+  "publication_date": "12-Jul-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "253f28f3b169a77d839be9ca2d6efb08b67c71f9cc9544ea64603fe0cc9289f4",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Customs rate notification 53rd GST council",
+  "url": "https://egazette.gov.in/WriteReadData/2024/255385.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Customs rate notification 53rd GST council. Issued by Ministry of Finance / GST authorities, Government of India. Published 12-Jul-2024. 5 of 5 page(s) carry searchable text (10,030 characters). Historical reference copy: not the law in force after its consolidation date."
+}

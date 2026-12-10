@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3656,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 10/10/2017-GST CBEC - 20/16/03/2017-GST Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs GST Policy Wing New Delhi, dated 18th October, 2017 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Cl",
+ "provenance": {
+  "bytes": 170155,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-59b24d05395e5299",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular10_2017_Goods-on-Approval-Basis.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c961989d034f/59b24d05395e5299_Circular10_2017_Goods-on-Approval-Basis.pdf",
+  "sha256": "59b24d05395e5299f7b7fed9f67c2691944dc436ba0bc419665751f3521310e9",
+  "title": "Circular10_2017_Goods-on-Approval-Basis",
+  "url": "https://cbic-gst.gov.in/pdf/Circular10_2017_Goods-on-Approval-Basis.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular10_2017_Goods-on-Approval-Basis. 2 of 2 page(s) carry searchable text (3,656 characters)."
+}

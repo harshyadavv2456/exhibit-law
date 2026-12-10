@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 55936,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 20,
+  "pages_with_text": 20,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/undated/dtaa-croatia-agreement-2014-mea-75e6b3c1351d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "AGREEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDIA AND THE GOVERNMENT OF THE REPUBLIC OF CROATIA FOR THE AVOIDANCE OF DOUBLE TAXATION AND FOR THE PREVENTION OF FISCAL EVASION WITH RESPECT TO TAXES ON INCOME The Government of the Republic of lndia and the Government of the Republic of Croatia, Desiring to conclude an Agreement for the avoidance of double taxation and the prevention of fiscal",
+ "provenance": {
+  "bytes": 1669606,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.mea.gov.in (reviewed 2026-12-10)",
+  "document_id": "dtaa-croatia-agreement-2014-mea",
+  "document_type": "treaty",
+  "final_url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/HR14B2055.pdf",
+  "path": "documents/official/income-tax/undated/dtaa-croatia-agreement-2014-mea-75e6b3c1351d.pdf",
+  "sha256": "75e6b3c1351d4b77f9352c109fb46a1b98230ba241ef5287254145563f48c673",
+  "title": "India–Croatia Agreement for the avoidance of double taxation (signed text, MEA treaty archive)",
+  "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/HR14B2055.pdf"
+ },
+ "schema": 1,
+ "summary": "Treaty: India–Croatia Agreement for the avoidance of double taxation (signed text, MEA treaty archive). 20 of 20 page(s) carry searchable text (55,936 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 794163,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 221,
+  "pages_with_text": 221,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2016/indiabudget-budget2016-2017-ub2016-17-fb-bill-9c5fafe29a70.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 18 OF 2016 THE FINANCE BILL, 2016 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 1326711,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2016-2017-ub2016-17-fb-bill",
+  "document_type": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act)",
+  "final_url": "https://www.indiabudget.gov.in/budget2016-2017/ub2016-17/fb/bill.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Introduced Bill text, not the enacted Finance Act; provisions may have been amended before enactment. The enacted Finance Act (Gazette/India Code) remains a separate gap.",
+  "path": "documents/official/income-tax/2016/indiabudget-budget2016-2017-ub2016-17-fb-bill-9c5fafe29a70.pdf",
+  "publication_date": "2016",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "9c5fafe29a70789449d16d0aa185bcaeddee4e8eeaa92990bcc59897b2852e5a",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2016-2017/bill.asp",
+  "title": "The Finance Bill, 2016 (Bill No. 18 of 2016) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2016-2017/ub2016-17/fb/bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act): The Finance Bill, 2016 (Bill No. 18 of 2016) as introduced in Lok Sabha. Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2016. 221 of 221 page(s) carry searchable text (794,163 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1328,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-circular-191-03-2023-gst-9dbb4945aa0c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 191/03/2023-GST F. No. CBIC-190354/21/2023-TO(TRU-II)-CBEC Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi Date: 27th March, 2023 To, The Principal Chief Commissioners/ Principal Directors General, The Chief Commissioners/ Directors General, The Principal Commissioners/ Commissioners of Central Excise & Central Tax Madam/ ",
+ "provenance": {
+  "bytes": 349806,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-circular-191-03-2023-gst",
+  "document_type": "GST circular (CBIC, CGST Act)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-191-03-2023-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-circular-191-03-2023-gst-9dbb4945aa0c.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "9dbb4945aa0c5463dd81e73a75fd78aa53868c5cbf0198fb0263188b5eb0d17c",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 191/03/2023-GST — Clarification regarding GST rate and classification of ‘Rab’ based on the recommendation of the GST Council in its 49th meeting held on 18th February 2023 –reg",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-191-03-2023-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST Act): Circular No. 191/03/2023-GST — Clarification regarding GST rate and classification of ‘Rab’ based on the recommendation of the GST Council in its 49th meeting held on 18th February 2023 –reg. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 1 of 1 page(s) carry searchable text (1,328 characters). Historical reference copy: not the law in force after its consolidation date."
+}

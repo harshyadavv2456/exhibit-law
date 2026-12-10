@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 84065,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 71,
+  "pages_with_text": 71,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/sc-2025-insc-1481-sharp-business-system-v-cit-iii-219fda722179.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2025 INSC 1481 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 4072 OF 2014 SHARP BUSINESS SYSTEM THR. FINANCE DIRECTOR MR. YOSHIHISA MIZUNO APPELLANT(S) VERSUS COMMISSIONER OF INCOME TAX-III N.D. RESPONDENT(S) With CIVIL APPEAL NO. 15048 of 2025 (Arising out of SLP(C) NO. 16277/2014 CIVIL APPEAL NO. 15049 of 2025 (Arising out of SLP(C) NO. 719/2020 CIVIL APP",
+ "provenance": {
+  "bytes": 493594,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2025-insc-1481-sharp-business-system-v-cit-iii",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2013/5229/5229_2013_14_1504_67116_Judgement_19-Dec-2025.pdf",
+  "path": "documents/official/income-tax/2025/sc-2025-insc-1481-sharp-business-system-v-cit-iii-219fda722179.pdf",
+  "publication_date": "2025-12-19",
+  "sha256": "219fda722179242127b177f953d3eae89484c01d49ec8bca194df99bae4cfe4e",
+  "title": "Sharp Business System v. Commissioner of Income Tax-III, New Delhi (2025 INSC 1481), Civil Appeal No. 4072 of 2014",
+  "url": "https://api.sci.gov.in/supremecourt/2013/5229/5229_2013_14_1504_67116_Judgement_19-Dec-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Sharp Business System v. Commissioner of Income Tax-III, New Delhi (2025 INSC 1481), Civil Appeal No. 4072 of 2014. Published 2025-12-19. 71 of 71 page(s) carry searchable text (84,065 characters)."
+}

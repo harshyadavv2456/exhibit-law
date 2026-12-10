@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-01-central-tax-english-2021-48bea970-85491ce8d0e1.pdf",
+   "target_date": "2020-12-22",
+   "target_number": "94/2020-Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-94-central-tax-hindi-2020-7ae73587-ed9cf404545b.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14943,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-12-22",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "94/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-94-central-tax-hindi-2020-7ae73587-ed9cf404545b.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, आसाधारण, के भाग II, खंड 3, उपखंड (i) में प्रकाशनार्थ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं. 94/2020-क े न्द्रीय कर नई विल्ली, तारीख 22 विसंबर, 2020 सा.का.नि.....(अ).-. क े न्द्रीय सरकार, क े न्द्रीय माल और सेवा कर अनिनियम, 2017 (2017 का 12) की िारा 164 के द्वारा प्रदत्त शक्तिय ों का प्रय ग करते हुए, पररषद की नसफाररश ों ",
+ "provenance": {
+  "bytes": 393618,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-94-central-tax-hindi-2020-7ae73587",
+  "document_type": "GST notification/corrigendum — official Hindi version (CBIC)",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-94-central-tax-hindi-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-94-central-tax-hindi-2020-7ae73587-ed9cf404545b.pdf",
+  "publication_date": "2020-12-22",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "ed9cf404545b227c5950c5268365049296831fa08444c6dcc2ffc34bae1767bf",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "94/2020-Central Tax dated 22.12.2020 View (205 KB) Corrigenda (71 KB) View (348 KB) शुद्धिपत्र (132 KB) Seeks to make the Fourteenth amendment (2020) to the CGST Rules.2017.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-94-central-tax-hindi-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification/corrigendum — official Hindi version (CBIC): 94/2020-Central Tax dated 22.12.2020 View (205 KB) Corrigenda (71 KB) View (348 KB) शुद्धिपत्र (132 KB) Seeks to make the Fourteenth amendment (2020) to the CGST Rules.2017.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-12-22. 7 of 7 page(s) carry searchable text (14,943 characters). Registered as Notification 94/2020-Central Tax dated 2020-12-22; status: amended_by_later_instrument. Later instruments: cbic-notfctn-01-central-tax-english-2021-48bea970-85491ce8d0e1.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

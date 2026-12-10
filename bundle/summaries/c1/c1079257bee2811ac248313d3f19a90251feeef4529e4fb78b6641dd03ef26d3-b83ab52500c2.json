@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4513,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-06-28",
+  "kind": "Circular",
+  "note": "issued 2019-06-28",
+  "number": "104/23/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-104-23-2019-c1079257bee2.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 104/23/2019-GST P a g e 1 of 3 CBEC-20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 28th June, 2019 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Gen",
+ "provenance": {
+  "bytes": 211071,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-104-23-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-104.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-104-23-2019-c1079257bee2.pdf",
+  "publication_date": "2019-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "c1079257bee2811ac248313d3f19a90251feeef4529e4fb78b6641dd03ef26d3",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 104/23/2019-GST dated 2019-06-28 — Processing of refund applications in FORM GST RFD-01A submitted by taxpayers wrongly mapped on the common portal-reg.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-104.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 104/23/2019-GST dated 2019-06-28 — Processing of refund applications in FORM GST RFD-01A submitted by taxpayers wrongly mapped on the common portal-reg.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-06-28. 3 of 3 page(s) carry searchable text (4,513 characters). Registered as Circular 104/23/2019-GST dated 2019-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

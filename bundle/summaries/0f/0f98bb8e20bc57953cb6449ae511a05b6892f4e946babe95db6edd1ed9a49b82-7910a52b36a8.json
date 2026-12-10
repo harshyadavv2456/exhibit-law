@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5493,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-sez-exports-advisory-32a4caac-0f98bb8e20bc.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "कार्ाालर्, अपर महानिदेशक (प्रणाली), पनिमी क्षेत्र इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन सीमाशुल्क भवन, बैलार्ड एस्टेट, मुुंबई-400001 [ADDRESS-1] द ू रभाष- [PHONE-1], फ ै क्स- 022-220825148 Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in Date:29.04.2026 Advisory No. 04/SYS/WZU/2026 Subject: Processing of Special Economic Zone (SEZ) export c",
+ "provenance": {
+  "bytes": 523562,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-sez-exports-advisory-32a4caac",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/SEZ_Exports_Advisory.pdf",
+  "path": "documents/official/official-law/2026/cbic-sez-exports-advisory-32a4caac-0f98bb8e20bc.pdf",
+  "publication_date": "2026-04-29",
+  "sha256": "0f98bb8e20bc57953cb6449ae511a05b6892f4e946babe95db6edd1ed9a49b82",
+  "title": "8 04/SYS/WZU/2026 29.04.2026 2026 Processing of Special Economic Zone (SEZ) export consignments through the courier mode. View",
+  "url": "https://courier.cbic.gov.in/advisory/2026/SEZ_Exports_Advisory.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 8 04/SYS/WZU/2026 29.04.2026 2026 Processing of Special Economic Zone (SEZ) export consignments through the courier mode. View. Published 2026-04-29. 4 of 4 page(s) carry searchable text (5,493 characters)."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8950,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "F No. GST/INV/ISP/19-20 Ministry of Finance Department of Revenue Central Boardof Indirect Taxes and Customs GST-Investigation Wing Room No.01, 10th Floor, Tower-2, 124, Jeevan Bharti Building, Connaught Circus, New Delhi- 110001. Dated the 16* August, 2021 INSTRUCTIONS No.2/2021-22 GST-Investigation] Subject: Protocol for sharingofInformationby Law and Enforcement Agencies & Department with Centr",
+ "provenance": {
+  "bytes": 1343566,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f0700c6c8868a236",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-02-21-22.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/b050b30823c3/f0700c6c8868a236_Instruction-02-21-22.pdf",
+  "sha256": "f0700c6c8868a2362b24276c5813f3d40f45a171c8245aabfd53f75e90f3a8f6",
+  "title": "Instruction-02-21-22",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-02-21-22.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instruction-02-21-22. 5 of 5 page(s) carry searchable text (8,950 characters)."
+}

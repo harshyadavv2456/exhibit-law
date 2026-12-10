@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4263,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-notification-134-2026-sixth-amendment-rules-form-161-37a9f125d860.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 8th October, 2026 INCOME-TAX G.S.R. 871(E).— In exercise of the powers conferred by section 533 read with section 440 of the Income -tax Act, 2025 (30 of 2025), the Central Board of Direct Taxes hereby makes the following rules further t",
+ "provenance": {
+  "bytes": 507982,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-notification-134-2026-sixth-amendment-rules-form-161",
+  "document_type": "Income-tax Rules amendment notification",
+  "effective_date": "From publication in the Official Gazette",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-no-134-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Income Tax Department e-Filing portal PDF. G.S.R. 871(E), dated 2026-10-08, notifies the Income-tax (Sixth Amendment) Rules, 2026 under sections 533 and 440 of the Income-tax Act, 2025; revises rule 231 and Form 161 for applications seeking waiver of penalty under section 440(2). PDF content was read from the official PDF result; actual bytes, signature, size and SHA-256 must be independently validated by the ingestion workflow before archival.",
+  "path": "documents/official/income-tax/2026/income-tax-notification-134-2026-sixth-amendment-rules-form-161-37a9f125d860.pdf",
+  "publication_date": "2026-10-08",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "37a9f125d86040566e7429320d710fb032ae1e3f864ee64ecbff6dbf7f3bacd4",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 134/2026, G.S.R. 871(E) — Income-tax (Sixth Amendment) Rules, 2026 and revised Form 161",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-no-134-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Income-tax Rules amendment notification: CBDT Notification No. 134/2026, G.S.R. 871(E) — Income-tax (Sixth Amendment) Rules, 2026 and revised Form 161. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2026-10-08, effective From publication in the Official Gazette. 2 of 2 page(s) carry searchable text (4,263 characters)."
+}

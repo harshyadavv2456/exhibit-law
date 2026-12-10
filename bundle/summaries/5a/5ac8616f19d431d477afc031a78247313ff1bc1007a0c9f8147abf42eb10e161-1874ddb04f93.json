@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16392,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/sc-2025-insc-1247-pride-foramer-v-cit-5ac8616f19d4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "2025 INSC 1247 Page 1 of 13 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION Civil Appeal Nos. 4395-4397/2010 Pride Foramer S.A. Appellant(s) VERSUS Commissioner of Income Tax & Anr. Respondent(s) J U D G M E N T Joymalya Bagchi, J. 1. These appeals are directed against common judgment and order dated 12.06.2009 passed by the High Court of Uttarakhand in Income Tax Appeal Nos.",
+ "provenance": {
+  "bytes": 450603,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host api.sci.gov.in (reviewed 2026-12-10)",
+  "document_id": "sc-2025-insc-1247-pride-foramer-v-cit",
+  "document_type": "judgment",
+  "final_url": "https://api.sci.gov.in/supremecourt/2009/27446/27446_2009_2_1501_65003_Judgement_17-Oct-2025.pdf",
+  "path": "documents/official/income-tax/2025/sc-2025-insc-1247-pride-foramer-v-cit-5ac8616f19d4.pdf",
+  "publication_date": "2025-10-17",
+  "sha256": "5ac8616f19d431d477afc031a78247313ff1bc1007a0c9f8147abf42eb10e161",
+  "title": "Pride Foramer S.A. v. Commissioner of Income Tax & Anr. (2025 INSC 1247), Civil Appeal Nos. 4395-4397 of 2010",
+  "url": "https://api.sci.gov.in/supremecourt/2009/27446/27446_2009_2_1501_65003_Judgement_17-Oct-2025.pdf"
+ },
+ "schema": 1,
+ "summary": "Judgment: Pride Foramer S.A. v. Commissioner of Income Tax & Anr. (2025 INSC 1247), Civil Appeal Nos. 4395-4397 of 2010. Published 2025-10-17. 13 of 13 page(s) carry searchable text (16,392 characters)."
+}

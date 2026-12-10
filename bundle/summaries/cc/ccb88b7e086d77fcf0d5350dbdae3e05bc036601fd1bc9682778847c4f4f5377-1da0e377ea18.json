@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1529,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/cbdt-circular-7-2026-ay-2026-27-audit-return-extension-ccb88b7e086d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "परिपत संख् 07/2026 फ्. सं. 225/128/2026/आईटीए-II भ्ित सिक्ि वित मंत्रा ि्जस विभ्ग के ंीा प्र कि बोर् नई विली, विन्ंक 28 वसतंबि, 2026 विषा: वनर््िर िष् 2026-27 के वरए विवभन रेख ्पिीरर रिपोट् औि आाकि विििवराो ं (आईटीआि) को ि्खख र किने की समा-सीम् क् विस्ि – संबंरी के ंीा प्र कि बोर् (सीबीरीटी) द्ि् आाकि अवरवनाम, 2025 की र्ि् 536 के के स्थ पवित आाकि अवरवनाम, 1961 (अवरवनाम) की र्ि् 119 अंतग्त पित शख्ा",
+ "provenance": {
+  "bytes": 78132,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-7-2026-ay-2026-27-audit-return-extension",
+  "document_type": "Circular under section 119",
+  "effective_date": "2026-09-28",
+  "final_url": "https://www.incometaxindia.gov.in/documents/81799/15520974/Hn-Circular-7-2026.pdf/94470208-b175-8527-e856-48017ad18770?t=1790684902390",
+  "is_historical_reference": false,
+  "legal_status_note": "Official CBDT circular dated 28 September 2026. Direct PDF queued for byte-level validation and exact-scope review. Secondary sources report AY 2026-27 audit-case return deadline of 21 November 2026 and section 44AB audit-report specified date of 21 October 2026; verify exclusions and operative scope against the actual PDF before automated compliance use.",
+  "path": "documents/official/income-tax/2026/cbdt-circular-7-2026-ay-2026-27-audit-return-extension-ccb88b7e086d.pdf",
+  "publication_date": "2026-09-28",
+  "publisher": "Central Board of Direct Taxes, Department of Revenue, Ministry of Finance, Government of India",
+  "sha256": "ccb88b7e086d77fcf0d5350dbdae3e05bc036601fd1bc9682778847c4f4f5377",
+  "source_page_url": "https://www.incometaxindia.gov.in/hi/w/circular-no.-7/2026-extension-of-timelines-for-filing-of-various-reports-of-audit-and-income-tax-returns-itrs-for-the-assessment-year-2026-27",
+  "title": "CBDT Circular No. 7/2026 — extension of audit-report and income-tax-return timelines for AY 2026-27",
+  "url": "https://www.incometaxindia.gov.in/documents/81799/15520974/Hn-Circular-7-2026.pdf/94470208-b175-8527-e856-48017ad18770?t=1790684902390"
+ },
+ "schema": 1,
+ "summary": "Circular under section 119: CBDT Circular No. 7/2026 — extension of audit-report and income-tax-return timelines for AY 2026-27. Issued by Central Board of Direct Taxes, Department of Revenue, Ministry of Finance, Government of India. Published 2026-09-28, effective 2026-09-28. 1 of 1 page(s) carry searchable text (1,529 characters)."
+}

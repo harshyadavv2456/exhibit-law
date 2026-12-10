@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4762,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 151/07/2021-GST CBIC-190354/36/2021-TRU Section-CBEC Government of India Ministry of Finance Department of Revenue ***** North Block, New Delhi, Dated the 17th June, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Sub– Clarification regardin",
+ "provenance": {
+  "bytes": 471715,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-487775ccaf2ea4de",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_Refund_151.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/571cb6e730d9/487775ccaf2ea4de_Circular_Refund_151.pdf",
+  "sha256": "487775ccaf2ea4de17cccdaaa5b8ded81ce0ad291a8a6cb18865d5b8621ad9a7",
+  "title": "Circular_Refund_151",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_Refund_151.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_Refund_151. 3 of 3 page(s) carry searchable text (4,762 characters)."
+}

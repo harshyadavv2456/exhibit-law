@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1091,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/indiabudget-budget2015-2016-ub2015-16-fb-bill-corrigenda-3fd9fc7622c2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "The Finance Bill, 2015 (As introduced in Lok Sabha) CORRIGENDA Page No. Column Line(s) No. For Read 6 - 41 “the value” “the fair market value” 13 - 5 “clause 10” “section 10” 13 - 29 “assesse” “assessee” 20 - 32 ‘‘same as” ‘‘same’’ 36 - 51 “32 of 1944.” “32 of 1994.” 37 - 9 “32 of 1944.” “32 of 1994.” 38 - 3 “this Part” “Part III” 40 - 13 “is liable” “shall be liable” 43 - 54 “expiry two years” “e",
+ "provenance": {
+  "bytes": 8741,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2015-2016-ub2015-16-fb-bill-corrigenda",
+  "document_type": "Corrigendum (to Finance Bill as introduced)",
+  "final_url": "https://www.indiabudget.gov.in/budget2015-2016/ub2015-16/fb/bill_corrigenda.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Explanatory/ancillary budget document; not a statutory instrument.",
+  "path": "documents/official/income-tax/2015/indiabudget-budget2015-2016-ub2015-16-fb-bill-corrigenda-3fd9fc7622c2.pdf",
+  "publication_date": "2015",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "3fd9fc7622c2531c616a93f8d378c5309a3575494a15be3eb6bdacbc762c2148",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2015-2016/bill.asp",
+  "title": "Corrigenda to the Finance Bill, 2015 (as introduced in Lok Sabha)",
+  "url": "https://www.indiabudget.gov.in/budget2015-2016/ub2015-16/fb/bill_corrigenda.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigendum (to Finance Bill as introduced): Corrigenda to the Finance Bill, 2015 (as introduced in Lok Sabha). Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2015. 1 of 1 page(s) carry searchable text (1,091 characters). Historical reference copy: not the law in force after its consolidation date."
+}

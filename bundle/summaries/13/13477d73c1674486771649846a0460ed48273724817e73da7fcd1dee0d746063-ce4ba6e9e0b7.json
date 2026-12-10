@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1265,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-01",
+  "kind": "Notification",
+  "note": "issued 2021-06-01",
+  "number": "26/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-26-central-tax-hindi-2021-f13c529b-13477d73c167.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपत्र, असाधारण, भाग II, खंड 3, उपखंड (i) प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्ि विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं 26/2021 - क े न्द्रीय कर नई ददल्ली, तारीख 1 जून, 2222 सा॰ का॰वन॰............ ( अ)-क ें रीय माल और सेिा कर अवधवनयम, 2227 (2227 का 22) की धारा 268 क े साथ पठित क े न्द्रीय माल और सेिा कर वनयम 2227 क े वनयम 45 क े उप वनयम (3) क े द्वारा प्र",
+ "provenance": {
+  "bytes": 435954,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-26-central-tax-hindi-2021-f13c529b",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-26-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-26-central-tax-hindi-2021-f13c529b-13477d73c167.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "13477d73c1674486771649846a0460ed48273724817e73da7fcd1dee0d746063",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "26/2021-Central Tax dated 01.06.2021 View (297 KB) View (426 KB) Seeks to extend the due date for furnishing of FORM ITC-04 for QE March, 2021 to 30.06.2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-26-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 26/2021-Central Tax dated 01.06.2021 View (297 KB) View (426 KB) Seeks to extend the due date for furnishing of FORM ITC-04 for QE March, 2021 to 30.06.2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-01. 1 of 1 page(s) carry searchable text (1,265 characters). Registered as Notification 26/2021-Central Tax dated 2021-06-01; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

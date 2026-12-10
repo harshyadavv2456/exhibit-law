@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2021/cgst-circular-158-14-2021-1a696396b087.pdf",
+   "target_date": "2021-08-29",
+   "target_number": "34/2021-Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-34-central-tax-hindi-2021-8878dbe2-08c932c574fe.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1491,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-08-29",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "34/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-34-central-tax-hindi-2021-8878dbe2-08c932c574fe.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनाथथ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमा शुल्क बोडथ अवधसूचना सं. 34/2021-क े न्द्रीय कर नई वदल्ली, तारीख 29 अगस्त, 2021 सा.का.नन. ...... (अ).– भारत सरकार की नित्त मंत्रालय (राजस्व निभाग) की अनधसूचना सं.35/2020- क े न्द्रीय कर तारीख 3 अप्रैल, 2020 जो भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i)",
+ "provenance": {
+  "bytes": 702156,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-34-central-tax-hindi-2021-8878dbe2",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-34-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-34-central-tax-hindi-2021-8878dbe2-08c932c574fe.pdf",
+  "publication_date": "2021-08-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "08c932c574fe81d2565e0fd2dfc85b446c38a79d7b676b2bebca798b84e21a94",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "34/2021-Central Tax dated 29.08.2021 View (320 KB) View (686 KB) Seeks to extend timelines for filing of application for revocation of cancellation of registration to 30.09.2021, where due date for filing such application falls between 01.03.2020 to 31.08.2021, in cases where registration has been canceled under clause (b) or clause (c) of section 29(2) of the CGST Act.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-34-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 34/2021-Central Tax dated 29.08.2021 View (320 KB) View (686 KB) Seeks to extend timelines for filing of application for revocation of cancellation of registration to 30.09.2021, where due date for filing such application falls between 01.03.2020 to 31.08.2021, in cases where registration has been canceled under clause (b) or clause (c) of section 29(2) of the CGST Act.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-08-29. 1 of 1 page(s) carry searchable text (1,491 characters). Registered as Notification 34/2021-Central Tax dated 2021-08-29; status: amended_by_later_instrument. Later instruments: cgst-circular-158-14-2021-1a696396b087.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

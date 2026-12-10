@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6233,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-07-03",
+  "kind": "Notification",
+  "note": "issued 2026-07-03",
+  "number": "75/2026, S.O. 3610(E)",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-75-2026-ship-lease-rent-ifsc-no-tds-1728aa5b586a.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(ii)] MINISTRY OF FINANCE (Department of Revenue) (CENTRAL BOARD OF DIRECT TAXES) NOTIFICATION New Delhi, the 3rd July, 2026 S.O. 3610(E).— In exercise of the powers conferred by section 400(1) read with section 147 of the Income- tax Act, 2025 (30 of 2025) (hereinafter referred to as the said Act), the Central Government hereby specifies that ",
+ "provenance": {
+  "bytes": 566779,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-75-2026-ship-lease-rent-ifsc-no-tds",
+  "document_type": "notification",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/EnNotification-no-75-2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 566779 bytes, SHA-256 1728aa5b586a83f0533a0f5e701479ccc380eff208f5060ccdd9e8c74f829578; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-75-2026-ship-lease-rent-ifsc-no-tds-1728aa5b586a.pdf",
+  "publication_date": "2026-07-03",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "1728aa5b586a83f0533a0f5e701479ccc380eff208f5060ccdd9e8c74f829578",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 75/2026, S.O. 3610(E) dated 03.07.2026 — no TDS on ship lease rent paid to IFSC units (s.147 IT Act 2025)",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/EnNotification-no-75-2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 75/2026, S.O. 3610(E) dated 03.07.2026 — no TDS on ship lease rent paid to IFSC units (s.147 IT Act 2025). Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-07-03. 2 of 2 page(s) carry searchable text (6,233 characters). Registered as Notification 75/2026, S.O. 3610(E) dated 2026-07-03; status: issued_instrument."
+}

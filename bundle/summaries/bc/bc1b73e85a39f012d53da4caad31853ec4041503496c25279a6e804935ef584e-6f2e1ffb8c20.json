@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6209,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_Form 3CEB_Schema_Changes V1.4 Page | 1 Central Board of Direct Taxes, e-Filing Project Form 3CEB - Schema Change Document Version 1.4 23 rd Dec 2025 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 242602,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-bc1b73e85a39f012",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-12/CBDT_e-Filing_Form%203CEB_Schema_Change_Document_V1.4.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/bc1b73e85a39f012d53da4caad31853ec4041503496c25279a6e804935ef584e.pdf",
+  "sha256": "bc1b73e85a39f012d53da4caad31853ec4041503496c25279a6e804935ef584e",
+  "title": "CBDT_e-Filing_Form 3CEB_Schema_Changes V1.4 Central Board of Direct Taxes, e-Filing Project Form 3CEB - Schema Change Do",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-12/CBDT_e-Filing_Form%203CEB_Schema_Change_Document_V1.4.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: CBDT_e-Filing_Form 3CEB_Schema_Changes V1.4 Central Board of Direct Taxes, e-Filing Project Form 3CEB - Schema Change Do. 6 of 6 page(s) carry searchable text (6,209 characters)."
+}

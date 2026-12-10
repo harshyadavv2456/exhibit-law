@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10382,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faqs-registration-tax-deductor-tax-collector-c7a9c9dc7391.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Ver.Rev.0.01 “GSTN Internal & Confidential” Page 1 of 13 ` GST System Project: FAQs: Registration as Tax Deductor or Tax Collector Goods and Services Tax Network 5/30/2017 Version No. 1.0 Authorized by Snigdha Tayal",
+ "provenance": {
+  "bytes": 403329,
+  "collection_permission": "public_official_document",
+  "document_id": "faqs-registration-tax-deductor-tax-collector",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://cbic-gst.gov.in/pdf/faq-manual/faqs-registration-tax-deductor-tax-collector.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faqs-registration-tax-deductor-tax-collector-c7a9c9dc7391.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "c7a9c9dc739169e49ab602c52dfd018b3031b23528982e9857af5c954f7ae3c4",
+  "source_page_url": "https://cbic-gst.gov.in/faqs-user-manual-new-gst-registration.html",
+  "title": "FAQs Registration as Tax Deductor or Tax Collector",
+  "url": "https://cbic-gst.gov.in/pdf/faq-manual/faqs-registration-tax-deductor-tax-collector.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs Registration as Tax Deductor or Tax Collector. Issued by GST Council Secretariat / CBIC. 13 of 13 page(s) carry searchable text (10,382 characters). Historical reference copy: not the law in force after its consolidation date."
+}

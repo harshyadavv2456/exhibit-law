@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2532,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-18",
+  "kind": "Notification",
+  "note": "issued 2017-10-18",
+  "number": "39/2017-Union Territory tax(rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-39-utgst-rate-english-d18c46d0-489fe267b4c4.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN PART II, SECTION 3, SUB -SECTION (i) OF THE GAZETTE OF INDIA, EXTRAORDINARY] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 39/2017-Union Territory Tax (Rate) New Delhi, the 18th October, 2017 G.S.R. (E). - In exercise of the powers conferred by sub -section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017), ",
+ "provenance": {
+  "bytes": 327749,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-39-utgst-rate-english-d18c46d0",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-39-UTGST-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-39-utgst-rate-english-d18c46d0-489fe267b4c4.pdf",
+  "publication_date": "2017-10-18",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "489fe267b4c433173b37a8c0fe64915b1da274d407456bb6ec9596f24f8988f2",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax-rate.html",
+  "title": "39/2017-Union Territory tax(rate), dt. 18-10-2017 View (321 KB) देखें (161 KB) Seeks to reduce GST rate on Food preparations put up in unit containers and intended for free distribution to economically weaker sections of the society under a programme duly approved by the Central Government or any State Government.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-39-UTGST-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 39/2017-Union Territory tax(rate), dt. 18-10-2017 View (321 KB) देखें (161 KB) Seeks to reduce GST rate on Food preparations put up in unit containers and intended for free distribution to economically weaker sections of the society under a programme duly approved by the Central Government or any State Government.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-10-18. 1 of 1 page(s) carry searchable text (2,532 characters). Registered as Notification 39/2017-Union Territory tax(rate) dated 2017-10-18; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

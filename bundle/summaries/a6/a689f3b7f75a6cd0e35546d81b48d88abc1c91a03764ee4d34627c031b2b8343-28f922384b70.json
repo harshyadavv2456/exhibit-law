@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5933,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-128-faqs-5636da28-a689f3b7f75a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 128 (Earlier Form No. 13) Page 1 of 4 Form No. 128 – Frequently Asked Questions Application for issuance of certificate for lower/nil deduction of income -tax and lower collection of income-tax under section 395(1) and 395(3) of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 13 Name of form as per I.T. Rules, 2026 128 Corresponding section of I.T. Act, 1961 197/206C(9) Corr",
+ "provenance": {
+  "bytes": 255849,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-128-faqs-5636da28",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-128-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-128-faqs-5636da28-a689f3b7f75a.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "a689f3b7f75a6cd0e35546d81b48d88abc1c91a03764ee4d34627c031b2b8343",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "128 13 Application for issuance of certificate for lower or nil deduction of income-tax under section 395(1) and lower collection of income-tax under section 395(3) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-128-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 128 13 Application for issuance of certificate for lower or nil deduction of income-tax under section 395(1) and lower collection of income-tax under section 395(3) click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (5,933 characters). Historical reference copy: not the law in force after its consolidation date."
+}

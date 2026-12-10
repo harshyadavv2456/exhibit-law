@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-12T14:20:22Z",
+  "main_sha_visible_in_commit_search": "c623a58fcb0b8bdb0c2638c5b66fd04828098db1",
+  "main_sha_limitation": "The private-repository commit-search result did not advance beyond the 14:13 documentation/addendum commits, while fetch_file(ref=main) returned these newer queue and manifest blob SHAs. The associated commit/tree object could not be resolved with the available read tools.",
+  "blob_shas": {
+    "research/download-queue.json": "66c803f0173ac867dd26fc805ce6ad086977f6d0",
+    "research/download-manifest.json": "ecd5abd9aa9ed2978a20a0f20feee9a9d742ffad",
+    "research/source-registry.json": "6f6de09419ed7735ab53edbf018a416b391e7c84"
+  },
+  "queue": {
+    "updated_at_utc": "2026-11-12T14:19:53Z",
+    "records": 908,
+    "unique_ids": 908,
+    "duplicate_ids": 0,
+    "direct_pdf_url_count": 358,
+    "candidate_or_alternate_pdf_url_count": 58,
+    "candidate_only_pdf_url_count": 53,
+    "without_any_pdf_url_count": 497,
+    "portal_discovery_checked_at_utc": "2026-11-12T14:19:53Z",
+    "pages_checked": 50,
+    "new_candidates_queued": 0,
+    "metadata_candidates_enriched": 1,
+    "index_failures": 4,
+    "gstat_failure": "SSLV3_ALERT_HANDSHAKE_FAILURE on announcements, Whats-new, explore-service and orders",
+    "headless_api_checked": false,
+    "headless_api_skip_reason": "manual source cooldown active until 2026-11-12T19:21:00Z for www.incometaxindia.gov.in"
+  },
+  "manifest": {
+    "updated_at_utc": "2026-11-12T14:20:22Z",
+    "records": 2708,
+    "downloaded": 2707,
+    "pending_identity_verification": 1,
+    "pdf_records": 2697,
+    "total_declared_bytes": 1816515074,
+    "pdf_path_declared_bytes": 1811249274,
+    "summary_time_utc": "2026-11-12T14:20:22Z",
+    "attempted_entries": 0,
+    "new_files": 0,
+    "bytes_downloaded": 0,
+    "bytes_archived": 0,
+    "failures_this_run": 0,
+    "permission_skips": 784,
+    "item_retry_cooldown_skips": 15,
+    "manual_source_cooldown_skips": 0,
+    "manual_source_cooldown_hosts": [
+      "www.incometaxindia.gov.in"
+    ]
+  },
+  "archive_delta": {
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "media_attempts": 0,
+    "media_failures": 0
+  },
+  "documentation_commits": {
+    "latest": "f98ab37da0a66cb48449cd02e60b584fb03b7cd5",
+    "coverage": "ba861bf60b60667ad43ee68190a8367af1d01241"
+  },
+  "coverage_status": "incomplete; no subject/year family declared complete"
+}

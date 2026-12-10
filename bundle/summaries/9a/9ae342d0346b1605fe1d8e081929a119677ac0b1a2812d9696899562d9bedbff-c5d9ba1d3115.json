@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3981,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-no-10-2014-5bf-no-f04ad8d8-9ae342d0346b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "SECTION 80-IA, SUB-CLAUSE (iii) OF SUB-SECTION (4) OF THE INCOME-TAX ACT, 1961 - DEDUCTIONS - PROFITS AND GAINS FROM INDUSTRIAL UNDERTAKINGS, OR ENTERPRISES ENGAGED IN INFRASTRUCTURE DEVELOPMENT, ETC. - ELIGIBILITY OF DEDUCTION UNDER SECTION 80-IA FOR UNEXPIRED PERIOD CIRCULAR NO. 10/2014 [F.NO.178/84/2012-ITA-I], DATED 6-5-2014 Section 80-IA of the Income-tax Act, 1961 (hereafter referred to as '",
+ "provenance": {
+  "bytes": 151133,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-10-2014-5bf-no-f04ad8d8",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular+No.+10_2014+%5BF.No.pdf/ea38b248-91aa-d558-d4b8-04880da3a4da",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-no-10-2014-5bf-no-f04ad8d8-9ae342d0346b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "9ae342d0346b1605fe1d8e081929a119677ac0b1a2812d9696899562d9bedbff",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular No. 10_2014 [F.No.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular+No.+10_2014+%5BF.No.pdf/ea38b248-91aa-d558-d4b8-04880da3a4da"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular No. 10_2014 [F.No.pdf. Issued by Income Tax Department / CBDT, Government of India. 1 of 1 page(s) carry searchable text (3,981 characters). Historical reference copy: not the law in force after its consolidation date."
+}

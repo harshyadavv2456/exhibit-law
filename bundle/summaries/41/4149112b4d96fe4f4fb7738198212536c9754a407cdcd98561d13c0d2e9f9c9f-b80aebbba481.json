@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6246,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-162-a214d9c4-4149112b4d96.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM 162 – Annual Statement under section 505 of the Act Name of form as per I.T. Rules, 1962 Form 49C Name of form as per I.T. Rules, 2026 162 Corresponding section of I.T. Act, 1961 285 Corresponding section of I.T. Act, 2025 505 Corresponding Rule of I.T. Rules, 1962 114DA Corresponding Rule of I.T. Rules, 2026 234 A. PURPOSE Form 162 serves as an annual statement mandated under Section 505 of ",
+ "provenance": {
+  "bytes": 211495,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-162-a214d9c4",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-162",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-162-a214d9c4-4149112b4d96.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "4149112b4d96fe4f4fb7738198212536c9754a407cdcd98561d13c0d2e9f9c9f",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "162 49C Annual Statement under section 505 click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-162"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 162 49C Annual Statement under section 505 click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (6,246 characters). Historical reference copy: not the law in force after its consolidation date."
+}

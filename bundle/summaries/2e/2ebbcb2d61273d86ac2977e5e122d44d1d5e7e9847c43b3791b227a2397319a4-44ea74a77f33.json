@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 196800,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 87,
+  "pages_with_text": 87,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/itr-3-validation-rules-ay2025-26-v1-0-2ebbcb2d6127.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_ITR 3_Validation Rules for AY 20 25-26 V 1.0 1 Central Board of Direct Taxes, e-Filing Project ITR 3 – Validation Rules for AY 20 25-26 Version 1.0 10th July 2025 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 1101485,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-3-validation-rules-ay2025-26-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-07/CBDT_e-filing_ITR-3_Validation%20Rules_V1.0_AY%2025-26.pdf",
+  "path": "documents/official/income-tax/2025/itr-3-validation-rules-ay2025-26-v1-0-2ebbcb2d6127.pdf",
+  "publication_date": "2025-07-10",
+  "sha256": "2ebbcb2d61273d86ac2977e5e122d44d1d5e7e9847c43b3791b227a2397319a4",
+  "title": "ITR 3 – Validation Rules for AY 2025-26, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-07/CBDT_e-filing_ITR-3_Validation%20Rules_V1.0_AY%2025-26.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 3 – Validation Rules for AY 2025-26, Version 1.0. Published 2025-07-10. 87 of 87 page(s) carry searchable text (196,800 characters)."
+}

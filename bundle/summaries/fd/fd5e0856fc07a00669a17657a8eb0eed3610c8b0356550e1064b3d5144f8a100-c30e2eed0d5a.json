@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3037,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-01-28",
+  "kind": "Circular",
+  "note": "issued 2025-01-28",
+  "number": "244/01/2025-GST",
+  "path": "documents/official/gst/circulars/2025/cgst-circular-244-01-2025-fd5e0856fc07.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 2 Circular No. 244/01/2025-GST F. No. CBIC-190354/2/2025-TO(TRU-II)-CBEC Government of India Ministry of Finance Department of Revenue (Tax Research Unit) North Block, New Delhi Dated the 28th of January, 2025 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All) / The Principal Director Generals/ Director Generals (All) M",
+ "provenance": {
+  "bytes": 189568,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-244-01-2025",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2025-01/cir-244012025-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2025/cgst-circular-244-01-2025-fd5e0856fc07.pdf",
+  "publication_date": "2025-01-28",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "fd5e0856fc07a00669a17657a8eb0eed3610c8b0356550e1064b3d5144f8a100",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 244/01/2025-GST dated 2025-01-28 — Regularizing payment of GST on co-insurance premium apportioned by the lead insurer to the co-insurer and on ceding /re-insurance commission deducted from the reinsurance premium paid by the insurer to the reinsurer.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2025-01/cir-244012025-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 244/01/2025-GST dated 2025-01-28 — Regularizing payment of GST on co-insurance premium apportioned by the lead insurer to the co-insurer and on ceding /re-insurance commission deducted from the reinsurance premium paid by the insurer to the reinsurer.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2025-01-28. 2 of 2 page(s) carry searchable text (3,037 characters). Registered as Circular 244/01/2025-GST dated 2025-01-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

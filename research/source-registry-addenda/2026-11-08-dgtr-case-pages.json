@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-07T22:10:16Z",
+  "source_family": "DGTR trade-remedy case-detail pages and SETU notifications",
+  "listing_page": "https://setu.dgtr.gov.in/Notifications",
+  "listing_observation": {
+    "setu_published_date": "2026-11-08",
+    "note": "SETU table displays 08-11-2026 for the four case rows below. The DGTR case pages and linked PDFs show the underlying document dates as 04-11-2026 or 05-11-2026. Preserve these as separate date fields; do not promote the SETU listing date to the document date."
+  },
+  "candidates": [
+    {
+      "case_id": "AD/OI/049/2026",
+      "file_no": "6/46/2026-DGTR",
+      "product": "Para-tert-Octyl Phenol (PTOP) Formaldehyde Tackifier Resin",
+      "country": "China PR",
+      "document_date": "2026-11-05",
+      "setu_published_date": "2026-11-08",
+      "official_case_page": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-para-tert-octyl-phenol-ptop",
+      "official_pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Extension%20letter%20for%20QR%20filing%20Tackifier.pdf",
+      "questionnaire_deadline": "2026-11-22",
+      "document_class": "trade-remedy-procedural-notice",
+      "legal_effect_note": "Procedural clarification/extension; not a duty-imposition notification.",
+      "queue_presence": "not independently verified from the oversized live queue; reconcile idempotently by official PDF URL and case/document identity",
+      "collection_permission_status": "permission_required",
+      "permission_basis": "DGTR website policy requires prior email permission before reproduction",
+      "media_status": "URL and PDF text identity observed; raw binary signature, byte count, SHA-256 and LFS pointer not verified"
+    },
+    {
+      "case_id": "AD/OI/046/2026",
+      "file_no": "6/43/2026-DGTR",
+      "product": "T-Shaped Elevator/Lift Solid Guide Rails",
+      "country": "China PR",
+      "document_date": "2026-11-05",
+      "setu_published_date": "2026-11-08",
+      "official_case_page": "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-t-shaped-elevatorlift-solid-guide",
+      "official_pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Ad%20interim%20extension%20of%20deadline%20T-shaped.pdf",
+      "questionnaire_deadline": "2026-11-28",
+      "conditional_deadline_note": "The PDF provides for a later deadline if the finalized PUC/PCN methodology is published such that the corresponding 15-day period extends beyond 28-Nov-2026.",
+      "document_class": "trade-remedy-procedural-notice",
+      "legal_effect_note": "Procedural ad-interim extension; not a duty-imposition notification.",
+      "queue_presence": "not independently verified from the oversized live queue; reconcile idempotently by official PDF URL and case/document identity",
+      "collection_permission_status": "permission_required",
+      "permission_basis": "DGTR website policy requires prior email permission before reproduction",
+      "media_status": "URL and PDF text identity observed; raw binary signature, byte count, SHA-256 and LFS pointer not verified"
+    },
+    {
+      "case_id": "AD/OI/057/2026",
+      "file_no": "6/56/2026-DGTR",
+      "product": "Penicillin G and its salts",
+      "country": "People's Republic of China",
+      "document_date": "2026-11-04",
+      "setu_published_date": "2026-11-08",
+      "official_case_page": "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-penicillin-g-and-its-salts-peoples",
+      "official_pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Letter%20regarding%20clarification%20of%20PUC_PCN%20and%20extension%20of%20time%20for%20QR%20filing_PENG.pdf",
+      "questionnaire_deadline": "2026-11-22",
+      "document_class": "trade-remedy-procedural-notice",
+      "legal_effect_note": "Procedural clarification/extension; not a duty-imposition notification.",
+      "queue_presence": "already represented in the last fully parsed queue checkpoint; verify again when the live queue is readable",
+      "collection_permission_status": "permission_required",
+      "permission_basis": "DGTR website policy requires prior email permission before reproduction",
+      "media_status": "PDF text identity observed; raw binary signature, byte count, SHA-256 and LFS pointer not verified in this run"
+    },
+    {
+      "case_id": "AD/OI/059/2026",
+      "file_no": "6/58/2026-DGTR",
+      "product": "6-Amino Penicillanic Acid (6-APA)",
+      "country": "People's Republic of China and European Union",
+      "document_date": "2026-11-04",
+      "setu_published_date": "2026-11-08",
+      "official_case_page": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-6-amino-penicillanic-acid-6-apa",
+      "official_pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Letter%20regarding%20clarification%20of%20PUC_PCN%20and%20extension%20of%20time%20for%20QR%20filing_6APA.pdf",
+      "questionnaire_deadline": "2026-11-22",
+      "document_class": "trade-remedy-procedural-notice",
+      "legal_effect_note": "Procedural clarification/extension; not a duty-imposition notification.",
+      "queue_presence": "already represented in the last fully parsed queue checkpoint; verify again when the live queue is readable",
+      "collection_permission_status": "permission_required",
+      "permission_basis": "DGTR website policy requires prior email permission before reproduction",
+      "media_status": "PDF text identity observed; raw binary signature, byte count, SHA-256 and LFS pointer not verified in this run"
+    }
+  ],
+  "source_health": {
+    "web_research_access": "DGTR case pages and SETU listing accessible",
+    "github_runner_reachability": "not tested; Actions jobs failed before runner allocation",
+    "tls_verification_disabled": false
+  },
+  "archive_result": {
+    "new_verified_pdfs": 0,
+    "new_lfs_payload_bytes": 0,
+    "note": "No PDF binary was downloaded or archived during this check."
+  }
+}

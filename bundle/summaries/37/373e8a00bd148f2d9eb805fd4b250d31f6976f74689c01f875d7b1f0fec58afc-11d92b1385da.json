@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4763,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-112-faqs-15b06b62-373e8a00bd14.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Form 112 – Frequently Asked Questions Audit report under section 348 of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 Form No. 10B & 10BB Name of form as per I.T. Rules, 2026 FN 112 Corresponding section of I.T. Act, 1961 10(23C)/12A Corresponding section of I.T. Act, 2025 348 Corresponding Rule of I.T. Rules, 1962 16CC/17B Corresponding Rule of I.T. Rules, 2026 RN 186 1. What is",
+ "provenance": {
+  "bytes": 392560,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-112-faqs-15b06b62",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-112-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-112-faqs-15b06b62-373e8a00bd14.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "373e8a00bd148f2d9eb805fd4b250d31f6976f74689c01f875d7b1f0fec58afc",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "112 10B & 10BB Audit report under section 348 in the case of a registered non-profit organisation (NPO) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-112-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 112 10B & 10BB Audit report under section 348 in the case of a registered non-profit organisation (NPO) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,763 characters). Historical reference copy: not the law in force after its consolidation date."
+}

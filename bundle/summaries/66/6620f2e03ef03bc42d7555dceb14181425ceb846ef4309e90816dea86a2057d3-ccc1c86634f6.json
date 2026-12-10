@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3827,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular38-2016-2fdc1679-6620f2e03ef0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 38/2016 F.No.279/Misc./140/2015-ITJ Government of India Ministry of Finance Central Board of Direct Taxes ****** New Delhi, Dated 22nd November, 2016 Subject: Admissibility of expenditure incurred by a Firm on Keyman Insurance Policy in the case of a Partner- Reg. The issue relating to admissibility of expenditure incurred by a firm on Keyman Insurance Policy premium in the case of a ",
+ "provenance": {
+  "bytes": 28858,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular38-2016-2fdc1679",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular38_2016.pdf/fada1271-fff3-d06b-f257-ae1f06504854",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular38-2016-2fdc1679-6620f2e03ef0.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6620f2e03ef03bc42d7555dceb14181425ceb846ef4309e90816dea86a2057d3",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular38_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular38_2016.pdf/fada1271-fff3-d06b-f257-ae1f06504854"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular38_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,827 characters). Historical reference copy: not the law in force after its consolidation date."
+}

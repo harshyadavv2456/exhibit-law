@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5873,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 17,
+  "pages_with_text": 15,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-advisory-no-10-sys-wzu-2026-2026-08-13-eccs-2fa-269a6ce18b91.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "काया लय काया लय , अपर अपर महािनदेशक महािनदेशक ( णाली णाली ), पि मी पि मी े े इकाई इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन सीमाशु क भवन , बैलाड ए!टेट , मुंबई -400001 [ADDRESS-1] दूरभाष - [PHONE-1], फै 'स - [PHONE-2] Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in Advisory No. 10/SYS/WZU/2026 .08.2026 Sub: Implementation of Two-Factor Authenti",
+ "provenance": {
+  "bytes": 3525333,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-10-sys-wzu-2026-2026-08-13-eccs-2fa",
+  "document_type": "Official CBIC ECCS operational advisory; administrative guidance, not a statutory notification or circular",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/Advisory_No_10_SYS_WZU_2026_dtd_13_08_2026_2FA_deployment_in_ECCS_Production.pdf",
+  "path": "documents/official/official-law/2026/cbic-advisory-no-10-sys-wzu-2026-2026-08-13-eccs-2fa-269a6ce18b91.pdf",
+  "publication_date": "2026-08-13",
+  "sha256": "269a6ce18b91a2ece007968f461749d537b482e67ab6cb05a92b886fb308e214",
+  "title": "Advisory No. 10/SYS/WZU/2026 — Implementation of Two-Factor Authentication (2FA) in ECCS Application",
+  "url": "https://courier.cbic.gov.in/advisory/2026/Advisory_No_10_SYS_WZU_2026_dtd_13_08_2026_2FA_deployment_in_ECCS_Production.pdf"
+ },
+ "schema": 1,
+ "summary": "Official CBIC ECCS operational advisory; administrative guidance, not a statutory notification or circular: Advisory No. 10/SYS/WZU/2026 — Implementation of Two-Factor Authentication (2FA) in ECCS Application. Published 2026-08-13. 15 of 17 page(s) carry searchable text (5,873 characters)."
+}

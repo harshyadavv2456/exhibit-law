@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3992,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "FNo. GST/INV/Strike Off/19-20 Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST-Investigation Wing Room No.01, 10th Floor, Tower-2, 124, Jeevan Bharti Building, Connaught Circus, New Delhi-110001. Dated the 22'd November, 2019 INSTRUCTIONS NO. 03/2019 Subject: - Monitoring of Companies under the Process of Strike Off u/s 248 of Companies Act, 2013-reg. 1.1 T",
+ "provenance": {
+  "bytes": 3522767,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-4cc45430077c050c",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-03-19-20.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/556af16bf105/4cc45430077c050c_Instruction-03-19-20.pdf",
+  "sha256": "4cc45430077c050c010f95b171921f6878e87c718002e5e5e2bb0b182cc27805",
+  "title": "Instruction-03-19-20",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-03-19-20.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Instruction-03-19-20. 2 of 2 page(s) carry searchable text (3,992 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2359,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-5-2015-e5a2bac6-3f85bedc47ef.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No..S/ 2015 F.No.328/7/2015-WT Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, dated April 2015 Subject: Chargeability of Interest under section 17B of the Wealth-tax Act, 1957 on self-assessment tax paid before the due date of filing of return of net wealth-reg- Interest under section 17B of the Wealth-tax Act (hereinafter the Act) i",
+ "provenance": {
+  "bytes": 97178,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-5-2015-e5a2bac6",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_5_2015.pdf/edea7272-6784-6dcc-9e7e-fc7bc76383fa",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-5-2015-e5a2bac6-3f85bedc47ef.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3f85bedc47ef5acf78e6b3ceb229c70050fa1121766d16e4841e12354b26e1b9",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_5_2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_5_2015.pdf/edea7272-6784-6dcc-9e7e-fc7bc76383fa"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_5_2015.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,359 characters). Historical reference copy: not the law in force after its consolidation date."
+}

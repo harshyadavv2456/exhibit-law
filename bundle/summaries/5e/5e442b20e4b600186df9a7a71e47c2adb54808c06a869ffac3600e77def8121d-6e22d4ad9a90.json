@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3110,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-186-5e157f68-5e442b20e4b6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Rule : 40 C Application for recognition of a provident fund 1) Purpose To apply for recognition of a provident fund so it qualifies as a Recognised Provident Fund (RPF) for income-tax purposes, enabling prescribed tax treatment for employer/employee contributions, fund income, and withdrawals. 2) Who Should File  Employers establishing a provident fund trust for their employees.  Board of Truste",
+ "provenance": {
+  "bytes": 622762,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-186-5e157f68",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-186",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-186-5e157f68-5e442b20e4b6.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "5e442b20e4b600186df9a7a71e47c2adb54808c06a869ffac3600e77def8121d",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "186 40C Application for recognition of provident fund under Part-A of the Schedule XI to the Act click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-186"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 186 40C Application for recognition of provident fund under Part-A of the Schedule XI to the Act click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (3,110 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 172133,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 99,
+  "pages_with_text": 97,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-transition-faqs-act-1961-to-act-2025-0b21c7063d19.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2 TABLE OF CONTENTS Topic Title & Coverage Page No. Message from Chairman, CBDT i Message from Member (TPS & R), CBDT ii Preface iii 1 General Philosophy of Transition Foundational principles governing the shift from the Income-tax Act, 1961 to the Income-tax Act, 2025; the repeal and savings framework 7-14 2 Tax Payments, Collection and Refunds Transition provisions for payment of Tax Deducted at",
+ "provenance": {
+  "bytes": 4533716,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-transition-faqs-act-1961-to-act-2025",
+  "document_type": "Official explanatory FAQ",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/43120/FAQs-on-Interplay-and-Transition.pdf/dda21cfd-28be-d931-ad5c-6459ecbd2ea7?t=1773992684592&version=1.0",
+  "is_historical_reference": false,
+  "legal_status_note": "Official 99-page explanatory FAQ on transition, repeal and savings, tax-year terminology and section 536 of the Income-tax Act, 2025. Guidance, not legislation; verify propositions against the Act, Rules and notifications. Exact issue date is not displayed in parsed text, so publication date is recorded as year-only.",
+  "path": "documents/official/income-tax/2026/income-tax-transition-faqs-act-1961-to-act-2025-0b21c7063d19.pdf",
+  "publication_date": "2026",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0b21c7063d19a81c91b5e2a8911458c003589c2a023c262954dea7fb968917ce",
+  "source_page_url": "https://www.incometaxindia.gov.in/Pages/tax-services.aspx",
+  "title": "FAQs on Interplay and Transition from the Income-tax Act, 1961 to the Income-tax Act, 2025",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/43120/FAQs-on-Interplay-and-Transition.pdf/dda21cfd-28be-d931-ad5c-6459ecbd2ea7?t=1773992684592&version=1.0"
+ },
+ "schema": 1,
+ "summary": "Official explanatory FAQ: FAQs on Interplay and Transition from the Income-tax Act, 1961 to the Income-tax Act, 2025. Issued by Income Tax Department / CBDT, Government of India. Published 2026. 97 of 99 page(s) carry searchable text (172,133 characters)."
+}

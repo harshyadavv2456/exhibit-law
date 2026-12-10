@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1895,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-07-05",
+  "kind": "Notification",
+  "note": "issued 2022-07-05",
+  "number": "13/2022- Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-13-2022-hindi-011c24d6-11f2d0f6c2fb.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (i) भें प्रकाशनाथथ] बायत सयकाय वित् त भंत्रारम (याजस् ि विबाग केन्‍द रीम अप्रत् मऺ कय रय समभा शल्‍ क फरडथ अधधसूचना स०13/2022-केन्‍द रीम कय नई दद्‍ री, तायीख 5 जलराई, 2022 सा.का.नन......(अ सयकाय , एकीकृत भार रय सेिा कय अधधननमभ 2017 (2017 का 13 की धाया 20 रय संघ याज् म ऺेत्र भार रय सेिा कय अधधननमभ 2017 (2017 का 14 की धाया 21 के साथ ऩदित केन्‍द रीम भार र",
+ "provenance": {
+  "bytes": 102068,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-13-2022-hindi-011c24d6",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-13-2022-Hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-13-2022-hindi-011c24d6-11f2d0f6c2fb.pdf",
+  "publication_date": "2022-07-05",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "11f2d0f6c2fbd778c99f61e5e0b747a825d0c5f19cb30a38a9ff251dd5018a33",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "13/2022- Central Tax, dated 05.07.2022 View (135 KB) View (100 KB) Seeks to extend dates of specified compliances in exercise of powers under section 168A of CGST Act",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-13-2022-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 13/2022- Central Tax, dated 05.07.2022 View (135 KB) View (100 KB) Seeks to extend dates of specified compliances in exercise of powers under section 168A of CGST Act. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-07-05. 2 of 2 page(s) carry searchable text (1,895 characters). Registered as Notification 13/2022- Central Tax dated 2022-07-05; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

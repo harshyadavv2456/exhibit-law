@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 454815,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 108,
+  "pages_with_text": 108,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/indiabudget-budget2015-2016-ub2015-16-fb-bill-7e8b5c35a7d5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 26 OF 2015 THE FINANCE BILL, 2015 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 373582,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2015-2016-ub2015-16-fb-bill",
+  "document_type": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act)",
+  "final_url": "https://www.indiabudget.gov.in/budget2015-2016/ub2015-16/fb/bill.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Introduced Bill text, not the enacted Finance Act; provisions may have been amended before enactment. The enacted Finance Act (Gazette/India Code) remains a separate gap.",
+  "path": "documents/official/income-tax/2015/indiabudget-budget2015-2016-ub2015-16-fb-bill-7e8b5c35a7d5.pdf",
+  "publication_date": "2015",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "7e8b5c35a7d540cfbfd57308fb4f8c9eb264ce008065ba0076a1fe8a718f5103",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2015-2016/bill.asp",
+  "title": "The Finance Bill, 2015 (Bill No. 26 of 2015) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2015-2016/ub2015-16/fb/bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill (Finance Bill as introduced in Lok Sabha; not the enacted Act): The Finance Bill, 2015 (Bill No. 26 of 2015) as introduced in Lok Sabha. Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2015. 108 of 108 page(s) carry searchable text (454,815 characters). Historical reference copy: not the law in force after its consolidation date."
+}

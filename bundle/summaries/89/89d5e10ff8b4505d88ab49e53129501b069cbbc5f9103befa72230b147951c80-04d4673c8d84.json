@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1480,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/tweet-lot3-89d5e10ff8b4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Tweet FAQs The tweets received by askGST_GoI handle were scrutinized and developed into a short FAQ . It should be noted that the tweets received or the replies quoted are only for educational and guidance purposes and do not hold any legal validity. S. No. Questions / Tweets Received Replies 1. I have applied for registration and have not received ARN? What shall I do? Please complete your applic",
+ "provenance": {
+  "bytes": 295172,
+  "collection_permission": "public_official_document",
+  "document_id": "tweet-lot3",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/tweet-lot3.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/tweet-lot3-89d5e10ff8b4.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "89d5e10ff8b4505d88ab49e53129501b069cbbc5f9103befa72230b147951c80",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST Tweet FAQ-II (CBIC Twitter FAQs compilation)",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/tweet-lot3.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST Tweet FAQ-II (CBIC Twitter FAQs compilation). Issued by GST Council Secretariat / CBIC. 1 of 1 page(s) carry searchable text (1,480 characters). Historical reference copy: not the law in force after its consolidation date."
+}

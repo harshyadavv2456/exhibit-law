@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1424,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/cbic-sez-advisory-abfa4ad2-2cd795255cb3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Advisory No. 12/SYS/WZU/2026 Subject: Processing of Special Economic Zone (SEZ) export consignments through the courier mode – Amendment to Advisory No. 04/SYS/WZU/2026 dated 29.04.2026 – reg. In the Advisory No. 04/SYS/WZU/2026 dated 29.04.2026, the table in ‘para 3.4 Airlines’ is substituted as below: Task Owner System Involved Action to be taken Filing of Export General Manifest (EGM) Airlines ",
+ "provenance": {
+  "bytes": 399662,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-sez-advisory-abfa4ad2",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2026/SEZ%20Advisory.pdf",
+  "path": "documents/official/official-law/2026/cbic-sez-advisory-abfa4ad2-2cd795255cb3.pdf",
+  "publication_date": "2026-10-28",
+  "sha256": "2cd795255cb39cbde3313cf44dbdb7541af9ac77f9f86418ca4aab2a3428d823",
+  "title": "2 12/SYS/WZU/2026 28.10.2026 Processing of Special Economic Zone (SEZ) export consignments through the courier mode – Amendment to Advisory No. 04/SYS/WZU/2026 dated 29.04.2026 – reg. Advisory No. 12/SYS/WZU/2026.pdf Checking size...",
+  "url": "https://courier.cbic.gov.in/advisory/2026/SEZ Advisory.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 2 12/SYS/WZU/2026 28.10.2026 Processing of Special Economic Zone (SEZ) export consignments through the courier mode – Amendment to Advisory No. 04/SYS/WZU/2026 dated 29.04.2026 – reg. Advisory No. 12/SYS/WZU/2026.pdf Checking size.... Published 2026-10-28. 2 of 2 page(s) carry searchable text (1,424 characters)."
+}

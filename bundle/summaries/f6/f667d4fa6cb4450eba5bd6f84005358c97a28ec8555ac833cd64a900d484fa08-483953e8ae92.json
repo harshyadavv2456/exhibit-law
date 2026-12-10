@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1616,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-12-15",
+  "kind": "Circular",
+  "note": "issued 2020-12-15",
+  "number": "144/14/2020-GST",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-144-14-2020-f667d4fa6cb4.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.144/14/2020-GST F. No. CBEC- 349/48/2017-GST (Part I) Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, dated the 15th December,2020 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioners of Central Tax (All)/ The Principal Director General/ Director General (A",
+ "provenance": {
+  "bytes": 63833,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-144-14-2020",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_144_12_2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2020/cgst-circular-144-14-2020-f667d4fa6cb4.pdf",
+  "publication_date": "2020-12-15",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "f667d4fa6cb4450eba5bd6f84005358c97a28ec8555ac833cd64a900d484fa08",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 144/14/2020-GST dated 2020-12-15 — Waiver from recording of UIN on the invoices for the months of April 2020 to March 2021",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_144_12_2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 144/14/2020-GST dated 2020-12-15 — Waiver from recording of UIN on the invoices for the months of April 2020 to March 2021. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2020-12-15. 1 of 1 page(s) carry searchable text (1,616 characters). Registered as Circular 144/14/2020-GST dated 2020-12-15; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

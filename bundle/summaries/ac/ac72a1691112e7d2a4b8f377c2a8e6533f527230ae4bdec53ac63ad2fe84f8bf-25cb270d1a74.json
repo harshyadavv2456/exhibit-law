@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2498,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2022-03-11",
+  "kind": "Notification",
+  "note": "issued 2022-03-11",
+  "number": "02/2022-Central Tax",
+  "path": "documents/official/gst/2022/cbic-nn-02-2022-hindi-6352bfdf-ac72a1691112.pdf",
+  "status": "issued_instrument",
+  "year": 2022
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजपत्र, असाधारण, भाग 2, खंड 3, उपखंड (i) में प्रकाशनार्थ] भारत सरकार वित्त मंत्रालय (राजस्व विभाग) क े न्द्रीय अप्रत्यक्ष कर और सीमाशुल्क बोडथ अवधसूचना सं.-02/2022-क ें द्रीय कर नई विल्‍ली, तारीख 11 मार्च, 2022 सा.का.नि..... (अ) - क ें द्रीय सरकार, क ें द्रीय माल और सेवा कर अनिनियम, 2017(2017 का 12) की िारा 5 के साथ पनित िारा 3 और एकीक ृ त माल और सेवा कर अनिनियम, 2017 (2017 का 13) की िार",
+ "provenance": {
+  "bytes": 655887,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-nn-02-2022-hindi-6352bfdf",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-02-2022-Hindi.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2022/cbic-nn-02-2022-hindi-6352bfdf-ac72a1691112.pdf",
+  "publication_date": "2022-03-11",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "ac72a1691112e7d2a4b8f377c2a8e6533f527230ae4bdec53ac63ad2fe84f8bf",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "02/2022-Central Tax dated 11.03.2022 View (213 KB) View (641 KB) Appointment of Common Adjudicating authority for adjudicating the show cause notices issued by DGGI under GST.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-02-2022-Hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 02/2022-Central Tax dated 11.03.2022 View (213 KB) View (641 KB) Appointment of Common Adjudicating authority for adjudicating the show cause notices issued by DGGI under GST.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2022-03-11. 2 of 2 page(s) carry searchable text (2,498 characters). Registered as Notification 02/2022-Central Tax dated 2022-03-11; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

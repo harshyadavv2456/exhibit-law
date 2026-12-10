@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 14303,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-20062025-264020-29c168c95fae.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4056 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण्‍ड 3—उप-खण्‍ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 20 िून, 2025 आयकर का.आ. 2 768(अ).—आयकर अजधजनयम , 1961 (1961 का 43) ( इसमें इसक े पश्चात् आयकर अजधजनयम क े रूप में संिर्भित",
+ "provenance": {
+  "bytes": 763947,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-20062025-264020",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/264020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-20062025-264020-29c168c95fae.pdf",
+  "publication_date": "20-Jun-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "29c168c95fae647671817ff1ff71f71485116155f1632e75856b960ebef16185",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 197A(1F) of the Income Tax Act, 1961 providing exemption from withholding tax for payments made to units of International Financial Services Centre (IFSC)",
+  "url": "https://egazette.gov.in/WriteReadData/2025/264020.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 197A(1F) of the Income Tax Act, 1961 providing exemption from withholding tax for payments made to units of International Financial Services Centre (IFSC). Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 20-Jun-2025. 6 of 6 page(s) carry searchable text (14,303 characters). Historical reference copy: not the law in force after its consolidation date."
+}

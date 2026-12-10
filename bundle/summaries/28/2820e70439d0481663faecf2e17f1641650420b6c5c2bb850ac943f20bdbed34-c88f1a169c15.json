@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 19074,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 14,
+  "pages_with_text": 14,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-26112024-258927-2820e70439d0.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Tribunal",
+ "opening_text": "7617 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 26 निम्बर, 2024 का.आ. 5063(अ).—क े न्द्रीय सरकार, क े न्द्रीय माल और सेिा कर अजधजनयम, 2017 (2017 का 12) की धारा 109 की उपध",
+ "provenance": {
+  "bytes": 2288494,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-26112024-258927",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/258927.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-26112024-258927-2820e70439d0.pdf",
+  "publication_date": "26-Nov-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "2820e70439d0481663faecf2e17f1641650420b6c5c2bb850ac943f20bdbed34",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Amended Notification for notifying the jurisdiction of the State Benches of the Goods and Services Tas Appellate Tribunal (GSTAT).",
+  "url": "https://egazette.gov.in/WriteReadData/2024/258927.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Amended Notification for notifying the jurisdiction of the State Benches of the Goods and Services Tas Appellate Tribunal (GSTAT).. Issued by Ministry of Finance / GST authorities, Government of India. Published 26-Nov-2024. 14 of 14 page(s) carry searchable text (19,074 characters). Historical reference copy: not the law in force after its consolidation date."
+}

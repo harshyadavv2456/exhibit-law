@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 12771,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 24,
+  "pages_with_text": 24,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Update PPT on GST (As on 01st January 2018)",
+ "provenance": {
+  "bytes": 1289487,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-56a1b6ec0e356984",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/01012018-Updated PPT-on-GST.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/763404d2c1ec/56a1b6ec0e356984_document.pdf",
+  "sha256": "56a1b6ec0e356984a1aa5e5ae1d2403f61b9a3973a8ef9894cf8adfe8a6251d4",
+  "title": "जीएसटी पर प्रस्तुति",
+  "url": "https://cbic-gst.gov.in/pdf/01012018-Updated PPT-on-GST.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: जीएसटी पर प्रस्तुति. 24 of 24 page(s) carry searchable text (12,771 characters)."
+}

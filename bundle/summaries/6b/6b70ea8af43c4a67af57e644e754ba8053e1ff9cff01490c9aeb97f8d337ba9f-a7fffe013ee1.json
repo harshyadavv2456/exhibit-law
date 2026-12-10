@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2868,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-10-26",
+  "kind": "Circular",
+  "note": "issued 2017-10-26",
+  "number": "12/12/2017-GST",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-12-12-2017-6b70ea8af43c.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 12/12/2017-GST F.No.354/117/2017-TRU (Pt-III) Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi Dated 26th October, 2017 To Principal Chief Commissioners/Principal Directors General, Chief Commissioners/Directors General, Principal Commissioners/Commissioners, All under CBEC. Madam/Sir, Subject: Clarification regarding appli",
+ "provenance": {
+  "bytes": 123710,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-12-12-2017",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-12-gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2017/cgst-circular-12-12-2017-6b70ea8af43c.pdf",
+  "publication_date": "2017-10-26",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "6b70ea8af43c4a67af57e644e754ba8053e1ff9cff01490c9aeb97f8d337ba9f",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 12/12/2017-GST dated 2017-10-26 — Seeks to clarify the applicability of GST on the superior kerosene oil [SKO] retained for the manufacture of Linear Alkyl Benzene [LAB].",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-12-gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 12/12/2017-GST dated 2017-10-26 — Seeks to clarify the applicability of GST on the superior kerosene oil [SKO] retained for the manufacture of Linear Alkyl Benzene [LAB].. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2017-10-26. 2 of 2 page(s) carry searchable text (2,868 characters). Registered as Circular 12/12/2017-GST dated 2017-10-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

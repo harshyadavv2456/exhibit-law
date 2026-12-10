@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-26-central-tax-english-2021-c978cf33-460509276c4f.pdf",
+   "target_date": "2021-05-01",
+   "target_number": "11/2021- Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-11-central-tax-hindi-2021-30d123db-5ef425e01601.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1509,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-06-01",
+  "kind": "Notification",
+  "note": "issued 2021-06-01",
+  "number": "26/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-26-central-tax-english-2021-c978cf33-460509276c4f.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub - section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 26/2021 – Central Tax New Delhi, the 1st June, 2021 G.S.R….. (E).- In exercise of the powers conferred by section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017) ",
+ "provenance": {
+  "bytes": 303833,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-26-central-tax-english-2021-c978cf33",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-26-central-tax-english-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-26-central-tax-english-2021-c978cf33-460509276c4f.pdf",
+  "publication_date": "2021-06-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "460509276c4ff438f542e9e6a95c34e62b871498e83c9848dbde00626488215b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "26/2021-Central Tax dated 01.06.2021 View (297 KB) View (426 KB) Seeks to extend the due date for furnishing of FORM ITC-04 for QE March, 2021 to 30.06.2021.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-26-central-tax-english-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 26/2021-Central Tax dated 01.06.2021 View (297 KB) View (426 KB) Seeks to extend the due date for furnishing of FORM ITC-04 for QE March, 2021 to 30.06.2021.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-06-01. 1 of 1 page(s) carry searchable text (1,509 characters). Registered as Notification 26/2021-Central Tax dated 2021-06-01; status: issued_instrument. It supersedes 11/2021- Central Tax of 2021-05-01. Historical reference copy: not the law in force after its consolidation date."
+}

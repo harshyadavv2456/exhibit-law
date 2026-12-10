@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4210,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgft-notification-45-2026-27-raw-sugar-trq-extension-277350-fc5e9c93c7d2.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "8085 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वाजणज्य और उद्योग मंत्रालय (वाजणज्य जवभाग) (जवदेि व्यापार महाजिदेिालय) अजधसूचिा िई ददल्ली, 19 अक् तूबर, 2026 सं. 45 /2026-27 जवषय: आईटीसी (एचएस), 2022- के अिुसूची-1 (आयात िीज",
+ "provenance": {
+  "bytes": 453702,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgft-notification-45-2026-27-raw-sugar-trq-extension-277350",
+  "document_type": "DGFT import-policy notification candidate",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277350.pdf",
+  "path": "documents/official/official-law/2026/dgft-notification-45-2026-27-raw-sugar-trq-extension-277350-fc5e9c93c7d2.pdf",
+  "publication_date": "2026-10-22",
+  "sha256": "fc5e9c93c7d2cd888c03961d57c144c0eb17b2db1562bcaa760a0592e87d76d7",
+  "title": "DGFT Notification No. 45/2026-27 — raw sugar TRQ duty-free import deadline extended to 31 December 2026 (tax/customs-adjacent)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277350.pdf"
+ },
+ "schema": 1,
+ "summary": "DGFT import-policy notification candidate: DGFT Notification No. 45/2026-27 — raw sugar TRQ duty-free import deadline extended to 31 December 2026 (tax/customs-adjacent). Published 2026-10-22. 3 of 3 page(s) carry searchable text (4,210 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2160,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-30-faqs-21a519ea-69679bc01632.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form 30 – Frequently Asked Questions Certificate of the medical authority for certifying ‘person with disability’, ‘severe disability’, ‘autism’, ‘cerebral palsy’ and ‘multiple disability’ for purposes of section 127 & section 154. Name of form as per I.T. Rules, 1962 Form 10-IA Name of form as per I.T. Rules, 2026 30 Corresponding section of I.T. Act, 1961 80DD(4) Corresponding section of I.T. Ac",
+ "provenance": {
+  "bytes": 117428,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-30-faqs-21a519ea",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-30-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-30-faqs-21a519ea-69679bc01632.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "69679bc0163243b6511dd4aa8743c9d76479e8f7e77ea03efa0f973a76d16290",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "30 10-IA Certificate of the medical authority for certifying 'person with disability‘, ‗severe disability‘,'autism‘, ‗cerebral palsy‘ and 'multiple disability‘ for purposes of section 127 and section 154 of the Act. click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-30-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 30 10-IA Certificate of the medical authority for certifying 'person with disability‘, ‗severe disability‘,'autism‘, ‗cerebral palsy‘ and 'multiple disability‘ for purposes of section 127 and section 154 of the Act. click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,160 characters). Historical reference copy: not the law in force after its consolidation date."
+}

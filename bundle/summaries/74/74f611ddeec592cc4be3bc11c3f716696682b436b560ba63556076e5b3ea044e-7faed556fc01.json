@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 28141,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 10,
+  "pages_with_text": 10,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/sectoral-booklet-msme-74f611ddeec5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "@CBEC_India @askGST_GoI cbecindia Follow us on: Directorate General of Taxpayer Services CENTRAL BOARD OF EXCISE & CUSTOMS www.cbec.gov.in SECTORAL SERIES MSME GST",
+ "provenance": {
+  "bytes": 2039547,
+  "collection_permission": "public_official_document",
+  "document_id": "sectoral-booklet-msme",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-booklet-msme.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/sectoral-booklet-msme-74f611ddeec5.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "74f611ddeec592cc4be3bc11c3f716696682b436b560ba63556076e5b3ea044e",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on Sectoral series MSME",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-booklet-msme.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on Sectoral series MSME. Issued by GST Council Secretariat / CBIC. 10 of 10 page(s) carry searchable text (28,141 characters). Historical reference copy: not the law in force after its consolidation date."
+}

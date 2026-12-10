@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 9814,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 6,
+  "pages_with_text": 6,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/faqs-drugsandpharmaceuticals-6332563a5b6c.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Directorate General of Taxpayer Services CENTRAL BOARD OF EXCISE & CUSTOMS www.cbec.gov.in SECTORAL SERIES Drugs & Pharmaceuticals GST @CBEC_India @askGST_GoI cbecindia Follow us on:",
+ "provenance": {
+  "bytes": 1475669,
+  "collection_permission": "public_official_document",
+  "document_id": "faqs-drugsandpharmaceuticals",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs-drugsandpharmaceuticals.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/faqs-drugsandpharmaceuticals-6332563a5b6c.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "6332563a5b6c94ef63e76200c63f7286b9421073bf30a272390c3f5cb4f7dcd8",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on Sectoral series Drugs & Pharmaceuticals",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faqs-drugsandpharmaceuticals.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on Sectoral series Drugs & Pharmaceuticals. Issued by GST Council Secretariat / CBIC. 6 of 6 page(s) carry searchable text (9,814 characters). Historical reference copy: not the law in force after its consolidation date."
+}

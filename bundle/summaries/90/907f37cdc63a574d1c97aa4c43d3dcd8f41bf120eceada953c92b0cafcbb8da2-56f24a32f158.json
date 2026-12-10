@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 132445,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 88,
+  "pages_with_text": 88,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-19",
+  "kind": "Notification",
+  "note": "issued 2017-06-19",
+  "number": "03/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-3-central-tax-english-fc09b78e-907f37cdc63a.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Official Gazette of India, Extraordinary, Part II, Section 3, Sub- section (i)] Government of India Ministry of Finance Department of Revenue Central Board of Excise and Customs Notification No. 3 /2017 - Central Tax New Delhi, 19th June, 2017 29 Jyaistha, 1939 Saka G.S.R. ( )E.: - In exercise of the powers conferred by section 164 of the Central Goods and Services Tax Act,",
+ "provenance": {
+  "bytes": 1769337,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-3-central-tax-english-fc09b78e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-3-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-3-central-tax-english-fc09b78e-907f37cdc63a.pdf",
+  "publication_date": "2017-06-19",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "907f37cdc63a574d1c97aa4c43d3dcd8f41bf120eceada953c92b0cafcbb8da2",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "03/2017-Central Tax,dt. 19-06-2017 View (1.68 KB) देखें (516 KB) हिंदी प्रपत्र Notifying the CGST Rules, 2017 on registration and composition levy",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-3-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 03/2017-Central Tax,dt. 19-06-2017 View (1.68 KB) देखें (516 KB) हिंदी प्रपत्र Notifying the CGST Rules, 2017 on registration and composition levy. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-19. 88 of 88 page(s) carry searchable text (132,445 characters). Registered as Notification 03/2017-Central Tax dated 2017-06-19; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

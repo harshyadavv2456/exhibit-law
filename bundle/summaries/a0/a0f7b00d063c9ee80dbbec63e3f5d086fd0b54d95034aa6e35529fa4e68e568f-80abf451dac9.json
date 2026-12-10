@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1070,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-03-30",
+  "kind": "Notification",
+  "note": "issued 2021-03-30",
+  "number": "06/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-06-central-tax-hindi-2021-8297ca4a-a0f7b00d063c.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत क े राजपũ, असाधारण, भाग 2, खंड3, उपखंड (i) मŐ ŮकाशनाथŊ] भारत सरकार िवȅ मंũालय (राजˢिवभाग) क ेȾीय अŮȑƗ कर और सीमा शुʋ बोडŊ अिधसूचना सं 06/2021- क ेȾीयकर नई िदʟी, 30 तारीख माचŊ, 2021 सा. का. िन.....(अ).- कŐ ūीय वˑु एवं सेवा कर अिधिनयम, 2017 (2017 क े 12) की धारा 128 Ȫारा Ůदȅ शİƅयों का Ůयोग करते Šए, पįरषद की िसफाįरशों पर, सरकार , अिधसूचना स. 89/ 2020 - कŐ ūीय कर, तारीख 29 नवɾर, 2020, िजसे सा. क",
+ "provenance": {
+  "bytes": 416510,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-06-central-tax-hindi-2021-8297ca4a",
+  "document_type": "GST notification/corrigendum — official Hindi version (CBIC)",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-06-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-06-central-tax-hindi-2021-8297ca4a-a0f7b00d063c.pdf",
+  "publication_date": "2021-03-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "a0f7b00d063c9ee80dbbec63e3f5d086fd0b54d95034aa6e35529fa4e68e568f",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "06/2021-Central Tax dated 30.03.2021 View (200 KB) View (407 KB) Seeks to waive penalty payable for non-compliance of provisions of Notification No. 14/2020 dated 21st March 2020.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-06-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification/corrigendum — official Hindi version (CBIC): 06/2021-Central Tax dated 30.03.2021 View (200 KB) View (407 KB) Seeks to waive penalty payable for non-compliance of provisions of Notification No. 14/2020 dated 21st March 2020.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-03-30. 1 of 1 page(s) carry searchable text (1,070 characters). Registered as Notification 06/2021-Central Tax dated 2021-03-30; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

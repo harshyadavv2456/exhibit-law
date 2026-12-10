@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1482,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-05-27",
+  "kind": "Circular",
+  "note": "issued 2025-05-27",
+  "number": "06/2025",
+  "path": "documents/official/circulars/income-tax/2025/cbdt-circular-6-2025-itr-due-date-ay-2025-26-a5ee5eee26ff.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. 225/205/2024/ITA-II Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ***** Circular No. 06/2025 New Delhi, dated 27th May, 2025 Subject: -Extension of due date for furnishing return of income for the Assessment Year 2025-26-reg. The Central Board of Direct Taxes (CBDT), in exercise of its powers under Section 119 of the Income-tax Act, 1961 ( 'the ",
+ "provenance": {
+  "bytes": 522721,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-6-2025-itr-due-date-ay-2025-26",
+  "document_type": "circular",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-05/CBDT%20Circular%20no.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 522721 bytes, SHA-256 a5ee5eee26ff77272229d93d418ee4a46f9f43a1668eb35b775dc53b0e7d2283; committed via Git LFS.",
+  "path": "documents/official/circulars/income-tax/2025/cbdt-circular-6-2025-itr-due-date-ay-2025-26-a5ee5eee26ff.pdf",
+  "publication_date": "2025-05-27",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "a5ee5eee26ff77272229d93d418ee4a46f9f43a1668eb35b775dc53b0e7d2283",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Circular No. 06/2025 dated 27.05.2025 — extension of ITR due date AY 2025-26",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-05/CBDT%20Circular%20no.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 06/2025 dated 27.05.2025 — extension of ITR due date AY 2025-26. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2025-05-27. 1 of 1 page(s) carry searchable text (1,482 characters). Registered as Circular 06/2025 dated 2025-05-27; status: issued_instrument."
+}

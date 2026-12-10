@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2019/cgst-circular-85-04-2019-10694b902c39.pdf",
+   "target_date": "2018-12-31",
+   "target_number": "27/2018-Central Tax (Rate)",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4184,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-01-01",
+  "kind": "Circular",
+  "note": "issued 2019-01-01",
+  "number": "85/04/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-85-04-2019-10694b902c39.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 85/04/2019- GST 1 F. No. 354/428/2018-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** Room No. 156, North Block, New Delhi, the 1st January, 2019 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Cl",
+ "provenance": {
+  "bytes": 263562,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-85-04-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-85.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-85-04-2019-10694b902c39.pdf",
+  "publication_date": "2019-01-01",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "10694b902c39ccbb209043f6012916fa16822b4ae0b2d9ebae5de44d88e93498",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 85/04/2019-GST dated 2019-01-01 — Clarification on GST rate applicable on supply of food and beverage services by educational institution.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-85.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 85/04/2019-GST dated 2019-01-01 — Clarification on GST rate applicable on supply of food and beverage services by educational institution.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-01-01. 2 of 2 page(s) carry searchable text (4,184 characters). Registered as Circular 85/04/2019-GST dated 2019-01-01; status: issued_instrument. It amends 27/2018-Central Tax (Rate) of 2018-12-31. Historical reference copy: not the law in force after its consolidation date."
+}

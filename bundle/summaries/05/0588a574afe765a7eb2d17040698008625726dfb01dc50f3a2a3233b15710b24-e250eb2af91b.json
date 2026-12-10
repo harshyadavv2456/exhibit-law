@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 272891,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 94,
+  "pages_with_text": 94,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2022/cbdt-circular-23-2022-explanatory-notes-finance-act-2022-0588a574afe7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 23/2022 F. No. 370142/48/2022-TPL Government of India Ministry of Finance Department of Revenue (Central Board of Direct Taxes) **** Dated the 3rd of November, 2022 EXPLANATORY NOTES TO THE PROVISIONS OF THE FINANCE ACT, 2022",
+ "provenance": {
+  "bytes": 844102,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-circular-23-2022-explanatory-notes-finance-act-2022",
+  "document_type": "Explanatory circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-23-2022.pdf/9ca2d322-35aa-b850-e8f0-00b97fec4952?t=1762868705065&version=1.0",
+  "is_historical_reference": false,
+  "legal_status_note": "Official CBDT explanatory circular on Finance Act 2022 (explanatory, not law). Direct PDF URL confirmed in search-engine capture on 2026-10-15T22Z; bytes to be validated by the workflow.",
+  "path": "documents/official/income-tax/2022/cbdt-circular-23-2022-explanatory-notes-finance-act-2022-0588a574afe7.pdf",
+  "publication_date": "2022-11-03",
+  "publisher": "Ministry of Finance / CBDT (incometaxindia.gov.in)",
+  "sha256": "0588a574afe765a7eb2d17040698008625726dfb01dc50f3a2a3233b15710b24",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 23/2022 — Explanatory notes to the provisions of the Finance Act, 2022",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-23-2022.pdf/9ca2d322-35aa-b850-e8f0-00b97fec4952?t=1762868705065&version=1.0"
+ },
+ "schema": 1,
+ "summary": "Explanatory circular: CBDT Circular No. 23/2022 — Explanatory notes to the provisions of the Finance Act, 2022. Issued by Ministry of Finance / CBDT (incometaxindia.gov.in). Published 2022-11-03. 94 of 94 page(s) carry searchable text (272,891 characters)."
+}

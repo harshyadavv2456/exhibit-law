@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2017/cbic-notfctn-50-igst-rate-english-i-96b8da69-231db39a7e49.pdf",
+   "target_date": "2017-09-22",
+   "target_number": "30/2017-Integrated Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notification30-igst-rate-dcfe678e-ea18dceefc33.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1660,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-14",
+  "kind": "Notification",
+  "note": "issued 2017-11-14",
+  "number": "50/2017-Integrated Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-50-igst-rate-english-i-96b8da69-231db39a7e49.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN PART II, SECTION 3, SUB -SECTION (i) OF THE GAZETTE OF INDIA, EXTRAORDINARY] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 50/2017-Integrated Tax (Rate) New Delhi, the 14th November, 2017 G.S.R. (E). - In exercise of the powers conferred by sub -section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017), the Centr",
+ "provenance": {
+  "bytes": 154608,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-50-igst-rate-english-i-96b8da69",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-50-igst-rate-english-i.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-50-igst-rate-english-i-96b8da69-231db39a7e49.pdf",
+  "publication_date": "2017-11-14",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "231db39a7e49ff621a68fd55ad743a3f3e12feafb71d3ff4766d71cb107956a5",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/integrated-tax-rate.html",
+  "title": "50/2017-Integrated Tax (Rate) ,dt. 14-11-2017 View (120 KB) देखें (360 KB) Seeks to amend notification No. 30/2017-Integrated Tax (Rate) dated 22.09.2017, so as to extend the benefit of IGST exemption, applicable in relation to supply of Skimmed milk powder, or concentrated milk for use in the production of milk distributed through dairy co-operatives to the companies that are registered under the Companies Act, 2013 also.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/notfctn-50-igst-rate-english-i.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 50/2017-Integrated Tax (Rate) ,dt. 14-11-2017 View (120 KB) देखें (360 KB) Seeks to amend notification No. 30/2017-Integrated Tax (Rate) dated 22.09.2017, so as to extend the benefit of IGST exemption, applicable in relation to supply of Skimmed milk powder, or concentrated milk for use in the production of milk distributed through dairy co-operatives to the companies that are registered under the Companies Act, 2013 also.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-14. 1 of 1 page(s) carry searchable text (1,660 characters). Registered as Notification 50/2017-Integrated Tax (Rate) dated 2017-11-14; status: issued_instrument. It supersedes 30/2017-Integrated Tax (Rate) of 2017-09-22. Historical reference copy: not the law in force after its consolidation date."
+}

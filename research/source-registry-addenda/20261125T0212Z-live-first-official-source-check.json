@@ -1,0 +1,184 @@
+{
+  "run_at_utc": "2026-11-25T02:12Z (approximate check time)",
+  "run_at_ist": "2026-11-25 approximately 07:40 IST",
+  "repository": "harshyadavv2456/NeuroTrom-legal",
+  "main_sha_at_start": "702e6c2a7e641e884efa5042a4ea6ff8b759ae09",
+  "discovery_window_utc": "After 2026-11-24T13:40Z through approximately 2026-11-25T02:12Z",
+  "priority": "new official tax-law publications first; historical backfill secondary",
+  "new_official_release_delta": {
+    "newly_verified_in_scope_tax_law_instruments": 0,
+    "new_verified_pdf_binaries": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "confirmed_queue_ids_added": 0,
+    "manifest_records_added": 0,
+    "official_egazette_listing_observations": [
+      {
+        "gazette_id": "CG-DL-E-24112026-278150",
+        "publish_date": "2026-11-24",
+        "official_listing_source": "https://egazette.gov.in/",
+        "listing_title": "Notification under section 536(2)(a) and (b) ...",
+        "prior_discovery_index_status": "Already recorded exactly once in unclassified_recent according to 2026-11-24 repository report",
+        "official_pdf_url_resolved": false,
+        "instrument_identity_verified": false,
+        "binary_verified": false
+      },
+      {
+        "gazette_id": "CG-DL-E-24112026-278152",
+        "publish_date": "2026-11-24",
+        "official_listing_source": "https://egazette.gov.in/",
+        "listing_title": "Tariff Value Notification",
+        "prior_discovery_index_status": "Already recorded exactly once in unclassified_recent according to 2026-11-24 repository report",
+        "official_pdf_url_resolved": false,
+        "instrument_identity_verified": false,
+        "binary_verified": false
+      }
+    ],
+    "secondary_only_unverified_leads": [
+      {
+        "gazette_id": "CG-DL-E-24112026-278150",
+        "claimed_instrument": "CBDT Notification 151/2026 / S.O. 6350(E), Regional Air Connectivity Fund Trust",
+        "secondary_source": "https://www.gazettetracker.com/g/CG-DL-E-24112026-278150",
+        "official_listing_confirmed_as_title_only": true,
+        "official_pdf_identity_verified": false,
+        "queue_or_manifest_mutation": false
+      },
+      {
+        "gazette_id": "CG-DL-E-24112026-278152",
+        "claimed_instrument": "CBIC Notification 96/2026-Customs (N.T.) / S.O. 6366(E), tariff values",
+        "secondary_source": "https://www.gazettetracker.com/g/CG-DL-E-24112026-278152",
+        "official_listing_confirmed_as_title_only": true,
+        "official_pdf_identity_verified": false,
+        "queue_or_manifest_mutation": false
+      },
+      {
+        "gazette_id": "CG-DL-E-24112026-278148",
+        "claimed_instrument": "CBDT Notification 152/2026 / S.O. 6349(E), Income-tax Act 2025 Schedule III, Table serial 36 read with section 11",
+        "secondary_source": "https://www.gazettetracker.com/g/CG-DL-E-24112026-278148",
+        "official_listing_confirmed": false,
+        "official_pdf_identity_verified": false,
+        "queue_or_manifest_mutation": false,
+        "treatment": "secondary lead only; not promoted"
+      }
+    ]
+  },
+  "existing_official_records": [
+    {
+      "document_id": "egazette-cg-dl-e-20112026-278096-cbdt-notification-149-2026",
+      "instrument": "CBDT Notification 149/2026 / S.O. 6323(E)",
+      "instrument_date": "2026-11-20",
+      "official_pdf_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-149-2026-pdf",
+      "status": "existing candidate; official PDF text parsed; raw binary/hash not verified in this run; not new in this discovery interval"
+    },
+    {
+      "document_id": "sc-order-diary-43531-2026-2026-11-23",
+      "title": "The Deputy Commissioner of Income Tax, Circle 3(4), Mumbai v. Shell India Markets Private Limited",
+      "case_number": "SLP(C) No. 41087/2026",
+      "diary_number": "43531/2026",
+      "order_date": "2026-11-23",
+      "official_viewer": "https://www.sci.gov.in/view-pdf/?diary_no=435312026&from=latest_judgements_order&order_date=2026-11-23&type=o",
+      "status": "already recorded in 2026-11-24 report; viewer shell did not expose signed order body or PDF"
+    }
+  ],
+  "official_source_checks": {
+    "responded_or_searchable": [
+      "egazette.gov.in recent-upload listing search results (24-Nov metadata)",
+      "www.incometaxindia.gov.in official Notification 149/2026 PDF text page",
+      "gstcouncil.gov.in press-release catalogue (latest surfaced entry 08-Oct-2026)",
+      "sci.gov.in Latest Orders page (23-Nov-2026 tax-order listing)",
+      "itat.gov.in homepage / 25-Nov revised cause lists"
+    ],
+    "failed_or_limited": [
+      "egazette.gov.in direct PDF URLs for Gazette 278150 and 278152 inaccessible through web reader",
+      "taxinformation.cbic.gov.in/view-pdf/1010837/ENG/Notifications timed out through web reader; portal search surface still showed 28-Oct-2026 latest updates",
+      "Supreme Court linked order viewer returned HTML shell/loading state without order body",
+      "No Actions runner allocation; no runner-side host probe"
+    ],
+    "runner_working_hosts": [],
+    "runner_failed_hosts": [],
+    "runner_probe_performed": false,
+    "note": "Web-reader reachability is not runner reachability; no TLS verification was weakened."
+  },
+  "repository_state": {
+    "main_sha_at_start": "702e6c2a7e641e884efa5042a4ea6ff8b759ae09",
+    "queue": {
+      "blob_sha": "b9a1c4519618373d9d3a99e660603f16ebf1cdde",
+      "size_bytes": 3988111,
+      "last_parsed_unique_ids": 1038,
+      "current_exact_count": "not freshly parsed"
+    },
+    "manifest": {
+      "blob_sha": "5a430f0357cffd7fc773a3e4df1f08ffd103b866",
+      "size_bytes": 5310878,
+      "last_parsed_records": 2716,
+      "last_parsed_unique_ids": 2714,
+      "last_parsed_duplicates": 2,
+      "last_parsed_downloaded_status": 2715,
+      "last_parsed_pending": 1,
+      "last_parsed_declared_bytes": 1820669294,
+      "current_exact_counts": "not freshly parsed"
+    },
+    "source_registry_blob_sha": "7b164880eb5a55d87ef77d8dd49fad4a789867f4",
+    "coverage_blob_sha": "7739372b8544a59f7a57ea689605226fbd02849f",
+    "backfill_plan_blob_sha": "735044c3819efac55b4c53acf666f5675be4bead",
+    "latest_blob_sha": "18050a24728590b076138fc71943d708fb9f063d",
+    "workflow_blob_sha": "0739c35bcdef02cc511fc8e47218dba91e8b0df8"
+  },
+  "protected_pointers": {
+    "notification_121_2026": {
+      "path": "documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf",
+      "pointer_blob_sha": "cd61e18ad863141661ab7238091f61e42a061fd5",
+      "oid_sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "size_bytes": 421278,
+      "requeued": false,
+      "payload_downloaded": false
+    },
+    "dgit_systems_notification_3_2026": {
+      "path": "documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf",
+      "pointer_blob_sha": "3bc7db17bcd420a878545d2899ceeaee2df54d09",
+      "oid_sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "size_bytes": 929515,
+      "requeued": false,
+      "payload_downloaded": false
+    }
+  },
+  "actions": {
+    "workflow_path": ".github/workflows/ingest-official-pdfs.yml",
+    "cron": "21 * * * * UTC",
+    "strict_tls": true,
+    "discovery_before_ingestion": true,
+    "latest_scheduled_run": {
+      "number": 1015,
+      "id": 45490120914,
+      "attempt": 4,
+      "job_id": 138926774989,
+      "status": "completed",
+      "conclusion": "failure",
+      "runner_id": 0,
+      "steps": [],
+      "log_retrieval": "404 BlobNotFound"
+    },
+    "retry_performed": true,
+    "collector_attempts": 0,
+    "document_level_failures": "not measurable; collector did not start"
+  },
+  "historical_source_inventory": {
+    "catalogue_families_reconciled": 0,
+    "historical_pdf_binaries_added": 0,
+    "highest_priority_gaps": [
+      "Original/as-enacted Income-tax Act 1961 and amendment/commencement chain",
+      "Original Income-tax Rules 1962 S.O. 969(E) and amendment/corrigendum chain",
+      "Finance Acts/Bills/memoranda by year, especially 2009-2014 and original Finance Act 2010",
+      "Income-tax Act 2025 and Income-tax Rules 2026 transition/commencement history",
+      "Post-2017 GST Acts/Rules and CBIC/state instruments",
+      "Treaty texts/protocols and effective dates",
+      "Signed substantive SC/HC/ITAT/CESTAT/GSTAT decisions",
+      "Annual forms, instructions, FAQs, schemas and validation rules",
+      "Unmatched LFS pointers, duplicate manifest IDs and unindexed PDFs"
+    ]
+  },
+  "queue_insertions_confirmed": 0,
+  "manifest_records_added": 0,
+  "no_third_party_media_used": true,
+  "tls_verification_disabled": false,
+  "conclusion": "No newly verified official instrument or PDF was added. Existing 278150/278152 metadata candidates remain unclassified; 278148 remains secondary-only. No runner was allocated, so collector and host-probe work did not run."
+}

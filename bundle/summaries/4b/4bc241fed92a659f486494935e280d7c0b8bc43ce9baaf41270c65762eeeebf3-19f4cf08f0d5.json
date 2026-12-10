@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-06-central-tax-english-2019-fbe4f28d-dbd9ae9948ed.pdf",
+   "target_date": "2017-11-15",
+   "target_number": "65/2017-Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-65-central-tax-english-84d23065-4bc241fed92a.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1442,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-15",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "65/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-65-central-tax-english-84d23065-4bc241fed92a.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) [Central Board of Excise and Customs] Notification No. 65/2017 – Central Tax New Delhi, the 15th November, 2017 G.S.R. …..(E).— In exercise of the powers conferred by sub -section (2) of section 23 of the Central Goods and Services Tax Act, 2",
+ "provenance": {
+  "bytes": 346734,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-65-central-tax-english-84d23065",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-65-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-65-central-tax-english-84d23065-4bc241fed92a.pdf",
+  "publication_date": "2017-11-15",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "4bc241fed92a659f486494935e280d7c0b8bc43ce9baaf41270c65762eeeebf3",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "65/2017-Central Tax ,dt. 15-11-2017 View (339 KB) देखें (77 KB) Seeks to exempt suppliers of services through an e-commerce platform from obtaining compulsory registration",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-65-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 65/2017-Central Tax ,dt. 15-11-2017 View (339 KB) देखें (77 KB) Seeks to exempt suppliers of services through an e-commerce platform from obtaining compulsory registration. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-15. 1 of 1 page(s) carry searchable text (1,442 characters). Registered as Notification 65/2017-Central Tax dated 2017-11-15; status: amended_by_later_instrument. Later instruments: cbic-notfctn-06-central-tax-english-2019-fbe4f28d-dbd9ae9948ed.pdf supersedes it. Historical reference copy: not the law in force after its consolidation date."
+}

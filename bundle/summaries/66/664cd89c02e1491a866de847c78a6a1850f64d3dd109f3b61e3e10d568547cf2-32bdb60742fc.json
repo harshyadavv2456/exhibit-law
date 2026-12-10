@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 45715,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 14,
+  "pages_with_text": 14,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/acts/gst/2017/utgst-act-2017-as-enacted-gazette-664cd89c02e1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Short title, extent and commencement. THE UNION TERRITORY GOODS AND SERVICES TAX ACT, 2017 NO. 14 OF 2017 [12th April, 2017.] An Act to make a provision for levy and collection of tax on intra-State supply of goods or services or both by the Union territories and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Sixty-eighth Year of the Republic of India as ",
+ "provenance": {
+  "bytes": 1070932,
+  "collection_permission": "public_official_document",
+  "document_id": "utgst-act-2017-as-enacted-gazette",
+  "document_type": "Enacted Act",
+  "final_url": "https://cbic-gst.gov.in/aces/Documents/UTGST-bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Original enacted Act text as published in Gazette (file named -bill on CBIC but content is the assented Act). Not consolidated; later amendments not included.",
+  "path": "documents/official/acts/gst/2017/utgst-act-2017-as-enacted-gazette-664cd89c02e1.pdf",
+  "publication_date": "2017",
+  "publisher": "CBIC / Ministry of Law and Justice (Legislative Department)",
+  "sha256": "664cd89c02e1491a866de847c78a6a1850f64d3dd109f3b61e3e10d568547cf2",
+  "source_page_url": "https://cbic-gst.gov.in/gst-acts.html",
+  "title": "Union Territory Goods and Services Tax Act, 2017 (Act No. 14 of 2017) (as enacted, Gazette text)",
+  "url": "https://cbic-gst.gov.in/aces/Documents/UTGST-bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted Act: Union Territory Goods and Services Tax Act, 2017 (Act No. 14 of 2017) (as enacted, Gazette text). Issued by CBIC / Ministry of Law and Justice (Legislative Department). Published 2017. 14 of 14 page(s) carry searchable text (45,715 characters)."
+}

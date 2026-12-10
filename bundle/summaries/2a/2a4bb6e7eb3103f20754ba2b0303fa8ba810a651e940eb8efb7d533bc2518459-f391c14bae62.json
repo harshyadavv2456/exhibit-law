@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 56967,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 26,
+  "pages_with_text": 24,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/undated/dtaa-cyprus-agreement-2016-mea-2a4bb6e7eb31.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": ",r , AGREEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDIA AND THE GOVERNMENT OF THE REPUBLIC OF CYPRUS ,FOR THE AVOIDANCE OF DOUBLE TAXATION AND THE PREVENTION OF FISCAL EVASION WITH RESPECT TO TAXES ON INCOME The Government of the Republic of India and the Government of the Republic of Cyprus, desiring to conclude an Agreement for the Avoidance of Double Taxation and the prevention of fiscal",
+ "provenance": {
+  "bytes": 14801385,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.mea.gov.in (reviewed 2026-12-10)",
+  "document_id": "dtaa-cyprus-agreement-2016-mea",
+  "document_type": "treaty",
+  "final_url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/CY16B2933.pdf",
+  "path": "documents/official/income-tax/undated/dtaa-cyprus-agreement-2016-mea-2a4bb6e7eb31.pdf",
+  "sha256": "2a4bb6e7eb3103f20754ba2b0303fa8ba810a651e940eb8efb7d533bc2518459",
+  "title": "India–Cyprus Agreement for the avoidance of double taxation (2016, signed text, MEA treaty archive)",
+  "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/CY16B2933.pdf"
+ },
+ "schema": 1,
+ "summary": "Treaty: India–Cyprus Agreement for the avoidance of double taxation (2016, signed text, MEA treaty archive). 24 of 26 page(s) carry searchable text (56,967 characters)."
+}

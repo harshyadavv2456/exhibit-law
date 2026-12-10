@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4869,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-notification03-2015-ebdf36f2-375bc5014d33.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No. DGIT(S)/DIT(S)-2I1TWG on Financial Sector Reporting/12/2015 Government of India Ministry of Finance Central Board of Direct Taxes Directorate of Income Tax (Systems) Notification No 3/2015 New Delhi, 25th August, 2015 Procedure for registration and submission of report as per clause (k) of sub section (1) of section 285BA of Income-tax Act. 1961 read with Sub rule (7) of Rule 114G of Income",
+ "provenance": {
+  "bytes": 338918,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-notification03-2015-ebdf36f2",
+  "document_type": "CBDT notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/4166010/Notification03-2015.pdf/be5ae0e7-8633-3607-63a1-6e03d993111d",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-notification03-2015-ebdf36f2-375bc5014d33.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "375bc5014d33ae50f8e143f6052028b86a4c46a8f36c5abdc169acd61a7cae7c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=as amended by finance act)",
+  "title": "Notification03-2015",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/4166010/Notification03-2015.pdf/be5ae0e7-8633-3607-63a1-6e03d993111d"
+ },
+ "schema": 1,
+ "summary": "CBDT notification: Notification03-2015. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 2 of 2 page(s) carry searchable text (4,869 characters). Historical reference copy: not the law in force after its consolidation date."
+}

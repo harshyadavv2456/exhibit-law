@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2797,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular202016-dc575f1e-60ebfeef7586.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 20/2016 F.No.279/Misc/M-54/2016/ITJ Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes New Delhi, Dated: 26th May, 2016 Subject: E-filing of appeals: Extension of time limit - reg. Rule 45 of the Income Tax Rules, 1962, mandates compulsory e-filing of appeals before Commissioners of Income Tax (Appeals) with effect from 01.03.2016 in respect of",
+ "provenance": {
+  "bytes": 2127905,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular202016-dc575f1e",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular202016.pdf/39c39af5-5bbb-0dc0-ca16-237e4ee89a35",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular202016-dc575f1e-60ebfeef7586.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "60ebfeef75861f6f6420651ee3fd581ea990ba14e8fd2c83cd02457445014ed0",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "circular202016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/circular202016.pdf/39c39af5-5bbb-0dc0-ca16-237e4ee89a35"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: circular202016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,797 characters). Historical reference copy: not the law in force after its consolidation date."
+}

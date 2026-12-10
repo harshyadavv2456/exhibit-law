@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4972,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-102-faqs-25fb0969-6e4b29e34534.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 102 (Earlier Form No. 71) Page 1 of 3 Form No. 102 – Frequently Asked Questions Form of application under section 288(1) [Table: Sl. No. 11] for credit of tax deduction at source Name of form as per I.T. Rules, 1962 71 Name of form as per I.T. Rules, 2026 102 Corresponding section of I.T. Act, 1961 155(20) Corresponding section of I.T. Act, 2025 288(1) [Table: Sl. No. 11] Corresponding Ru",
+ "provenance": {
+  "bytes": 242570,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-102-faqs-25fb0969",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-102-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-102-faqs-25fb0969-6e4b29e34534.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "6e4b29e3453493677f354ec0db7e8a97b3a4f07e33680126da7ab9e2dbeeee4c",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "102 71 Application under section 288(1) [Table: Sl. No. 11] for credit of tax deduction at source click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-102-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 102 71 Application under section 288(1) [Table: Sl. No. 11] for credit of tax deduction at source click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,972 characters). Historical reference copy: not the law in force after its consolidation date."
+}

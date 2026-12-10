@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4780,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-148-f783f757-bdfc0681b3ad.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Form No. 148: Quarterly Statement by Unit of an IFSC Name of form as per I.T. Rules, 1962 Form No. 15CD Name of form as per I.T. Rules, 2026 Form No.148 Corresponding section of I.T. Act, 1961 195, 80LA, 271-I Corresponding section of I.T. Act, 2025 393, 397, 147, 462 Corresponding Rule of I.T. Rules, 1962 37BB Corresponding Rule of I.T. Rules, 2026 220 1. Purpose: Every unit of an International",
+ "provenance": {
+  "bytes": 224811,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-148-f783f757",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-148",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-148-f783f757-bdfc0681b3ad.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "bdfc0681b3ad5c1ecc12ab9e1b223bf46ded529328ae0874df2d6896cadc93cd",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "148 15CD. Quarterly statement to be furnished by a unit of an International Financial Services Centre, as referred to in section 147(1)(b), in respect of remittances, made for the quarter of ………….. of (Tax Year) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-148"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 148 15CD. Quarterly statement to be furnished by a unit of an International Financial Services Centre, as referred to in section 147(1)(b), in respect of remittances, made for the quarter of ………….. of (Tax Year) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (4,780 characters). Historical reference copy: not the law in force after its consolidation date."
+}

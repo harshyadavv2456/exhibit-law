@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 711,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2017/gst-compensation-commencement-notification-1-2017-03b27e41be3b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "To be published in Part II, Section 3, Sub-section (i) of the Official Gazette of India, Extraordinary] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 1/2017 – Goods and Services Tax Compensation New Delhi, the 28th June, 2017 7 Ashadha, Saka 1939 G.S.R. …..(E).— In exercise of the powers conferred by sub -section (3) of section 1 of the Good s and Services Tax (C",
+ "provenance": {
+  "bytes": 242495,
+  "collection_permission": "public_official_document",
+  "document_id": "gst-compensation-commencement-notification-1-2017",
+  "document_type": "Notification",
+  "effective_date": "2017-07-01",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/compensation/notfctn-1-compensation-english.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official notification appointing 1 July 2017 as the commencement date for all provisions of the Compensation to States Act, 2017.",
+  "path": "documents/official/gst/2017/gst-compensation-commencement-notification-1-2017-03b27e41be3b.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Ministry of Finance, Department of Revenue, Government of India",
+  "sha256": "03b27e41be3b0406ed0ac5fe15f452375327ff24112ec30088f57559aea453f7",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/compensation.html",
+  "title": "Notification No. 1/2017 — Goods and Services Tax Compensation",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/compensation/notfctn-1-compensation-english.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification No. 1/2017 — Goods and Services Tax Compensation. Issued by Ministry of Finance, Department of Revenue, Government of India. Published 2017-06-28, effective 2017-07-01. 1 of 1 page(s) carry searchable text (711 characters)."
+}

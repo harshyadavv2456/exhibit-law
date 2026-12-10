@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2216,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-2-faqs-5186ad6c-e401d8b9d0ba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 2 – Frequently Asked Questions (FAQs) Application for Notification of a Zero Coupon Bond under section 2(112) of the Act 1. What is Form No. 2? Ans. Form No. 2 is prescribed under rule 7 of the Income-tax Rules for making an application to the Central Government for notification of a Zero Coupon Bond (ZCB). Notification is mandatory for a bond to qualify as a zero coupon bond for tax purp",
+ "provenance": {
+  "bytes": 263905,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-2-faqs-5186ad6c",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-2-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-2-faqs-5186ad6c-e401d8b9d0ba.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e401d8b9d0ba88050b470802410a51a591319b3b49d6bd1d84ac20523569cfef",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "2 5B Application for notification of a zero coupon bond under section 2(112) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-2-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 2 5B Application for notification of a zero coupon bond under section 2(112) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,216 characters). Historical reference copy: not the law in force after its consolidation date."
+}

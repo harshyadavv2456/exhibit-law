@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1522,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-08-22",
+  "kind": "Notification",
+  "note": "issued 2017-08-22",
+  "number": "23/2017-Central Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notification23-cgst-1115b39d-79fc2fb7d31b.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 23/2017-Central Tax (Rate) New Delhi, the 22nd August, 2017 G.S.R......(E).- In exercise of the powers conferred by sub -section (5) of section 9 of the Central Good s and Services Tax Act, 2017 (12 of 2017), the Central Gove",
+ "provenance": {
+  "bytes": 138513,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification23-cgst-1115b39d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification23-CGST.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notification23-cgst-1115b39d-79fc2fb7d31b.pdf",
+  "publication_date": "2017-08-22",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "79fc2fb7d31b537adbf4e15601ef0f38408f80ede78104e9884c6fad279a9769",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
+  "title": "23/2017-Central Tax (Rate) ,dt. 22-08-2017 View (117 KB) देखें (161 KB) Seeks to amend notification No. 17/2017-CT(R) to make ECO responsible for payment of GST on services provided by way of house-keeping such as plumbing, carpentering etc.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification23-CGST.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 23/2017-Central Tax (Rate) ,dt. 22-08-2017 View (117 KB) देखें (161 KB) Seeks to amend notification No. 17/2017-CT(R) to make ECO responsible for payment of GST on services provided by way of house-keeping such as plumbing, carpentering etc.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-08-22. 1 of 1 page(s) carry searchable text (1,522 characters). Registered as Notification 23/2017-Central Tax (Rate) dated 2017-08-22; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

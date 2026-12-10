@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 16511,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/undated/incometax-faq-20itr-207-post-20processing-20queries-b1283cde-24bac6c5a6eb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 8 FAQs on ITR-7 POST PROCESSING QUERIES Query 1 The demand was raised for the AYs prior to 2020 -21 for not providing the correct registration/approval details in Part A General of ITR 7. What action assessee is require d to take for reduction of demand? Reply Rectification application to be filed giving the correct registration details in Part A General. Once the rectification request i",
+ "provenance": {
+  "bytes": 214885,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "incometax-faq-20itr-207-post-20processing-20queries-b1283cde",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-11/FAQ-%20ITR%207_Post%20processing%20queries.pdf",
+  "path": "documents/official/income-tax/undated/incometax-faq-20itr-207-post-20processing-20queries-b1283cde-24bac6c5a6eb.pdf",
+  "sha256": "24bac6c5a6eb8199ae0bb6373725ed8381a78522aaa8a8f83f8dcbb06c95bb1a",
+  "title": "FAQ- ITR 7_Post processing queries.pdf",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-11/FAQ-%20ITR%207_Post%20processing%20queries.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): FAQ- ITR 7_Post processing queries.pdf. 8 of 8 page(s) carry searchable text (16,511 characters)."
+}

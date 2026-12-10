@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3696,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-08-10",
+  "kind": "Circular",
+  "note": "issued 2018-08-10",
+  "number": "55/29/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-55-29-2018-2582ea6d99f5.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR No. 55/29/2018- GST F. No. 354/159/2018-TRU Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs New Delhi, the 10‘ August, 2018 To The Principal Chief Commissioners / Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All). Madam/Sir, Subject: Taxability",
+ "provenance": {
+  "bytes": 638824,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-55-29-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/signed_circular_on_taxability_of_services_provided_by_industrial_training_institutes.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-55-29-2018-2582ea6d99f5.pdf",
+  "publication_date": "2018-08-10",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "2582ea6d99f51aa5c2a46fdbfb076eca2c476cffdd012b24f81eca82a6666a41",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 55/29/2018-GST dated 2018-08-10 — Taxability of services provided by Industrial Training Institutes (ITI) .",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/signed_circular_on_taxability_of_services_provided_by_industrial_training_institutes.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 55/29/2018-GST dated 2018-08-10 — Taxability of services provided by Industrial Training Institutes (ITI) .. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-08-10. 2 of 2 page(s) carry searchable text (3,696 characters). Registered as Circular 55/29/2018-GST dated 2018-08-10; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1210,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 1 Corrigendum to Circular No. 23/23/2017-GST F.No. 349/58/2017-GST Government of India Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 4th September, 2018 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Directors General / Directors General (All)",
+ "provenance": {
+  "bytes": 187456,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-2f9efc05d5d26c20",
+  "document_type": "corrigendum",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_23-23_Corrigendum_Circular.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/9a7e5611d039/2f9efc05d5d26c20_Corrigendum_383_KB.pdf",
+  "sha256": "2f9efc05d5d26c206644505b22fda0b0a2215931bb9d629fbb3f1dd508fbc1b6",
+  "title": "Corrigendum (383 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_23-23_Corrigendum_Circular.pdf"
+ },
+ "schema": 1,
+ "summary": "Corrigendum: Corrigendum (383 KB). 1 of 1 page(s) carry searchable text (1,210 characters)."
+}

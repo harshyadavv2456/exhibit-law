@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-08T06:18:47Z",
+  "window_start_utc": "2026-11-08T05:16:34Z",
+  "purpose": "Hourly live-first official Indian tax-law publication check; observations only, no new legal candidate verified.",
+  "main_sha_at_audit_start": "84018142c0e428d06b99cd9aff1421e63f799cfa",
+  "root_tree_sha_at_audit_start": "9c6d00303cd7945e80e8a82dc4106af003435524",
+  "source_observations": [
+    {
+      "host": "www.incometax.gov.in",
+      "status": "accessible_via_web_reader",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/",
+      "observations": [
+        "Latest Updates displayed Notification 141/2026 dated 4-Nov-2026, published 6-Nov-2026, effective 1-Apr-2026; already represented.",
+        "Latest Updates displayed Notification 139/2026 dated 30-Oct-2026, published 3-Nov-2026; already represented.",
+        "The 27-Oct-2026 Seventh Amendment Rules item remains a proposal.",
+        "FADS 2026 guidance and integrated payment module announcement are service/guidance items; existing FADS candidates are already queued."
+      ],
+      "runner_probe": "not_run_no_runner_allocated"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "status": "search_surface_only_direct_fetch_timeout",
+      "source_url": "https://taxinformation.cbic.gov.in/",
+      "observations": [
+        "Search surface exposed Notification 10/2026-Central Tax (Rate), dated 28-Oct-2026.",
+        "Related 09/2026 and 10/2026 rate-series candidates are already represented.",
+        "No new 7-8 November CBIC instrument or binary was verified."
+      ],
+      "runner_probe": "not_run_no_runner_allocated"
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "status": "accessible_via_web_reader",
+      "source_url": "https://gstcouncil.gov.in/what-s-new",
+      "observations": [
+        "What's New lists the 57th GST Council recommendations press release and FAQs on the 57th meeting held 08-Oct-2026.",
+        "Both are already represented; recommendations are nonbinding until implemented by operative instruments."
+      ],
+      "runner_probe": "not_run_no_runner_allocated"
+    },
+    {
+      "host": "www.sci.gov.in",
+      "status": "accessible_via_web_reader",
+      "source_url": "https://www.sci.gov.in/latest-orders/",
+      "observations": [
+        "Three orders dated 06-Nov-2026 appeared as uploaded 08-Nov-2026 around 11:22 IST: Bar Council of the State of Telangana v Bar Council of India; Lt. Col. (Dr.) Deep Shikha v Union of India; Rishabh Duggal v Bar Council of India through its Chairman.",
+        "No apparent income-tax, customs or GST nexus; no queue entries added."
+      ],
+      "runner_probe": "not_run_no_runner_allocated"
+    },
+    {
+      "host": "www.naa.gov.in",
+      "status": "page14_not_retrievable_in_current_reader",
+      "source_url": "https://www.naa.gov.in/news.php?cat=2&page=14&pagesize=30",
+      "observations": [
+        "Direct page retrieval returned an access error; page-14 catalogue entries were not verified.",
+        "No historical candidates were added from an unverified index."
+      ],
+      "runner_probe": "not_run_no_runner_allocated"
+    },
+    {
+      "host": "egazette.gov.in",
+      "status": "known_runner_tls_failure_not_retested",
+      "observations": [
+        "Prior GitHub Actions observations record SSL: CERTIFICATE_VERIFY_FAILED.",
+        "This run had no runner allocation; no fresh host probe occurred. TLS verification was not disabled."
+      ],
+      "runner_probe": "not_run_no_runner_allocated"
+    },
+    {
+      "host": "itat.gov.in",
+      "status": "prior_direct_fetch_timeout_not_retested",
+      "observations": [
+        "Previous direct Notice Board and What's New fetches timed out; current check did not obtain individual judgment PDFs."
+      ],
+      "runner_probe": "not_run_no_runner_allocated"
+    }
+  ],
+  "archive_snapshot": {
+    "queue_records": 871,
+    "queue_unique_ids": 871,
+    "duplicate_ids": 0,
+    "direct_pdf_url_count": 324,
+    "candidate_pdf_url_count": 58,
+    "candidate_only_pdf_url_count": 53,
+    "no_pdf_url_count": 494,
+    "serialized_utf8_bytes": 3873941,
+    "unicode_code_points": 3870021,
+    "queue_blob_sha": "f430ac8cd7fe24439b3db3197c4e5f4b67589584",
+    "manifest_records": 2708,
+    "manifest_status_counts": {
+      "downloaded": 2707,
+      "pending_identity_verification": 1
+    },
+    "manifest_declared_bytes": 1816515074,
+    "manifest_blob_sha": "e238eb461c60365066294b7d55cb9f8f06e3770e",
+    "new_verified_pdfs": 0,
+    "actual_lfs_bytes_uploaded": 0,
+    "collector_download_attempts": 0,
+    "collector_download_failures": 0
+  },
+  "actions": {
+    "workflow_file": ".github/workflows/ingest-official-pdfs.yml",
+    "declared_cron_utc": "21 * * * *",
+    "latest_run_number": 867,
+    "latest_run_id": 42451365709,
+    "latest_attempt": 3,
+    "latest_job_id": 128647993153,
+    "conclusion": "failure_before_steps",
+    "runner_id": 0,
+    "steps": [],
+    "log_error": "404 BlobNotFound",
+    "last_observed_scheduled_run_number": 868,
+    "workflow_enabled_state": "scheduled event observed; repository workflow enabled-state flag not directly exposed",
+    "separate_hourly_automation_enabled": true,
+    "retry_started_at_utc": "2026-11-08T06:10:39Z",
+    "retry_completed_at_utc": "2026-11-08T06:10:42Z",
+    "retry_timezone_note": "11:40:39–11:40:42 IST; occurred after the 06:05:14Z source-discovery cutoff.",
+    "latest_scheduled_run": {
+      "run_number": 868,
+      "run_id": 42453820525,
+      "event": "schedule",
+      "head_sha": "84018142c0e428d06b99cd9aff1421e63f799cfa",
+      "created_at_utc": "2026-11-08T06:12:58Z",
+      "attempt": 2,
+      "job_id": 128649675267,
+      "conclusion": "failure_before_steps",
+      "runner_id": 0,
+      "steps": [],
+      "retry_completed_at_utc": "2026-11-08T06:18:47Z",
+      "log_error": "404 BlobNotFound"
+    },
+    "workflow_schedule_observed": true
+  },
+  "historical_backfill": {
+    "last_processed_catalogue": "NAA/GSTAT page 13",
+    "last_processed_range": "39/2019–10/2019",
+    "page14_url": "https://www.naa.gov.in/news.php?cat=2&page=14&pagesize=30",
+    "page14_status": "not_retrievable_in_current_reader",
+    "new_historical_candidates_this_check": 0
+  },
+  "source_discovery_completed_at_utc": "2026-11-08T06:05:14Z"
+}

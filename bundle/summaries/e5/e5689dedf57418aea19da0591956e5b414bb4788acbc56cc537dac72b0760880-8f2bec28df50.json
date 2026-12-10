@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2021/cbic-notfctn-32-central-tax-english-2021-00fe75d5-e2ae1bf8920e.pdf",
+   "target_date": "2021-07-30",
+   "target_number": "30/2021 - Central Tax",
+   "target_path": "documents/official/gst/2021/cbic-notfctn-30-central-tax-hindi-2021-77d06d8e-e5689dedf574.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8639,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-07-30",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "30/2021-Central Tax",
+  "path": "documents/official/gst/2021/cbic-notfctn-30-central-tax-hindi-2021-77d06d8e-e5689dedf574.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (i) भें प्रकाशनाथथ] बायत सयकाय वित् त भंत्रारम (याजस् ि विबाग) केन्‍द रीम अप्रत् मऺ कय रय समभा शल्‍ क फरडथ अधधसूचना सं. 30/2021 - केन्‍द रीम कय नई दद्‍ री, तायीख 30 जलराई, 2021 सा.का.नन. .....(अ). – सयकाय, केन्‍द रीम भार रय सेिा कय अधधननमभ, 2017 (2017 का 12) की धाया 164 द्िाया प्रदत् त श्‍त तमक का प्रमरग कयते हल , ऩरयषद् की ससपारयशक ऩय, केन्‍द रीम भार",
+ "provenance": {
+  "bytes": 322860,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-30-central-tax-hindi-2021-77d06d8e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-30-central-tax-hindi-2021.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-notfctn-30-central-tax-hindi-2021-77d06d8e-e5689dedf574.pdf",
+  "publication_date": "2021-07-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e5689dedf57418aea19da0591956e5b414bb4788acbc56cc537dac72b0760880",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "30/2021-Central Tax dated 30.07.2021 View (235 KB) View (316 KB) Seeks to amend Rule 80 of the CGST Rules, 2017 and notify Form GSTR 9 and 9C for FY 2020-21. Rule 80 provides for exemption from GSTR-9C to taxpayers having AATO upto Rs. 5 crores.",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-30-central-tax-hindi-2021.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 30/2021-Central Tax dated 30.07.2021 View (235 KB) View (316 KB) Seeks to amend Rule 80 of the CGST Rules, 2017 and notify Form GSTR 9 and 9C for FY 2020-21. Rule 80 provides for exemption from GSTR-9C to taxpayers having AATO upto Rs. 5 crores.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-07-30. 7 of 7 page(s) carry searchable text (8,639 characters). Registered as Notification 30/2021-Central Tax dated 2021-07-30; status: amended_by_later_instrument. Later instruments: cbic-notfctn-32-central-tax-english-2021-00fe75d5-e2ae1bf8920e.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

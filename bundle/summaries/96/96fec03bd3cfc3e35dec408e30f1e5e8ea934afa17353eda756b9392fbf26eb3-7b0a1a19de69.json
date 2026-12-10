@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 49599,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 27,
+  "pages_with_text": 27,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-28",
+  "kind": "Notification",
+  "note": "issued 2017-06-28",
+  "number": "12/2017-Union Territory Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-mega-utgst-60ac8335-96fec03bd3cf.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 12/2017- Union Territory Tax (Rate) New Delhi, the 28th June, 2017 G.S.R......(E).- In exercise of the powers conferred by sub -section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017), ",
+ "provenance": {
+  "bytes": 452854,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-mega-utgst-60ac8335",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/Mega%20UTGST.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-mega-utgst-60ac8335-96fec03bd3cf.pdf",
+  "publication_date": "2017-06-28",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "96fec03bd3cfc3e35dec408e30f1e5e8ea934afa17353eda756b9392fbf26eb3",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax-rate.html",
+  "title": "12/2017-Union Territory Tax (Rate),dt. 28-06-2017 View (443 KB) देखें (1161 KB) To notify the exemptions on supply of services under UTGST Act",
+  "url": "https://cbic-gst.gov.in/pdf/ut-tax/Mega UTGST.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 12/2017-Union Territory Tax (Rate),dt. 28-06-2017 View (443 KB) देखें (1161 KB) To notify the exemptions on supply of services under UTGST Act. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-28. 27 of 27 page(s) carry searchable text (49,599 characters). Registered as Notification 12/2017-Union Territory Tax (Rate) dated 2017-06-28; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

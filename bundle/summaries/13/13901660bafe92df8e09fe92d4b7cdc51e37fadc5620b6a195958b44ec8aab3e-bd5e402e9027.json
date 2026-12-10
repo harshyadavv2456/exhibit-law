@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2020/cbic-notfctn-56-central-tax-english-2020-7af204f1-13901660bafe.pdf",
+   "target_date": "2020-06-09",
+   "target_number": "46/2020-Central Tax",
+   "target_path": "documents/official/gst/2020/cbic-notfctn-46-central-tax-english-2020-4b74ebba-5c3fa5be8862.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1652,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-06-27",
+  "kind": "Notification",
+  "note": "issued 2020-06-27",
+  "number": "56/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-56-central-tax-english-2020-7af204f1-13901660bafe.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 56/2020 – Central Tax New Delhi, the 27th June, 2020 G.S.R.....(E).– In exercise of the powers conferred by section 168A of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 209990,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-56-central-tax-english-2020-7af204f1",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-56-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-56-central-tax-english-2020-7af204f1-13901660bafe.pdf",
+  "publication_date": "2020-06-27",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "13901660bafe92df8e09fe92d4b7cdc51e37fadc5620b6a195958b44ec8aab3e",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "56/2020-Central Tax, dt. 27.06.2020 View (206 KB) View (171 KB) Seeks to amend notification no. 46/2020-Central Tax in order to further extend period to pass order under Section 54(7) of CGST Act till 31.08.2020 or in some cases upto fifteen days thereafter.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-56-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 56/2020-Central Tax, dt. 27.06.2020 View (206 KB) View (171 KB) Seeks to amend notification no. 46/2020-Central Tax in order to further extend period to pass order under Section 54(7) of CGST Act till 31.08.2020 or in some cases upto fifteen days thereafter.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-06-27. 1 of 1 page(s) carry searchable text (1,652 characters). Registered as Notification 56/2020-Central Tax dated 2020-06-27; status: issued_instrument. It supersedes 46/2020-Central Tax of 2020-06-09. Historical reference copy: not the law in force after its consolidation date."
+}

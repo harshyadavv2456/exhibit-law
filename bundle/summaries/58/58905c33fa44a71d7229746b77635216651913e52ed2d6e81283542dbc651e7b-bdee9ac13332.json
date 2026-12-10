@@ -1,0 +1,45 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7287,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-rules-notification-2026-rule-281a-form-173a-gazette-277288-58905c33fa44.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GI/202 रजिस्ट्री सं. डी.एल.- REGD. No. D. L.- xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क े न्द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, अक् तूबर, आय-कर सा.का.जन. (अ).— क े न्द्रीय प्रत्यक्ष कर बोडड, आय-कर अजधजनयम का की धारा तथा अनुसूची 4 के साथ पठित धारा ",
+ "provenance": {
+  "bytes": 2070763,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-rules-notification-2026-rule-281a-form-173a-gazette-277288",
+  "document_type": "CBDT notification / Income-tax Rules amendment",
+  "effective_date": "2026-10-19",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277288.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Actual LFS PDF binary verified by the scheduled workflow at 2026-10-23T10:10:30Z: %PDF- signature, parsed first-page identity, official source/final URL https://egazette.gov.in/WriteReadData/2026/277288.pdf, 2070763 bytes, SHA-256 58905c33fa44a71d7229746b77635216651913e52ed2d6e81283542dbc651e7b, and committed LFS pointer oid/size all match.",
+  "path": "documents/official/income-tax/2026/income-tax-rules-notification-2026-rule-281a-form-173a-gazette-277288-58905c33fa44.pdf",
+  "publication_date": "2026-10-19",
+  "publisher": "Ministry of Finance, Department of Revenue, Central Board of Direct Taxes, Government of India",
+  "sha256": "58905c33fa44a71d7229746b77635216651913e52ed2d6e81283542dbc651e7b",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "CBDT Notification No. 137/2026, G.S.R. 901(E) — Income-tax (Seventh Amendment) Rules, 2026 (Rule 281A and Form No. 173A)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277288.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT notification / Income-tax Rules amendment: CBDT Notification No. 137/2026, G.S.R. 901(E) — Income-tax (Seventh Amendment) Rules, 2026 (Rule 281A and Form No. 173A). Issued by Ministry of Finance, Department of Revenue, Central Board of Direct Taxes, Government of India. Published 2026-10-19, effective 2026-10-19. 5 of 5 page(s) carry searchable text (7,287 characters)."
+}

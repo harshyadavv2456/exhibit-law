@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4140,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-22102024-258139-970d6b477a5e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6882 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) िुजि-पत्र नई दिल्ली, 22 अक् तूबर, 2024 सा.का.जन. 652(अ).—भारत सरकार, जित्त मंत्रालय (रािस्ट्ि जिभाग) की अजधसूचना संख्या 09/2024- क ें द्रीय कर (",
+ "provenance": {
+  "bytes": 1758736,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-22102024-258139",
+  "document_type": "GST-related Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/258139.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/gst/2024/egazette-cg-dl-e-22102024-258139-970d6b477a5e.pdf",
+  "publication_date": "22-Oct-2024",
+  "publisher": "Ministry of Finance / GST authorities, Government of India",
+  "sha256": "970d6b477a5ed174b024230c060ef32a82a17ac2055bf744e67bb28c7f6c3781",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Corrigendum to Notification No 09/2024 Central Tax(Rate) and corresponding UT(Rate) and IT(Rate) Notifications",
+  "url": "https://egazette.gov.in/WriteReadData/2024/258139.pdf"
+ },
+ "schema": 1,
+ "summary": "GST-related Gazette notification: Corrigendum to Notification No 09/2024 Central Tax(Rate) and corresponding UT(Rate) and IT(Rate) Notifications. Issued by Ministry of Finance / GST authorities, Government of India. Published 22-Oct-2024. 2 of 2 page(s) carry searchable text (4,140 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 21356,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-initiation-notification-persulphate-english-6544dc52-0cd20d9f05d9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 To be published in Part-I Section I of the Gazette of India Extraordinary F. No. 6/47/2026-DGTR Government of India Ministry of Commerce & Industry Directorate General of Trade Remedies (DGTR) 4th Floor, Jeevan Tara Building, [ADDRESS-1] Dated: 30 September, 2026 INITIATION NOTIFICATION SETU Case ID- AD/OI/050/2026 Subject: Initiation of an anti-dumping investigation concerning imports of “Persu",
+ "provenance": {
+  "bytes": 323388,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-initiation-notification-persulphate-english-6544dc52",
+  "document_type": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-09/Initiation%20Notification%20Persulphate%20English.pdf",
+  "path": "documents/official/official-law/2026/dgtr-initiation-notification-persulphate-english-6544dc52-0cd20d9f05d9.pdf",
+  "publication_date": "2026",
+  "sha256": "0cd20d9f05d907e53f57337e5a4a27712ae251118c12b4e5c6197ddd292f8514",
+  "title": "30 Sep 2026 Initiation Notification of anti-dumping investigation concerning imports of “Persulphates” originating in or exported from China. Initiation Notification Download Initiation Notification Persulphate English.pdf",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-09/Initiation Notification Persulphate English.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR investigation notification; verify legal effect from the PDF and any separate Gazette instrument: 30 Sep 2026 Initiation Notification of anti-dumping investigation concerning imports of “Persulphates” originating in or exported from China. Initiation Notification Download Initiation Notification Persulphate English.pdf. Published 2026. 8 of 8 page(s) carry searchable text (21,356 characters)."
+}

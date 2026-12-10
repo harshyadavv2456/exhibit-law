@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 23053,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 9,
+  "pages_with_text": 9,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-initiation-pentaerythritol-russian-federation-2026-09-25-765ab23a0332.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 9 To be published in Part-I Section 1 of the Gazette of India, Extraordinary F. No. 6/61//2026-DGTR Government of India Ministry of Commerce & Industry Department of Commerce Directorate General of Trade Remedies 4th Floor, Jeevan Tara Building, [ADDRESS-1] Dated: September 2026 INITIATION NOTIFICATION SETU Case ID: AD/OI/062/2026 Subject: Initiation of anti -dumping investigation concer",
+ "provenance": {
+  "bytes": 283986,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-initiation-pentaerythritol-russian-federation-2026-09-25",
+  "document_type": "DGTR initiation notification — anti-dumping investigation",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-09/English%20Initiation%20Penta.pdf",
+  "path": "documents/official/official-law/2026/dgtr-initiation-pentaerythritol-russian-federation-2026-09-25-765ab23a0332.pdf",
+  "publication_date": "2026-09-25",
+  "sha256": "765ab23a0332df77c359b88777065e495f8f9e8e017c3eed8e9e233f99087563",
+  "title": "Initiation Notification — anti-dumping investigation on Pentaerythritol from Russian Federation",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-09/English%20Initiation%20Penta.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR initiation notification — anti-dumping investigation: Initiation Notification — anti-dumping investigation on Pentaerythritol from Russian Federation. Published 2026-09-25. 9 of 9 page(s) carry searchable text (23,053 characters)."
+}

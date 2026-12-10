@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/gst/2019/cbic-notfctn-06-central-tax-english-2019-fbe4f28d-dbd9ae9948ed.pdf",
+   "target_date": "2017-11-15",
+   "target_number": "65/2017-Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-65-central-tax-english-84d23065-4bc241fed92a.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1598,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-01-29",
+  "kind": "Notification",
+  "note": "issued 2019-01-29",
+  "number": "06/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-06-central-tax-english-2019-fbe4f28d-dbd9ae9948ed.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) [Central Board of Indirect Taxes and Customs] Notification No. 06/2019 – Central Tax New Delhi, the 29th January, 2019 G.S.R. (E).— In exercise of the powers conferred by sub-section (2) of section 23 of the Central Goods and Services Tax Act",
+ "provenance": {
+  "bytes": 72569,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-06-central-tax-english-2019-fbe4f28d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-06-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-06-central-tax-english-2019-fbe4f28d-dbd9ae9948ed.pdf",
+  "publication_date": "2019-01-29",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "dbd9ae9948ede7283c4e2cf1cdbdd0f49aac7e82604ba54d85bec101792f8f3c",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "06/2019-Central Tax ,dt. 29-01-2019 View (253 KB) View (354 KB) Seeks to amend notification No. 65/2017-Central Tax dated 15.11.2017 in view of bringing into effect the amendments (to align Special Category States with the explanation in section 22 of CGST Act, 2017) in the GST Acts",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-06-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 06/2019-Central Tax ,dt. 29-01-2019 View (253 KB) View (354 KB) Seeks to amend notification No. 65/2017-Central Tax dated 15.11.2017 in view of bringing into effect the amendments (to align Special Category States with the explanation in section 22 of CGST Act, 2017) in the GST Acts. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-01-29. 1 of 1 page(s) carry searchable text (1,598 characters). Registered as Notification 06/2019-Central Tax dated 2019-01-29; status: issued_instrument. It supersedes 65/2017-Central Tax of 2017-11-15. Historical reference copy: not the law in force after its consolidation date."
+}

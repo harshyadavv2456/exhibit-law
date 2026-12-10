@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "addendum_id": "2026-11-25-1338Z-live-first-source-check",
+  "created_at_utc": "2026-11-25T13:38:58Z",
+  "created_by": "NeuroTrom live-first research",
+  "purpose": "Record official source observations and candidate-source status without asserting binary ingestion.",
+  "main_sha_at_start": "c9a5ac013ce85f1f07d7ef158ab85eb73cf29e30",
+  "sources": [
+    {
+      "source_name": "eGazette of India — Recent Extraordinary Gazettes",
+      "host": "egazette.gov.in",
+      "source_url": "https://egazette.gov.in/",
+      "observed": "Official listing showed Ministry of Finance Gazette 278152 (tariff value notification), 278150 (section 536 notification), and 278149 (alkaloid-import notification), publication date 24-Nov-2026. Also confirms official government source attribution.",
+      "status": "official_listing_readable_via_web_research",
+      "runner_status": "not_probed",
+      "direct_pdf_status": "direct PDF reader returned internal error",
+      "tls_verification": "not tested in runner; do not disable TLS"
+    },
+    {
+      "source_name": "Income Tax Department notifications",
+      "host": "incometaxindia.gov.in",
+      "source_url": "https://www.incometaxindia.gov.in/notifications",
+      "observed": "Notification 151/2026 official PDF URL and notification 152/2026 official PDF URL surfaced in secondary pages; Notification 150 official PDF page text was accessible through search index. 151/152 direct PDF opens returned internal errors in browser reader.",
+      "status": "official_listing_or_urls_partially_confirmed; primary binaries pending",
+      "runner_status": "not_probed",
+      "tls_verification": "not tested in runner"
+    },
+    {
+      "source_name": "CBIC Tax Information Portal",
+      "host": "taxinformation.cbic.gov.in",
+      "source_url": "https://taxinformation.cbic.gov.in/",
+      "observed": "Portal homepage/official catalogue readable; direct Circular 48/2026 Customs endpoint https://taxinformation.cbic.gov.in/view-pdf/1003360/ENG/Circulars timed out in this run.",
+      "status": "official_home_readable; exact circular endpoint timed out",
+      "runner_status": "not_probed",
+      "tls_verification": "not tested in runner"
+    },
+    {
+      "source_name": "Delhi High Court — judgment pronouncement notice",
+      "host": "delhihighcourt.nic.in",
+      "source_url": "https://www.delhihighcourt.nic.in/files/2026-11/announcements/jud_17112026.pdf",
+      "observed": "Official pronouncement list confirms Sterlite Power W.P.(C) 2966/2024 and connected matters listed for 17-Nov-2026 before Division Bench. Full judgment PDF not located on the official host in this pass.",
+      "status": "official_listing_verified; judgment binary pending",
+      "runner_status": "not_probed",
+      "rights": "court document reproduction/terms review pending"
+    }
+  ],
+  "metadata_enrichments": [
+    {
+      "document_id": "egazette-cg-dl-e-20112026-278085-customs-bridge-section-7-candidate",
+      "document_number": "95/2026-Customs (N.T.)",
+      "so_number": "6328(E)",
+      "issue_date": "2026-11-20",
+      "publication_date": "2026-11-20",
+      "subject": "Chharchhum motorable bridge added to Dharchula land customs route under section 7(1)(b),(c) Customs Act, 1962",
+      "source_resolution_status": "number_and_subject_crosschecked; official PDF identity still pending",
+      "source_urls": [
+        "https://egazette.gov.in/",
+        "https://www.corplawupdates.in/updates/cbic-notification-95-2026-chharchhum-bridge-land-customs-route"
+      ]
+    },
+    {
+      "document_id": "cbic-circular-48-2026-customs-dia-scheme",
+      "document_number": "48/2026-Customs",
+      "issue_date": "2026-11-20",
+      "subject": "Implementation of Diamond Imprest Authorisation scheme; references Notification 37/2026-Customs",
+      "official_candidate_url": "https://taxinformation.cbic.gov.in/view-pdf/1003360/ENG/Circulars",
+      "source_resolution_status": "official endpoint timed out; pending primary PDF"
+    }
+  ],
+  "candidates_staged_in_queue_addendum": [
+    "income-tax-notification-151-2026-regional-air-connectivity-fund-trust-so-6350e",
+    "income-tax-notification-152-2026-regional-air-connectivity-fund-trust-so-6349e",
+    "cbic-notification-96-2026-customs-nt-so-6366e-tariff-value-2026-11-23",
+    "egazette-cg-dl-e-24112026-278149-ministry-finance-alkaloid-import-notification-scope-review",
+    "delhi-hc-sterlite-power-transmission-ltd-v-union-of-india-wpc-2966-2024-connected-gst-corporate-guarantee-2026-11-17"
+  ],
+  "limits": "This addendum records source research only. It does not prove runner reachability, raw PDF signature, first-page identity, final redirect, byte count, SHA-256, LFS payload or reproduction permission. Queue shard is staged and must be idempotently merged after a full live queue reconciliation."
+}

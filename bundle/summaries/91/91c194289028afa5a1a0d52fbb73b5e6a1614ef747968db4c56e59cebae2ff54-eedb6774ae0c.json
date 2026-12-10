@@ -1,0 +1,41 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 82546,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 27,
+  "pages_with_text": 27,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/company-law/undated/companies-amendment-act-2017-no-1-of-2018-ibbi-91c194289028.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Short title and commencement. Amendment of section 2. THE COMPANIES (AMENDMENT) ACT, 2017 NO. 1 OF 2018 [3rd January, 2018.] An Act further to amend the Companies Act, 2013. BE it enacted by Parliament in the Sixty-eighth Year of the Republic of India as follows:— 1. (1) This Act may be called the Companies (Amendment) Act, 2017. (2) It shall come into force on such date as the Central Government ",
+ "provenance": {
+  "bytes": 1559377,
+  "category": "company-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host ibbi.gov.in (reviewed 2026-12-10)",
+  "document_id": "companies-amendment-act-2017-no-1-of-2018-ibbi",
+  "document_type": "Act",
+  "final_url": "https://ibbi.gov.in/webadmin/pdf/legalframwork/2018/Jan/181439_2018-01-04%2021:34:07.pdf",
+  "path": "documents/official/company-law/undated/companies-amendment-act-2017-no-1-of-2018-ibbi-91c194289028.pdf",
+  "sha256": "91c194289028afa5a1a0d52fbb73b5e6a1614ef747968db4c56e59cebae2ff54",
+  "title": "The Companies (Amendment) Act, 2017 (No. 1 of 2018)",
+  "url": "https://ibbi.gov.in/webadmin/pdf/legalframwork/2018/Jan/181439_2018-01-04%2021:34:07.pdf"
+ },
+ "schema": 1,
+ "summary": "Act: The Companies (Amendment) Act, 2017 (No. 1 of 2018). 27 of 27 page(s) carry searchable text (82,546 characters)."
+}

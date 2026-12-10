@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11280,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 8,
+  "pages_with_text": 8,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-104-faqs-3e661541-bc1c31e88ff8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 104 – Frequently Asked Questions Form of application under section 332(3) or section 354(2) of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 Form 10A Name of form as per I.T. Rules, 2026 Form No. 104 Corresponding section of I.T. Act, 1961 fifth proviso to section (1) of section 35(1), section 12A(1)(ac), section 80G(5)(vi) Corresponding section of I.T. Act, 2025 332(3) (T",
+ "provenance": {
+  "bytes": 336259,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-104-faqs-3e661541",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-104-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-104-faqs-3e661541-bc1c31e88ff8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "bc1c31e88ff84d856ce7c5c1a53ec87ff19dca288c0b4500f61065c6fe55d9b9",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "104 10A Application for provisional registration or provisional approval click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-104-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 104 10A Application for provisional registration or provisional approval click here click here. Issued by Income Tax Department / CBDT, Government of India. 8 of 8 page(s) carry searchable text (11,280 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2018/cgst-circular-70-44-2018-f994ece04ac3.pdf",
+   "target_date": "2018-10-09",
+   "target_number": "53/2018 – Central Tax",
+   "target_path": "documents/official/gst/2018/cbic-notfctn-53-central-tax-english-2018-dcbc5c8c-e78abba45669.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6151,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-10-26",
+  "kind": "Circular",
+  "note": "issued 2018-10-26",
+  "number": "70/44/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-70-44-2018-f994ece04ac3.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 70/44/2018 -GST F. No. CBEC/20/16/04/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 26th October, 2018 To, The Principal Chief Commissioners/ Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All)/ The Principal Directors General / Directors General (All",
+ "provenance": {
+  "bytes": 358870,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-70-44-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-70_new.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-70-44-2018-f994ece04ac3.pdf",
+  "publication_date": "2018-10-26",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "f994ece04ac3914c335f6441d7d08c84d576e63e7f9ea9a6758bd6b9ade0817f",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 70/44/2018-GST dated 2018-10-26 — Clarification on certain issues related to refund. Rescinded vide Circular No. 125/44/2019 - GST dated 18.11.2019.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-no-70_new.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 70/44/2018-GST dated 2018-10-26 — Clarification on certain issues related to refund. Rescinded vide Circular No. 125/44/2019 - GST dated 18.11.2019.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-10-26. 3 of 3 page(s) carry searchable text (6,151 characters). Registered as Circular 70/44/2018-GST dated 2018-10-26; status: issued_instrument. It amends 53/2018 – Central Tax of 2018-10-09. Historical reference copy: not the law in force after its consolidation date."
+}

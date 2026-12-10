@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 134831,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 49,
+  "pages_with_text": 49,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/labour/2026/epf-mp-act-1952-epfo-page-50cab253e43e.html",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India",
+ "opening_text": "Employees' Provident Fund Organisation --> EPF & MP Act 1952 – EPFO भारत सरकार | Government of India New Version Old Version --!> Skip to content --> Skip to content A + A A - EPF & MP Act 1952 --> EPF & MP Act 1952 PRELIMINARY SECTIONS THE EMPLOYEES PROVIDENT FUNDS AND MISCELLANEOUS PROVISIONS ACT, 1952 ACT NO. 19 OF 1952 1 [4 th March , 1952.] An Act to provide for the institution of provident f",
+ "provenance": {
+  "bytes": 433250,
+  "collection_permission": "public_official_document",
+  "document_id": "epf-mp-act-1952-epfo-page",
+  "document_type": "act (web page)",
+  "final_url": "https://www.epfo.gov.in/epf-mp-act-1952/",
+  "legal_status_note": "Official web page as published by the government host named in url (verified TLS), captured on the date shown. Pages change: re-check the live page and later notifications before relying on it.",
+  "path": "documents/official/labour/2026/epf-mp-act-1952-epfo-page-50cab253e43e.html",
+  "publication_date": "2026",
+  "publisher": "Employees' Provident Fund Organisation",
+  "sha256": "50cab253e43efc7f915977d53d2e31fbca54f703c6a8afa4d52d7241cf6bce71",
+  "source_page_url": "https://www.epfo.gov.in/",
+  "title": "The Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (as published by EPFO)",
+  "url": "https://www.epfo.gov.in/epf-mp-act-1952/"
+ },
+ "schema": 1,
+ "summary": "Act (web page): The Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (as published by EPFO). Issued by Employees' Provident Fund Organisation. Published 2026. 49 of 49 page(s) carry searchable text (134,831 characters)."
+}

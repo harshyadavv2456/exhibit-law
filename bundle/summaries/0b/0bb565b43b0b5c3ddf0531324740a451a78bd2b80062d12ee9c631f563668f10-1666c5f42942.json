@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7481,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-145-faqs-3586c208-0bb565b43b0b.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 Form No. 145 (Earlier Form No. 15CA) – Frequently Asked Questions Name of form as per I.T. Rules, 1962 Form No. 15CA Name of form as per I.T. Rules, 2026 F.N. 145 Corresponding section of I.T. Act, 1961 195, 271-I Corresponding section of I.T. Act, 2025 393, 395, 397, 462 Corresponding Rule of I.T. Rules, 1962 37BB Corresponding Rule of I.T. Rules, 2026 220 1. What is Form No. 145? Ans: Form No.",
+ "provenance": {
+  "bytes": 258810,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-145-faqs-3586c208",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-145-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-145-faqs-3586c208-0bb565b43b0b.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "0bb565b43b0b5c3ddf0531324740a451a78bd2b80062d12ee9c631f563668f10",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "145 15CA. Information to be furnished for payments to a non-resident not being a company, or to a foreign company click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-145-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 145 15CA. Information to be furnished for payments to a non-resident not being a company, or to a foreign company click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,481 characters). Historical reference copy: not the law in force after its consolidation date."
+}

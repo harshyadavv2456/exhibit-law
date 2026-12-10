@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 628300,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 284,
+  "pages_with_text": 280,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2022/finance-bill-2022-as-introduced-indiabudget-2022-23-9a17c7fec621.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "BILL No. 18 OF 2022 THE FINANCE BILL, 2022 (AS INTRODUCED IN LOK SABHA)",
+ "provenance": {
+  "bytes": 3081679,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-bill-2022-as-introduced-indiabudget-2022-23",
+  "document_type": "Bill",
+  "final_url": "https://www.indiabudget.gov.in/budget2022-23/doc/Finance_Bill.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "BILL as introduced. Not enacted law; see the corresponding enacted Finance Act.",
+  "path": "documents/official/income-tax/2022/finance-bill-2022-as-introduced-indiabudget-2022-23-9a17c7fec621.pdf",
+  "publication_date": "2022",
+  "publisher": "Ministry of Finance, Government of India (indiabudget.gov.in)",
+  "sha256": "9a17c7fec6211b008c5f0df5cc5d1de075b4d7c09015167486fd00bd524f6293",
+  "title": "Finance Bill, 2022 (Bill No. 18 of 2022) as introduced in Lok Sabha",
+  "url": "https://www.indiabudget.gov.in/budget2022-23/doc/Finance_Bill.pdf"
+ },
+ "schema": 1,
+ "summary": "Bill: Finance Bill, 2022 (Bill No. 18 of 2022) as introduced in Lok Sabha. Issued by Ministry of Finance, Government of India (indiabudget.gov.in). Published 2022. 280 of 284 page(s) carry searchable text (628,300 characters)."
+}

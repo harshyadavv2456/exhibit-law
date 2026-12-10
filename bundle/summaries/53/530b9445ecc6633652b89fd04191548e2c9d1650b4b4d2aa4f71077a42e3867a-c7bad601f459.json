@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4338,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-22042025-262609-530b9445ecc6.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "2685 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित् त मंत्रालय (रािस्ट् ि जिभाग) (क े न्‍द रीय प्रत् यक्ष कर बोडड) अजधसूचना नई दिल् ली, 22 अप्रैल, 2025 सा .का.जन. 252(अ).—क ेन्‍द रीय प्रत् यक्ष कर बोडड, आय-कर अजधजनयम, 1961 ",
+ "provenance": {
+  "bytes": 816605,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-22042025-262609",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/262609.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2025/egazette-cg-dl-e-22042025-262609-530b9445ecc6.pdf",
+  "publication_date": "22-Apr-2025",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "530b9445ecc6633652b89fd04191548e2c9d1650b4b4d2aa4f71077a42e3867a",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 295 read with section 206C of the Income Tax Act, 1961",
+  "url": "https://egazette.gov.in/WriteReadData/2025/262609.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 295 read with section 206C of the Income Tax Act, 1961. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 22-Apr-2025. 2 of 2 page(s) carry searchable text (4,338 characters). Historical reference copy: not the law in force after its consolidation date."
+}

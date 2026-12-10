@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 297558,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 121,
+  "pages_with_text": 121,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/acts/income-tax/2026/finance-act-2026-enacted-gazette-f01136356e61.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MINISTRY OF LA W AND JUSTICE (Legislative Department) New Delhi, the 30th March, 2026/Chaitra 9, 1948 (Saka) The following Act of Parliament received the assent of the President on the 30th March, 2026 and is hereby published for general information:— THE FINANCE ACT, 2026 (NO. 4 OF 2026) [30th March, 2026] An Act to give effect to the financial proposals of the Central Government for the financia",
+ "provenance": {
+  "bytes": 1600615,
+  "collection_permission": "public_official_document",
+  "document_id": "finance-act-2026-enacted-gazette",
+  "document_type": "enacted-act",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Enacted primary legislation; Gazette issue dated 30.03.2026 (published 31.03.2026). Distinct from Finance Bill 2026 (as introduced) and from departmental consolidations. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1600615 bytes, SHA-256 f01136356e61b2534328153941a68f13afd06fe8587d347757c89101d9cc564f; committed via Git LFS.",
+  "path": "documents/official/acts/income-tax/2026/finance-act-2026-enacted-gazette-f01136356e61.pdf",
+  "publication_date": "2026-03-30",
+  "publisher": "Gazette of India / Ministry of Law and Justice (Legislative Department)",
+  "sha256": "f01136356e61b2534328153941a68f13afd06fe8587d347757c89101d9cc564f",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "The Finance Act, 2026 — as enacted, Gazette of India Extraordinary Part II Sec 1, CG-DL-E-31032026-271439",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted-act: The Finance Act, 2026 — as enacted, Gazette of India Extraordinary Part II Sec 1, CG-DL-E-31032026-271439. Issued by Gazette of India / Ministry of Law and Justice (Legislative Department). Published 2026-03-30. 121 of 121 page(s) carry searchable text (297,558 characters)."
+}

@@ -1,0 +1,296 @@
+name: Hourly ingest of official law documents
+
+# The only writer of documents/ and research/ (one writer: the private code repo and the firms' machines only read).
+# Shares the concurrency group with the daily refresh (daily-refresh.yml), so the two can never write at the same time.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '21 * * * *'  # hourly at minute 21 UTC; preserve schedule independently of pipeline changes
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/ingest-official-pdfs.yml'
+      - 'scripts/verify_priority_lfs.py'
+      - 'scripts/ingest_official_pdfs.py'
+      - 'scripts/queue_official_portal_backfill.py'
+      - 'scripts/queue_gazette_backfill.py'
+      - 'scripts/queue_financial_regulator_pdfs.py'
+      - 'scripts/queue_supreme_court_tax_orders.py'
+      - 'scripts/refresh_egazette_live_discovery.py'
+      - 'scripts/reconcile_archive_metadata.py'
+      - 'scripts/queue_io.py'
+      - 'tests/test_queue_io.py'
+      - 'tests/test_collector_integrity_repairs.py'
+      - 'tests/test_queue_supreme_court_tax_orders.py'
+      - 'tests/test_queue_official_portal_backfill.py'
+      - 'tests/test_priority_lfs_rechecks.py'
+      - 'tests/test_official_collector_identity.py'
+      - 'tests/test_collection_permission_guard.py'
+      - 'tests/test_egazette_discovery.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: exhibit-law-writer
+  cancel-in-progress: false
+
+jobs:
+  download-and-commit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out repository without downloading old LFS archives
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+          persist-credentials: true
+
+      - name: Record run start time
+        run: echo "NEUROTROM_RUN_STARTED_AT_UTC=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install PDF validation dependency
+        run: python -m pip install --disable-pip-version-check pypdf certifi cryptography
+
+      - name: Compile collector scripts and test official URL canonicalization
+        run: |
+          python -m py_compile scripts/queue_official_portal_backfill.py scripts/queue_supreme_court_tax_orders.py scripts/queue_gazette_backfill.py scripts/queue_financial_regulator_pdfs.py scripts/ingest_official_pdfs.py scripts/verify_priority_lfs.py scripts/refresh_egazette_live_discovery.py scripts/reconcile_archive_metadata.py scripts/queue_io.py
+          python -m unittest discover -s tests -p 'test_queue_io.py'
+          python -m unittest discover -s tests -p 'test_collector_integrity_repairs.py'
+          python -m unittest discover -s tests -p 'test_queue_official_portal_backfill.py'
+          python -m unittest discover -s tests -p 'test_official_collector_identity.py'
+          python -m unittest discover -s tests -p 'test_collection_permission_guard.py'
+          python -m unittest discover -s tests -p 'test_egazette_discovery.py'
+
+      - name: Install OCR tools for first-page identity checks
+        run: |
+          if ! command -v pdftoppm >/dev/null 2>&1 || ! command -v tesseract >/dev/null 2>&1 || ! tesseract --list-langs 2>/dev/null | grep -qx hin; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-hin
+          fi
+
+      - name: Set up Git LFS
+        run: |
+          git lfs version
+          git lfs install --local
+
+      # The priority audit re-reads 35 PDFs (~38 MB) every hour; from the cache they cost no LFS bandwidth (free quota: 10 GB/month).
+      - name: Restore cached priority LFS objects
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs/objects
+          key: priority-lfs-v1-${{ hashFiles('.github/workflows/ingest-official-pdfs.yml') }}
+          restore-keys: priority-lfs-v1-
+
+      - name: Synchronize with the latest main before downloading
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Discover current official eGazette tax-law listings with strict TLS
+        id: live_egazette
+        continue-on-error: true
+        run: python scripts/refresh_egazette_live_discovery.py
+
+      - name: Discover new official tax-law releases (Income Tax, CBIC, GST Council, DGTR)
+        run: python scripts/queue_official_portal_backfill.py
+
+      - name: Test Supreme Court tax-order discovery
+        run: python -m unittest discover -s tests -p 'test_queue_supreme_court_tax_orders.py'
+
+      - name: Discover tax-relevant Supreme Court orders
+        run: python scripts/queue_supreme_court_tax_orders.py
+
+      - name: Expand the official eGazette historical backfill queue
+        run: python scripts/queue_gazette_backfill.py
+
+      - name: Reconcile verified archive metadata and preserve unmanifested LFS pointers pending identity audit
+        id: reconcile_archive
+        run: python scripts/reconcile_archive_metadata.py
+
+      - name: Fetch and independently verify configured priority LFS media objects
+        id: priority_lfs
+        continue-on-error: true
+        run: |
+          git lfs pull --include="documents/official/case-law/2026/mepco-industries-ltd-v-cit-2026-10-07-2249d4a0fa71.pdf,documents/official/income-tax/2026/income-tax-notification-121-2026-fifth-amendment-rules-068796bd3285.pdf,documents/official/notifications/income-tax/2026/dgit-systems-notification-3-2026-form-98-registration-309139f3b8b1.pdf,documents/official/income-tax/2026/income-tax-rules-notification-2026-rule-281a-form-173a-gazette-277288-58905c33fa44.pdf,documents/official/notifications/income-tax/2026/cbdt-notification-so-5611e-2026-india-mauritius-protocol-0501ae60287f.pdf,documents/official/income-tax/2026/income-tax-notification-136-2026-ndb-maharajah-inr-bonds-c3155f70d95e.pdf,documents/official/income-tax/2026/itat-practice-note-2026-09-30-6c439c12455f.pdf,documents/official/official-law/2026/egazette-cg-dl-e-15102026-277188-f9b13dc943de.pdf,documents/official/income-tax/2026/egazette-cg-dl-e-28102026-277478-tds-tcs-exemption-candidate-9d49656929fb.pdf,documents/official/income-tax/2026/income-tax-notification-133-2026-appeals-hierarchy-be6fe4e04e59.pdf,documents/official/income-tax/2026/income-tax-notification-134-2026-sixth-amendment-rules-form-161-37a9f125d860.pdf,documents/official/income-tax/2021/itr4-validation-rules-ay2021-22-v1-0-3d6a30e91eaf.pdf,documents/official/income-tax/2021/itr6-validation-rules-ay2021-22-v1-0-2f5a1ba9c0e5.pdf,documents/official/income-tax/2024/itr2-schema-change-ay2024-25-v1-2-491f6f941811.pdf,documents/official/income-tax/2025/itr1-schema-change-ay2023-24-v1-2-e3b3406ea834.pdf,documents/official/income-tax/2025/itr3-schema-change-ay2023-24-v1-3-68807a803bb2.pdf,documents/official/income-tax/2025/itr5-schema-change-ay2023-24-v1-3-c336fc65bd64.pdf,documents/official/income-tax/2025/itr6-schema-change-ay2023-24-v1-3-6af7e1d93c0f.pdf,documents/official/income-tax/2025/itr7-schema-change-ay2023-24-v1-4-5eb8af0efbf1.pdf,documents/official/income-tax/2026/itr4-schema-change-ay2024-25-v1-4-d79519ec547b.pdf,documents/official/income-tax/2026/itr6-schema-change-ay2024-25-v1-3-7621de8ff105.pdf,documents/official/official-law/2026/egazette-cg-dl-e-24102026-277401-titanium-dioxide-add-candidate-0dc23928c106.pdf,documents/official/official-law/2026/dgtr-final-findings-seamless-tubes-ssr-04-2026-2026-10-23-f155f848cfb2.pdf,documents/official/official-law/2026/dgtr-final-findings-axle-trailers-ssr-02-2026-2026-10-22-017a6ff0e220.pdf,documents/official/official-law/2026/dgtr-final-findings-natural-mica-pearl-pigments-ssr-15-2025-2026-10-21-a7337d08fb60.pdf,documents/official/income-tax/undated/dtaa-croatia-agreement-2014-mea-75e6b3c1351d.pdf,documents/official/income-tax/undated/dtaa-cyprus-agreement-2016-mea-2a4bb6e7eb31.pdf,documents/official/income-tax/2021/itr2-validation-rules-ay2021-22-v1-0-6da8f2fae87a.pdf,documents/official/income-tax/2025/finance-act-2025-enacted-gazette-6eb45d58a185.pdf,documents/official/official-law/2026/egazette-cg-dl-e-30102026-277530-tariff-value-candidate-83b4c7554efd.pdf,documents/official/official-law/2026/egazette-cg-dl-e-31102026-277559-central-excise-notifications-candidate-71b19ae6e81b.pdf,documents/official/notifications/income-tax/2026/cbdt-notification-39-2026-india-brazil-protocol-68bf5c69c906.pdf,documents/official/income-tax/2026/incometax-notification-no-139-2026-4b14f8d1-0208d78845cc.pdf,documents/official/income-tax/2026/incometax-notification-no-141-2026-50653d77-384fa9068d15.pdf,documents/official/official-law/2026/cbic-hsns-notification-03-2026-gsr-381e-20260520-062a8542511a.pdf" --exclude=""
+          python scripts/verify_priority_lfs.py
+
+      - name: Download, validate first page, and archive official PDFs
+        id: ingest
+        continue-on-error: true
+        run: python scripts/ingest_official_pdfs.py
+
+      - name: Commit PDF bytes and the download manifest
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          snapshot_current_run_summary() {
+            python - <<'PY'
+          import json
+          import os
+          from datetime import datetime
+          from pathlib import Path
+
+          manifest = json.loads(Path("research/download-manifest.json").read_text(encoding="utf-8"))
+          summary = manifest.get("last_run_summary")
+          if not isinstance(summary, dict) or not summary.get("time_utc"):
+              raise SystemExit("Manifest has no current-run last_run_summary.")
+          run_start = os.environ.get("NEUROTROM_RUN_STARTED_AT_UTC", "")
+          updated_at = str(manifest.get("updated_at_utc") or "")
+          summary_at = str(summary.get("time_utc") or "")
+          def parse(value):
+              return datetime.fromisoformat(value.replace("Z", "+00:00"))
+          if not run_start or parse(summary_at) < parse(run_start):
+              raise SystemExit("Manifest summary predates this workflow run; refusing to report stale metrics.")
+          if abs((parse(summary_at) - parse(updated_at)).total_seconds()) > 30:
+              raise SystemExit("Manifest updated_at_utc and last_run_summary timestamp disagree; refusing stale metrics.")
+          payload = {"summary_current": True, "summary": summary, "run_started_at_utc": run_start}
+          target = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "neurotrom-ingest-summary.json"
+          target.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Captured current-run ingestion metrics at {summary_at}; these metrics stay in runner temp and are not committed by themselves.")
+          PY
+          }
+
+          normalize_manifest_summary_only_delta() {
+            python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          path = Path("research/download-manifest.json")
+          baseline_bytes = subprocess.check_output(["git", "show", f"HEAD:{path.as_posix()}"])
+          baseline = json.loads(baseline_bytes)
+          current = json.loads(path.read_text(encoding="utf-8"))
+          def meaningful_state(value):
+              value = dict(value)
+              value.pop("updated_at_utc", None)
+              value.pop("last_run_summary", None)
+              return value
+          if meaningful_state(baseline) == meaningful_state(current):
+              path.write_bytes(baseline_bytes)
+              print("Removed timestamp/last_run_summary-only manifest delta to avoid a cosmetic commit.")
+          PY
+            git add research/download-manifest.json
+          }
+
+          snapshot_current_run_summary
+          git add -A
+          normalize_manifest_summary_only_delta
+          if git diff --cached --quiet; then
+            echo 'No new PDF bytes or manifest changes to commit.'
+            exit 0
+          fi
+          if git diff --cached --name-only -- documents/official | grep -Eq '\.pdf$'; then
+            git commit -m 'Archive verified official PDF media'
+          else
+            git commit -m 'Update official-source queue and verified archive metadata'
+          fi
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if git rebase origin/main; then
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; latest main will be fetched before retry."
+            else
+              echo "::warning::Concurrent main update conflicted with the manifest/queue. Aborting the stale rebase and rebuilding from live main."
+              git rebase --abort || true
+              git fetch origin main
+              git reset --hard origin/main
+
+              # Re-run discovery, metadata reconciliation and LFS verification against the newly fetched live state.
+              # Without replaying reconciliation after reset, verified date fixes from the first attempt are silently lost.
+              python scripts/refresh_egazette_live_discovery.py || echo '::warning::eGazette discovery did not complete during conflict recovery; candidates remain pending.'
+              python scripts/queue_official_portal_backfill.py
+              python scripts/queue_supreme_court_tax_orders.py
+              python scripts/queue_gazette_backfill.py
+              python scripts/reconcile_archive_metadata.py
+              python scripts/verify_priority_lfs.py
+              python scripts/ingest_official_pdfs.py
+              snapshot_current_run_summary
+              git add -A
+              normalize_manifest_summary_only_delta
+              if git diff --cached --quiet; then
+                echo 'No changes remain after rebuilding from live main; nothing to commit.'
+                exit 0
+              fi
+              if git diff --cached --name-only -- documents/official | grep -Eq '\.pdf$'; then
+                git commit -m 'Archive verified official PDF media'
+              else
+                git commit -m 'Update official-source queue and verified archive metadata'
+              fi
+            fi
+          done
+          echo "Could not push after three attempts." >&2
+          exit 1
+
+      - name: Report post-run progress and fail on integrity or retrieval failures
+        if: always()
+        env:
+          PRIORITY_LFS_OUTCOME: ${{ steps.priority_lfs.outcome }}
+          INGEST_OUTCOME: ${{ steps.ingest.outcome }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          manifest = json.loads(Path("research/download-manifest.json").read_text(encoding="utf-8"))
+          queue = json.loads(Path("research/download-queue.json").read_text(encoding="utf-8"))
+          summary_path = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "neurotrom-ingest-summary.json"
+          if not summary_path.exists():
+              raise SystemExit("Current-run ingestion summary is missing; refusing to use a stale manifest summary.")
+          run_metrics = json.loads(summary_path.read_text(encoding="utf-8"))
+          if not run_metrics.get("summary_current") or not isinstance(run_metrics.get("summary"), dict):
+              raise SystemExit("Current-run ingestion metrics are not verified; refusing stale summary data.")
+          summary = run_metrics["summary"]
+          pending = len(queue.get("documents", []))
+          attempted = int(summary.get("attempted_entries", 0) or 0)
+          added = int(summary.get("new_files", 0) or 0)
+          failures = int(summary.get("failures_this_run", 0) or 0)
+          document_type_fixes = int(summary.get("verified_document_type_metadata_fixes", 0) or 0)
+          cooldown_skips = int(summary.get("source_cooldown_skips", 0) or 0)
+          cooldown_hosts = summary.get("source_cooldown_hosts") or []
+          manual_cooldown_skips = int(summary.get("manual_source_cooldown_skips", 0) or 0)
+          manual_cooldown_hosts = summary.get("manual_source_cooldown_hosts") or []
+          permission_skips = int(summary.get("permission_skips", 0) or 0)
+          item_retry_skips = int(summary.get("item_retry_cooldown_skips", 0) or 0)
+          item_retry_hosts = summary.get("item_retry_cooldown_skipped_hosts") or []
+          if not isinstance(cooldown_hosts, list):
+              cooldown_hosts = [str(cooldown_hosts)]
+          priority_lfs = os.environ.get("PRIORITY_LFS_OUTCOME", "unknown")
+          ingest_outcome = os.environ.get("INGEST_OUTCOME", "unknown")
+          if failures > 0:
+              ingest_outcome = "partial_failure" if added > 0 else "failure"
+          print(f"POST-RUN: pending={pending}; attempted={attempted}; verified_new_files={added}; failures={failures}; permission_skips={permission_skips}; verified_title_fixes={int(summary.get('verified_title_metadata_fixes', 0) or 0)}; verified_document_type_fixes={document_type_fixes}; source_cooldown_skips={cooldown_skips}; source_cooldown_hosts={','.join(cooldown_hosts) or 'none'}; manual_source_cooldown_skips={manual_cooldown_skips}; manual_source_cooldown_hosts={','.join(manual_cooldown_hosts) or 'none'}; item_retry_cooldown_skips={item_retry_skips}; item_retry_cooldown_hosts={','.join(item_retry_hosts) or 'none'}; priority_lfs={priority_lfs}; ingest_outcome={ingest_outcome}")
+          if permission_skips:
+              print(f"::notice::Skipped {permission_skips} candidate(s) because source reproduction permission is missing or explicitly required.")
+          if manual_cooldown_skips:
+              print(f"::notice::Skipped {manual_cooldown_skips} candidate(s) under manual source cooldowns for {', '.join(manual_cooldown_hosts) or 'known hosts'}.")
+          if cooldown_skips:
+              print(f"::notice::Skipped {cooldown_skips} candidate(s) because official source cooldowns are active for {', '.join(cooldown_hosts) or 'known hosts'}.")
+          if item_retry_skips:
+              print(f"::notice::Skipped {item_retry_skips} candidate(s) because their per-item retry cooldown has not expired; affected hosts: {', '.join(item_retry_hosts) or 'not recorded'}.")
+          if ingest_outcome != "success" and failures == 0:
+              print("::error::The ingestion script step did not complete successfully; inspect its logs.")
+              raise SystemExit("Ingestion script execution failed.")
+          if priority_lfs != "success":
+              print("::error::One or more priority LFS media objects did not pass pointer, byte/SHA-256, PDF-signature, or first-page identity verification.")
+              raise SystemExit("Priority LFS media verification failed.")
+          if pending > 0 and added == 0:
+              if attempted == 0:
+                  print(f"::warning::No eligible download attempts were made this run; source cooldown skips={cooldown_skips}, per-item retry cooldown skips={item_retry_skips}. Queued items remain pending; this is a no-progress status, not a retrieval failure.")
+              else:
+                  print("::warning::No new PDF was verified this run; inspect per-item cooldowns and the ingestion summary. This alone is not a workflow failure.")
+          if failures > 0:
+              print("::error::One or more official PDF candidates failed validation or retrieval; failures were retained for retry.")
+              raise SystemExit("Ingestion had retrieval/validation failures; inspect the run log and retry backlog.")
+          PY

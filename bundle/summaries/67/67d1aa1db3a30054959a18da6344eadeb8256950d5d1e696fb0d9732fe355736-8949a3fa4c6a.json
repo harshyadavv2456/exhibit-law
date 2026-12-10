@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2823,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-17072026-274590-67d1aa1db3a3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "5468 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) (क ें द्रीय प्रत्यक्ष कर बोडड) अजधसूचना नई दिल्ली, 17 िुलाई, 2026 का.आ. 3935(अ).— क ें द्र सरकार आयकर अधिधियम, 2025 की िारा 536(2) के साथ पठित",
+ "provenance": {
+  "bytes": 591850,
+  "collection_permission": "public_official_document",
+  "document_id": "egazette-cg-dl-e-17072026-274590",
+  "document_type": "CBDT Gazette notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/274590.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official eGazette listing. Confirm the exact instrument, legal status, commencement and effective date from the downloaded PDF; listing metadata alone is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/egazette-cg-dl-e-17072026-274590-67d1aa1db3a3.pdf",
+  "publication_date": "17-Jul-2026",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "67d1aa1db3a30054959a18da6344eadeb8256950d5d1e696fb0d9732fe355736",
+  "source_page_url": "https://egazette.gov.in/",
+  "title": "Notification u/s 47 of the Income Tax Act, 1961 r.w.s 536(2) of the Income Tax Act, 2025 for transfer of capital asset from Nuclear Power Corporation of India Limited (NPCIL), being transferor public sector company, to Anushakti Vidhyut Nigam Limited (ASHVINI)",
+  "url": "https://egazette.gov.in/WriteReadData/2026/274590.pdf"
+ },
+ "schema": 1,
+ "summary": "CBDT Gazette notification: Notification u/s 47 of the Income Tax Act, 1961 r.w.s 536(2) of the Income Tax Act, 2025 for transfer of capital asset from Nuclear Power Corporation of India Limited (NPCIL), being transferor public sector company, to Anushakti Vidhyut Nigam Limited (ASHVINI). Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 17-Jul-2026. 2 of 2 page(s) carry searchable text (2,823 characters). Historical reference copy: not the law in force after its consolidation date."
+}

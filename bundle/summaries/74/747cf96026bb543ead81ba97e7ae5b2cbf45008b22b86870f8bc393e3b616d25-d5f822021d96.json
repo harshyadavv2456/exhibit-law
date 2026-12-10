@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 10873,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2026/gstcouncil-newsletter-85-april-2026-747cf96026bb.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "MESSAGE The GST ecosystem continues to evolve with focused improvements aimed at enhancing clarity, ease of compliance and system efficiency for taxpayers. GST collections reached an all-time high of ₹2.42 lakh crore in April 2026, reflecting a robust year-on-year growth of 8.7 per cent. In a key system enhancement, the GST portal now allows editing of the pre-deposit amount while filing appeals (",
+ "provenance": {
+  "bytes": 2176853,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.gstcouncil.gov.in (reviewed 2026-12-10)",
+  "document_id": "gstcouncil-newsletter-85-april-2026",
+  "document_type": "GST Council Secretariat newsletter — informational/secondary; not itself legislation or binding guidance",
+  "final_url": "https://www.gstcouncil.gov.in/sites/default/files/2026-05/newsletter_april_issue.pdf",
+  "path": "documents/official/gst/2026/gstcouncil-newsletter-85-april-2026-747cf96026bb.pdf",
+  "publication_date": "2026-04",
+  "sha256": "747cf96026bb543ead81ba97e7ae5b2cbf45008b22b86870f8bc393e3b616d25",
+  "title": "85th Edition GSTC Newsletter — April 2026 (official GST Council Secretariat informational newsletter; nonbinding)",
+  "url": "https://www.gstcouncil.gov.in/sites/default/files/2026-05/newsletter_april_issue.pdf"
+ },
+ "schema": 1,
+ "summary": "GST Council Secretariat newsletter — informational/secondary; not itself legislation or binding guidance: 85th Edition GSTC Newsletter — April 2026 (official GST Council Secretariat informational newsletter; nonbinding). Published 2026-04. 5 of 5 page(s) carry searchable text (10,873 characters)."
+}

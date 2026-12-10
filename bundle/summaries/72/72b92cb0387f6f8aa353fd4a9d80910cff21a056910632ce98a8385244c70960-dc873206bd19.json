@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5721,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular-3-2016-18776550-72b92cb0387f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.. 03/2016 Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes North Block, New Delhi, the? 6of February, 2016 Subject: Clarification regarding nature of share Buy-back transactions under Income-tax Act, 1961 - regd.- effect from 01.04.2000,any consideration received by a shareholder or a holder of other As per provisions of Section 46A of the Inc",
+ "provenance": {
+  "bytes": 1711326,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-3-2016-18776550",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_3_2016.pdf/09d97250-e67b-f4fb-5eb6-eada17a1d4c7",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular-3-2016-18776550-72b92cb0387f.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "72b92cb0387f6f8aa353fd4a9d80910cff21a056910632ce98a8385244c70960",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular_3_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular_3_2016.pdf/09d97250-e67b-f4fb-5eb6-eada17a1d4c7"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular_3_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (5,721 characters). Historical reference copy: not the law in force after its consolidation date."
+}

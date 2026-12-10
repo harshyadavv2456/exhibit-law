@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 120763,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 48,
+  "pages_with_text": 48,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2025-10-24",
+  "kind": "Notification",
+  "note": "issued 2025-10-24",
+  "number": "154/2025, G.S.R. 789(E)",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-154-2025-india-qatar-dtaa-488022815e1c.pdf",
+  "status": "issued_instrument",
+  "year": 2025
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7150 GI/2025 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY वित्त मंत्रालय (राजस्व विभाग) अविसूचना नई दिल्ली, 24 अक्ट ू बर, 2025 (आयकर) सा.का.जि. 789(अ).— जबदि आय पर िर ों िे सोंबोंध में ि हरे िराधान से बचने और राजि षीय अपवोंचन िी र िथा",
+ "provenance": {
+  "bytes": 1255731,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-154-2025-india-qatar-dtaa",
+  "document_type": "notification-dtaa",
+  "final_url": "https://egazette.gov.in/WriteReadData/2025/267122.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1255731 bytes, SHA-256 488022815e1c96f83f51e7a4b640b2b492032dd80158d415d4535fc6500018a2; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2025/cbdt-notification-154-2025-india-qatar-dtaa-488022815e1c.pdf",
+  "publication_date": "2025-10-24",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "488022815e1c96f83f51e7a4b640b2b492032dd80158d415d4535fc6500018a2",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 154/2025, G.S.R. 789(E) dated 24.10.2025 — India–Qatar DTAA and Protocol (2025) (Gazette CG-DL-E-25102025-267122)",
+  "url": "https://egazette.gov.in/WriteReadData/2025/267122.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-dtaa: CBDT Notification No. 154/2025, G.S.R. 789(E) dated 24.10.2025 — India–Qatar DTAA and Protocol (2025) (Gazette CG-DL-E-25102025-267122). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2025-10-24. 48 of 48 page(s) carry searchable text (120,763 characters). Registered as Notification 154/2025, G.S.R. 789(E) dated 2025-10-24; status: issued_instrument."
+}

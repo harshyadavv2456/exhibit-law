@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 41493,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 13,
+  "pages_with_text": 13,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2024-02-07",
+  "kind": "Notification",
+  "note": "issued 2024-02-07",
+  "number": "21/2024, S.O. 566(E)",
+  "path": "documents/official/notifications/income-tax/2024/cbdt-notification-21-2024-india-samoa-tiea-bfc53c90932f.pdf",
+  "status": "issued_instrument",
+  "year": 2024
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "854 GI/2024 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 7 फरिरी, 2024 (आय-कर) का.आ. 566(अ).— िबदक, करों क े संबंध में िानकारी क े आिन-प्रिान क े जलए भारत गणराज्य की सरकार और समोआ ",
+ "provenance": {
+  "bytes": 1865605,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-21-2024-india-samoa-tiea",
+  "document_type": "notification-dtaa",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/251914.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Notifies TIEA with Samoa. Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1865605 bytes, SHA-256 bfc53c90932f18d78a508d55f505c41ea08ca8c3bb21116c17d3e795a9bb33ea; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2024/cbdt-notification-21-2024-india-samoa-tiea-bfc53c90932f.pdf",
+  "publication_date": "2024-02-07",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "bfc53c90932f18d78a508d55f505c41ea08ca8c3bb21116c17d3e795a9bb33ea",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 21/2024, S.O. 566(E) dated 07.02.2024 — India–Samoa Tax Information Exchange Agreement (Gazette CG-DL-E-07022024-251914)",
+  "url": "https://egazette.gov.in/WriteReadData/2024/251914.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-dtaa: CBDT Notification No. 21/2024, S.O. 566(E) dated 07.02.2024 — India–Samoa Tax Information Exchange Agreement (Gazette CG-DL-E-07022024-251914). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2024-02-07. 13 of 13 page(s) carry searchable text (41,493 characters). Registered as Notification 21/2024, S.O. 566(E) dated 2024-02-07; status: issued_instrument."
+}

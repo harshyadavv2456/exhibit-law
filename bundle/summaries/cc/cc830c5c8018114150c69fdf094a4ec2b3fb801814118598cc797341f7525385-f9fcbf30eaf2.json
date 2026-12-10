@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8352,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/gst-rate-faqs-2-cc830c5c8018.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "GST RATE FAQs S. No. Question Answer 1. What is the HS code and GST rate for lac or shellac bangles? 1. Lac or shellac bangles are classifiable under heading 7117 and attract 3% GST. 2. What is the HS code and GST rate for kulfi? 1. Kulfi is classifiable under heading 2105 and attracts 18% GST. 3. What is the HS code for Solar Panel Mounting Structure and its GST rate? 1. Structures of iron or ste",
+ "provenance": {
+  "bytes": 297070,
+  "collection_permission": "public_official_document",
+  "document_id": "gst-rate-faqs-2",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gst-rate_faqs_2.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/gst-rate-faqs-2-cc830c5c8018.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "cc830c5c8018114150c69fdf094a4ec2b3fb801814118598cc797341f7525385",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "GST FAQs — GST Rate-II",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gst-rate_faqs_2.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): GST FAQs — GST Rate-II. Issued by GST Council Secretariat / CBIC. 4 of 4 page(s) carry searchable text (8,352 characters). Historical reference copy: not the law in force after its consolidation date."
+}

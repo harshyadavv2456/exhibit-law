@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2764,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-106-faqs-385fb2cd-3dd96a33252e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 106 – Frequently Asked Questions Form for passing of order for provisional registration u/s 332 or provisional approval u/s 354 or for Rejection of application Name of form as per I.T. Rules, 1962 Form No. 10AC Name of form as per I.T. Rules, 2026 Form No. 106 Corresponding section of I.T. Act, 1961 Section 12AB 80G(5)(vi) Corresponding section of I.T. Act, 2025 332(8) 354 (4) Correspondi",
+ "provenance": {
+  "bytes": 253203,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-106-faqs-385fb2cd",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-106-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-106-faqs-385fb2cd-3dd96a33252e.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3dd96a33252e2f36bbbfbf9128b35f333d3eae80d0351cebc3785146002fff78",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "106 10AC Order for provisional registration under section 332 or provisional approval under section 354 Rejection of application click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-106-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 106 10AC Order for provisional registration under section 332 or provisional approval under section 354 Rejection of application click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,764 characters). Historical reference copy: not the law in force after its consolidation date."
+}

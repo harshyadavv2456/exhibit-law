@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2017/cbic-notfctn-19-utgst-rate-english-b28c5e30-be70b3a07d31.pdf",
+   "target_date": "2017-06-30",
+   "target_number": "18/2017- Union Territory Tax (Rate)",
+   "target_path": "documents/official/gst/2017/cbic-notfctn-18-utgst-rate-english-31d53241-09e90fa213d5.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2585,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-08-18",
+  "kind": "Notification",
+  "note": "issued 2017-08-18",
+  "number": "19/2017-Union Territory Tax (Rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-19-utgst-rate-english-b28c5e30-be70b3a07d31.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN PART II, SECTION 3, SUB-SECTION (i) OF THE GAZETTE OF INDIA, EXTRAORDINARY] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No.19/2017-Union Territory Tax (Rate) New Delhi, the 18th August, 2017 G.S.R. (E).- In exercise of the powers conferred by sub -section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017), the ",
+ "provenance": {
+  "bytes": 266714,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-19-utgst-rate-english-b28c5e30",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-19-UTGST-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-19-utgst-rate-english-b28c5e30-be70b3a07d31.pdf",
+  "publication_date": "2017-08-18",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "be70b3a07d315c73062c7c9c443f03dcdd2f48ff35e47c4339fe7b3da1e3b4a9",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax-rate.html",
+  "title": "19/2017-Union Territory Tax (Rate), dt. 18-08-2017 View (261 KB) देखें (124 KB) Seek to reduce UTGST rate on specified parts of tractors from 14% to 9 %.",
+  "url": "https://cbic-gst.gov.in/pdf/ut-tax/notfctn-19-UTGST-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 19/2017-Union Territory Tax (Rate), dt. 18-08-2017 View (261 KB) देखें (124 KB) Seek to reduce UTGST rate on specified parts of tractors from 14% to 9 %.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-08-18. 1 of 1 page(s) carry searchable text (2,585 characters). Registered as Notification 19/2017-Union Territory Tax (Rate) dated 2017-08-18; status: issued_instrument. It amends 18/2017- Union Territory Tax (Rate) of 2017-06-30. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3046,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "(बायत के याजऩत्र, असाधायण, बाग 2, खंड 3, उऩखंड (ii) भें प्रकाशनाथथ) बायत सयकाय वित् त भंत्रारम (याजस् ि विबाग) [क ें द्रीम अप्रत् मक्ष कय एिं सीभा-शुल् क फरडथ] आदेश सं. 01/2019 संघ याज् मक्ष ेत्र कय नई ददल् री, तायीख 01 पयियी, 2019 का.आ. (अ) .-- केंद्रीम भार औय सेवा कय अधधननमभ , 2017 (2017 का 12) (जिसे इस आदेश भें इसके ऩश् चात् उ उ‍ त् अधधननमभ कहा गमा ह)) की धाया 10 की उऩ-धाया (1) के साथ ऩठित् संघ",
+ "provenance": {
+  "bytes": 311245,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-3640bf46a7fae608",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD1h_2019_UT.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/8d65e382e6c6/3640bf46a7fae608_ROD1h_2019_UT.pdf",
+  "sha256": "3640bf46a7fae60880c5f95255779ff242229ed679bbb28a99de874c4f4c3cf5",
+  "title": "ROD1h_2019_UT",
+  "url": "https://cbic-gst.gov.in/pdf/ROD1h_2019_UT.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD1h_2019_UT. 2 of 2 page(s) carry searchable text (3,046 characters)."
+}

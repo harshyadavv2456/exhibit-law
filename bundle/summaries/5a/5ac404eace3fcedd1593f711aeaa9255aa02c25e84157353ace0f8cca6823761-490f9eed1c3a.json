@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5357,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.109/28/2019- GST 1 22-07-2019 F. No. 332/04/2017-TRU Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** New Delhi, the 22nd July, 2019 To, The Principal Chief Commissioner/ Chief Commissioners/ Principal Commissioner/ Commissioner of Central Tax (All)/ The Principal Director Generals/ Director Generals (All) Madam/ Sir, Subject: Issues related to GS",
+ "provenance": {
+  "bytes": 173759,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-5ac404eace3fcedd",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-109n.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/c2d86bde6afe/5ac404eace3fcedd_circular-cgst-109n.pdf",
+  "sha256": "5ac404eace3fcedd1593f711aeaa9255aa02c25e84157353ace0f8cca6823761",
+  "title": "circular-cgst-109n",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-109n.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: circular-cgst-109n. 3 of 3 page(s) carry searchable text (5,357 characters)."
+}

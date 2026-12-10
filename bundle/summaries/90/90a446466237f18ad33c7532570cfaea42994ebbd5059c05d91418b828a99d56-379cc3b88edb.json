@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 20436,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2013/indiabudget-finance-bill-2013-chapter-ii-income-tax-rates-90a446466237.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 2. (1) Subject to the provisions of sub-sections (2) and (3), for the assessment year commencing on the 1st day of April, 2013, income-tax shall be charged at the rates specified in Part I of the First Schedule and such tax shall be increased by a surcharge, for purposes of the Union, calculated in each case in the manner provided therein. (2) In the cases to which Paragraph A of Part I of the F",
+ "provenance": {
+  "bytes": 25044,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.indiabudget.gov.in (reviewed 2026-12-10)",
+  "document_id": "indiabudget-finance-bill-2013-chapter-ii-income-tax-rates",
+  "document_type": "Finance Bill component — Chapter II, rates of income-tax; partial extract, not the consolidated Bill or enacted Act",
+  "final_url": "https://www.indiabudget.gov.in/budget2013-2014/ub2013-14/fb/bill2.pdf",
+  "path": "documents/official/income-tax/2013/indiabudget-finance-bill-2013-chapter-ii-income-tax-rates-90a446466237.pdf",
+  "publication_date": "2013-02-28",
+  "sha256": "90a446466237f18ad33c7532570cfaea42994ebbd5059c05d91418b828a99d56",
+  "title": "Finance Bill, 2013 — Chapter II (Rates of Income-tax), Bill No. 18 of 2013, as introduced (official component)",
+  "url": "https://www.indiabudget.gov.in/budget2013-2014/ub2013-14/fb/bill2.pdf"
+ },
+ "schema": 1,
+ "summary": "Finance Bill component — Chapter II, rates of income-tax; partial extract, not the consolidated Bill or enacted Act: Finance Bill, 2013 — Chapter II (Rates of Income-tax), Bill No. 18 of 2013, as introduced (official component). Published 2013-02-28. 5 of 5 page(s) carry searchable text (20,436 characters)."
+}

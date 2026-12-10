@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2544,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/undated/cbic-introduction-of-2fa-edeaf30d-d4830fe800f7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Introduction of Two-Factor Authentication (2FA) Kind Attention of CE/ST/HSNS CESS & SBS Taxpayers In order to increase and safeguard taxpayer accounts and sensitive information from unauthorized access, the Central Board of Indirect Taxes and Customs (CBIC) is strengthening the security framework of the ACES-GST application by introducing Two-Factor Authentication (2FA) for taxpayer logins. The im",
+ "provenance": {
+  "bytes": 376593,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-introduction-of-2fa-edeaf30d",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Introduction_of_2FA.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/undated/cbic-introduction-of-2fa-edeaf30d-d4830fe800f7.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "d4830fe800f739f89f96c83fd76bbe9224bedad085434a1f8db56fd42ea03ca8",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Please Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/Introduction_of_2FA.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Please Click here for Advisory.. Issued by Central Board of Indirect Taxes and Customs, Government of India. 1 of 1 page(s) carry searchable text (2,544 characters). Historical reference copy: not the law in force after its consolidation date."
+}

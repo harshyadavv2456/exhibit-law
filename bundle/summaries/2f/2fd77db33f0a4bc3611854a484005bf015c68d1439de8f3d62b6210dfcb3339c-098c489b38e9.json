@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2448,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-circular-no-mirsd-2-2015-27b21eb7-2fd77db33f0a.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "IMPLEMENTATION OF MULTILATERAL COMPETENT AUTHORITY AGREEMENT AND FOREIGN ACCOUNT TAX COMPLIANCE ACT CIRCULAR NO. MIRSD/2/2015, DATED 26-8-2015 1. It is brought to the attention of all the intermediaries that India has joined the Multilateral Competent Authority Agreement (MCAA) on Automatic Exchange of Financial Account Information on June 3, 2015. In terms of the MCAA, all countries which are a s",
+ "provenance": {
+  "bytes": 43232,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular-no-mirsd-2-2015-27b21eb7",
+  "document_type": "circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-NO-MIRSD-2-2015.pdf/9d1d6a76-3228-39ad-578f-91cec07936f3",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-circular-no-mirsd-2-2015-27b21eb7-2fd77db33f0a.pdf",
+  "publication_date": "2015",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "2fd77db33f0a4bc3611854a484005bf015c68d1439de8f3d62b6210dfcb3339c",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "CIRCULAR-NO-MIRSD-2-2015",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/4166010/CIRCULAR-NO-MIRSD-2-2015.pdf/9d1d6a76-3228-39ad-578f-91cec07936f3"
+ },
+ "schema": 1,
+ "summary": "Circular (non-CBDT regulator: SEBI/RBI/IRDAI, hosted on incometaxindia.gov.in): CIRCULAR-NO-MIRSD-2-2015. Issued by Income Tax Department / CBDT, Government of India. Published 2015. 1 of 1 page(s) carry searchable text (2,448 characters). Historical reference copy: not the law in force after its consolidation date."
+}

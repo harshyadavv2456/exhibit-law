@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5796,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-notification-29-2023-central-tax-c46a641971fd.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Supreme Court",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (ii)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) CENTRAL BOARD OF INDIRECT TAXES AND CUSTOMS NOTIFICATION No. 29/2023 – CENTRAL TAX New Delhi, dated the 31st July, 2023 S.O.(E).— In exercise of the powers conferred by section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)",
+ "provenance": {
+  "bytes": 313977,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-29-2023-central-tax",
+  "document_type": "GST notification (CGST, Central Tax)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-29-2023.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-notification-29-2023-central-tax-c46a641971fd.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "c46a641971fd6f49c732344138e98e2a97119667a78b71a47ece5230414698eb",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-tax-notification",
+  "title": "Notification No. 29/2023-Central Tax — Seeks to notify special procedure to be followed by a registered person pursuant to the directions of the Hon’ble Supreme Court in the case of Union of India v/s Filco Trade Centre Pvt. Ltd., SLP(C) N",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-29-2023.pdf"
+ },
+ "schema": 1,
+ "summary": "GST notification (CGST, Central Tax): Notification No. 29/2023-Central Tax — Seeks to notify special procedure to be followed by a registered person pursuant to the directions of the Hon’ble Supreme Court in the case of Union of India v/s Filco Trade Centre Pvt. Ltd., SLP(C) N. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 5 of 5 page(s) carry searchable text (5,796 characters). Historical reference copy: not the law in force after its consolidation date."
+}

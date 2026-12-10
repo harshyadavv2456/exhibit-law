@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3303,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2024/cbic-advisory-no-04-07032024-f6dfcea2-cfeadc375ed5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 काया[लय, अपर महाǓनदेशक )Ĥणालȣ ( , पिæचमी ¢ेğ इकाई Office of the Additional Director General (Systems), West Zonal Unit नवीन सीमाशुãक भवन, बैलाड[ एèटेट, मुंबई-400001 [ADDRESS-1] दूरभाष - [PHONE-1], फैÈस - 022-220825148 Phone: [PHONE-1], Fax: [PHONE-2], Email: systems.wzumumbai@gov.in Date: 07.03.2024 Advisory No. 04/SYS/WZU/2024 Subject: Disaster Recovery Drill for ECCS application from 10.03.202",
+ "provenance": {
+  "bytes": 432025,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host courier.cbic.gov.in (reviewed 2026-12-10)",
+  "document_id": "cbic-advisory-no-04-07032024-f6dfcea2",
+  "document_type": "CBIC Customs operational advisory/public notice",
+  "final_url": "https://courier.cbic.gov.in/advisory/2024/Advisory-No-04-07032024.pdf",
+  "path": "documents/official/official-law/2024/cbic-advisory-no-04-07032024-f6dfcea2-cfeadc375ed5.pdf",
+  "publication_date": "2024-03-07",
+  "sha256": "cfeadc375ed585c5816c47e7a145ff94300e065713997c81d8899ffdb81f425f",
+  "title": "23 04/SYS/WZU/2024 07.03.2024 2024 Disaster Recovery Drill for ECCS application from 10.03.2024 to 12.03.2024 View",
+  "url": "https://courier.cbic.gov.in/advisory/2024/Advisory-No-04-07032024.pdf"
+ },
+ "schema": 1,
+ "summary": "CBIC Customs operational advisory/public notice: 23 04/SYS/WZU/2024 07.03.2024 2024 Disaster Recovery Drill for ECCS application from 10.03.2024 to 12.03.2024 View. Published 2024-03-07. 2 of 2 page(s) carry searchable text (3,303 characters)."
+}

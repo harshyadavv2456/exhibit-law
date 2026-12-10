@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2120,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2015/incometax-press-release-grievances-pertaining-to-arrear-demand-circular-no-8-20-05-20-9390-e9e020db6538.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes 19th May, 2015 Press Release Subject: Grievances relating to verification and correction of demand outstanding against taxpayers. The Income Tax Department has taken note of grievances of taxpayers arising on account of outstanding tax demand which may be inaccurate due to non -reporting or delayed reportin",
+ "provenance": {
+  "bytes": 186891,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-press-release-grievances-pertaining-to-arrear-demand-circular-no-8-20-05-20-9390d4c6",
+  "document_type": "press release (CBDT / Ministry of Finance)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-grievances-pertaining-to-Arrear-demand-Circular-No-8-20-05-2015.pdf/20ea7b36-ec22-e510-f8f1-91ab579219b3",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2015/incometax-press-release-grievances-pertaining-to-arrear-demand-circular-no-8-20-05-20-9390-e9e020db6538.pdf",
+  "publication_date": "2015-05-20",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "e9e020db6538afeea3349318a77a0ff2c4a0318d58981644eea554d56b1cb096",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Press-Release-grievances-pertaining-to-Arrear-demand-Circular-No-8-20-05-2015.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-grievances-pertaining-to-Arrear-demand-Circular-No-8-20-05-2015.pdf/20ea7b36-ec22-e510-f8f1-91ab579219b3"
+ },
+ "schema": 1,
+ "summary": "Press release (CBDT / Ministry of Finance): Press-Release-grievances-pertaining-to-Arrear-demand-Circular-No-8-20-05-2015.pdf. Issued by Income Tax Department / CBDT, Government of India. Published 2015-05-20. 1 of 1 page(s) carry searchable text (2,120 characters). Historical reference copy: not the law in force after its consolidation date."
+}

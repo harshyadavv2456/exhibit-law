@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2057,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-124-93d0fc21-dc14b606578d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Form No. 124 (Earlier Form No. 12BB) Page 1 of 2 Form No. 124: Statement showing particulars of claims by an employee for deduction of tax under section 392(5)(b) of the Income-tax Act, 2025 Name of form as per I.T. Rules, 1962 12BB Name of form as per I.T. Rules, 2026 124 Corresponding section of I.T. Act, 1961 192 Corresponding section of I.T. Act, 2025 392(5)(b) Corresponding Rule of I.T. Rules",
+ "provenance": {
+  "bytes": 529932,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-124-93d0fc21",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-124",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-124-93d0fc21-dc14b606578d.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "dc14b606578dc929a26460cd0064b84410330e1c268e49bfa80050ac3bfc56f1",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "124 12BB Statement showing particulars of claims by an employee for deduction of tax under section 392(5)(b) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-124"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 124 12BB Statement showing particulars of claims by an employee for deduction of tax under section 392(5)(b) click here click here. Issued by Income Tax Department / CBDT, Government of India. 2 of 2 page(s) carry searchable text (2,057 characters). Historical reference copy: not the law in force after its consolidation date."
+}

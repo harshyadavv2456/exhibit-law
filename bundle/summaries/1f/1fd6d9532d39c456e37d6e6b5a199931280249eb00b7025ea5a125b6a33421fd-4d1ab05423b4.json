@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6449,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-11-14",
+  "kind": "Notification",
+  "note": "issued 2017-11-14",
+  "number": "46/2017-Union Territory tax(rate)",
+  "path": "documents/official/gst/2017/cbic-notfctn-46-utgst-rate-english-3d9dc125-1fd6d9532d39.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 [TO BE PUBLISHED IN THE GAZZETE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 46/2017-Union Territory Tax (Rate) New Delhi, the 14th November, 2017 G.S.R......(E).- In exercise of the powers conferred by sub -section (1) of section 7, subsection (1) of section 8 and clause (iv) and clause (v) of sect",
+ "provenance": {
+  "bytes": 172259,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-46-utgst-rate-english-3d9dc125",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-46-utgst-rate-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-46-utgst-rate-english-3d9dc125-1fd6d9532d39.pdf",
+  "publication_date": "2017-11-14",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "1fd6d9532d39c456e37d6e6b5a199931280249eb00b7025ea5a125b6a33421fd",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/union-territory-tax-rate.html",
+  "title": "46/2017-Union Territory tax(rate), dt. 14-11-2017 View (36 KB) देखें (332 KB) Seeks to amend notification No. 11/2017-UTT(R) so as to specify rate @ 2.5% for standalone restaurants and @9% for other restaurants, reduce rate of job work on “handicraft goods” @ 2.5% and to substitute “Services provided” in item (vi) against Sl No. 3 in table.",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/ut-tax/notfctn-46-utgst-rate-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 46/2017-Union Territory tax(rate), dt. 14-11-2017 View (36 KB) देखें (332 KB) Seeks to amend notification No. 11/2017-UTT(R) so as to specify rate @ 2.5% for standalone restaurants and @9% for other restaurants, reduce rate of job work on “handicraft goods” @ 2.5% and to substitute “Services provided” in item (vi) against Sl No. 3 in table.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-11-14. 3 of 3 page(s) carry searchable text (6,449 characters). Registered as Notification 46/2017-Union Territory tax(rate) dated 2017-11-14; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 13169,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/27122017faq-transportandlogistic-d057a5484975.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 FAQ: TRANSPORT & LOGISTICS Question 1: I am a single truck owner -operator and I ply my truck mostly between States, carrying the goods booked for my truck by an agent; aggregate value of service which I provided exceeded twenty lakh rupees during last year. Am I supposed to take registration? Answer: You are not liable to registration, as services provided by way of transportation of ",
+ "provenance": {
+  "bytes": 246647,
+  "collection_permission": "public_official_document",
+  "document_id": "27122017faq-transportandlogistic",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/27122017faq_transportandlogistic.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/27122017faq-transportandlogistic-d057a5484975.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "d057a54849759654a6f863501939b9b4faa3505474635e3011675f06a787dbce",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQ on TRANSPORT & LOGISTICS",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/27122017faq_transportandlogistic.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQ on TRANSPORT & LOGISTICS. Issued by GST Council Secretariat / CBIC. 5 of 5 page(s) carry searchable text (13,169 characters). Historical reference copy: not the law in force after its consolidation date."
+}

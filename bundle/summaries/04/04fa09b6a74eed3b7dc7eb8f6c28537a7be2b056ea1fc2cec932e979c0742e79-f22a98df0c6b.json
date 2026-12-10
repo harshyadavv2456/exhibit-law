@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4857,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 16,
+  "pages_with_text": 16,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "File No: DGSYS/APP/CZU/RGMO/1/2025-ACES/GST O/o-ADG-DGS-ZU-CHENNAI-Part(1) Dated: as e-signed ADVISORY NO. 11 /2026 – Procedure for 2 Factor Authentication Sub: – Procedure for 2 Factor Authentication- Regarding. ***** To safeguard taxpayer accounts and sensitive information from unauthorized access, the Central Board of Indirect Taxes and Customs (CBIC) is strengthening the security framework of ",
+ "provenance": {
+  "bytes": 1611443,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-04fa09b6a74eed3b",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/Advisory No. 11of 2026 on 2 Factor Authentication.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/fceeefca7c57/04fa09b6a74eed3b_Please_Click_here_for_Advisory.pdf",
+  "sha256": "04fa09b6a74eed3b7dc7eb8f6c28537a7be2b056ea1fc2cec932e979c0742e79",
+  "title": "Please Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/Advisory No. 11of 2026 on 2 Factor Authentication.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Please Click here for Advisory.. 16 of 16 page(s) carry searchable text (4,857 characters)."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4121,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2018/gstcouncil-circular-44-18-2018-cgst-bc44e1d5a5ba.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.44/18/2018-CGST F. No. 341/28/2017-TRU Government of India Ministry of Finance Department of Revenue Tax Research Unit ***** New Delhi, the 2nd May, 2018 To, The Principal Chief Commissioner/Chief Commissioners/ Principal Commissioner/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Issue related to taxability of ‘tenancy",
+ "provenance": {
+  "bytes": 271114,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-circular-44-18-2018-cgst",
+  "document_type": "GST circular (CBIC, CGST Act)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.44.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/gstcouncil-circular-44-18-2018-cgst-bc44e1d5a5ba.pdf",
+  "publication_date": "2018",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "bc44e1d5a5babeed061fcec97451a534e5b7c0d64eae60fe81f41cea5c5ff106",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 44/18/2018-CGST — Issue related to taxability of 'tenancy rights' under GST- Regarding.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.44.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST Act): Circular No. 44/18/2018-CGST — Issue related to taxability of 'tenancy rights' under GST- Regarding.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2018. 2 of 2 page(s) carry searchable text (4,121 characters). Historical reference copy: not the law in force after its consolidation date."
+}

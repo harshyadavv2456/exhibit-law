@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1581,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/notifications/income-tax/2024/cbdt-notification-103-2024-dtvsv-scheme-commencement-4b2f9990eb50.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "6016 GI/2024 Uploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 and Published by the Controller of Publications, Delhi-110054. रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (ii) PART II—Section 3—Sub-section (ii) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रा",
+ "provenance": {
+  "bytes": 1822473,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-103-2024-dtvsv-scheme-commencement",
+  "document_type": "notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2024/257256.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Appoints date for DTVSV Scheme 2024 (Chapter IV, Finance (No.2) Act 2024). Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1822473 bytes, SHA-256 4b2f9990eb50c397f975d77921f16c0700ef92d6a6a0c18890418dfb178d87b2; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2024/cbdt-notification-103-2024-dtvsv-scheme-commencement-4b2f9990eb50.pdf",
+  "publication_date": "2024-09-19",
+  "publisher": "Gazette of India / Ministry of Finance (Department of Revenue), CBDT",
+  "sha256": "4b2f9990eb50c397f975d77921f16c0700ef92d6a6a0c18890418dfb178d87b2",
+  "source_page_url": "https://egazette.gov.in/ (Search by Ministry: Ministry of Finance)",
+  "title": "CBDT Notification No. 103/2024, S.O. 4016(E) — Direct Tax Vivad se Vishwas Scheme, 2024 commencement (Gazette CG-DL-E-19092024-257256)",
+  "url": "https://egazette.gov.in/WriteReadData/2024/257256.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: CBDT Notification No. 103/2024, S.O. 4016(E) — Direct Tax Vivad se Vishwas Scheme, 2024 commencement (Gazette CG-DL-E-19092024-257256). Issued by Gazette of India / Ministry of Finance (Department of Revenue), CBDT. Published 2024-09-19. 1 of 1 page(s) carry searchable text (1,581 characters)."
+}

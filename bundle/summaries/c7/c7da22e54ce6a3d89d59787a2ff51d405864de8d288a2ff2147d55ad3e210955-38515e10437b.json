@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 31623,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 18,
+  "pages_with_text": 18,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 18 GST – CONCEPT & STATUS Updated as on 01st January 2018 INTRODUCTION : The introduction of Goods and Services Tax on 1st of July 2017 was a very significant step in the field of indirect tax reforms in India. By amalgamating a large number of Central and State taxes into a single tax, the aim was to mitigate cascading or double taxation in a major way and pave the way for a common nati",
+ "provenance": {
+  "bytes": 338082,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-c7da22e54ce6a3d8",
+  "document_type": "guidance",
+  "final_url": "https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/1ef2d8327126/c7da22e54ce6a3d8_document.pdf",
+  "sha256": "c7da22e54ce6a3d89d59787a2ff51d405864de8d288a2ff2147d55ad3e210955",
+  "title": "जीएसटी अवधारणा व स्थिति",
+  "url": "https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: जीएसटी अवधारणा व स्थिति. 18 of 18 page(s) carry searchable text (31,623 characters)."
+}

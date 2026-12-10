@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 7232,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-183-0ff8c025-3047dd0aad71.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 4 Form No. 183 [corresponding to erstwhile Form No. 183] – Audit Report under Section 49 for claiming deduction in respect of business of prospecting, extracting, or producing petroleum, natural gas, or both Purpose: Form No. 183 is a statutory audit report prescribed under Rule 291 of the Income-tax Rules, 2026. It is used for certifying the deduction claimed by an assessee engaged in t",
+ "provenance": {
+  "bytes": 632498,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-183-0ff8c025",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-183",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-183-0ff8c025-3047dd0aad71.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3047dd0aad711248f91c5b5512f7b95d9929c1ac180877a02a23fbcfe4265acf",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "183 3AD Audit Report under paragraph 2 of Schedule X for deduction for site restoration fund click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-183"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 183 3AD Audit Report under paragraph 2 of Schedule X for deduction for site restoration fund click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (7,232 characters). Historical reference copy: not the law in force after its consolidation date."
+}

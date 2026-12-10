@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 62879,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 86,
+  "pages_with_text": 77,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India",
+ "opening_text": "Page 1 of 86 ___________________________",
+ "provenance": {
+  "bytes": 19650662,
+  "category": "judiciary-admin",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host ecourts.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-54b43539aaf5fc68",
+  "document_type": "guidance",
+  "final_url": "https://ecourts.gov.in/ecourts2.0/static/docs/FINAL_INNOVATIONS_IN_PHASE_II.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/ecourts_judgments/54b43539aaf5fc689707a64c6042615100fb4caca4b28ab37a956724dc644cab.pdf",
+  "sha256": "54b43539aaf5fc689707a64c6042615100fb4caca4b28ab37a956724dc644cab",
+  "title": "___________________________ Page 1 of 86",
+  "url": "https://ecourts.gov.in/ecourts2.0/static/docs/FINAL_INNOVATIONS_IN_PHASE_II.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ___________________________ Page 1 of 86. 77 of 86 page(s) carry searchable text (62,879 characters)."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 2791,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-circular2-2016-067c2b15-b286041edbb5.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CIRCULAR NO. 02/2016 F.No.500/82/2015-FTD.I Government of India Department of Revenue Ministry of Finance (Foreign Tax & Tax Research Division-I) Central Board of Direct Taxes New Delhi, Dated the 25th February, 2016 Subject: Benefits of the India-United Kingdom (UK) Double Taxation Avoidance Agreement to UK partnership firms. ******* An Amending Protocol to the India-UK Double Taxation Avoidance ",
+ "provenance": {
+  "bytes": 748807,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-circular2-2016-067c2b15",
+  "document_type": "CBDT circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular2_2016.pdf/0c0b7295-f9a3-cab9-4d62-42c0926fb08a",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-circular2-2016-067c2b15-b286041edbb5.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "b286041edbb5bdcd01ab4e88d509b54cb84c98035369584707d4d2d009792a8f",
+  "source_page_url": "https://www.incometaxindia.gov.in/o/headless-delivery/v1.0/sites/20117/documents (search=circular)",
+  "title": "Circular2_2016.pdf",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular2_2016.pdf/0c0b7295-f9a3-cab9-4d62-42c0926fb08a"
+ },
+ "schema": 1,
+ "summary": "CBDT circular: Circular2_2016.pdf. Issued by Income Tax Department / CBDT, Government of India. 4 of 4 page(s) carry searchable text (2,791 characters). Historical reference copy: not the law in force after its consolidation date."
+}

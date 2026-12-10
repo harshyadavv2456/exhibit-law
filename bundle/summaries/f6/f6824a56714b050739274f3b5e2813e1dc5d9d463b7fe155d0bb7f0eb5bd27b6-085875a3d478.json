@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 128704,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 51,
+  "pages_with_text": 51,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project ITR 7 – Validation Rules for AY 2026-27 Version 1.0 09th July 2026 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 578951,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-f6824a56714b0507",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/CBDT_e-Filing_ITR-7_Validation%2BRules_V%201.0_AY26-27.pdf",
+  "path": "archive/colab-v2.2/01_raw/downloads/income_tax_portal/f6824a56714b050739274f3b5e2813e1dc5d9d463b7fe155d0bb7f0eb5bd27b6.pdf",
+  "sha256": "f6824a56714b050739274f3b5e2813e1dc5d9d463b7fe155d0bb7f0eb5bd27b6",
+  "title": "Central Board of Direct Taxes, e-Filing Project ITR 7 – Validation Rules for AY 2026-27 Version 1.0 09th July 2026 Direc",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/CBDT_e-Filing_ITR-7_Validation%2BRules_V%201.0_AY26-27.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: Central Board of Direct Taxes, e-Filing Project ITR 7 – Validation Rules for AY 2026-27 Version 1.0 09th July 2026 Direc. 51 of 51 page(s) carry searchable text (128,704 characters)."
+}

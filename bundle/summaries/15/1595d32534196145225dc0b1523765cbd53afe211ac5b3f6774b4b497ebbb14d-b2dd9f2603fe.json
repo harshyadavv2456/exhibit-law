@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 132314,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 58,
+  "pages_with_text": 58,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2025/itr-7-validation-rules-ay2025-26-v1-0-1595d3253419.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Central Board of Direct Taxes, e-Filing Project ITR 7 – Validation Rules for AY 2025-26 Version 1.0 21stAugust 2025 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 851424,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-7-validation-rules-ay2025-26-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-09/CBDT_e-Filing_ITR-7_Validation%20Rules_V%201.0_AY%2025-26.pdf",
+  "path": "documents/official/income-tax/2025/itr-7-validation-rules-ay2025-26-v1-0-1595d3253419.pdf",
+  "publication_date": "2025-08-21",
+  "sha256": "1595d32534196145225dc0b1523765cbd53afe211ac5b3f6774b4b497ebbb14d",
+  "title": "ITR 7 – Validation Rules for AY 2025-26, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2025-09/CBDT_e-Filing_ITR-7_Validation%20Rules_V%201.0_AY%2025-26.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 7 – Validation Rules for AY 2025-26, Version 1.0. Published 2025-08-21. 58 of 58 page(s) carry searchable text (132,314 characters)."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2018/cbic-notification-1-2018-central-tax-english-eecc7720-e9df9323aab5.pdf",
+   "target_date": "2017-10-13",
+   "target_number": "46/2017-Central Tax",
+   "target_path": "documents/official/gst/2017/cbic-46-2017-ct-88130f42-515d51051e70.pdf"
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1697,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-01-01",
+  "kind": "Notification",
+  "note": "issued 2018-01-01",
+  "number": "01/2018-Central Tax",
+  "path": "documents/official/gst/2018/cbic-notification-1-2018-central-tax-english-eecc7720-e9df9323aab5.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (Department of Revenue) Notification No. 1/2018- Central Tax New Delhi, the 1st January, 2018 G.S.R. (E). - In exercise of the po wers conferred by sub -section (1) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017) the Central Government, on ",
+ "provenance": {
+  "bytes": 118955,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notification-1-2018-central-tax-english-eecc7720",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-1-2018-central_tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2018/cbic-notification-1-2018-central-tax-english-eecc7720-e9df9323aab5.pdf",
+  "publication_date": "2018-01-01",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e9df9323aab5adc2dbeacef28e7213b81b1b05906707fc28a0223ac5bea80df3",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "01/2018-Central Tax ,dt. 01-01-2018 View (117 KB) देखें (244 KB) Central Tax seeks to further amend notification No. 8/2017 - Central Tax so as to prescribe effective rate of tax under composition scheme for manufacturers and other suppliers.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notification-1-2018-central_tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 01/2018-Central Tax ,dt. 01-01-2018 View (117 KB) देखें (244 KB) Central Tax seeks to further amend notification No. 8/2017 - Central Tax so as to prescribe effective rate of tax under composition scheme for manufacturers and other suppliers.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2018-01-01. 1 of 1 page(s) carry searchable text (1,697 characters). Registered as Notification 01/2018-Central Tax dated 2018-01-01; status: issued_instrument. It amends 46/2017-Central Tax of 2017-10-13. Historical reference copy: not the law in force after its consolidation date."
+}

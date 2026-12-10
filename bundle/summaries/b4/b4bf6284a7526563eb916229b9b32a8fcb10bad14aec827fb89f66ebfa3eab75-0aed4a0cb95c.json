@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 168512,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 57,
+  "pages_with_text": 57,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2010/central-finance-act-2010-act-14-2010-original-text-pending-b4bf6284a752.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "PART-VII GOVERNMENT OF MEGHALAYA ORDERS BY THE GOVERNOR ——— NOTIFICATION The 14th October, 2011. No.LL(B).86/2011/51:—The following Acts passed by the Parliament and assent by the President of India and Published in the Gazette of India Extra Ordinary, Part II Section I on the date indicated below is hereby republished for general information. Sl. No. Name of Act Act No. Date of Publication in and",
+ "provenance": {
+  "bytes": 200571,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host megpns.gov.in (reviewed 2026-12-10)",
+  "document_id": "central-finance-act-2010-act-14-2010-original-text-pending",
+  "document_type": "Enacted central Finance Act — full as-passed text; official State Gazette republication (not the original Gazette of India binary)",
+  "final_url": "https://megpns.gov.in/gazette/2012/02/16-02-12-VII.pdf",
+  "path": "documents/official/official-law/2010/central-finance-act-2010-act-14-2010-original-text-pending-b4bf6284a752.pdf",
+  "publication_date": "2010-05-10",
+  "sha256": "b4bf6284a7526563eb916229b9b32a8fcb10bad14aec827fb89f66ebfa3eab75",
+  "title": "Finance Act, 2010 (Act No. 14 of 2010) — full as-passed text (official Meghalaya Gazette republication; original Gazette of India binary unresolved)",
+  "url": "https://megpns.gov.in/gazette/2012/02/16-02-12-VII.pdf"
+ },
+ "schema": 1,
+ "summary": "Enacted central Finance Act — full as-passed text; official State Gazette republication (not the original Gazette of India binary): Finance Act, 2010 (Act No. 14 of 2010) — full as-passed text (official Meghalaya Gazette republication; original Gazette of India binary unresolved). Published 2010-05-10. 57 of 57 page(s) carry searchable text (168,512 characters)."
+}

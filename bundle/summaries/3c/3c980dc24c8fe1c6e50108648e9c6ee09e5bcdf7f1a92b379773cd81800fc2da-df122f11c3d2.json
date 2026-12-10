@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3864,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-15-faqs-bfeca70d-3c980dc24c8f.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Frequently Asked Questions (FAQs) FORM 15– Annual Statement of Donations Received for Scientific Research (Section 45(4)(a) read with section 45(3) of the Income-tax Act, 2025) 1. What is FORM 15? FORM 15 is a prescribed annual statement to be furnished by a prescribed undertaking or institution referred to in section 45(3) of the Income -tax Act, 2025, in respect of sums received for scientific r",
+ "provenance": {
+  "bytes": 140165,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-15-faqs-bfeca70d",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-15-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-15-faqs-bfeca70d-3c980dc24c8f.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3c980dc24c8fe1c6e50108648e9c6ee09e5bcdf7f1a92b379773cd81800fc2da",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "15 New Form Statement to be filed by research association, university, college or other institution or company (“donee”) under section 45(4)(a) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-15-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 15 New Form Statement to be filed by research association, university, college or other institution or company (“donee”) under section 45(4)(a) click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,864 characters). Historical reference copy: not the law in force after its consolidation date."
+}

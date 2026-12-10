@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 721,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2020-06-24",
+  "kind": "Notification",
+  "note": "issued 2020-06-24",
+  "number": "49/2020-Central Tax",
+  "path": "documents/official/gst/2020/cbic-notfctn-49-central-tax-english-2020-f07f038a-e18f68848cf8.pdf",
+  "status": "issued_instrument",
+  "year": 2020
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 49/2020 – Central Tax New Delhi, the 24th June, 2020 G.S.R. …. (E).— In exercise of the powers conferred by sub -section (2) of section 1 of the Finance Act, 2020 (12 of 2020) (here",
+ "provenance": {
+  "bytes": 101884,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-49-central-tax-english-2020-f07f038a",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-49-central-tax-english-2020.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2020/cbic-notfctn-49-central-tax-english-2020-f07f038a-e18f68848cf8.pdf",
+  "publication_date": "2020-06-24",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "e18f68848cf8074a1fbdf579a4fec0e475788cbddf7f5546ee5eaad41604e12d",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "49/2020-Central Tax, dt. 24-06-2020 View (113 KB) View (231 KB) Seeks to bring into force Sections 118, 125, 129 & 130 of Finance Act, 2020 in order to bring amendment to Sections 2, 109, 168 & 172 of CGST Act w.e.f. 30.06.2020.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-49-central-tax-english-2020.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 49/2020-Central Tax, dt. 24-06-2020 View (113 KB) View (231 KB) Seeks to bring into force Sections 118, 125, 129 & 130 of Finance Act, 2020 in order to bring amendment to Sections 2, 109, 168 & 172 of CGST Act w.e.f. 30.06.2020.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2020-06-24. 1 of 1 page(s) carry searchable text (721 characters). Registered as Notification 49/2020-Central Tax dated 2020-06-24; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3478,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-12-faqs-37d7ada0-fa2d75d58dd8.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FORM 12 - Frequently Asked Questions (FAQs) Form of Statutory Report under Section 45( 2) read with RULE 29 of the Income-tax Rules, 2026 Name of form as per I.T. Rules, 1962 Form 3CL Name of form as per I.T. Rules, 2026 FORM 12 Corresponding section of I.T. Act, 1961 Section 35 Corresponding section of I.T. Act, 2025 Section 45(2) Corresponding Rule of I.T. Rules, 1962 6 Corresponding Rule of I.T",
+ "provenance": {
+  "bytes": 51978,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-12-faqs-37d7ada0",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-12-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-12-faqs-37d7ada0-fa2d75d58dd8.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "fa2d75d58dd87d1afca3d1bc5e582387f9cc717b6dc524159705851d0565cb4b",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "12 3CL Report to be submitted by the prescribed authority to the Chief Commissioner of Income-tax having jurisdiction over the company click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-12-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 12 3CL Report to be submitted by the prescribed authority to the Chief Commissioner of Income-tax having jurisdiction over the company click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,478 characters). Historical reference copy: not the law in force after its consolidation date."
+}

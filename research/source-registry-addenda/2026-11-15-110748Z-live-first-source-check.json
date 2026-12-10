@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-15T11:07:48Z",
+  "checked_at_ist": "2026-11-15 16:37:48 IST",
+  "window_start_utc": "2026-11-15T08:08:10Z",
+  "window_end_utc": "2026-11-15T11:07:48Z",
+  "main_sha_at_start": "328c79076207278b8273d8d8361feff9642e75ed",
+  "live_blob_shas": {
+    "research/download-queue.json": "198d6105ac954ff242a08a1ec42e6e856d7f9be8",
+    "research/download-manifest.json": "76c5bbc6cf15eaf9ac1487abe65ca6b553958ce2",
+    "research/source-registry.json": "56720ac85833c02d03eb5f1d7b99636afc2da559",
+    "research/COVERAGE.md": "0f0c5b4beb9031fb89adb861a421221efbcd0054",
+    "research/backfill-plan.md": "464ea7e68345867f432ba44393730230e89dd6f8",
+    "research/LATEST.md": "ab8548c4e56c707f95baa0445c5a6406e35a6813",
+    ".github/workflows/ingest-official-pdfs.yml": "0739c35bcdef02cc511fc8e47218dba91e8b0df8",
+    "scripts/ingest_official_pdfs.py": "6619d7c10899a01bf2048de5d23a1e8ed56cf079"
+  },
+  "live_snapshot": {
+    "queue_records": 938,
+    "queue_unique_ids": 938,
+    "queue_duplicates": 0,
+    "manifest_records": 2714,
+    "manifest_unique_ids": 2712,
+    "manifest_duplicate_ids": 2,
+    "manifest_downloaded_status": 2713,
+    "manifest_pending_identity": 1,
+    "manifest_declared_bytes": 1819848171,
+    "note": "Counts carried forward from the last parsed 08:08 UTC checkpoint; queue and manifest blob SHAs are unchanged, but the large JSON bodies were not decoded in this pass."
+  },
+  "discovery": {
+    "new_binding_tax_instruments": 0,
+    "new_dated_guidance_versions": 0,
+    "new_substantive_tax_decision_bodies": 0,
+    "new_queue_ids": 0,
+    "new_verified_pdfs": 0,
+    "actual_lfs_payload_bytes_added": 0,
+    "existing_candidate_source_rechecked": "2026 INSC 536 official Supreme Court PDF URL; no duplicate ID",
+    "listing_only_items_not_promoted": [
+      "eGazette index-only rows without identity-matched instrument PDF",
+      "ITAT cause/pronouncement/bench lists"
+    ]
+  },
+  "media_crosswalk": {
+    "lfs_pointer_files": 2457,
+    "lfs_pointer_text_git_bytes": 322010,
+    "manifest_matched_pointers": 2436,
+    "manifest_matched_declared_payload_bytes": 1556439188,
+    "ordinary_git_pdf_files": 267,
+    "ordinary_git_pdf_git_bytes": 258143183,
+    "unmatched_pointer_paths": 21,
+    "full_payload_rehash": false
+  },
+  "protected_records": [
+    {
+      "document_id": "income-tax-notification-121-2026-fifth-amendment-rules",
+      "status": "downloaded",
+      "bytes": 421278,
+      "sha256": "068796bd328586a848cda17e03fb07401a44c1f2066fc4d2c512e3afc5cbd85f",
+      "requeued": false,
+      "pointer_oid_and_size_match": true
+    },
+    {
+      "document_id": "dgit-systems-notification-3-2026-form-98-registration",
+      "status": "downloaded",
+      "bytes": 929515,
+      "sha256": "309139f3b8b1545117e1ac74575154b79cac22bd55b3201d54ada11e111e1b15",
+      "requeued": false,
+      "pointer_oid_and_size_match": true
+    }
+  ],
+  "source_observations": [
+    {
+      "host": "incometax.gov.in",
+      "surface": "/iec/foportal/latest-news",
+      "result": "responded in web research",
+      "latest_visible": "06-Nov-2026 Notification 141/2026; 03-Nov-2026 Notification 139/2026; both already represented"
+    },
+    {
+      "host": "cbic-gst.gov.in",
+      "surface": "home / What's New",
+      "result": "responded in web research",
+      "latest_visible": "HSNS Cess Notifications 01/02/03 of 2026 and Advisory 09/2026"
+    },
+    {
+      "host": "taxinformation.cbic.gov.in",
+      "surface": "search index / latest updates",
+      "result": "search-indexed content surfaced; direct open timed out",
+      "latest_visible": "28-Oct-2026 Notification 10/2026-Central Tax (Rate)"
+    },
+    {
+      "host": "gstcouncil.gov.in",
+      "surface": "archive-press-release",
+      "result": "responded in web research",
+      "latest_visible": "08-Oct-2026 57th GST Council meeting recommendations; nonbinding pending operative instruments"
+    },
+    {
+      "host": "egazette.gov.in",
+      "surface": "homepage",
+      "result": "direct open timed out",
+      "latest_visible": "no newly verified tax instrument"
+    },
+    {
+      "host": "itat.gov.in",
+      "surface": "What's New search result",
+      "result": "search result responded; direct open timed out",
+      "latest_visible": "13-Nov cause/pronouncement/bench lists; no new substantive decision body"
+    },
+    {
+      "host": "api.sci.gov.in",
+      "surface": "official PDF search result for 2026 INSC 536",
+      "result": "search-indexed PDF content surfaced; direct binary download in this execution failed without HTTP status",
+      "latest_visible": "existing queued historical candidate; raw media still unverified"
+    }
+  ],
+  "actions": {
+    "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43669262359",
+    "run_number": 948,
+    "attempt": 7,
+    "job_id": 132791272749,
+    "status": "completed",
+    "conclusion": "failure",
+    "runner_id": 0,
+    "visible_steps": 0,
+    "log_retrieval": "404 BlobNotFound",
+    "collector_attempts": 0,
+    "collector_failures": 0,
+    "runner_source_probes": 0,
+    "note": "Log retrieval 404 is not the underlying cause; no runner allocated.",
+    "scheduled_run": {
+      "run_url": "https://github.com/harshyadavv2456/NeuroTrom-legal/actions/runs/43707359055",
+      "run_number": 952,
+      "attempt": 1,
+      "job_id": 132791208224,
+      "status": "completed",
+      "conclusion": "failure",
+      "runner_id": 0,
+      "visible_steps": 0,
+      "log_retrieval": "404 BlobNotFound",
+      "head_sha": "328c79076207278b8273d8d8361feff9642e75ed",
+      "created_at_utc": "2026-11-15T11:07:13Z",
+      "completed_at_utc": "2026-11-15T11:07:16Z"
+    }
+  },
+  "highest_value_gaps": [
+    "Original Income-tax Act 1961 and amendment/commencement chain",
+    "Original Income-tax Act 2025 and amendment history",
+    "Finance Acts/Bills/memoranda 2009-2014; complete original Gazette Finance Act 2010 binary",
+    "Income-tax Rules 1962/2026, forms, corrigenda and schemas",
+    "GST Acts/Rules and CBIC notifications/circulars/orders",
+    "Treaty, protocol and substantive signed court/tribunal corpus",
+    "2026 INSC 536 raw binary/LFS validation",
+    "21 unmatched LFS pointers and full payload rehash"
+  ],
+  "coverage_complete": false
+}

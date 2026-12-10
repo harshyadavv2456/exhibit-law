@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1073,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2017-06-19",
+  "kind": "Notification",
+  "note": "issued 2017-06-19",
+  "number": "06/2017-Central Tax",
+  "path": "documents/official/gst/2017/cbic-notfctn-6-central-tax-english-83c1034e-ac0edf1a831c.pdf",
+  "status": "issued_instrument",
+  "year": 2017
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE DEPARTMENT OF REVENUE CENTRAL BOARD OF EXCISE AND CUSTOMS Notification No. 6/2017 – Central Tax New Delhi, the 19th June, 2017 29 Jyaistha, 1939 Saka G.S.R. (E). - In exercise of the powers conferred by sub -rule (1) of rule 26 of the Central Goods and Services Tax ",
+ "provenance": {
+  "bytes": 242496,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-6-central-tax-english-83c1034e",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-6-central-tax-english.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2017/cbic-notfctn-6-central-tax-english-83c1034e-ac0edf1a831c.pdf",
+  "publication_date": "2017-06-19",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "ac0edf1a831cb046cb7c36cd5f88158bc97721dbc91bf317bea38a1714687dbc",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "06/2017-Central Tax,dt. 19-06-2017 View (236 KB) देखें (249 KB) Modes of verification under CGST Rules, 2017",
+  "url": "https://cbic-gst.gov.in/hindi/pdf/central-tax/notfctn-6-central-tax-english.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 06/2017-Central Tax,dt. 19-06-2017 View (236 KB) देखें (249 KB) Modes of verification under CGST Rules, 2017. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2017-06-19. 1 of 1 page(s) carry searchable text (1,073 characters). Registered as Notification 06/2017-Central Tax dated 2017-06-19; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

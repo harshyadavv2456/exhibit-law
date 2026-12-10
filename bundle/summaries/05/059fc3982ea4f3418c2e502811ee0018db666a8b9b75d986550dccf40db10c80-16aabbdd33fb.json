@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1750,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/official-law/2026/dgtr-extension-tackifier-resin-puc-pcn-ad-oi-049-2026-2026-10-16-059fc3982ea4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F.No. 6/46/2026-DGTR Government of India Department of Commerce Ministry of Commerce & Industry (Directorate General of Trade Remedies) [ADDRESS-1] Date: 16th October, 2026 Case No. AD/OI/049/2026 To, All interested parties Subject: Extension of the timeline for filing comments on the scope of the product under consideration (PUC) and the Product Control Number (PCN) methodology by the interested ",
+ "provenance": {
+  "bytes": 99748,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host dgtr.gov.in (reviewed 2026-12-10)",
+  "document_id": "dgtr-extension-tackifier-resin-puc-pcn-ad-oi-049-2026-2026-10-16",
+  "document_type": "DGTR PUC/PCN comment-deadline extension",
+  "final_url": "https://dgtr.gov.in/sites/default/files/2026-10/Tackifier_Resin_AD_OI_049_2026_Extension_PUC_PCN.pdf",
+  "path": "documents/official/official-law/2026/dgtr-extension-tackifier-resin-puc-pcn-ad-oi-049-2026-2026-10-16-059fc3982ea4.pdf",
+  "publication_date": "2026-10-16",
+  "sha256": "059fc3982ea4f3418c2e502811ee0018db666a8b9b75d986550dccf40db10c80",
+  "title": "Extension of timeline for filing comments on PUC/PCN methodology — PTOP Formaldehyde Tackifier Resin",
+  "url": "https://dgtr.gov.in/sites/default/files/2026-10/Tackifier_Resin_AD_OI_049_2026_Extension_PUC_PCN.pdf"
+ },
+ "schema": 1,
+ "summary": "DGTR PUC/PCN comment-deadline extension: Extension of timeline for filing comments on PUC/PCN methodology — PTOP Formaldehyde Tackifier Resin. Published 2026-10-16. 1 of 1 page(s) carry searchable text (1,750 characters)."
+}

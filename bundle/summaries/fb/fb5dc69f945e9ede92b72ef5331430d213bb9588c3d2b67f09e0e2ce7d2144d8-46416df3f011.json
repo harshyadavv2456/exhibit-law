@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/circulars/2019/cgst-circular-97-16-2019-fb5dc69f945e.pdf",
+   "target_date": "2019-03-29",
+   "target_number": "09/2019 -Central Tax (Rate)",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3602,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-04-05",
+  "kind": "Circular",
+  "note": "issued 2019-04-05",
+  "number": "97/16/2019-GST",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-97-16-2019-fb5dc69f945e.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 97/16/2019-GST Page 1 of 2 F. No. CBEC-20/16/04/2018 – GST (Pt. I) Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing **** New Delhi, Dated the 5th April 2019 To, The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / ",
+ "provenance": {
+  "bytes": 352911,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-97-16-2019",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-97.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2019/cgst-circular-97-16-2019-fb5dc69f945e.pdf",
+  "publication_date": "2019-04-05",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "fb5dc69f945e9ede92b72ef5331430d213bb9588c3d2b67f09e0e2ce7d2144d8",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 97/16/2019-GST dated 2019-04-05 — Circular clarifying issues regarding exercise of option to pay tax under notification No. 2/2019- CT(R) dt 07.03.2019 issued.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-97.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 97/16/2019-GST dated 2019-04-05 — Circular clarifying issues regarding exercise of option to pay tax under notification No. 2/2019- CT(R) dt 07.03.2019 issued.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2019-04-05. 2 of 2 page(s) carry searchable text (3,602 characters). Registered as Circular 97/16/2019-GST dated 2019-04-05; status: issued_instrument. It amends 09/2019 -Central Tax (Rate) of 2019-03-29. Historical reference copy: not the law in force after its consolidation date."
+}

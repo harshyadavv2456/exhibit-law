@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 4441,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/cbic-circular-cgst-128-1d973ade-2a0b8809d814.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "/ | Circular No.128/47/2019-GST No. GST/INV/DIN/01/19-20 Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST-Investigation Wing Room No.01, 10\" Floor, Tower-2, 124, Jeevan Bharti Building, Connaught Circus, New Delhi- 110001. Dated the 23'd December, 2019 To: All Principal Chief Commissioner(s)/ Chief Commissioner(s)/ Principal Director General(s)/ Director Ge",
+ "provenance": {
+  "bytes": 1033157,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-circular-cgst-128-1d973ade",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/circular-cgst-128.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-circular-cgst-128-1d973ade-2a0b8809d814.pdf",
+  "publication_date": "2019-12-23",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "2a0b8809d814c8b7d422f26f8b0755992cdecebff406934f26a0d3f3fbb684b8",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "128/47/2019-GST View (1009 KB) देखें (484 KB) 23-12-2019 Generation and quoting of Document Identification Number (DIN) on any communication issued by the officers of the Central Board of Indirect Taxes and Customs (CBIC) to tax payers and other concerned persons. Format (2,888 KB)",
+  "url": "https://cbic-gst.gov.in/pdf/circular-cgst-128.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 128/47/2019-GST View (1009 KB) देखें (484 KB) 23-12-2019 Generation and quoting of Document Identification Number (DIN) on any communication issued by the officers of the Central Board of Indirect Taxes and Customs (CBIC) to tax payers and other concerned persons. Format (2,888 KB). Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-12-23. 2 of 2 page(s) carry searchable text (4,441 characters). Historical reference copy: not the law in force after its consolidation date."
+}

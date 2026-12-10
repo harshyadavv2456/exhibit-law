@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 339,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/undated/cbic-duepayment-395328a4-508086c6b51e.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "KIND ATTENTION: CENTRAL EXCISE TAXPAYERS :31st MARCH 2026 IS THE DUE DATE FOR PAYMENT OF CENTRAL EXCISE DUTY FOR THE MONTH OF MARCH 2026. '1st MARCH 2026 IS A CLOSED HOLIDAY (MAHAVIR JAYANTI) DECLARED IN SOME PARTS OF THE COUNTR' IN VIEW OF THIS, TAXPAYERS ARE ADVISED TO PLAN THEIR E-PAYMENT ACTIVITY FOR MARCH 2026, WELL IN ADVANCE PLEAS",
+ "provenance": {
+  "bytes": 14140,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-duepayment-395328a4",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/DuePayment.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/undated/cbic-duepayment-395328a4-508086c6b51e.pdf",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "508086c6b51ed4fa306fd9623f442dd1ffdc46c062c0229a8be7625aff37c064",
+  "source_page_url": "https://cbic-gst.gov.in/sitemap.html",
+  "title": "Click here for Advisory.",
+  "url": "https://cbic-gst.gov.in/pdf/DuePayment.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: Click here for Advisory.. Issued by Central Board of Indirect Taxes and Customs, Government of India. 1 of 1 page(s) carry searchable text (339 characters). Historical reference copy: not the law in force after its consolidation date."
+}

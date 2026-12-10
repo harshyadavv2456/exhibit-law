@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11572,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-05-30",
+  "kind": "Circular",
+  "note": "issued 2018-05-30",
+  "number": "45/19/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-45-19-2018-11822ed43db8.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 45/19/2018-GST F. No. CBEC/20/16/4/2018-GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 30th May, 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Directors General (All) Madam / Si",
+ "provenance": {
+  "bytes": 159247,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-45-19-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.45.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-45-19-2018-11822ed43db8.pdf",
+  "publication_date": "2018-05-30",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "11822ed43db89a7479c06b9f73c3793a6dbcaf3750ef9db1686b3dddd8e28bf5",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 45/19/2018-GST dated 2018-05-30 — Clarification on refund related issues. Rescinded vide Circular No. 125/44/2019 - GST dated 18.11.2019.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_no.45.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 45/19/2018-GST dated 2018-05-30 — Clarification on refund related issues. Rescinded vide Circular No. 125/44/2019 - GST dated 18.11.2019.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-05-30. 5 of 5 page(s) carry searchable text (11,572 characters). Registered as Circular 45/19/2018-GST dated 2018-05-30; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

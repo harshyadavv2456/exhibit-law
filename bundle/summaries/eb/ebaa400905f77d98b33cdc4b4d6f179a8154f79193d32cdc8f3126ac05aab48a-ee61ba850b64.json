@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 18355,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 7,
+  "pages_with_text": 7,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2021-10-06",
+  "kind": "Circular",
+  "note": "issued 2021-10-06",
+  "number": "164/20/2021-GST",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-164-20-2021-ebaa400905f7.pdf",
+  "status": "issued_instrument",
+  "year": 2021
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 164 /20 /2021-GST CBIC-190354/207/2021-TO (TRU-II)-CBEC Government of India Ministry of Finance Department of Revenue (Tax Research Unit) ***** North Block, New Delhi, Dated the 6th October, 2021 To, The Principal Chief Commissioners/ Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All), The Principal Director Generals/ Director Generals (All) Madam/Sir, Sub",
+ "provenance": {
+  "bytes": 541094,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-164-20-2021",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20164_2021_gst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2021/cgst-circular-164-20-2021-ebaa400905f7.pdf",
+  "publication_date": "2021-10-06",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "ebaa400905f77d98b33cdc4b4d6f179a8154f79193d32cdc8f3126ac05aab48a",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 164/20/2021-GST dated 2021-10-06 — Clarifications regarding applicable GST rates & exemptions on certain services.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20164_2021_gst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 164/20/2021-GST dated 2021-10-06 — Clarifications regarding applicable GST rates & exemptions on certain services.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2021-10-06. 7 of 7 page(s) carry searchable text (18,355 characters). Registered as Circular 164/20/2021-GST dated 2021-10-06; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

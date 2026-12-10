@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1574,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "(भारत क े राजपत्र, असाधारण, क े भाग-।।, खंड-3, उप-खंड (i) में प्रकाशनार्थ) भारत सरकार वित् त मंत्रालय (राजस् ि विभाग) क े न्‍द रीय अप्रत् यक्ष कर एिं सीमा शुल् क बोडथ कविनाई वनिारण आदेश संख् या 3/2019-क े न्‍द रीय कर नई वदल् ली, वदनांक 08 मार्थ, 2019 का.आ. (अ.)- ............ जहां वक क े न्‍द रीय माल एिं सेिाकर अवधवनयम , 2017 (2017 का 12) (एतश्मिन पश् र्ात वजसे उक् त अवधवनयम से संदवभथत वकया गया है)",
+ "provenance": {
+  "bytes": 282418,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-0b0dbaf3f14e310a",
+  "document_type": "order",
+  "final_url": "https://cbic-gst.gov.in/pdf/ROD3h_2019_CT.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/8ef84b9bfa04/0b0dbaf3f14e310a_ROD3h_2019_CT.pdf",
+  "sha256": "0b0dbaf3f14e310afc57574d522ba82314ce7f5c8bc5e877133fe9173ccaead1",
+  "title": "ROD3h_2019_CT",
+  "url": "https://cbic-gst.gov.in/pdf/ROD3h_2019_CT.pdf"
+ },
+ "schema": 1,
+ "summary": "Order: ROD3h_2019_CT. 1 of 1 page(s) carry searchable text (1,574 characters)."
+}

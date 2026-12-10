@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8291,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No.141/11/2020-GST Page 1 of 4 CBEC-20/06/04-2020 -GST Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, dated the 24th June, 2020 To The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / Commissioners of Central Tax (All) The Principal Director Generals / Director Generals (Al",
+ "provenance": {
+  "bytes": 116863,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-0a90f376ca01b73a",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_Refund_141_11_2020.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/8ac273c8e82f/0a90f376ca01b73a_Circular_Refund_141_11_2020.pdf",
+  "sha256": "0a90f376ca01b73afae6c710ad6a12a91d44af248ee29c26407a38a2175f5f6c",
+  "title": "Circular_Refund_141_11_2020",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_Refund_141_11_2020.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_Refund_141_11_2020. 4 of 4 page(s) carry searchable text (8,291 characters)."
+}

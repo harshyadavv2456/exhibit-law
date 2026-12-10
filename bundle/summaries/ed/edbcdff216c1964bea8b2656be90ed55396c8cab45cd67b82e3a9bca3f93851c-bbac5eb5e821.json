@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3562,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-form-185-faqs-e1f3b823-edbcdff216c1.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FAQs on Form 185 Format for Accounts under a Recognised Provident Fund FAQ 1: What is Form 185? Form 185 is the prescribed format for maintaining individual subscriber accounts under a Recognised Provident Fund (RPF), as required by Rule 294 of the Income-tax Rules. FAQ 2: What is the purpose of Form 185 ? Form 185 is used to record annual financial particulars of each subscriber to an RPF, includ",
+ "provenance": {
+  "bytes": 375003,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-form-185-faqs-e1f3b823",
+  "document_type": "guidance (FAQs)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-185-faqs",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-form-185-faqs-e1f3b823-edbcdff216c1.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "edbcdff216c1964bea8b2656be90ed55396c8cab45cd67b82e3a9bca3f93851c",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "185 41 Form for maintaining accounts of subscribers to a recognised provident fund click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-185-faqs"
+ },
+ "schema": 1,
+ "summary": "Guidance (FAQs): 185 41 Form for maintaining accounts of subscribers to a recognised provident fund click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (3,562 characters). Historical reference copy: not the law in force after its consolidation date."
+}

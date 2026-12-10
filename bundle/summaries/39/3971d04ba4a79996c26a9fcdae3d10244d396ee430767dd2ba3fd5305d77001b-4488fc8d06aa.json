@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8896,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-112-e00914fc-3971d04ba4a7.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Form 112 – Audit report to be furnished under Section 348 of the Income-tax Act, 2025, in the case of a registered non-profit organisation Purpose: Form 112 is a report of audit of the accounts of a registered non-profit organisation, for a tax year, which is required to be furnished electronically/digitally under section 348 of the Income-tax Act. Who Should File: Any registered non-p",
+ "provenance": {
+  "bytes": 606769,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-112-e00914fc",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-112",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-112-e00914fc-3971d04ba4a7.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "3971d04ba4a79996c26a9fcdae3d10244d396ee430767dd2ba3fd5305d77001b",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "112 10B & 10BB Audit report under section 348 in the case of a registered non-profit organisation (NPO) click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-112"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 112 10B & 10BB Audit report under section 348 in the case of a registered non-profit organisation (NPO) click here click here. Issued by Income Tax Department / CBDT, Government of India. 5 of 5 page(s) carry searchable text (8,896 characters). Historical reference copy: not the law in force after its consolidation date."
+}

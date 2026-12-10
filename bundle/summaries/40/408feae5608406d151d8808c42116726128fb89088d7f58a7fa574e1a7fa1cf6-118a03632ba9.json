@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1972,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2021/cbic-instruction-01-20-21-corrigendum-b597e6ea-408feae56084.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F No. GST/INV/-OD/20-21 Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST - Investigation Wing Room No. 01, 10t Floor, Tower - 2, Jeevan Bharti Building, Connaught Circus, New Dellhi - 110001 Date the 14** September, 2021 Corrigendum to Instruction No. 01/2020-21 [GST Investigation] SUBJECT: CREATION OF A CENTRALIZED GST OFFENCE DATABASE OF CBIC the above su",
+ "provenance": {
+  "bytes": 231210,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-instruction-01-20-21-corrigendum-b597e6ea",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://cbic-gst.gov.in/pdf/Instruction-01-20-21-Corrigendum.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2021/cbic-instruction-01-20-21-corrigendum-b597e6ea-408feae56084.pdf",
+  "publication_date": "2021-02-02",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "408feae5608406d151d8808c42116726128fb89088d7f58a7fa574e1a7fa1cf6",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/circulars.html",
+  "title": "01/2020-21 View (2185 KB) Corrigendum (226 KB) View (724 KB) 02-02-2021 Instructions/Guidelines regarding procedures to be followed during Search Operation.",
+  "url": "https://cbic-gst.gov.in/pdf/Instruction-01-20-21-Corrigendum.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 01/2020-21 View (2185 KB) Corrigendum (226 KB) View (724 KB) 02-02-2021 Instructions/Guidelines regarding procedures to be followed during Search Operation.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2021-02-02. 1 of 1 page(s) carry searchable text (1,972 characters). Historical reference copy: not the law in force after its consolidation date."
+}

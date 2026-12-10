@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5153,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2023/gstcouncil-notification-06-2023-central-tax-rate-8041f18277c3.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY , PART II, SECTION 3, SUB- SECTION (i)] Government of India Ministry of Finance (Department of Revenue) Notification No. 06/2023- Central Tax (Rate) New Delhi, the 26 July, 2023 G .S.R......(E).- In exercise of the powers conferred by sub-section (1), sub-section (3) and sub-section (4) of section 9, sub-section (1) of section 11, sub-section",
+ "provenance": {
+  "bytes": 494550,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-06-2023-central-tax-rate",
+  "document_type": "GST rate notification (CGST, Central Tax (Rate))",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/06-2023-ctr-eng.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "English text of a CBIC instrument as published on the official GST Council listing (gstcouncil.gov.in, verified TLS). Confirm legal status and amendments from the instrument and later notifications/circulars; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2023/gstcouncil-notification-06-2023-central-tax-rate-8041f18277c3.pdf",
+  "publication_date": "2023",
+  "publisher": "GST Council Secretariat / CBIC, Government of India",
+  "sha256": "8041f18277c3f1d2c860bc68bedf9679148d5167be5f059bdcee85b3a18c0b37",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-rate-notification",
+  "title": "Notification No. 06/2023-Central Tax (Rate) — Seeks to amend notification No. 11/2017- Central Tax (Rate) so as to notify change in GST with regards to services as recommended by GST Council in its 50th meeting held on 11.07.2023.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/06-2023-ctr-eng.pdf"
+ },
+ "schema": 1,
+ "summary": "GST rate notification (CGST, Central Tax (Rate)): Notification No. 06/2023-Central Tax (Rate) — Seeks to amend notification No. 11/2017- Central Tax (Rate) so as to notify change in GST with regards to services as recommended by GST Council in its 50th meeting held on 11.07.2023.. Issued by GST Council Secretariat / CBIC, Government of India. Published 2023. 3 of 3 page(s) carry searchable text (5,153 characters). Historical reference copy: not the law in force after its consolidation date."
+}

@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 144626,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 57,
+  "pages_with_text": 57,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-03-30",
+  "kind": "Notification",
+  "note": "issued 2026-03-30",
+  "number": "48/2026, G.S.R. 229(E)",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-48-2026-itr-5-ay-2026-27-b83194bc4072.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[भाग II—खण् ड 3(i)] भारत का रािपत्र : असाधारण 79 i टी.सी. एस पैन/ आधार नं. ii यटप्पण ► क ृ पया भाग ग – टीटीआई क े 10ग में ‍ तंभ (7) का योग प्रयवष् ट करें । सत्यापन मैं _________________________________________________ ( बड़े अक्षरों में पूरा नाम ) पुत्र/पुत्री .................सत्‍ ययनष् ठा से यह घोिणा करता हं यक यववरणी में दी गई सूचना और अनुसूयचयां मेरे सवोत्‍ तम ज्ञान और यवश् वास क े अनुसार आयकर ",
+ "provenance": {
+  "bytes": 1433014,
+  "collection_permission": "public_official_document",
+  "document_id": "cbdt-notification-48-2026-itr-5-ay-2026-27",
+  "document_type": "notification-forms",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.48_2026.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Downloaded from official host by research agent (box) on 2026-10-15T22:00:26Z; verified %PDF- header, 1433014 bytes, SHA-256 b83194bc407224d17356b492e91c84951408f1f2f9b50bcff23caf267583fde6; committed via Git LFS.",
+  "path": "documents/official/notifications/income-tax/2026/cbdt-notification-48-2026-itr-5-ay-2026-27-b83194bc4072.pdf",
+  "publication_date": "2026-03-30",
+  "publisher": "CBDT, Ministry of Finance (Department of Revenue)",
+  "sha256": "b83194bc407224d17356b492e91c84951408f1f2f9b50bcff23caf267583fde6",
+  "source_page_url": "https://www.incometax.gov.in/iec/foportal/latest-news",
+  "title": "CBDT Notification No. 48/2026, G.S.R. 229(E) dated 30.03.2026 — ITR-5 for AY 2026-27",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.48_2026.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification-forms: CBDT Notification No. 48/2026, G.S.R. 229(E) dated 30.03.2026 — ITR-5 for AY 2026-27. Issued by CBDT, Ministry of Finance (Department of Revenue). Published 2026-03-30. 57 of 57 page(s) carry searchable text (144,626 characters). Registered as Notification 48/2026, G.S.R. 229(E) dated 2026-03-30; status: issued_instrument."
+}

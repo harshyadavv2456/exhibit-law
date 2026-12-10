@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6829,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2018-03-05",
+  "kind": "Circular",
+  "note": "issued 2018-03-05",
+  "number": "35/09/2018-GST",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-35-09-2018-b81acde58cfd.pdf",
+  "status": "issued_instrument",
+  "year": 2018
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 35/9/2018-GST 1 F. No. B-1/20/2016-TRU Government of India Ministry of Finance Department of Revenue Tax research Unit **** Room No. 146G, North Block, New Delhi, 5th March 2018 To, The Principal Chief Commissioner s/Chief Commissioners/ Principal Commissioners/ Commissioner of Central Tax (All) / The Principal Director Generals/ Director Generals (All) Madam/Sir, Subject: Joint Ventu",
+ "provenance": {
+  "bytes": 358010,
+  "collection_permission": "public_official_document",
+  "document_id": "cgst-circular-35-09-2018",
+  "document_type": "GST circular (CBIC, CGST)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-35-cgst.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Clarificatory circular under section 168 of the CGST Act; may since be withdrawn, amended or superseded. Check later circulars.",
+  "path": "documents/official/gst/circulars/2018/cgst-circular-35-09-2018-b81acde58cfd.pdf",
+  "publication_date": "2018-03-05",
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat)",
+  "sha256": "b81acde58cfd15aaa82a224d7595bdbd98aba403c031b284d5efcbaf1d156874",
+  "source_page_url": "https://gstcouncil.gov.in/cgst-circulars",
+  "title": "Circular No. 35/09/2018-GST dated 2018-03-05 — Clarification regarding taxable services provided by the member of the Joint Venture(JV) to the JV and vice versa and inter se between the members of the JV.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circularno-35-cgst.pdf"
+ },
+ "schema": 1,
+ "summary": "GST circular (CBIC, CGST): Circular No. 35/09/2018-GST dated 2018-03-05 — Clarification regarding taxable services provided by the member of the Joint Venture(JV) to the JV and vice versa and inter se between the members of the JV.. Issued by Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance (copy hosted by GST Council Secretariat). Published 2018-03-05. 3 of 3 page(s) carry searchable text (6,829 characters). Registered as Circular 35/09/2018-GST dated 2018-03-05; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

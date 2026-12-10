@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5006,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2024/circular-2-2024-cbdt-efc82c78e8f4.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "F. No.370142/6/2024- TPL Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes (TPL Division) Sub: Order under section 119 of the Income-tax Act, 1961 - reg. Circular No. ;2../2024 Dated osth March, 2024 Income of any fund or institution or trust or any university or other educational institution or any hospital or other medical institution referred to in sub-",
+ "provenance": {
+  "bytes": 192716,
+  "collection_permission": "public_official_document",
+  "document_id": "circular-2-2024-cbdt",
+  "document_type": "Circular",
+  "final_url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-No-2-2024.pdf",
+  "is_historical_reference": false,
+  "legal_status_note": "Official Circular under s.119 for proper administration regarding Form 10B/10BB.",
+  "path": "documents/official/income-tax/2024/circular-2-2024-cbdt-efc82c78e8f4.pdf",
+  "publication_date": "2024-03",
+  "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
+  "sha256": "efc82c78e8f4e48d57c03093508f241f7b32c44a1863f53818914122e0ac21f7",
+  "source_page_url": "https://www.incometaxindia.gov.in/circulars",
+  "title": "CBDT Circular No. 2/2024 — Order under section 119 regarding audit reports",
+  "url": "https://www.incometaxindia.gov.in/documents/20117/6507196/Circular-No-2-2024.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: CBDT Circular No. 2/2024 — Order under section 119 regarding audit reports. Issued by Central Board of Direct Taxes, Ministry of Finance, Government of India. Published 2024-03. 3 of 3 page(s) carry searchable text (5,006 characters)."
+}

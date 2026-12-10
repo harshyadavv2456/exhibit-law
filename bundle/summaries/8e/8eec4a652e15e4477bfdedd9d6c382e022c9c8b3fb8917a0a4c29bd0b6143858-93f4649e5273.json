@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 5997,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-24-cb74179e-8eec4a652e15.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 3 Form No. 24 [corresponding to erstwhile Form 3CE] – Audit Report for Non-Residents / Foreign Companies earning income by way of Royalty or Fees for Technical Services (FTS) through a Permanent Establishment (PE) or Fixed Place of Profession in India Purpose: Form No. 24 is a statutory audit report prescribed under Rule 43 of the Income-tax Rules, 2026. It is required to be furnished by",
+ "provenance": {
+  "bytes": 432675,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-24-cb74179e",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-24",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-24-cb74179e-8eec4a652e15.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "8eec4a652e15e4477bfdedd9d6c382e022c9c8b3fb8917a0a4c29bd0b6143858",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "24 3CE Audit Report under section 59 for computation of royalty and fee for technical services in the case of nonresident (not being a company) or a foreign company click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-24"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 24 3CE Audit Report under section 59 for computation of royalty and fee for technical services in the case of nonresident (not being a company) or a foreign company click here click here. Issued by Income Tax Department / CBDT, Government of India. 3 of 3 page(s) carry searchable text (5,997 characters). Historical reference copy: not the law in force after its consolidation date."
+}

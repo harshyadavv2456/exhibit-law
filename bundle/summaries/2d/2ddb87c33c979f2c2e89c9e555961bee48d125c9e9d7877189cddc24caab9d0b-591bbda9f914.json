@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1898,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-11-26",
+  "kind": "Notification",
+  "note": "issued 2019-11-26",
+  "number": "58/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-58-central-tax-english-2019-b42f805f-2ddb87c33c97.pdf",
+  "status": "issued_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 58/2019 – Central Tax New Delhi, the 26th November, 2019 G.S.R.....(E).–In exercise of the powers conferred by second proviso to sub -section (1) of section 37 read with section 16",
+ "provenance": {
+  "bytes": 287016,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-58-central-tax-english-2019-b42f805f",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-58-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-58-central-tax-english-2019-b42f805f-2ddb87c33c97.pdf",
+  "publication_date": "2019-11-26",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "2ddb87c33c979f2c2e89c9e555961bee48d125c9e9d7877189cddc24caab9d0b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "58/2019-Central Tax, dt. 26-11-2019 View (281 KB) View (511 KB) Seeks to extend the due date for furnishing of return in FORM GSTR-1 for registered persons in Jammu and Kashmir having aggregate turnover more than 1.5 crore rupees for the month of October, 2019.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-58-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 58/2019-Central Tax, dt. 26-11-2019 View (281 KB) View (511 KB) Seeks to extend the due date for furnishing of return in FORM GSTR-1 for registered persons in Jammu and Kashmir having aggregate turnover more than 1.5 crore rupees for the month of October, 2019.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-11-26. 1 of 1 page(s) carry searchable text (1,898 characters). Registered as Notification 58/2019-Central Tax dated 2019-11-26; status: issued_instrument. Historical reference copy: not the law in force after its consolidation date."
+}

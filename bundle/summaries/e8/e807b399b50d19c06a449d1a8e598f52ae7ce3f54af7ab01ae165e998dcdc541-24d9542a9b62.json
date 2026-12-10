@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8604,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 4,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "Circular No. 60/34 /2018 - GST Page 1 of 4 CBEC - 20/16/10/2018 - GST (CBEC) Government of India Ministry of Finance Department of Revenue Central Board of Indirect Taxes and Customs GST Policy Wing New Delhi, Dated the 4 th September, 2018 To, The Principal Chief Commissioners/Chief Commissioners/Principal Commissioners/ Commissioners of Central Tax (All) The Principal Directors General/ Director",
+ "provenance": {
+  "bytes": 126493,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-e807b399b50d19c0",
+  "document_type": "circular",
+  "final_url": "https://cbic-gst.gov.in/pdf/Circular_60-34_CSD_Refunds.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/712d5aa3fb11/e807b399b50d19c0_Circular_60-34_CSD_Refunds.pdf",
+  "sha256": "e807b399b50d19c06a449d1a8e598f52ae7ce3f54af7ab01ae165e998dcdc541",
+  "title": "Circular_60-34_CSD_Refunds",
+  "url": "https://cbic-gst.gov.in/pdf/Circular_60-34_CSD_Refunds.pdf"
+ },
+ "schema": 1,
+ "summary": "Circular: Circular_60-34_CSD_Refunds. 4 of 4 page(s) carry searchable text (8,604 characters)."
+}

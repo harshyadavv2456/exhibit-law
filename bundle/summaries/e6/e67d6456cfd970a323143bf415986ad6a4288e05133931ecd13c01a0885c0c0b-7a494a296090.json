@@ -1,0 +1,42 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 143019,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 61,
+  "pages_with_text": 61,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2023/itr-3-validation-rules-ay2023-24-v1-0-e67d6456cfd9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "CBDT_e-Filing_ITR 3_Validation Rules for AY 2023-24 V 1.0 1 Central Board of Direct Taxes, e-Filing Project ITR 3 – Validation Rules for AY 2023-24 Version 1.0 24th May 2023 Directorate of Income Tax (Systems) E-2, A.R.A. Centre, Ground Floor Jhandewalan Extension [ADDRESS-1]",
+ "provenance": {
+  "bytes": 870367,
+  "category": "income-tax",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host www.incometax.gov.in (reviewed 2026-12-10)",
+  "document_id": "itr-3-validation-rules-ay2023-24-v1.0",
+  "document_type": "guidance",
+  "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-05/CBDT_e-Filing_ITR%203_Validation%20Rules_V%201.0.pdf",
+  "path": "documents/official/income-tax/2023/itr-3-validation-rules-ay2023-24-v1-0-e67d6456cfd9.pdf",
+  "publication_date": "2023-05-24",
+  "sha256": "e67d6456cfd970a323143bf415986ad6a4288e05133931ecd13c01a0885c0c0b",
+  "title": "ITR 3 – Validation Rules for AY 2023-24, Version 1.0",
+  "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2023-05/CBDT_e-Filing_ITR%203_Validation%20Rules_V%201.0.pdf"
+ },
+ "schema": 1,
+ "summary": "Guidance: ITR 3 – Validation Rules for AY 2023-24, Version 1.0. Published 2023-05-24. 61 of 61 page(s) carry searchable text (143,019 characters)."
+}

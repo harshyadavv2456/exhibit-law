@@ -1,0 +1,57 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/official-law/2026/egazette-cg-dl-e-15102026-277191-71fd6d8f17c1.pdf",
+   "target_date": "2026-09-30",
+   "target_number": "52/2026-Central Excise",
+   "target_path": null
+  },
+  {
+   "relation": "supersedes",
+   "source_path": "documents/official/official-law/2026/egazette-cg-dl-e-15102026-277191-71fd6d8f17c1.pdf",
+   "target_date": "2026-03-26",
+   "target_number": "06/2026-Central Excise",
+   "target_path": null
+  }
+ ],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3786,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2026-10-15",
+  "kind": "Notification",
+  "note": "issued 2026-10-15",
+  "number": "54/2026-Central Excise, G.S.R. 894(E)",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-15102026-277191-71fd6d8f17c1.pdf",
+  "status": "issued_instrument",
+  "year": 2026
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "7948 GI/2026 (1) रजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 xxxGIDHxxx xxxGIDExxx असाधारण EXTRAORDINARY भाग II—खण् ड 3—उप-खण् ड (i) PART II—Section 3—Sub-section (i) प्राजधकार से प्रकाजित PUBLISHED BY AUTHORITY जित्त मंत्रालय (रािस्ट्ि जिभाग) अजधसूचना नई दिल्ली, 15 अक् तूबर, 2026 सं. 54/2026-क े न्द्रीय उत्पाि िुल्क सा.का.जन. 894(अ).— क ें रीय उत्पाि िुल्क अजधजनयम, 1944 (1944 का 1) की",
+ "provenance": {
+  "bytes": 428428,
+  "category": "official-law",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host egazette.gov.in (reviewed 2026-12-10)",
+  "document_id": "egazette-cg-dl-e-15102026-277191",
+  "document_type": "amendment notification",
+  "final_url": "https://egazette.gov.in/WriteReadData/2026/277191.pdf",
+  "path": "documents/official/official-law/2026/egazette-cg-dl-e-15102026-277191-71fd6d8f17c1.pdf",
+  "publication_date": "2026-10-15",
+  "sha256": "71fd6d8f17c1d616be0a9ea69d31e907197867b8caf593b1898b2220d23abe14",
+  "title": "Notification No. 54/2026-Central Excise, G.S.R. 894(E), dated 15 October 2026 — Ministry of Finance (Dept. of Revenue) further amendment to Notification No. 06/2026-Central Excise (Table entries substituted); in force 16 October 2026",
+  "url": "https://egazette.gov.in/WriteReadData/2026/277191.pdf"
+ },
+ "schema": 1,
+ "summary": "Amendment notification: Notification No. 54/2026-Central Excise, G.S.R. 894(E), dated 15 October 2026 — Ministry of Finance (Dept. of Revenue) further amendment to Notification No. 06/2026-Central Excise (Table entries substituted); in force 16 October 2026. Published 2026-10-15. 2 of 2 page(s) carry searchable text (3,786 characters). Registered as Notification 54/2026-Central Excise, G.S.R. 894(E) dated 2026-10-15; status: issued_instrument. It amends 52/2026-Central Excise of 2026-09-30; supersedes 06/2026-Central Excise of 2026-03-26."
+}

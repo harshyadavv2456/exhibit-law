@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 8180,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 4,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/incometax-fn-107-7b29e662-35628042e8b9.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "Page 1 of 5 Form No. 107 – Order for regular registration u/s 332, approval u/s 354, rejection of application and cancellation of registration or approval and rejection of application Purpose: Form No. 107 is an order passed by the jurisdictional Principal Commissioner or Commissioner for granting of registration or approval after receipt of application in Form No. 105. Who Should File: NA Frequen",
+ "provenance": {
+  "bytes": 638281,
+  "collection_permission": "public_official_document",
+  "document_id": "incometax-fn-107-7b29e662",
+  "document_type": "guidance (guidance note on form, Income-tax Rules, 2026)",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-107",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/income-tax/2026/incometax-fn-107-7b29e662-35628042e8b9.pdf",
+  "publisher": "Income Tax Department / CBDT, Government of India",
+  "sha256": "35628042e8b9c5068158dad7ab238ebb9e806d75b3b016650527a56108291736",
+  "source_page_url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+  "title": "107 10AD Order for grant of registration under section 332 or approval under section 354 or rejection of application or cancellation of registration or approval granted click here click here",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-107"
+ },
+ "schema": 1,
+ "summary": "Guidance (guidance note on form, Income-tax Rules, 2026): 107 10AD Order for grant of registration under section 332 or approval under section 354 or rejection of application or cancellation of registration or approval granted click here click here. Issued by Income Tax Department / CBDT, Government of India. 4 of 5 page(s) carry searchable text (8,180 characters). Historical reference copy: not the law in force after its consolidation date."
+}

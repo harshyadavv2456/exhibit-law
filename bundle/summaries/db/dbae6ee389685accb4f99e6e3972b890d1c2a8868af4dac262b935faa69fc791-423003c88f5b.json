@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 53313,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 11,
+  "pages_with_text": 11,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2011/indiabudget-budget2011-2012-ub2011-12-mem-mem1-dbae6ee38968.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "FINANCE BILL, 2011 PROVISIONS RELATING TO FINANCE BILL, 2011 Introduction The provisions of the Finance Bill, 2011 relating to direct taxes seek to amend the Income-tax Act, 1961, inter alia , in order to,- (i) increase the basic exemption limit in the case of individual taxpayers; (ii) lower the qualifying age of senior citizens from 65 years to 60 years and also to increase the current exemption",
+ "provenance": {
+  "bytes": 434687,
+  "collection_permission": "public_official_document",
+  "document_id": "indiabudget-budget2011-2012-ub2011-12-mem-mem1",
+  "document_type": "Memorandum explaining Finance Bill provisions (explanatory, not law)",
+  "final_url": "https://www.indiabudget.gov.in/budget2011-2012/ub2011-12/mem/mem1.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Explanatory/ancillary budget document; not a statutory instrument.",
+  "path": "documents/official/income-tax/2011/indiabudget-budget2011-2012-ub2011-12-mem-mem1-dbae6ee38968.pdf",
+  "publication_date": "2011",
+  "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal",
+  "sha256": "dbae6ee389685accb4f99e6e3972b890d1c2a8868af4dac262b935faa69fc791",
+  "source_page_url": "https://www.indiabudget.gov.in/budget2011-2012/memo.asp",
+  "title": "Memorandum explaining the provisions in the Finance Bill, 2011 — Part 1 (direct taxes)",
+  "url": "https://www.indiabudget.gov.in/budget2011-2012/ub2011-12/mem/mem1.pdf"
+ },
+ "schema": 1,
+ "summary": "Memorandum explaining Finance Bill provisions (explanatory, not law): Memorandum explaining the provisions in the Finance Bill, 2011 — Part 1 (direct taxes). Issued by Ministry of Finance (Department of Economic Affairs), Government of India — Union Budget portal. Published 2011. 11 of 11 page(s) carry searchable text (53,313 characters). Historical reference copy: not the law in force after its consolidation date."
+}

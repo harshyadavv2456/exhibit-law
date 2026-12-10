@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 3037,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 2,
+  "pages_with_text": 2,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/2019/gstcouncil-notification-14-2019-central-tax-1e615acc164d.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[To be published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)] Government of India Ministry of Finance (Department of Revenue) Central Board of Indirect Taxes and Customs Notification No. 14/2019 – Central Tax New Delhi, the 7th March, 2019 G.S.R. (E).- In exercise of the powers conferred under the proviso to sub-section (1) of section 10 of the Central Goods and Ser",
+ "provenance": {
+  "bytes": 357935,
+  "collection_permission": "public_official_document",
+  "document_id": "gstcouncil-notification-14-2019-central-tax",
+  "document_type": "notification",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-14-central-tax-english-2019.pdf",
+  "legal_status_note": "Official text as published by the government host named in url (verified TLS). Confirm later amendments from subsequent notifications; catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/gstcouncil-notification-14-2019-central-tax-1e615acc164d.pdf",
+  "publication_date": "2019",
+  "publisher": "GST Council (CBIC notification)",
+  "sha256": "1e615acc164d2ba8ffb02d1f35182988dd88813ee75467f21f83638a1de35ec4",
+  "source_page_url": "https://gstcouncil.gov.in/",
+  "title": "Notification 14/2019-Central Tax: composition limit ₹1.5 crore",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-14-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification 14/2019-Central Tax: composition limit ₹1.5 crore. Issued by GST Council (CBIC notification). Published 2019. 2 of 2 page(s) carry searchable text (3,037 characters)."
+}

@@ -1,0 +1,52 @@
+{
+ "amended_or_superseded_by": [
+  {
+   "relation": "amends",
+   "source_path": "documents/official/gst/2022/cbic-04-2022-ct-eng-63315a51-8f8ddbfea7ab.pdf",
+   "target_date": "2019-09-30",
+   "target_number": "43/2019 – Central Tax",
+   "target_path": "documents/official/gst/2019/cbic-notfctn-43-central-tax-english-2019-0d60705c-9962144fa904.pdf"
+  }
+ ],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 1174,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": "2019-09-30",
+  "kind": "Notification",
+  "note": "amended or superseded by 1 later instrument(s) in the archive",
+  "number": "43/2019-Central Tax",
+  "path": "documents/official/gst/2019/cbic-notfctn-43-central-tax-english-2019-0d60705c-9962144fa904.pdf",
+  "status": "amended_by_later_instrument",
+  "year": 2019
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "[TO BE PUBLISHED IN THE GAZETTE OF INDIA, EXTRAORDINARY, PART II, SECTION 3, SUB-SECTION (i)] GOVERNMENT OF INDIA MINISTRY OF FINANCE (DEPARTMENT OF REVENUE) Notification No.43/2019-Central Tax New Delhi, the 30 September, 2019 G.S.R. (E).- In exercise of the powers conferred under the proviso to the sub -section (1) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017 ), the ",
+ "provenance": {
+  "bytes": 157431,
+  "collection_permission": "public_official_document",
+  "document_id": "cbic-notfctn-43-central-tax-english-2019-0d60705c",
+  "document_type": "GST official notification/circular/order",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-43-central-tax-english-2019.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Direct PDF link found in an official government tax-law catalogue. Confirm instrument number, legal status and dates from its contents; this catalogue metadata is not a legal conclusion.",
+  "path": "documents/official/gst/2019/cbic-notfctn-43-central-tax-english-2019-0d60705c-9962144fa904.pdf",
+  "publication_date": "2019-09-30",
+  "publisher": "Central Board of Indirect Taxes and Customs, Government of India",
+  "sha256": "9962144fa904940d4fe426832b3319d14b42bbe411baba0a4076f2310a47de7b",
+  "source_page_url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+  "title": "43/2019-Central Tax ,dt. 30-09-2019 View (154 KB) View (285 KB) Seeks to amend notification No 14/2019- Central Tax dated 7.3.2019 so as to exclude manufacturers of aerated waters from the purview of composition scheme.",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-43-central-tax-english-2019.pdf"
+ },
+ "schema": 1,
+ "summary": "GST official notification/circular/order: 43/2019-Central Tax ,dt. 30-09-2019 View (154 KB) View (285 KB) Seeks to amend notification No 14/2019- Central Tax dated 7.3.2019 so as to exclude manufacturers of aerated waters from the purview of composition scheme.. Issued by Central Board of Indirect Taxes and Customs, Government of India. Published 2019-09-30. 1 of 1 page(s) carry searchable text (1,174 characters). Registered as Notification 43/2019-Central Tax dated 2019-09-30; status: amended_by_later_instrument. Later instruments: cbic-04-2022-ct-eng-63315a51-8f8ddbfea7ab.pdf amends it. Historical reference copy: not the law in force after its consolidation date."
+}

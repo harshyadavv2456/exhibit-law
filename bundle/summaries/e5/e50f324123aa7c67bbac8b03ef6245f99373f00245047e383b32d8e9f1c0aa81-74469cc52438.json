@@ -1,0 +1,44 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 6576,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 3,
+  "pages_with_text": 3,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/income-tax/2026/income-tax-notification-51-2026-itr-acknowledgement-e50f324123aa.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "4 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)] तारीख .......... को ..............................आईटी पते से इलैक्ट्राजनक रूप से पारेजर्त आयकर जििरणी .................................. द्वारा सत्याजपत की गई...................................................पैन रखने िाले.......................................को.................................... .. *पेपर आईटीआर सत्यापन प्ररुप / इलैक्ट्",
+ "provenance": {
+  "bytes": 431996,
+  "collection_permission": "public_official_document",
+  "document_id": "income-tax-notification-51-2026-itr-acknowledgement",
+  "document_type": "Notification",
+  "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-51-2026-pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official notification affecting forms under the Income-tax Rules, 1962; preserve for legacy/transitional filing workflows and AY-specific form history, not as a rule under the Income-tax Rules, 2026.",
+  "path": "documents/official/income-tax/2026/income-tax-notification-51-2026-itr-acknowledgement-e50f324123aa.pdf",
+  "publication_date": "2026",
+  "publisher": "CBDT, Department of Revenue, Ministry of Finance, Government of India",
+  "sha256": "e50f324123aa7c67bbac8b03ef6245f99373f00245047e383b32d8e9f1c0aa81",
+  "source_page_url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-51-2026-pdf",
+  "title": "Notification No. 51/2026 — amendment/substitution of Income-tax Return Acknowledgement form",
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-51-2026-pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: Notification No. 51/2026 — amendment/substitution of Income-tax Return Acknowledgement form. Issued by CBDT, Department of Revenue, Ministry of Finance, Government of India. Published 2026. 3 of 3 page(s) carry searchable text (6,576 characters). Historical reference copy: not the law in force after its consolidation date."
+}

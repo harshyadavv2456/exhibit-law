@@ -1,0 +1,43 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 11753,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 5,
+  "pages_with_text": 5,
+  "section_index": null
+ },
+ "identity": {
+  "consolidation_date": null,
+  "family": null,
+  "issue_date": null,
+  "kind": null,
+  "note": "no machine-readable identity or consolidation date",
+  "number": null,
+  "path": "documents/official/gst/guides-faqs/anti-prof-faq-ce4ffb8c4423.pdf",
+  "status": "unresolved",
+  "year": null
+ },
+ "jurisdiction": "India: Union",
+ "opening_text": "1 FAQ on Anti-profiteering provisions Q 1. What is profiteering? Ans. In terms of Section 171 of the CGST Act, 2017, the suppliers of goods and services should pass on the benefit of any reduction in the rate of tax or the benefit of input tax credit to the recipients by way of commensurate reduction in prices. The wilful action of not passing on the above benefits to the recipient s in the manner",
+ "provenance": {
+  "bytes": 529709,
+  "collection_permission": "public_official_document",
+  "document_id": "anti-prof-faq",
+  "document_type": "GST FAQ / guidance (official)",
+  "final_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/anti-prof-faq.pdf",
+  "is_historical_reference": true,
+  "legal_status_note": "Official explanatory material (FAQ/guide/manual); not law. Check later amendments.",
+  "path": "documents/official/gst/guides-faqs/anti-prof-faq-ce4ffb8c4423.pdf",
+  "publisher": "GST Council Secretariat / CBIC",
+  "sha256": "ce4ffb8c4423a677584414d683e81a982ac35d5afe6636a6cd237d10b5a1a64e",
+  "source_page_url": "https://gstcouncil.gov.in/faq",
+  "title": "FAQs on Anti-Profiteering",
+  "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/anti-prof-faq.pdf"
+ },
+ "schema": 1,
+ "summary": "GST FAQ / guidance (official): FAQs on Anti-Profiteering. Issued by GST Council Secretariat / CBIC. 5 of 5 page(s) carry searchable text (11,753 characters). Historical reference copy: not the law in force after its consolidation date."
+}

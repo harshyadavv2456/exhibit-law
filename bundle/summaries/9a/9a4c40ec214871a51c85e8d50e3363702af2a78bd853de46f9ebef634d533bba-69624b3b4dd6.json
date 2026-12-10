@@ -1,0 +1,31 @@
+{
+ "amended_or_superseded_by": [],
+ "amends_or_supersedes": [],
+ "builder": "exhibit-lawkit/1",
+ "coverage": {
+  "characters": 864,
+  "extraction": "indexed",
+  "method": "imported from the Exhibit index (pypdf text layer; on-device OCR for scans)",
+  "pages": 1,
+  "pages_with_text": 1,
+  "section_index": null
+ },
+ "identity": null,
+ "jurisdiction": "India: Union",
+ "opening_text": "[भारत के राजऩत्र, असाधारण, भाग 2, खंड 3, उऩखंड (i) में प्रकाशनाथथ] भारत सरकार वित् त मंत्राऱय (राजस् ि विभाग) केन्‍द रीय अप्रत् यक्ष कर और सीमा शुल् क ोरडथ अधधसूचना 20/2022 केन्‍द रीय कर नई ददल् ऱी, 28 ससतम्ोर, 2022 सा.का.नन. . . . . (अ) क ें द्रीम भार एवं सेवा कय अधधननमभ, 2017 (2017 का 12) की धाया 148 के द्वाया प्रदत्त शक्‍ िमक का प्रम ग कयिे ह ए, क ें द्र सयकाय, इस फाि से संि ष्ट ह िे ह ए कक ऐसा",
+ "provenance": {
+  "bytes": 163062,
+  "category": "gst",
+  "collection_permission": "public_official_document",
+  "collection_permission_basis": "published by the Government of India or a State on its official host cbic-gst.gov.in (reviewed 2026-12-10)",
+  "document_id": "tree-9a4c40ec214871a5",
+  "document_type": "notification",
+  "final_url": "https://cbic-gst.gov.in/pdf/central-tax/NN-20-2022-hindi.pdf",
+  "path": "archive/colab-v2.2/02_raw/CBIC/6569b051494f/9a4c40ec214871a5_20_2022-_-_20_2018-_28.03.2018.pdf",
+  "sha256": "9a4c40ec214871a51c85e8d50e3363702af2a78bd853de46f9ebef634d533bba",
+  "title": "20/2022- केन्द्रीय कर - अधिसूचना 20/2018- केन्द्रीय कर दिनांक 28.03.2018 को विखण्डित करने के लिए ।",
+  "url": "https://cbic-gst.gov.in/pdf/central-tax/NN-20-2022-hindi.pdf"
+ },
+ "schema": 1,
+ "summary": "Notification: 20/2022- केन्द्रीय कर - अधिसूचना 20/2018- केन्द्रीय कर दिनांक 28.03.2018 को विखण्डित करने के लिए ।. 1 of 1 page(s) carry searchable text (864 characters)."
+}
