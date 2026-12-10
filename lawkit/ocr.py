@@ -147,7 +147,7 @@ def tesseract_langs() -> frozenset:
     exe = shutil.which("tesseract")
     if not exe:
         return frozenset()
-    out = subprocess.run([exe, *_tess_args(), "--list-langs"], capture_output=True, text=True, timeout=60).stdout
+    out = subprocess.run([exe, *_tess_args(), "--list-langs"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60).stdout
     return frozenset(ln.strip() for ln in out.splitlines()[1:] if ln.strip())
 
 
@@ -161,7 +161,7 @@ def script_of(img) -> str:
         return ""
     with tempfile.NamedTemporaryFile(suffix=".png") as f:
         img.save(f.name, "PNG")
-        out = subprocess.run([exe, *_tess_args(), f.name, "-", "--psm", "0"], capture_output=True, text=True, timeout=120)
+        out = subprocess.run([exe, *_tess_args(), f.name, "-", "--psm", "0"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
     m = re.search(r"Script:\s*(\w+)", out.stdout + out.stderr)
     return m.group(1) if m else ""
 
@@ -178,7 +178,7 @@ def _tesseract(img, langs: str = "eng") -> list:
     W, H = img.size
     with tempfile.NamedTemporaryFile(suffix=".png") as f:
         img.save(f.name, "PNG")
-        tsv = subprocess.run([exe, *_tess_args(), f.name, "-", "--psm", "6", "-l", langs, "-c", "tessedit_create_tsv=1"], capture_output=True, text=True, timeout=600).stdout
+        tsv = subprocess.run([exe, *_tess_args(), f.name, "-", "--psm", "6", "-l", langs, "-c", "tessedit_create_tsv=1"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600).stdout
     lines = {}
     for row in tsv.splitlines()[1:]:
         c = row.split("\t")
