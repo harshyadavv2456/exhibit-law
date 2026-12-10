@@ -117,7 +117,22 @@ def _vision(img, min_height: float, correction: bool) -> list:
     return out
 
 
-TESSDATA = Path.home() / "Library/Application Support/NeuroTrom/tessdata"     # eng + mar + hin (tessdata_best) + osd; owner's no-limits instruction, 7 Dec 2026
+def _tessdata() -> Path:
+    """The data folder's tessdata, chosen as neurotrom/sysdeps.app_data() does. Stdlib only: this file is also copied verbatim into the
+    public law repo's lawkit/, which has no neurotrom package."""
+    import os
+    import sys
+    if os.name == "nt":
+        base = Path(os.environ.get("LOCALAPPDATA") or Path.home() / "AppData" / "Local") / "Exhibit"
+    elif sys.platform == "darwin":
+        o, n = Path.home() / "Library/Application Support/NeuroTrom", Path.home() / "Library/Application Support/Exhibit"
+        base = o if (o.exists() and not n.exists()) else n
+    else:
+        base = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local" / "share") / "Exhibit"
+    return base / "tessdata"
+
+
+TESSDATA = _tessdata()     # eng + mar + hin (tessdata_best) + osd; owner's no-limits instruction, 7 Dec 2026
 INDIC = "mar+hin+eng"
 
 
