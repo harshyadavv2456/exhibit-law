@@ -30,6 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 from lawkit import mask  # noqa: E402
 
 TEXT = {".md", ".txt", ".csv", ".json", ".yml", ".yaml", ".html", ".htm", ".xml", ".py", ".toml", ".ini", ".cfg", ".pem", ".sh"}
@@ -96,8 +97,8 @@ def hide(v: str) -> str:
     return (v[:2] + "…" + v[-1:]) if len(v) > 4 else "…"
 
 
-def scan(rel: str, private: list) -> list:
-    p = ROOT / rel
+def scan(rel: str, private: list, base: Path | None = None) -> list:
+    p = (base or ROOT) / rel
     if not p.is_file():
         return []
     top = rel.split("/", 1)[0]
@@ -115,8 +116,9 @@ def scan(rel: str, private: list) -> list:
             strings = list(_strings(json.loads(text)))
         except ValueError:
             strings = [text]
+        full = [n for n in private if len(n.split()) > 1]      # official law text carries common surnames: only a full name counts
         for s in strings:
-            for f in mask.leaks(s, private, strict=False):
+            for f in mask.leaks(s, full, strict=False):
                 found.append(f"{rel}: {f.split(':', 1)[0]} {hide(f.split(':', 1)[1].strip())}")
         return found
     if top in ("samples", "knowledge"):
@@ -131,6 +133,8 @@ def scan(rel: str, private: list) -> list:
             return [f"{rel}: file type {suf or '(none)'} is not allowed in {top}/"]
         for f in mask.leaks(text, private, strict=True):
             found.append(f"{rel}: {f.split(':', 1)[0]} {hide(f.split(':', 1)[1].strip())}")
+        import second_scan                       # the independent scanner (scripts/second_scan.py) must agree too
+        found += [f"{rel}: second scan: {x.split(': ', 1)[-1]}" for x in second_scan.scan(p, private)]
         return found
     if suf in TEXT or suf == "":
         try:
@@ -161,7 +165,46 @@ def tracked(staged: bool) -> list:
     return [x for x in out.splitlines() if x and not x.startswith(("documents/", "archive/"))]   # official source files are published as-is
 
 
+BAD_PATH = re.compile(r"(?i)(^|/)(\.env(\..*)?|id_rsa|id_ed25519|credentials?\.json|.*\.(p12|pfx|key|kdbx)|.*private.*\.pem)$")
+
+
+def history(private: list) -> tuple:
+    """Every blob ever committed on any ref (not only the working tree), scanned with the same rules by its path, plus any path that
+    looks like a secret file. Official source files (documents/, archive/) are published as-is and skipped, as in the tree scan."""
+    import tempfile
+    objs = subprocess.run(["git", "rev-list", "--objects", "--all"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
+    seen, findings, n = set(), [], 0
+    with tempfile.TemporaryDirectory() as d:
+        for line in objs:
+            sha, _, rel = line.partition(" ")
+            if not rel or sha in seen or rel.startswith(("documents/", "archive/")):
+                continue
+            kind = subprocess.run(["git", "cat-file", "-t", sha], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+            if kind != "blob":
+                continue
+            seen.add(sha)
+            if BAD_PATH.search(rel):
+                findings.append(f"history {sha[:8]} {rel}: a secret-looking file was committed")
+            data = subprocess.run(["git", "cat-file", "blob", sha], cwd=ROOT, capture_output=True).stdout
+            f = Path(d) / rel
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(data)
+            findings += [f"history {sha[:8]} {x}" for x in scan(rel, private, base=Path(d))]
+            f.unlink()
+            n += 1
+    return n, findings
+
+
 def main(argv: list) -> int:
+    if "--history" in argv:
+        n, findings = history(names())
+        if findings:
+            print(f"LEAK GUARD (history): {len(findings)} finding(s) in {n} blob(s):")
+            for f in findings[:200]:
+                print("  " + f)
+            return 1
+        print(f"leak guard (history): {n} blob(s) on every ref clean")
+        return 0
     private = names()
     files = [a for a in argv if not a.startswith("--")] or tracked("--staged" in argv)
     findings = []
