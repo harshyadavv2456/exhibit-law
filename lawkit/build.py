@@ -7,7 +7,8 @@ file, and every retained version stays complete for rollback):
                                             Depends only on the document's bytes and the builder; reused for as long as the bytes do not change.
   summaries/<aa>/<doc sha256>-<h12>.json    the deterministic summary of one document: provenance (title, type, issuer, dates, URL, hash),
                                             jurisdiction, coverage, identity in the instrument registry and its amendment relations.
-  tables/<name>/<h>.json.gz                 catalog (provenance of every document), instruments, amendments, sections, section_coverage.
+  tables/<name>/<h>.json.gz                 catalog (provenance of every document), instruments, amendments, sections, section_coverage,
+                                            cgst_amendments (the Finance-Act overlay on the CGST Act).
   versions/<version>.json + .sig            the version manifest (every file with its sha256, counts, coverage, changes) and its Ed25519 signature.
   latest.json + latest.sig                  the pointer firms read first; written last, only after the new version validates.
 
@@ -42,7 +43,7 @@ from . import config, mask, sign
 BUILDER = "exhibit-lawkit/1"
 SCHEMA = 1
 ELIGIBLE_PERMISSIONS = ("public_official_document",)
-TABLES = ("instruments", "amendments", "sections", "section_coverage")
+TABLES = ("instruments", "amendments", "sections", "section_coverage", "cgst_amendments")
 PROVENANCE = ("document_id", "title", "publisher", "document_type", "category", "publication_date", "effective_date", "url", "final_url",
               "source_page_url", "path", "bytes", "sha256", "is_historical_reference", "legal_status_note", "collection_permission",
               "collection_permission_basis")
@@ -285,6 +286,7 @@ def materialise(db: Path, docs: list, root: Path) -> None:
         sections.config.SEARCH_DB = db
         legal_status.build()
         sections.build()
+        sections.build_overlay()          # later Finance-Act changes to the CGST Act, quoted verbatim
     finally:
         if prev is None:
             os.environ.pop("EXHIBIT_REGULATORY_DB", None)

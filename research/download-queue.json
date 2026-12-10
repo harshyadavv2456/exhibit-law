@@ -2,7 +2,7 @@
   "schema_version": 1,
   "created_by": "NeuroTrom AI Tax-Law Collector",
   "created_at_utc": "2026-10-14T18:40:00Z",
-  "updated_at_utc": "2026-12-10T12:48:21Z",
+  "updated_at_utc": "2026-12-10T14:45:06Z",
   "instructions": "Idempotent official eGazette queue. Recent official candidates carry explicit recent priority; historical backfill remains secondary. Metadata-only/unclassified entries are not PDF media or legal conclusions. Remove an item only after manifest status=downloaded, repository path, actual positive byte count, SHA-256 and first-page identity verification are recorded. Failures remain queued with a retry cooldown. The ingestion workflow is the only PDF media archival path; never bypass verified TLS or mark inaccessible/nonmatching files archived.",
   "documents": [
     {
@@ -4692,7 +4692,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "direct_pdf_url_reconciled_at_utc": "2026-12-10T12:47:05Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-10T14:43:25Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -21517,7 +21517,7 @@
       "metadata_alias_document_ids": [
         "dgtr-extension-20of-20timeline-20pentaerythritol-20-281-29-14706f99"
       ],
-      "direct_pdf_url_reconciled_at_utc": "2026-12-10T12:47:05Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-10T14:43:25Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -66854,7 +66854,7 @@
       "is_historical_reference": true,
       "priority": "historical-backfill",
       "legal_status_note": "Direct PDF link found in an official government catalogue. Confirm instrument identity, legal status and dates from the PDF; catalogue metadata alone is not a legal conclusion.",
-      "last_attempt_at_utc": "2026-12-09T14:20:30Z"
+      "last_attempt_at_utc": "2026-12-10T14:44:09Z"
     },
     {
       "document_id": "incometax-notification-no-163-2026-6bf33d05",
@@ -69453,9 +69453,9 @@
     }
   ],
   "portal_discovery_summary": {
-    "checked_at_utc": "2026-12-10T12:47:44Z",
+    "checked_at_utc": "2026-12-10T14:44:08Z",
     "pages_checked": 60,
-    "new_candidates_queued": 1,
+    "new_candidates_queued": 0,
     "existing_metadata_candidates_enriched": 2,
     "index_failures": 6,
     "failure_samples": [
@@ -70423,7 +70423,7 @@
     "note": "Historical work was limited to re-confirming an existing official India Code candidate. No new historical item or verified media was added."
   },
   "latest_queue_integrity_check": {
-    "checked_at_utc": "2026-12-10T12:48:21Z",
+    "checked_at_utc": "2026-12-10T14:45:06Z",
     "records": 1167,
     "unique_ids": 1167,
     "duplicate_ids": 0,
@@ -70646,7 +70646,7 @@
   },
   "unique_candidate_count": 1167,
   "latest_queue_integrity_audit": {
-    "checked_at_utc": "2026-12-10T12:48:21Z",
+    "checked_at_utc": "2026-12-10T14:45:06Z",
     "records": 1167,
     "unique_ids": 1167,
     "duplicates": 0,
@@ -77584,7 +77584,7 @@
     "actions_run": "45038291084 attempt 2 failed before first job step; underlying cause unavailable"
   },
   "queue_integrity": {
-    "checked_at_utc": "2026-12-10T12:48:21Z",
+    "checked_at_utc": "2026-12-10T14:45:06Z",
     "records": 1167,
     "unique_ids": 1167,
     "duplicate_ids": 0,

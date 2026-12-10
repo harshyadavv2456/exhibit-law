@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-10T12:48:21Z",
+  "updated_at_utc": "2026-12-10T14:45:06Z",
   "documents": [
     {
       "document_id": "income-tax-act-2025-as-amended-finance-act-2026",
@@ -82730,12 +82730,19 @@
       "final_url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
       "error": "timeout: The read operation timed out",
       "attempted_at_utc": "2026-12-10T05:11:47Z"
+    },
+    {
+      "document_id": "incometax-notification-no-162-2026-799bb66c",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
+      "error": "identity check failed: first page does not identify the expected instrument",
+      "attempted_at_utc": "2026-12-10T14:44:10Z"
     }
   ],
   "last_run_summary": {
-    "time_utc": "2026-12-10T12:48:21Z",
+    "time_utc": "2026-12-10T14:45:06Z",
     "queued_entries": 1167,
-    "attempted_entries": 0,
+    "attempted_entries": 1,
     "remaining_queue_entries": 1167,
     "new_files": 0,
     "bytes_downloaded": 0,
@@ -82743,7 +82750,7 @@
     "duplicate_content_skips": 0,
     "duplicate_content_bytes": 0,
     "duplicate_content_details": [],
-    "failures_this_run": 0,
+    "failures_this_run": 1,
     "verified_title_metadata_fixes": 0,
     "verified_document_type_metadata_fixes": 0,
     "source_cooldown_skips": 3,
@@ -82858,7 +82865,7 @@
       "sc-order-diary-42815-2015-2026-11-20",
       "sc-order-diary-58919-2026-2026-11-20"
     ],
-    "item_retry_cooldown_skips": 8,
+    "item_retry_cooldown_skips": 7,
     "item_retry_cooldown_skipped_hosts": [
       "egazette.gov.in",
       "lddashboard.legislative.gov.in",
