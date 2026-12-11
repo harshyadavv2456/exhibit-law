@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-10T14:45:06Z",
+  "updated_at_utc": "2026-12-11T11:40:37Z",
   "documents": [
     {
       "document_id": "income-tax-act-2025-as-amended-finance-act-2026",
@@ -82737,33 +82737,87 @@
       "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
       "error": "identity check failed: first page does not identify the expected instrument",
       "attempted_at_utc": "2026-12-10T14:44:10Z"
+    },
+    {
+      "document_id": "egazette-cg-dl-e-20112026-278098-cbic-notification-37-2026-customs-diamond-imprest",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278098.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2026/278098.pdf",
+      "error": "identity check failed: first-page identity missing required groups [['S.O. 6337(E)'], ['Notification No. 37/2026-Customs']]; Gazette ID/title metadata alone is insufficient",
+      "attempted_at_utc": "2026-12-11T11:38:46Z"
+    },
+    {
+      "document_id": "egazette-live-cgdle19112026278058-tariff-value-candidate",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "error": "identity check failed: first-page identity missing required groups [['S.O. 6293(E)'], ['Notification No. 94/2026-Customs (N.T.)']]; Gazette ID/title metadata alone is insufficient",
+      "attempted_at_utc": "2026-12-11T11:38:48Z"
+    },
+    {
+      "document_id": "companies-act-2013-mca",
+      "url": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "final_url": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "error": "HTTP 403 Forbidden",
+      "attempted_at_utc": "2026-12-11T11:38:48Z"
+    },
+    {
+      "document_id": "ibc-2016-legislative-department",
+      "url": "https://lddashboard.legislative.gov.in/sites/default/files/The%20Insolvency%20and%20Bankruptcy%20Code%2C%202016..pdf",
+      "final_url": "https://lddashboard.legislative.gov.in/sites/default/files/The%20Insolvency%20and%20Bankruptcy%20Code%2C%202016..pdf",
+      "error": "URLError: timed out",
+      "attempted_at_utc": "2026-12-11T11:39:29Z"
+    },
+    {
+      "document_id": "sc-order-diary-10607-2023-orissa-mining-income-tax-uploaded-2026-10-28",
+      "url": "https://www.sci.gov.in/sci-get-pdf/?diary_no=106072023&from=latest_judgements_order&order_date=2026-10-28&type=j",
+      "final_url": "https://www.sci.gov.in/sci-get-pdf/?diary_no=106072023&from=latest_judgements_order&order_date=2026-10-28&type=j",
+      "error": "not a PDF (missing %PDF- or bad content-type)",
+      "attempted_at_utc": "2026-12-11T11:39:32Z"
+    },
+    {
+      "document_id": "gstat-naa-final-order-napa-110-pb-2025-bollineni-developers-2026-01-16",
+      "url": "https://www.naa.gov.in/docs/1768563259BOLLINENI%20DEVELOPERS%20signed.pdf",
+      "final_url": "https://www.naa.gov.in/docs/1768563259BOLLINENI%20DEVELOPERS%20signed.pdf",
+      "error": "not a PDF (missing %PDF- or bad content-type)",
+      "attempted_at_utc": "2026-12-11T11:39:35Z"
+    },
+    {
+      "document_id": "incometax-notification-no-155-2026-93f74dd7",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
+      "error": "identity check failed: first page does not identify the expected instrument",
+      "attempted_at_utc": "2026-12-11T11:39:37Z"
+    },
+    {
+      "document_id": "incometax-notification-no-163-2026-6bf33d05",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf",
+      "error": "identity check failed: first page does not identify the expected instrument",
+      "attempted_at_utc": "2026-12-11T11:39:39Z"
     }
   ],
   "last_run_summary": {
-    "time_utc": "2026-12-10T14:45:06Z",
-    "queued_entries": 1167,
-    "attempted_entries": 1,
-    "remaining_queue_entries": 1167,
+    "time_utc": "2026-12-11T11:40:37Z",
+    "queued_entries": 1172,
+    "attempted_entries": 8,
+    "remaining_queue_entries": 1172,
     "new_files": 0,
     "bytes_downloaded": 0,
     "bytes_archived": 0,
     "duplicate_content_skips": 0,
     "duplicate_content_bytes": 0,
     "duplicate_content_details": [],
-    "failures_this_run": 1,
+    "failures_this_run": 8,
     "verified_title_metadata_fixes": 0,
     "verified_document_type_metadata_fixes": 0,
-    "source_cooldown_skips": 3,
+    "source_cooldown_skips": 2,
     "source_cooldown_skipped_hosts": [
       "www.mca.gov.in"
     ],
-    "manual_source_cooldown_skips": 3,
-    "manual_source_cooldown_hosts": [
-      "www.incometaxindia.gov.in",
-      "www.mca.gov.in"
-    ],
-    "permission_skips": 1022,
+    "manual_source_cooldown_skips": 0,
+    "manual_source_cooldown_hosts": [],
+    "permission_skips": 1027,
     "permission_skip_document_ids": [
+      "sc-order-diary-69606-2026-2026-12-11",
       "dgtr-corrigendum-al-ssr-english-bf301c45",
       "dgtr-notice-alu-extrusion-puc-pcn-second-extension-20-281-29-5a9e951a",
       "sc-order-diary-13347-2011-2026-12-08",
@@ -82773,6 +82827,7 @@
       "sc-order-diary-31436-2026-2026-12-08",
       "sc-order-diary-39695-2026-2026-12-08",
       "sc-order-diary-42273-2026-2026-12-08",
+      "sc-order-diary-52140-2026-2026-12-08",
       "sc-order-diary-59848-2025-2026-12-08",
       "sc-order-diary-67186-2026-2026-12-08",
       "sc-order-diary-68682-2026-2026-12-08",
@@ -82861,30 +82916,24 @@
       "dgtr-letter-20regarding-20further-20extension-20of-20time-20for-20qr-20filing-20-d9f67664",
       "dgtr-ncv-20english-semi-20finished-20opthalmic-20lenses-ddc4343b",
       "sc-order-diary-25788-2022-2026-11-20",
-      "sc-order-diary-32159-2026-2026-11-20",
-      "sc-order-diary-42815-2015-2026-11-20",
-      "sc-order-diary-58919-2026-2026-11-20"
+      "sc-order-diary-32159-2026-2026-11-20"
     ],
-    "item_retry_cooldown_skips": 7,
+    "item_retry_cooldown_skips": 1,
     "item_retry_cooldown_skipped_hosts": [
-      "egazette.gov.in",
-      "lddashboard.legislative.gov.in",
-      "www.incometax.gov.in",
-      "www.naa.gov.in",
-      "www.sci.gov.in"
+      "www.incometax.gov.in"
     ],
     "source_cooldown_hosts": [
-      "www.incometaxindia.gov.in",
+      "lddashboard.legislative.gov.in",
       "www.mca.gov.in"
     ],
     "active_source_cooldowns": {
       "www.mca.gov.in": {
-        "until_utc": "2026-12-11T01:38:24Z",
-        "reason": "URLError: [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)"
+        "until_utc": "2026-12-12T11:38:48Z",
+        "reason": "HTTP 403 Forbidden"
       },
-      "www.incometaxindia.gov.in": {
-        "until_utc": "2026-12-11T03:30:59Z",
-        "reason": "previous headless document API sweep recorded 5 HTTP 403 failures; cool down for 24 hours"
+      "lddashboard.legislative.gov.in": {
+        "until_utc": "2026-12-11T13:39:29Z",
+        "reason": "URLError: timed out"
       }
     }
   },
