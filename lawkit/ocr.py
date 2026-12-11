@@ -140,6 +140,15 @@ def _tess_args() -> list:
     return ["--tessdata-dir", str(TESSDATA)] if (TESSDATA / "eng.traineddata").exists() else []
 
 
+def _tess_env() -> dict:
+    """Tesseract's explicit environment (final build, A1; the same list as sysdeps.child_env("tesseract"), kept here because this
+    file is stdlib-only): the base names and its own two, never the parent's whole environment."""
+    import os
+    keep = ("PATH", "HOME", "TMPDIR", "TEMP", "TMP", "LANG", "LC_ALL", "LC_CTYPE", "SYSTEMROOT", "WINDIR", "SYSTEMDRIVE", "COMSPEC",
+            "PATHEXT", "USERPROFILE", "APPDATA", "LOCALAPPDATA", "TESSDATA_PREFIX", "OMP_THREAD_LIMIT")
+    return {k: v for k, v in os.environ.items() if k in keep}
+
+
 @__import__("functools").lru_cache(maxsize=1)
 def tesseract_langs() -> frozenset:
     import shutil
@@ -147,7 +156,7 @@ def tesseract_langs() -> frozenset:
     exe = shutil.which("tesseract")
     if not exe:
         return frozenset()
-    out = subprocess.run([exe, *_tess_args(), "--list-langs"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60).stdout
+    out = subprocess.run([exe, *_tess_args(), "--list-langs"], env=_tess_env(), capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60).stdout
     return frozenset(ln.strip() for ln in out.splitlines()[1:] if ln.strip())
 
 
@@ -162,7 +171,7 @@ def script_of(img) -> str:
     with tempfile.TemporaryDirectory() as td:          # a closed file in a folder of its own: Windows cannot reopen an open temp file by name
         png = str(Path(td) / "page.png")
         img.save(png, "PNG")
-        out = subprocess.run([exe, *_tess_args(), png, "-", "--psm", "0"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+        out = subprocess.run([exe, *_tess_args(), png, "-", "--psm", "0"], env=_tess_env(), capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
     m = re.search(r"Script:\s*(\w+)", out.stdout + out.stderr)
     return m.group(1) if m else ""
 
@@ -180,7 +189,7 @@ def _tesseract(img, langs: str = "eng") -> list:
     with tempfile.TemporaryDirectory() as td:          # see script_of: Windows cannot reopen an open temp file by name
         png = str(Path(td) / "page.png")
         img.save(png, "PNG")
-        tsv = subprocess.run([exe, *_tess_args(), png, "-", "--psm", "6", "-l", langs, "-c", "tessedit_create_tsv=1"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600).stdout
+        tsv = subprocess.run([exe, *_tess_args(), png, "-", "--psm", "6", "-l", langs, "-c", "tessedit_create_tsv=1"], env=_tess_env(), capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600).stdout
     lines = {}
     for row in tsv.splitlines()[1:]:
         c = row.split("\t")
