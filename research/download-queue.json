@@ -2,7 +2,7 @@
   "schema_version": 1,
   "created_by": "NeuroTrom AI Tax-Law Collector",
   "created_at_utc": "2026-10-14T18:40:00Z",
-  "updated_at_utc": "2026-12-11T11:40:36Z",
+  "updated_at_utc": "2026-12-12T05:57:07Z",
   "instructions": "Idempotent official eGazette queue. Recent official candidates carry explicit recent priority; historical backfill remains secondary. Metadata-only/unclassified entries are not PDF media or legal conclusions. Remove an item only after manifest status=downloaded, repository path, actual positive byte count, SHA-256 and first-page identity verification are recorded. Failures remain queued with a retry cooldown. The ingestion workflow is the only PDF media archival path; never bypass verified TLS or mark inaccessible/nonmatching files archived.",
   "documents": [
     {
@@ -45,6 +45,62 @@
       "tax_relevance_status": "tax_term_in_official_case_title; substantive_issue_pending_official_document_body",
       "next_action": "Resolve the exact official order PDF URL from the Supreme Court viewer/eSCR. Keep pdf_url empty until a direct official PDF binary URL is verified.",
       "official_listing_verified_at_utc": "2026-12-11T11:38:25Z",
+      "official_pdf_url_resolved": false,
+      "official_pdf_binary_verified": false,
+      "actual_pdf_binary_downloaded": false,
+      "pdf_signature_verified": false,
+      "first_page_identity_observed": false,
+      "first_page_identity_verified": false,
+      "pdf_pages_observed": null,
+      "pdf_first_page_identity_observation": "",
+      "neutral_citation": "",
+      "substantive_judgment_verified": false,
+      "media_status": "official_viewer_html_direct_pdf_unresolved",
+      "archive_status": "metadata_only_not_archived",
+      "download_status": "pending",
+      "official_viewer_status": "HTML viewer; direct PDF binary not resolved"
+    },
+    {
+      "document_id": "sc-order-diary-49644-2026-2026-12-10",
+      "title": "PRITHVI SINGH KANDHAL VS. INCOME TAX OFFICER - SLP(C) No. 33115/2026 — Supreme Court order listing (Diary No. 49644/2026; order date 2026-12-10)",
+      "publisher": "Supreme Court of India",
+      "document_type": "Supreme Court tax-relevant order candidate — direct PDF unresolved; substantive classification pending",
+      "document_class": "court-order-pending-classification",
+      "category": "case-law",
+      "publication_date": "2026-12-10",
+      "effective_date": "",
+      "case_number": "SLP(C) No. 33115/2026",
+      "diary_number": "49644/2026",
+      "pdf_url": "",
+      "candidate_pdf_url": "",
+      "source_page_url": "https://www.sci.gov.in/view-pdf/?diary_no=496442026&type=o&order_date=2026-12-10&from=latest_judgements_order",
+      "listing_page_url": "https://www.sci.gov.in/latest-orders/",
+      "primary_source_verified": true,
+      "source_resolution_status": "official_viewer_html_direct_pdf_unresolved",
+      "collection_permission": "public_official_document",
+      "collection_permission_status": "terms_review_pending",
+      "permission_granted": false,
+      "permission_basis": "",
+      "permission_evidence_url": "",
+      "collection_permission_evidence_url": "",
+      "collection_permission_note": "Official judicial record. Before media archival, verify applicable reproduction conditions and any court-specific prohibition.",
+      "third_party_copyright_review_required": false,
+      "third_party_copyright_review_status": "",
+      "item_level_reproduction_cleared": null,
+      "identity_terms": [
+        "PRITHVI SINGH KANDHAL VS. INCOME TAX OFFICER - SLP(C) No. 33115/2026",
+        "Diary Number 49644/2026",
+        "SLP(C) No. 33115/2026"
+      ],
+      "is_historical_reference": true,
+      "priority": "recent-official-release",
+      "listing_uploaded_at_utc": "2026-12-12T05:44:55Z",
+      "listing_upload_timestamp_ist": "12-12-2026 11:14:55 IST",
+      "publication_date_evidence": "Official Supreme Court listing: PRITHVI SINGH KANDHAL VS. INCOME TAX OFFICER - SLP(C) No. 33115/2026 - Diary Number 49644 / 2026 - 10-Dec-2026 (Uploaded On 12-12-2026 11:14:55). Viewer URL: https://www.sci.gov.in/view-pdf/?diary_no=496442026&type=o&order_date=2026-12-10&from=latest_judgements_order",
+      "legal_status_note": "The official listing establishes case title, diary number, judgment/order date and upload metadata only. The judgment/order body and direct PDF binary are unresolved; do not classify as substantive or archive from the title alone. Retrieve the exact document from an official Supreme Court/eSCR endpoint, then validate the PDF signature and first-page identity.",
+      "tax_relevance_status": "tax_term_in_official_case_title; substantive_issue_pending_official_document_body",
+      "next_action": "Resolve the exact official order PDF URL from the Supreme Court viewer/eSCR. Keep pdf_url empty until a direct official PDF binary URL is verified.",
+      "official_listing_verified_at_utc": "2026-12-12T05:56:06Z",
       "official_pdf_url_resolved": false,
       "official_pdf_binary_verified": false,
       "actual_pdf_binary_downloaded": false,
@@ -4803,7 +4859,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "direct_pdf_url_reconciled_at_utc": "2026-12-11T11:37:17Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-12T05:55:57Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -16101,6 +16157,129 @@
       "next_action": "Monitor for versioned schema, validation rules or downloadable public form; do not synthesize PDF URL."
     },
     {
+      "document_id": "egazette-weekly-issue-cgdlw12122026278651-scope-review",
+      "title": "Weekly Gazette issue CG-DL-W-12122026-278651 — multiple ministries/subjects; scope review pending",
+      "publisher": "Department of Publication, Government of India",
+      "document_type": "Official weekly Gazette issue candidate; constituent instruments not yet identified",
+      "document_class": "official-weekly-gazette-issue-candidate-pending-scope-review",
+      "category": "unclassified",
+      "publication_date": "2026-12-12",
+      "publication_date_verified": true,
+      "issue_date": "",
+      "effective_date": "",
+      "pdf_url": "",
+      "source_page_url": "https://egazette.gov.in/",
+      "primary_source_verified": true,
+      "official_listing_verified": true,
+      "official_pdf_url_resolved": false,
+      "instrument_identity_verified": false,
+      "direct_pdf_binary_verified": false,
+      "collection_permission": "terms_review_pending",
+      "identity_terms": [
+        "CG-DL-W-12122026-278651",
+        "Weekly",
+        "multiple ministries",
+        "multiple subjects"
+      ],
+      "identity_groups": [],
+      "is_historical_reference": false,
+      "priority": "scope-review",
+      "legal_status_note": "Issue-level scope-review candidate only; it is not a tax-law instrument. The official eGazette homepage labels the issue as containing multiple ministries and subjects. Do not classify it as tax law or infer constituent instrument titles/effective dates until the full issue is inspected. Queue any identified tax or treaty instruments separately.",
+      "last_attempt_at_utc": "",
+      "publication_date_evidence": "Official eGazette homepage Recent Weekly Gazettes row: date=12-Dec-2026; Gazette ID=CG-DL-W-12122026-278651. The homepage row does not separately expose the issue date; catalogue size is not actual binary bytes.",
+      "recheck_reason": "No explicit official PDF href found; do not synthesize a URL from the Gazette ID. Resolve through the official download controls after source cooldown.",
+      "gazette_id": "CG-DL-W-12122026-278651",
+      "displayed_size_label": "1.21 MB",
+      "source_resolution_status": "official_weekly_issue_listing_verified_pdf_url_unresolved",
+      "publication_time_status": "homepage publication-date label only; issue date not separately displayed; exact posting time unavailable",
+      "discovered_at_utc": "2026-12-12T05:55:12Z",
+      "queued_at_utc": "2026-12-12T05:55:12Z",
+      "issue_scope_review_required": true,
+      "next_action": "Resolve the exact official issue PDF URL and inspect the full issue under applicable terms; queue any tax-law or treaty instruments separately."
+    },
+    {
+      "document_id": "egazette-weekly-issue-cgdlw12122026278652-scope-review",
+      "title": "Weekly Gazette issue CG-DL-W-12122026-278652 — multiple ministries/subjects; scope review pending",
+      "publisher": "Department of Publication, Government of India",
+      "document_type": "Official weekly Gazette issue candidate; constituent instruments not yet identified",
+      "document_class": "official-weekly-gazette-issue-candidate-pending-scope-review",
+      "category": "unclassified",
+      "publication_date": "2026-12-12",
+      "publication_date_verified": true,
+      "issue_date": "",
+      "effective_date": "",
+      "pdf_url": "",
+      "source_page_url": "https://egazette.gov.in/",
+      "primary_source_verified": true,
+      "official_listing_verified": true,
+      "official_pdf_url_resolved": false,
+      "instrument_identity_verified": false,
+      "direct_pdf_binary_verified": false,
+      "collection_permission": "terms_review_pending",
+      "identity_terms": [
+        "CG-DL-W-12122026-278652",
+        "Weekly",
+        "multiple ministries",
+        "multiple subjects"
+      ],
+      "identity_groups": [],
+      "is_historical_reference": false,
+      "priority": "scope-review",
+      "legal_status_note": "Issue-level scope-review candidate only; it is not a tax-law instrument. The official eGazette homepage labels the issue as containing multiple ministries and subjects. Do not classify it as tax law or infer constituent instrument titles/effective dates until the full issue is inspected. Queue any identified tax or treaty instruments separately.",
+      "last_attempt_at_utc": "",
+      "publication_date_evidence": "Official eGazette homepage Recent Weekly Gazettes row: date=12-Dec-2026; Gazette ID=CG-DL-W-12122026-278652. The homepage row does not separately expose the issue date; catalogue size is not actual binary bytes.",
+      "recheck_reason": "No explicit official PDF href found; do not synthesize a URL from the Gazette ID. Resolve through the official download controls after source cooldown.",
+      "gazette_id": "CG-DL-W-12122026-278652",
+      "displayed_size_label": "1.82 MB",
+      "source_resolution_status": "official_weekly_issue_listing_verified_pdf_url_unresolved",
+      "publication_time_status": "homepage publication-date label only; issue date not separately displayed; exact posting time unavailable",
+      "discovered_at_utc": "2026-12-12T05:55:12Z",
+      "queued_at_utc": "2026-12-12T05:55:12Z",
+      "issue_scope_review_required": true,
+      "next_action": "Resolve the exact official issue PDF URL and inspect the full issue under applicable terms; queue any tax-law or treaty instruments separately."
+    },
+    {
+      "document_id": "egazette-weekly-issue-cgdlw12122026278653-scope-review",
+      "title": "Weekly Gazette issue CG-DL-W-12122026-278653 — multiple ministries/subjects; scope review pending",
+      "publisher": "Department of Publication, Government of India",
+      "document_type": "Official weekly Gazette issue candidate; constituent instruments not yet identified",
+      "document_class": "official-weekly-gazette-issue-candidate-pending-scope-review",
+      "category": "unclassified",
+      "publication_date": "2026-12-12",
+      "publication_date_verified": true,
+      "issue_date": "",
+      "effective_date": "",
+      "pdf_url": "",
+      "source_page_url": "https://egazette.gov.in/",
+      "primary_source_verified": true,
+      "official_listing_verified": true,
+      "official_pdf_url_resolved": false,
+      "instrument_identity_verified": false,
+      "direct_pdf_binary_verified": false,
+      "collection_permission": "terms_review_pending",
+      "identity_terms": [
+        "CG-DL-W-12122026-278653",
+        "Weekly",
+        "multiple ministries",
+        "multiple subjects"
+      ],
+      "identity_groups": [],
+      "is_historical_reference": false,
+      "priority": "scope-review",
+      "legal_status_note": "Issue-level scope-review candidate only; it is not a tax-law instrument. The official eGazette homepage labels the issue as containing multiple ministries and subjects. Do not classify it as tax law or infer constituent instrument titles/effective dates until the full issue is inspected. Queue any identified tax or treaty instruments separately.",
+      "last_attempt_at_utc": "",
+      "publication_date_evidence": "Official eGazette homepage Recent Weekly Gazettes row: date=12-Dec-2026; Gazette ID=CG-DL-W-12122026-278653. The homepage row does not separately expose the issue date; catalogue size is not actual binary bytes.",
+      "recheck_reason": "No explicit official PDF href found; do not synthesize a URL from the Gazette ID. Resolve through the official download controls after source cooldown.",
+      "gazette_id": "CG-DL-W-12122026-278653",
+      "displayed_size_label": "2.15 MB",
+      "source_resolution_status": "official_weekly_issue_listing_verified_pdf_url_unresolved",
+      "publication_time_status": "homepage publication-date label only; issue date not separately displayed; exact posting time unavailable",
+      "discovered_at_utc": "2026-12-12T05:55:12Z",
+      "queued_at_utc": "2026-12-12T05:55:12Z",
+      "issue_scope_review_required": true,
+      "next_action": "Resolve the exact official issue PDF URL and inspect the full issue under applicable terms; queue any tax-law or treaty instruments separately."
+    },
+    {
       "document_id": "egazette-weekly-issue-cgdlw11122026278582-scope-review",
       "title": "Weekly Gazette issue CG-DL-W-11122026-278582 — multiple ministries/subjects; scope review pending",
       "publisher": "Department of Publication, Government of India",
@@ -21051,9 +21230,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "last_attempt_at_utc": "2026-12-11T11:38:48Z",
-      "source_cooldown_until_utc": "2026-12-11T13:39:29Z",
-      "source_cooldown_reason": "URLError: timed out"
+      "last_attempt_at_utc": "2026-12-11T11:38:48Z"
     },
     {
       "document_id": "income-tax-rules-1962-consolidated-itd",
@@ -21712,7 +21889,7 @@
       "metadata_alias_document_ids": [
         "dgtr-extension-20of-20timeline-20pentaerythritol-20-281-29-14706f99"
       ],
-      "direct_pdf_url_reconciled_at_utc": "2026-12-11T11:37:17Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-12T05:55:57Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -67074,7 +67251,7 @@
       "is_historical_reference": true,
       "priority": "historical-backfill",
       "legal_status_note": "Direct PDF link found in an official government catalogue. Confirm instrument identity, legal status and dates from the PDF; catalogue metadata alone is not a legal conclusion.",
-      "last_attempt_at_utc": "2026-12-10T14:44:09Z"
+      "last_attempt_at_utc": "2026-12-12T05:56:18Z"
     },
     {
       "document_id": "incometax-notification-no-163-2026-6bf33d05",
@@ -69673,16 +69850,12 @@
     }
   ],
   "portal_discovery_summary": {
-    "checked_at_utc": "2026-12-11T11:38:24Z",
+    "checked_at_utc": "2026-12-12T05:56:05Z",
     "pages_checked": 60,
-    "new_candidates_queued": 1,
+    "new_candidates_queued": 0,
     "existing_metadata_candidates_enriched": 2,
-    "index_failures": 6,
+    "index_failures": 4,
     "failure_samples": [
-      {
-        "source_page_url": "https://wm.incometaxindia.gov.in/notification-rss-feed/-/asset_publisher/bxhj/rss",
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
       {
         "source_page_url": "https://gstat.gov.in/announcements",
         "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
@@ -69698,95 +69871,117 @@
       {
         "source_page_url": "https://gstat.gov.in/orders",
         "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-      },
-      {
-        "source_page_url": "https://www.dgtr.gov.in/contact-us",
-        "error": "URLError: <urlopen error timed out>"
       }
     ],
-    "headless_api_checked": true,
-    "headless_api_skip_reason": "",
-    "headless_api_failures": 11,
-    "headless_api_failure_samples": [
-      {
-        "term": "as amended by finance act",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "income-tax act",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "income-tax rules",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "dtaa",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "agreement",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "protocol",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "convention",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "circular",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "notification",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "guidance note",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      },
-      {
-        "term": "explanatory",
-        "page": 1,
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      }
+    "headless_api_checked": false,
+    "headless_api_skip_reason": "manual source cooldown active until 2026-12-12T11:38:24Z for www.incometaxindia.gov.in",
+    "headless_api_failures": 0,
+    "headless_api_failure_samples": [],
+    "manual_source_cooldown_skips": 26,
+    "manual_source_cooldown_hosts": [
+      "www.incometaxindia.gov.in"
     ],
-    "manual_source_cooldown_skips": 3,
-    "manual_source_cooldown_hosts": [],
-    "income_tax_rss_feeds_checked": 0,
-    "income_tax_rss_items_seen": 0,
-    "income_tax_rss_item_pages_followed": 0,
+    "income_tax_rss_feeds_checked": 4,
+    "income_tax_rss_items_seen": 40,
+    "income_tax_rss_item_pages_followed": 40,
     "income_tax_rss_direct_candidates": 0,
-    "income_tax_rss_feed_failures": 1,
+    "income_tax_rss_feed_failures": 0,
     "manual_source_cooldown_details": [
       {
-        "source_page_url": "https://wm.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
-        "reason": "same-run RSS host failure; remaining feeds skipped"
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/giving-effect-to-outcome-reached-under-mutual-agreement-procedure-map-in-cases-where-appeal-is-pending-in-the-office-of-commissioner-of-income-tax-appeals-cit-a-?p_r_p_assetEntryId=13052305&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=giving-effect-to-outcome-reached-under-mutual-agreement-procedure-map-in-cases-where-appeal-is-pending-in-the-office-of-commissioner-of-income-tax-appeals-cit-a-&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13052305%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
       },
       {
-        "source_page_url": "https://wm.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/rss",
-        "reason": "same-run RSS host failure; remaining feeds skipped"
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/corrigendum-board-s-letter-dated-21.10.2025-on-the-subject-c-ag-s-performance-audit-report-no.1-of-2019-on-assessment-of-assesses-in-entertainment-sector-verification-of-expenses-in-assessment-of-entertainment-sector-1?p_r_p_assetEntryId=13529819&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=corrigendum-board-s-letter-dated-21.10.2025-on-the-subject-c-ag-s-performance-audit-report-no.1-of-2019-on-assessment-of-assesses-in-entertainment-sector-verification-of-expenses-in-assessment-of-entertainment-sector-1&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13529819%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
       },
       {
-        "source_page_url": "https://wm.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/rss",
-        "reason": "same-run RSS host failure; remaining feeds skipped"
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/direct-tax-collections-for-f.y.-2025-26-as-on-10.11.2025?p_r_p_assetEntryId=13540188&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=direct-tax-collections-for-f.y.-2025-26-as-on-10.11.2025&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13540188%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/time-series-data-financial-year-2000-01-to-2024-25-1?p_r_p_assetEntryId=13075204&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=time-series-data-financial-year-2000-01-to-2024-25-1&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13075204%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/results-for-departmental-examination-2025-for-income-tax-officers-itos-1?p_r_p_assetEntryId=13075498&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=results-for-departmental-examination-2025-for-income-tax-officers-itos-1&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13075498%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/results-for-departmental-examination-2025-for-income-tax-inspectors-itis-?p_r_p_assetEntryId=13075369&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=results-for-departmental-examination-2025-for-income-tax-inspectors-itis-&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13075369%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/candidate-response-sheet-and-answers-for-departmental-examination-2025-2?p_r_p_assetEntryId=13075291&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=candidate-response-sheet-and-answers-for-departmental-examination-2025-2&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13075291%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/direct-tax-collections-for-f.y.-2025-26-as-on-17.12.2025?p_r_p_assetEntryId=13069225&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=direct-tax-collections-for-f.y.-2025-26-as-on-17.12.2025&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13069225%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/candidate-response-sheet-and-answers-of-objective-type-papers-of-iti-ito-for-departmental-examination-2025-1?p_r_p_assetEntryId=13532985&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=candidate-response-sheet-and-answers-of-objective-type-papers-of-iti-ito-for-departmental-examination-2025-1&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13532985%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/miscellaneous-communications-rss-feed/-/asset_publisher/bxhj/content/test-2?p_r_p_assetEntryId=15402416&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=test-2&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fmiscellaneous-communications-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D15402416%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-notifies-amendments-in-income-tax-rules-1962-to-expand-the-scope-of-safe-harbour-rules?p_r_p_assetEntryId=6557174&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-notifies-amendments-in-income-tax-rules-1962-to-expand-the-scope-of-safe-harbour-rules&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D6557174%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-signs-174-advance-pricing-agreements-in-fy-2024-25?p_r_p_assetEntryId=6557534&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-signs-174-advance-pricing-agreements-in-fy-2024-25&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D6557534%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025?p_r_p_assetEntryId=12612795&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D12612795%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/income-tax-department-cracks-down-on-bogus-claims-of-deductions-exemptions?p_r_p_assetEntryId=6561240&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=income-tax-department-cracks-down-on-bogus-claims-of-deductions-exemptions&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D6561240%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-further-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025-already-extended-to-15th-september-2025-?p_r_p_assetEntryId=8463570&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-further-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025-already-extended-to-15th-september-2025-&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D8463570%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-specified-date-for-filing-of-various-reports-of-audit-for-the-assessment-year-2025-26?p_r_p_assetEntryId=8463617&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-extends-specified-date-for-filing-of-various-reports-of-audit-for-the-assessment-year-2025-26&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D8463617%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-due-date-for-furnishing-return-of-income-for-the-assessment-year-2025-26-under-the-income-tax-act-1961-the-act-?p_r_p_assetEntryId=8463663&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-extends-due-date-for-furnishing-return-of-income-for-the-assessment-year-2025-26-under-the-income-tax-act-1961-the-act-&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D8463663%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-chairman-shri-ravi-agrawal-inaugurates-taxpayers-lounge-at-the-india-international-trade-fair-iitf-2025-highlighting-taxpayers-as-partners-in-nation-building?p_r_p_assetEntryId=12751597&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-chairman-shri-ravi-agrawal-inaugurates-taxpayers-lounge-at-the-india-international-trade-fair-iitf-2025-highlighting-taxpayers-as-partners-in-nation-building&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D12751597%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-launches-2nd-nudge-initiative-to-strengthen-voluntary-compliance-in-respect-of-foreign-assets?p_r_p_assetEntryId=12751620&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-launches-2nd-nudge-initiative-to-strengthen-voluntary-compliance-in-respect-of-foreign-assets&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D12751620%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      },
+      {
+        "source_page_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/initiative-to-encourage-taxpayers-to-voluntarily-review-deduction-exemption-claims-identified-as-potentially-ineligible-through-risk-analytics?p_r_p_assetEntryId=13036943&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=initiative-to-encourage-taxpayers-to-voluntarily-review-deduction-exemption-claims-identified-as-potentially-ineligible-through-risk-analytics&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13036943%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+        "reason": "manual source cooldown active until 2026-12-12T11:38:24Z: previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
       }
     ],
-    "manual_source_cooldown_provenance": {},
-    "manual_source_cooldowns_active": {},
+    "manual_source_cooldown_provenance": {
+      "www.mca.gov.in": "manifest_attempt_history",
+      "www.incometaxindia.gov.in": "previous_headless_api_http_403:11"
+    },
+    "manual_source_cooldowns_active": {
+      "www.mca.gov.in": {
+        "until_utc": "2026-12-12T11:38:48Z",
+        "reason": "HTTP 403 Forbidden"
+      },
+      "www.incometaxindia.gov.in": {
+        "until_utc": "2026-12-12T11:38:24Z",
+        "reason": "previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+      }
+    },
     "source_families": [
       "Income Tax e-Filing latest news/downloads",
       "CBDT official RSS feeds for notifications/circulars/press releases/miscellaneous communications (metadata discovery only)",
@@ -70570,16 +70765,16 @@
     }
   ],
   "supreme_court_discovery_summary": {
-    "checked_at_utc": "2026-12-11T11:38:25Z",
+    "checked_at_utc": "2026-12-12T05:56:06Z",
     "source_url": "https://www.sci.gov.in/latest-orders/",
     "source_urls": [
       "https://www.sci.gov.in/latest-orders/",
       "https://www.sci.gov.in/"
     ],
-    "previous_check_utc": "2026-12-08T18:37:35Z",
-    "homepage_previous_check_utc": "2026-12-08T18:37:35Z",
-    "listing_candidates_examined": 4,
-    "new_candidates_added": 2,
+    "previous_check_utc": "2026-12-11T11:38:25Z",
+    "homepage_previous_check_utc": "2026-12-11T11:38:25Z",
+    "listing_candidates_examined": 3,
+    "new_candidates_added": 1,
     "existing_candidates_enriched": 0,
     "direct_pdf_urls_resolved": 0,
     "pdfs_archived_by_this_step": 0,
@@ -70588,13 +70783,13 @@
       {
         "source_url": "https://www.sci.gov.in/latest-orders/",
         "status": "responded",
-        "previous_check_utc": "2026-12-08T18:37:35Z",
-        "tax_relevant_listing_candidates_examined": 2
+        "previous_check_utc": "2026-12-11T11:38:25Z",
+        "tax_relevant_listing_candidates_examined": 1
       },
       {
         "source_url": "https://www.sci.gov.in/",
         "status": "responded",
-        "previous_check_utc": "2026-12-08T18:37:35Z",
+        "previous_check_utc": "2026-12-11T11:38:25Z",
         "tax_relevant_listing_candidates_examined": 2
       }
     ],
@@ -70651,7 +70846,7 @@
     "runner_probe_status": "not_run_no_runner_execution_evidenced",
     "note": "No new publication was discovered after the previous 2026-11-22T15:16:10Z checkpoint. This write persists previously surfaced but unpersisted candidates: two eGazette records, 12 explicit tax/revenue Supreme Court order listings, and one Supreme Court scope-review lead. All court entries remain metadata-only. No PDF binary or LFS payload was added."
   },
-  "queue_count": 1172,
+  "queue_count": 1176,
   "queue_integrity_audit": "{\"checked_at_utc\":\"2026-11-17T13:44:35Z\",\"records\":955,\"unique_ids\":955,\"duplicate_ids\":0,\"blank_document_id_count\":0,\"duplicate_document_ids\":[],\"direct_pdf_url_count\":367,\"candidate_pdf_url_count\":79,\"candidate_only_pdf_url_count\":74,\"no_pdf_url_count\":514,\"queue_with_pdf_url_count\":367,\"queue_without_pdf_url_count\":588,\"without_any_pdf_url_count\":514,\"queue_count\":955,\"queue_records\":955,\"unique_candidate_ids\":955,\"unique_candidate_count\":955,\"with_pdf_url\":367,\"without_pdf_url\":588,\"verified\":true,\"queue_writer_integrity_sync_pending_code_fix\":false,\"main_sha_at_check\":\"2750db42435c741736394f3e0215e14eaddf04dd\",\"tree_sha_at_check\":\"40c045c49c5ff6105756cd4da7284d1853217a32\",\"queue_blob_sha_at_check\":\"e4f60a874701e1a68b52bd443174fa145aa20a87\",\"manifest_blob_sha_at_check\":\"2a695d9cf67b539fa3d7420e2674d75620f8b0d8\",\"source_registry_blob_sha_at_check\":\"e015e2d08f4de892f5d735f227246bc96f207e1a\",\"coverage_blob_sha_at_check\":\"d9efdfd7c9161a38080419294d3270da93d1d17a\",\"backfill_plan_blob_sha_at_check\":\"b6ed743f4f5415deb9fd44cda067f5fdbfd5e590\",\"latest_blob_sha_at_check\":\"6a7e58faf01c509817488b65b0c96d515513087f\",\"document_records_changed_since_previous_checkpoint\":true,\"serialized_utf8_bytes\":3655213,\"utf8_bytes\":3655213,\"character_count_compatibility_alias\":3650993,\"character_count\":3650993,\"unicode_code_points\":3650993,\"note\":\"Queue audit after idempotent insertion of official Supreme Court tax-relevant order-listing candidates. These records have no direct PDF URL and are metadata-only; no media is claimed.\"}",
   "latest_historical_backfill_discovery": {
     "checked_at_utc": "2026-11-22T16:50:09Z",
@@ -70681,30 +70876,30 @@
     "note": "Historical work was limited to re-confirming an existing official India Code candidate. No new historical item or verified media was added."
   },
   "latest_queue_integrity_check": {
-    "checked_at_utc": "2026-12-11T11:40:36Z",
-    "records": 1172,
-    "unique_ids": 1172,
+    "checked_at_utc": "2026-12-12T05:57:07Z",
+    "records": 1176,
+    "unique_ids": 1176,
     "duplicate_ids": 0,
     "blank_document_id_count": 0,
     "verified": true,
-    "queue_count": 1172,
-    "queue_records": 1172,
-    "unique_candidate_ids": 1172,
-    "unique_candidate_count": 1172,
+    "queue_count": 1176,
+    "queue_records": 1176,
+    "unique_candidate_ids": 1176,
+    "unique_candidate_count": 1176,
     "duplicate_document_ids": [],
     "with_pdf_url": 421,
-    "without_pdf_url": 751,
+    "without_pdf_url": 755,
     "direct_pdf_url_count": 421,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
-    "no_pdf_url_count": 651,
-    "without_any_pdf_url_count": 651,
+    "no_pdf_url_count": 655,
+    "without_any_pdf_url_count": 655,
     "queue_with_pdf_url_count": 421,
-    "queue_without_pdf_url_count": 751,
-    "utf8_bytes": 5010021,
-    "serialized_utf8_bytes": 5010021,
-    "character_count_compatibility_alias": 5010021,
-    "unicode_code_points": 5004802,
+    "queue_without_pdf_url_count": 755,
+    "utf8_bytes": 5043646,
+    "serialized_utf8_bytes": 5043646,
+    "character_count_compatibility_alias": 5043646,
+    "unicode_code_points": 5038417,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "previous_historical_backfill_discovery": {
@@ -70721,7 +70916,7 @@
     "notes": "Added the Indian-notified India–USA DTAA Convention/Protocol as a distinct HTML-only historical candidate after official Income Tax Department search-index text exposed G.S.R. 992(E), 20-Dec-1990 and correction G.S.R. 342(E), 12-Jul-1991. Treaty text says signed 12-Sep-1989 and entered into force 18-Dec-1990, while page metadata shows 1990 / 31-Aug-2015; effective date unresolved. Direct PDF not resolved; legacy host terms pending. Kept separate from the IRS-hosted foreign counterpart."
   },
   "latest_queue_update_note": "Enriched existing Gazette 278058 candidate with the exact CBIC Notification No. 94/2026-Customs (N.T.), S.O. 6293(E), official PDF URL, effective date and item-specific Copyright Act section 52(1)(q)(i) basis. No PDF binary or LFS payload was added.",
-  "queue_character_count": 5010021,
+  "queue_character_count": 5043646,
   "latest_queue_integrity_fix": {
     "checked_at_utc": "2026-11-08T05:16:34Z",
     "verified": true,
@@ -70902,53 +71097,54 @@
     "collector_failures": 0,
     "note": "No new in-scope tax-law publication was verified in the 10:04–11:12 UTC window. Income Tax e-Filing latest-news remained at 06-Nov; CBIC Tax Information Portal latest updates remained at 28-Oct; the official eGazette 17-Nov latest rows surfaced no tax instrument; Supreme Court latest listings added no tax case in this window; ITAT direct listing retrieval timed out and no substantive order body was verified. One missed 16-Nov eGazette Ministry of Finance listing (277958) was added metadata-only with scope unclassified. Existing 277959 was enriched with the exact official PDF URL and parsed official text for Notifications 57/2026 and 58/2026-Central Excise; it predates this window and remains raw-binary pending. No PDF was archived."
   },
-  "unique_candidate_count": 1172,
+  "unique_candidate_count": 1176,
   "latest_queue_integrity_audit": {
-    "checked_at_utc": "2026-12-11T11:40:36Z",
-    "records": 1172,
-    "unique_ids": 1172,
+    "checked_at_utc": "2026-12-12T05:57:07Z",
+    "records": 1176,
+    "unique_ids": 1176,
     "duplicates": 0,
     "blank_document_id_count": 0,
     "verified": true,
     "note": "Full live queue parsed before update; one existing record enriched, no candidate IDs added or removed.",
-    "queue_count": 1172,
-    "queue_records": 1172,
-    "unique_candidate_ids": 1172,
-    "unique_candidate_count": 1172,
+    "queue_count": 1176,
+    "queue_records": 1176,
+    "unique_candidate_ids": 1176,
+    "unique_candidate_count": 1176,
     "duplicate_document_ids": [],
     "duplicate_ids": 0,
     "with_pdf_url": 421,
-    "without_pdf_url": 751,
+    "without_pdf_url": 755,
     "direct_pdf_url_count": 421,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
-    "no_pdf_url_count": 651,
-    "without_any_pdf_url_count": 651,
+    "no_pdf_url_count": 655,
+    "without_any_pdf_url_count": 655,
     "queue_with_pdf_url_count": 421,
-    "queue_without_pdf_url_count": 751,
-    "utf8_bytes": 5010021,
-    "character_count_compatibility_alias": 5010021,
-    "serialized_utf8_bytes": 5010021,
-    "unicode_code_points": 5004802,
+    "queue_without_pdf_url_count": 755,
+    "utf8_bytes": 5043646,
+    "character_count_compatibility_alias": 5043646,
+    "serialized_utf8_bytes": 5043646,
+    "unicode_code_points": 5038417,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "live_gazette_discovery_summary": {
     "status": "checked",
-    "checked_at_utc": "2026-12-11T11:36:25Z",
+    "checked_at_utc": "2026-12-12T05:55:12Z",
     "source_url": "https://egazette.gov.in/",
     "final_url": "https://egazette.gov.in/",
-    "http_body_bytes": 66172,
+    "http_body_bytes": 66213,
     "tls_verification": "strict_verified_tls",
     "direct_pdf_urls_resolved": 0,
     "direct_pdf_binaries_verified": 0,
     "rows_seen": 4,
     "relevant_rows": 3,
-    "new_candidates": 2,
-    "skipped_already_queued": 1,
+    "new_candidates": 3,
+    "skipped_already_queued": 0,
     "skipped_already_archived": 0,
     "new_candidate_ids": [
-      "egazette-weekly-issue-cgdlw11122026278582-scope-review",
-      "egazette-weekly-issue-cgdlw09122026278549-scope-review"
+      "egazette-weekly-issue-cgdlw12122026278653-scope-review",
+      "egazette-weekly-issue-cgdlw12122026278652-scope-review",
+      "egazette-weekly-issue-cgdlw12122026278651-scope-review"
     ],
     "note": "Explicit official listing links only; resolved URL is not a verified PDF binary."
   },
@@ -73188,7 +73384,7 @@
     "actions_run_number": 694,
     "report_path": "research/reports/2026/11/04/180326Z-live-first-gstat-date-reconciliation-and-actions-694-audit.md"
   },
-  "queue_utf8_bytes": 5010021,
+  "queue_utf8_bytes": 5043646,
   "latest_queue_metadata_reconciliation_20261104_181847Z": {
     "checked_at_utc": "2026-11-04T18:19:37Z",
     "previous_queue_character_count": 1424209,
@@ -73951,7 +74147,7 @@
     "note": "Pointer-sized Git blobs are not a verified LFS object count; raw Git PDF blobs are not LFS payload bytes."
   },
   "queue_with_pdf_url_count": 421,
-  "queue_without_pdf_url_count": 751,
+  "queue_without_pdf_url_count": 755,
   "latest_live_first_checkpoint_20261105_131832Z": {
     "checked_at_utc": "2026-11-05T13:18:32Z",
     "previous_queue_discovery_check_utc": "2026-11-05T13:13:11Z",
@@ -75142,11 +75338,11 @@
     ]
   },
   "supreme_court_homepage_discovery_summary": {
-    "checked_at_utc": "2026-12-11T11:38:25Z",
+    "checked_at_utc": "2026-12-12T05:56:06Z",
     "source_url": "https://www.sci.gov.in/",
-    "previous_check_utc": "2026-12-08T18:37:35Z",
+    "previous_check_utc": "2026-12-11T11:38:25Z",
     "tax_relevant_listing_candidates_examined": 2,
-    "new_candidates_added_total": 2,
+    "new_candidates_added_total": 1,
     "existing_candidates_enriched_total": 0,
     "direct_pdf_urls_resolved": 0,
     "note": "Homepage discovery is combined with the dedicated latest-orders index; candidates remain metadata-only until official PDF binaries are resolved."
@@ -77133,7 +77329,7 @@
     "queue_unicode_code_points": 2761025
   },
   "candidate_only_pdf_url_count": 100,
-  "no_pdf_url_count": 651,
+  "no_pdf_url_count": 655,
   "latest_run_report_path_utc": "research/reports/2026/11/22/20261122T1650Z-live-first-queue-persistence-and-official-source-reconciliation.md",
   "latest_queue_url_audit": {
     "checked_at_utc": "2026-11-08T01:05:47Z",
@@ -77841,30 +78037,30 @@
     "actions_run": "45038291084 attempt 2 failed before first job step; underlying cause unavailable"
   },
   "queue_integrity": {
-    "checked_at_utc": "2026-12-11T11:40:36Z",
-    "records": 1172,
-    "unique_ids": 1172,
+    "checked_at_utc": "2026-12-12T05:57:07Z",
+    "records": 1176,
+    "unique_ids": 1176,
     "duplicate_ids": 0,
     "blank_document_id_count": 0,
     "verified": true,
-    "queue_count": 1172,
-    "queue_records": 1172,
-    "unique_candidate_ids": 1172,
-    "unique_candidate_count": 1172,
+    "queue_count": 1176,
+    "queue_records": 1176,
+    "unique_candidate_ids": 1176,
+    "unique_candidate_count": 1176,
     "duplicate_document_ids": [],
     "with_pdf_url": 421,
-    "without_pdf_url": 751,
+    "without_pdf_url": 755,
     "direct_pdf_url_count": 421,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
-    "no_pdf_url_count": 651,
-    "without_any_pdf_url_count": 651,
+    "no_pdf_url_count": 655,
+    "without_any_pdf_url_count": 655,
     "queue_with_pdf_url_count": 421,
-    "queue_without_pdf_url_count": 751,
-    "utf8_bytes": 5010021,
-    "serialized_utf8_bytes": 5010021,
-    "character_count_compatibility_alias": 5010021,
-    "unicode_code_points": 5004802
+    "queue_without_pdf_url_count": 755,
+    "utf8_bytes": 5043646,
+    "serialized_utf8_bytes": 5043646,
+    "character_count_compatibility_alias": 5043646,
+    "unicode_code_points": 5038417
   },
   "queue_candidate_only_pdf_url_count": 100,
   "previous_latest_official_release_sweep_20261108T043954Z": {
@@ -80422,5 +80618,15 @@
     "historical_catalogue_families_reconciled": 0,
     "note": "One existing official candidate enriched; no media ingestion occurred because no Actions runner executed."
   },
-  "queue_without_direct_pdf_url_count": 658
+  "queue_without_direct_pdf_url_count": 658,
+  "manual_source_cooldowns": {
+    "www.mca.gov.in": {
+      "until_utc": "2026-12-12T11:38:48Z",
+      "reason": "HTTP 403 Forbidden"
+    },
+    "www.incometaxindia.gov.in": {
+      "until_utc": "2026-12-12T11:38:24Z",
+      "reason": "previous headless document API sweep recorded 11 HTTP 403 failures; cool down for 24 hours"
+    }
+  }
 }
