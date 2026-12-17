@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-13T09:44:50Z",
+  "updated_at_utc": "2026-12-17T09:32:57Z",
   "documents": [
     {
       "document_id": "income-tax-act-2025-as-amended-finance-act-2026",
@@ -64372,6 +64372,66 @@
       "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256.",
       "collection_permission": "public_official_document",
       "collection_permission_basis": "published by the Government of India or a State on its official host ibbi.gov.in (reviewed 2026-12-10)"
+    },
+    {
+      "document_id": "incometax-notification-no-165-2026-39c58f5c",
+      "title": "Click here",
+      "document_type": "CBDT notification",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf",
+      "path": "documents/official/income-tax/undated/incometax-notification-no-165-2026-39c58f5c-7af642d31823.pdf",
+      "bytes": 289649,
+      "sha256": "7af642d3182369c2113b6ef8745668b5c881a146ce700d267100b39ea3d5ea72",
+      "status": "downloaded",
+      "archived_at_utc": "2026-12-17T09:31:34Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-notification-no-166-2026-405fa9f9",
+      "title": "Click here",
+      "document_type": "CBDT notification",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-166-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-166-2026.pdf",
+      "path": "documents/official/income-tax/undated/incometax-notification-no-166-2026-405fa9f9-7e9462176d11.pdf",
+      "bytes": 163571,
+      "sha256": "7e9462176d112a1eb8701c6201aefa2623450837816c2f6412d167b3b15860fd",
+      "status": "downloaded",
+      "archived_at_utc": "2026-12-17T09:31:35Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-166-2026.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-166-2026.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-notification-no-167-2026-f4911fe1",
+      "title": "Click here",
+      "document_type": "CBDT notification",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-167-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-167-2026.pdf",
+      "path": "documents/official/income-tax/undated/incometax-notification-no-167-2026-f4911fe1-560dbb7172ca.pdf",
+      "bytes": 310823,
+      "sha256": "560dbb7172ca4ae7b9b7edeeed2bdafa732ceb51df2bc8fbeb4de0fe4b2f1ef2",
+      "status": "downloaded",
+      "archived_at_utc": "2026-12-17T09:31:37Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-167-2026.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-167-2026.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
     }
   ],
   "attempts": [
@@ -82863,32 +82923,95 @@
       "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
       "error": "identity check failed: first page does not identify the expected instrument",
       "attempted_at_utc": "2026-12-13T09:43:44Z"
+    },
+    {
+      "document_id": "egazette-cg-dl-e-20112026-278098-cbic-notification-37-2026-customs-diamond-imprest",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278098.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2026/278098.pdf",
+      "error": "identity check failed: first-page identity missing required groups [['S.O. 6337(E)'], ['Notification No. 37/2026-Customs']]; Gazette ID/title metadata alone is insufficient",
+      "attempted_at_utc": "2026-12-17T09:30:32Z"
+    },
+    {
+      "document_id": "egazette-live-cgdle19112026278058-tariff-value-candidate",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "error": "identity check failed: first-page identity missing required groups [['S.O. 6293(E)'], ['Notification No. 94/2026-Customs (N.T.)']]; Gazette ID/title metadata alone is insufficient",
+      "attempted_at_utc": "2026-12-17T09:30:35Z"
+    },
+    {
+      "document_id": "companies-act-2013-mca",
+      "url": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "final_url": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "error": "HTTP 403 Forbidden",
+      "attempted_at_utc": "2026-12-17T09:30:35Z"
+    },
+    {
+      "document_id": "ibc-2016-legislative-department",
+      "url": "https://lddashboard.legislative.gov.in/sites/default/files/The%20Insolvency%20and%20Bankruptcy%20Code%2C%202016..pdf",
+      "final_url": "https://lddashboard.legislative.gov.in/sites/default/files/The%20Insolvency%20and%20Bankruptcy%20Code%2C%202016..pdf",
+      "error": "URLError: timed out",
+      "attempted_at_utc": "2026-12-17T09:31:15Z"
+    },
+    {
+      "document_id": "sc-order-diary-10607-2023-orissa-mining-income-tax-uploaded-2026-10-28",
+      "url": "https://www.sci.gov.in/sci-get-pdf/?diary_no=106072023&from=latest_judgements_order&order_date=2026-10-28&type=j",
+      "final_url": "https://www.sci.gov.in/sci-get-pdf/?diary_no=106072023&from=latest_judgements_order&order_date=2026-10-28&type=j",
+      "error": "not a PDF (missing %PDF- or bad content-type)",
+      "attempted_at_utc": "2026-12-17T09:31:23Z"
+    },
+    {
+      "document_id": "gstat-naa-final-order-napa-110-pb-2025-bollineni-developers-2026-01-16",
+      "url": "https://www.naa.gov.in/docs/1768563259BOLLINENI%20DEVELOPERS%20signed.pdf",
+      "final_url": "https://www.naa.gov.in/docs/1768563259BOLLINENI%20DEVELOPERS%20signed.pdf",
+      "error": "not a PDF (missing %PDF- or bad content-type)",
+      "attempted_at_utc": "2026-12-17T09:31:26Z"
+    },
+    {
+      "document_id": "incometax-notification-no-155-2026-93f74dd7",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
+      "error": "HTTP 404 Not Found",
+      "attempted_at_utc": "2026-12-17T09:31:29Z"
+    },
+    {
+      "document_id": "incometax-notification-no-162-2026-799bb66c",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
+      "error": "identity check failed: first page does not identify the expected instrument",
+      "attempted_at_utc": "2026-12-17T09:31:30Z"
+    },
+    {
+      "document_id": "incometax-notification-no-163-2026-6bf33d05",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf",
+      "error": "identity check failed: first page does not identify the expected instrument",
+      "attempted_at_utc": "2026-12-17T09:31:32Z"
     }
   ],
   "last_run_summary": {
-    "time_utc": "2026-12-13T09:44:50Z",
-    "queued_entries": 1191,
-    "attempted_entries": 1,
-    "remaining_queue_entries": 1191,
-    "new_files": 0,
-    "bytes_downloaded": 0,
-    "bytes_archived": 0,
+    "time_utc": "2026-12-17T09:32:57Z",
+    "queued_entries": 1198,
+    "attempted_entries": 12,
+    "remaining_queue_entries": 1195,
+    "new_files": 3,
+    "bytes_downloaded": 764043,
+    "bytes_archived": 764043,
     "duplicate_content_skips": 0,
     "duplicate_content_bytes": 0,
     "duplicate_content_details": [],
-    "failures_this_run": 1,
+    "failures_this_run": 9,
     "verified_title_metadata_fixes": 0,
     "verified_document_type_metadata_fixes": 0,
-    "source_cooldown_skips": 3,
+    "source_cooldown_skips": 2,
     "source_cooldown_skipped_hosts": [
       "www.mca.gov.in"
     ],
-    "manual_source_cooldown_skips": 3,
-    "manual_source_cooldown_hosts": [
-      "www.mca.gov.in"
-    ],
-    "permission_skips": 1046,
+    "manual_source_cooldown_skips": 0,
+    "manual_source_cooldown_hosts": [],
+    "permission_skips": 1050,
     "permission_skip_document_ids": [
+      "sc-order-diary-71168-2026-2026-12-16",
+      "sc-judgment-diary-29607-2025-2026-12-15",
       "sc-order-diary-20470-2026-2026-12-11",
       "sc-order-diary-40289-2025-2026-12-11",
       "sc-order-diary-64167-2026-2026-12-11",
@@ -82986,25 +83109,22 @@
       "dgtr-online-20meeting-20on-20scope-20of-20puc-20and-20pcn-20methodology-cba2fa5c",
       "sc-order-diary-28515-2026-2026-11-26",
       "dgtr-second-20extension-20of-20time-pentaerythritol-d0b453b3",
-      "sc-order-diary-13018-2011-2026-11-25",
-      "dgtr-issue-of-disclosure-statement-fd6b6afd",
-      "dgtr-letter-20regarding-20further-20extension-20of-20time-20for-20qr-20filing-20-38fd5ec2"
+      "sc-order-diary-13018-2011-2026-11-25"
     ],
-    "item_retry_cooldown_skips": 7,
-    "item_retry_cooldown_skipped_hosts": [
-      "egazette.gov.in",
-      "lddashboard.legislative.gov.in",
-      "www.incometax.gov.in",
-      "www.naa.gov.in",
-      "www.sci.gov.in"
-    ],
+    "item_retry_cooldown_skips": 0,
+    "item_retry_cooldown_skipped_hosts": [],
     "source_cooldown_hosts": [
+      "lddashboard.legislative.gov.in",
       "www.mca.gov.in"
     ],
     "active_source_cooldowns": {
       "www.mca.gov.in": {
-        "until_utc": "2026-12-13T22:20:19Z",
+        "until_utc": "2026-12-18T09:30:35Z",
         "reason": "HTTP 403 Forbidden"
+      },
+      "lddashboard.legislative.gov.in": {
+        "until_utc": "2026-12-17T11:31:15Z",
+        "reason": "URLError: timed out"
       }
     }
   },
