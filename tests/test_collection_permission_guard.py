@@ -1,6 +1,11 @@
 import unittest
+from datetime import datetime, timedelta, timezone
 from scripts import ingest_official_pdfs as ingest
 from scripts import queue_official_portal_backfill as portal
+
+# Notices in the live-update tests are dated a few days before today, so the 30-day "recent" window never ages them out
+# (the fixed date 13.11.2026 made the hourly collector fail from 13 Dec 2026 on).
+RECENT = datetime.now(timezone.utc).date() - timedelta(days=5)
 
 class CollectionPermissionGuardTests(unittest.TestCase):
     def test_missing_permission_blocks(self):
@@ -203,7 +208,7 @@ class CollectionPermissionGuardTests(unittest.TestCase):
             {
                 "href": "https://jawaharcustoms.gov.in/pdf/PN-2026/pn%20143.pdf",
                 "text": "Subject: Status of filing of Annual RoDTEP Return (ARR) for FY 2023-24",
-                "row_text": "PN 143/2026 | Subject: Status of filing of Annual RoDTEP Return (ARR) for FY 2023-24 and revocation of alerts in ICES 1.5 for generation of eligible RoDTEP scrolls | 13.11.2026",
+                "row_text": "PN 143/2026 | Subject: Status of filing of Annual RoDTEP Return (ARR) for FY 2023-24 and revocation of alerts in ICES 1.5 for generation of eligible RoDTEP scrolls | " + RECENT.strftime("%d.%m.%Y"),
             },
             "https://jawaharcustoms.gov.in/information.aspx?PageID=3899",
             "Public Notice 2026",
@@ -213,7 +218,7 @@ class CollectionPermissionGuardTests(unittest.TestCase):
         self.assertEqual(candidate["document_type"], "CBIC Customs public notice (administrative guidance)")
         self.assertEqual(candidate["document_class"], "official-guidance")
         self.assertEqual(candidate["category"], "customs")
-        self.assertEqual(candidate["publication_date"], "2026-11-13")
+        self.assertEqual(candidate["publication_date"], RECENT.isoformat())
         self.assertIn("PN 143/2026", candidate["identity_terms"])
         self.assertTrue(portal.jnch_candidate_in_live_scope(candidate))
         self.assertTrue(ingest.collection_permission_block_reason(candidate))
@@ -222,7 +227,7 @@ class CollectionPermissionGuardTests(unittest.TestCase):
         candidate = {
             "pdf_url": "https://jawaharcustoms.gov.in/pdf/PN-2026/pn%20142.pdf",
             "title": "PN 142/2026 Public Notice containing list of EGM Errors for October 2026",
-            "publication_date": "2026-11-11",
+            "publication_date": RECENT.isoformat(),
             "identity_terms": ["PN 142/2026"],
         }
         self.assertFalse(portal.jnch_candidate_in_live_scope(candidate))
