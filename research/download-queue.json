@@ -2,7 +2,7 @@
   "schema_version": 1,
   "created_by": "NeuroTrom AI Tax-Law Collector",
   "created_at_utc": "2026-10-14T18:40:00Z",
-  "updated_at_utc": "2026-12-18T20:36:33Z",
+  "updated_at_utc": "2026-12-19T00:34:55Z",
   "instructions": "Idempotent official eGazette queue. Recent official candidates carry explicit recent priority; historical backfill remains secondary. Metadata-only/unclassified entries are not PDF media or legal conclusions. Remove an item only after manifest status=downloaded, repository path, actual positive byte count, SHA-256 and first-page identity verification are recorded. Failures remain queued with a retry cooldown. The ingestion workflow is the only PDF media archival path; never bypass verified TLS or mark inaccessible/nonmatching files archived.",
   "documents": [
     {
@@ -6230,7 +6230,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "direct_pdf_url_reconciled_at_utc": "2026-12-18T20:35:31Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-19T00:34:10Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -23383,7 +23383,7 @@
       "metadata_alias_document_ids": [
         "dgtr-extension-20of-20timeline-20pentaerythritol-20-281-29-14706f99"
       ],
-      "direct_pdf_url_reconciled_at_utc": "2026-12-18T20:35:31Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-19T00:34:10Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -71676,7 +71676,7 @@
     }
   ],
   "portal_discovery_summary": {
-    "checked_at_utc": "2026-12-18T20:36:33Z",
+    "checked_at_utc": "2026-12-19T00:34:55Z",
     "pages_checked": 60,
     "new_candidates_queued": 0,
     "existing_metadata_candidates_enriched": 2,
@@ -72674,7 +72674,7 @@
     "note": "Historical work was limited to re-confirming an existing official India Code candidate. No new historical item or verified media was added."
   },
   "latest_queue_integrity_check": {
-    "checked_at_utc": "2026-12-18T20:36:33Z",
+    "checked_at_utc": "2026-12-19T00:34:55Z",
     "records": 1215,
     "unique_ids": 1215,
     "duplicate_ids": 0,
@@ -72897,7 +72897,7 @@
   },
   "unique_candidate_count": 1215,
   "latest_queue_integrity_audit": {
-    "checked_at_utc": "2026-12-18T20:36:33Z",
+    "checked_at_utc": "2026-12-19T00:34:55Z",
     "records": 1215,
     "unique_ids": 1215,
     "duplicates": 0,
@@ -79834,7 +79834,7 @@
     "actions_run": "45038291084 attempt 2 failed before first job step; underlying cause unavailable"
   },
   "queue_integrity": {
-    "checked_at_utc": "2026-12-18T20:36:33Z",
+    "checked_at_utc": "2026-12-19T00:34:55Z",
     "records": 1215,
     "unique_ids": 1215,
     "duplicate_ids": 0,
