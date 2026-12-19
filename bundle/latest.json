@@ -1,15 +1,15 @@
 {
- "as_of": "2026-12-18",
- "content_id": "cc413397a0356a6a52707e45e0ebfcc22113d7b2e13841031c4527657d89036f",
+ "as_of": "2026-12-19",
+ "content_id": "45a220e5aed50bb97f6db2c0f295abe8e1569b1ad1cc8b6b222207daa2053fd0",
  "covers": {
   "from": "2010-05-10",
-  "to": "2026-12-18"
+  "to": "2026-12-19"
  },
- "manifest": "versions/2026-12-18.1.json",
- "manifest_sha256": "9d29edc853e04b28e3ae7c85fa6545821cc9ed25f5ae44a9ca76962a89cfb779",
- "published_utc": "2026-12-18T02:26:55Z",
+ "manifest": "versions/2026-12-19.1.json",
+ "manifest_sha256": "3662f26f56064f89d42d629f5c9cfc2d768a9f55d6b03da803f48d2c3bbdaaf3",
+ "published_utc": "2026-12-19T00:37:54Z",
  "rollback_of": null,
  "schema": 1,
- "seq": 6,
- "version": "2026-12-18.1"
+ "seq": 7,
+ "version": "2026-12-19.1"
 }
