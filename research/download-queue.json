@@ -2,7 +2,7 @@
   "schema_version": 1,
   "created_by": "NeuroTrom AI Tax-Law Collector",
   "created_at_utc": "2026-10-14T18:40:00Z",
-  "updated_at_utc": "2026-12-25T23:00:22Z",
+  "updated_at_utc": "2026-12-26T03:08:06Z",
   "instructions": "Idempotent official eGazette queue. Recent official candidates carry explicit recent priority; historical backfill remains secondary. Metadata-only/unclassified entries are not PDF media or legal conclusions. Remove an item only after manifest status=downloaded, repository path, actual positive byte count, SHA-256 and first-page identity verification are recorded. Failures remain queued with a retry cooldown. The ingestion workflow is the only PDF media archival path; never bypass verified TLS or mark inaccessible/nonmatching files archived.",
   "documents": [
     {
@@ -7989,55 +7989,6 @@
       "archive_status": "metadata_only_not_archived",
       "download_status": "pending",
       "official_viewer_status": "HTML viewer; direct PDF binary not resolved"
-    },
-    {
-      "document_id": "dgtr-second-20extension-20of-20time-pentaerythritol-d0b453b3",
-      "title": "4 Second extension to file Questionnaire Responses Download (115.05 KB) 25/11/2026 06/11/2026 4 Second extension to file Questionnaire Responses Anti-dumping investigation concerning imports of “Pentaerythritol” originating in or exported from Russian Federation | Directorate General of Trade Remedies, MOCI, GOI File No. 6/61/2026-DGTR; SETU Case ID AD/OI/062/2026; Product Pentaerythritol; Country Russian Federation Download (115.05 KB) Second%20extension%20of%20Time_Pentaerythritol.pdf",
-      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
-      "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
-      "document_class": "trade-remedy-procedural-notice",
-      "category": "customs",
-      "publication_date": "2026-11-25",
-      "effective_date": "",
-      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Second%20extension%20of%20Time_Pentaerythritol.pdf",
-      "source_page_url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-pentaerythritol-originating-or-0",
-      "primary_source_verified": true,
-      "collection_permission": "permission_required_before_reproduction",
-      "collection_permission_status": "permission_required",
-      "permission_granted": false,
-      "permission_basis": "written_permission_required",
-      "permission_evidence_url": "",
-      "collection_permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
-      "collection_permission_note": "DGTR Website Policy section 1 requires prior email permission before reproduction; direct links are permitted. Keep media pending until permission or an exact Official Gazette copy is verified.",
-      "identity_terms": [
-        "25/11/2026",
-        "06/11/2026",
-        "6/61/2026-DGTR"
-      ],
-      "identity_groups": [
-        [
-          "AD/OI/062/2026"
-        ],
-        [
-          "Pentaerythritol"
-        ],
-        [
-          "extension"
-        ]
-      ],
-      "is_historical_reference": false,
-      "priority": "recent-official-release",
-      "legal_status_note": "Official DGTR procedural document for a trade-remedy investigation. It does not itself impose duty; preserve any deadline and verify identity from the PDF first page.",
-      "source_page_urls": [
-        "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-pentaerythritol-originating-or-0"
-      ],
-      "document_identity_verified": false,
-      "media_archived": false,
-      "actual_pdf_binary_downloaded": false,
-      "direct_pdf_binary_verified": false,
-      "first_page_identity_verified": false,
-      "direct_pdf_url_reconciled_at_utc": "2026-12-25T22:59:54Z",
-      "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
       "document_id": "sc-order-diary-13018-2011-2026-11-25",
@@ -25301,6 +25252,55 @@
       "queued_at_utc": "2026-10-31T07:17:13Z"
     },
     {
+      "document_id": "dgtr-second-20extension-20of-20time-pentaerythritol-d0b453b3",
+      "title": "4 Second extension to file Questionnaire Responses Download (115.05 KB) 25/11/2026 06/11/2026 4 Second extension to file Questionnaire Responses Anti-dumping investigation concerning imports of “Pentaerythritol” originating in or exported from Russian Federation | Directorate General of Trade Remedies, MOCI, GOI File No. 6/61/2026-DGTR; SETU Case ID AD/OI/062/2026; Product Pentaerythritol; Country Russian Federation Download (115.05 KB) Second%20extension%20of%20Time_Pentaerythritol.pdf",
+      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
+      "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+      "document_class": "trade-remedy-procedural-notice",
+      "category": "customs",
+      "publication_date": "2026-11-25",
+      "effective_date": "",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-11/Second%20extension%20of%20Time_Pentaerythritol.pdf",
+      "source_page_url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-pentaerythritol-originating-or-0",
+      "primary_source_verified": true,
+      "collection_permission": "permission_required_before_reproduction",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "permission_basis": "written_permission_required",
+      "permission_evidence_url": "",
+      "collection_permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "collection_permission_note": "DGTR Website Policy section 1 requires prior email permission before reproduction; direct links are permitted. Keep media pending until permission or an exact Official Gazette copy is verified.",
+      "identity_terms": [
+        "25/11/2026",
+        "06/11/2026",
+        "6/61/2026-DGTR"
+      ],
+      "identity_groups": [
+        [
+          "AD/OI/062/2026"
+        ],
+        [
+          "Pentaerythritol"
+        ],
+        [
+          "extension"
+        ]
+      ],
+      "is_historical_reference": true,
+      "priority": "historical-backfill",
+      "legal_status_note": "Official DGTR procedural document for a trade-remedy investigation. It does not itself impose duty; preserve any deadline and verify identity from the PDF first page.",
+      "source_page_urls": [
+        "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-pentaerythritol-originating-or-0"
+      ],
+      "document_identity_verified": false,
+      "media_archived": false,
+      "actual_pdf_binary_downloaded": false,
+      "direct_pdf_binary_verified": false,
+      "first_page_identity_verified": false,
+      "direct_pdf_url_reconciled_at_utc": "2026-12-26T03:05:43Z",
+      "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
+    },
+    {
       "document_id": "sc-order-diary-59348-2025-2026-11-19",
       "title": "APPROPRIATE AUTHORITY VS. SASMITA INVESTMENTS LTD. — Supreme Court order listing (Diary No. 59348/2025; order date 2026-11-19)",
       "publisher": "Supreme Court of India",
@@ -25450,7 +25450,7 @@
       "metadata_alias_document_ids": [
         "dgtr-extension-20of-20timeline-20pentaerythritol-20-281-29-14706f99"
       ],
-      "direct_pdf_url_reconciled_at_utc": "2026-12-25T22:59:54Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-26T03:05:43Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -73743,7 +73743,7 @@
     }
   ],
   "portal_discovery_summary": {
-    "checked_at_utc": "2026-12-25T23:00:22Z",
+    "checked_at_utc": "2026-12-26T03:07:00Z",
     "pages_checked": 60,
     "new_candidates_queued": 0,
     "existing_metadata_candidates_enriched": 2,
@@ -74737,7 +74737,7 @@
     "note": "Historical work was limited to re-confirming an existing official India Code candidate. No new historical item or verified media was added."
   },
   "latest_queue_integrity_check": {
-    "checked_at_utc": "2026-12-25T23:00:22Z",
+    "checked_at_utc": "2026-12-26T03:08:06Z",
     "records": 1259,
     "unique_ids": 1259,
     "duplicate_ids": 0,
@@ -74757,10 +74757,10 @@
     "without_any_pdf_url_count": 714,
     "queue_with_pdf_url_count": 445,
     "queue_without_pdf_url_count": 814,
-    "utf8_bytes": 5310923,
-    "serialized_utf8_bytes": 5310923,
-    "character_count_compatibility_alias": 5310923,
-    "unicode_code_points": 5305446,
+    "utf8_bytes": 5310918,
+    "serialized_utf8_bytes": 5310918,
+    "character_count_compatibility_alias": 5310918,
+    "unicode_code_points": 5305441,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "previous_historical_backfill_discovery": {
@@ -74777,7 +74777,7 @@
     "notes": "Added the Indian-notified India–USA DTAA Convention/Protocol as a distinct HTML-only historical candidate after official Income Tax Department search-index text exposed G.S.R. 992(E), 20-Dec-1990 and correction G.S.R. 342(E), 12-Jul-1991. Treaty text says signed 12-Sep-1989 and entered into force 18-Dec-1990, while page metadata shows 1990 / 31-Aug-2015; effective date unresolved. Direct PDF not resolved; legacy host terms pending. Kept separate from the IRS-hosted foreign counterpart."
   },
   "latest_queue_update_note": "Enriched existing Gazette 278058 candidate with the exact CBIC Notification No. 94/2026-Customs (N.T.), S.O. 6293(E), official PDF URL, effective date and item-specific Copyright Act section 52(1)(q)(i) basis. No PDF binary or LFS payload was added.",
-  "queue_character_count": 5310923,
+  "queue_character_count": 5310918,
   "latest_queue_integrity_fix": {
     "checked_at_utc": "2026-11-08T05:16:34Z",
     "verified": true,
@@ -74960,7 +74960,7 @@
   },
   "unique_candidate_count": 1259,
   "latest_queue_integrity_audit": {
-    "checked_at_utc": "2026-12-25T23:00:22Z",
+    "checked_at_utc": "2026-12-26T03:08:06Z",
     "records": 1259,
     "unique_ids": 1259,
     "duplicates": 0,
@@ -74982,10 +74982,10 @@
     "without_any_pdf_url_count": 714,
     "queue_with_pdf_url_count": 445,
     "queue_without_pdf_url_count": 814,
-    "utf8_bytes": 5310923,
-    "character_count_compatibility_alias": 5310923,
-    "serialized_utf8_bytes": 5310923,
-    "unicode_code_points": 5305446,
+    "utf8_bytes": 5310918,
+    "character_count_compatibility_alias": 5310918,
+    "serialized_utf8_bytes": 5310918,
+    "unicode_code_points": 5305441,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "live_gazette_discovery_summary": {
@@ -77243,7 +77243,7 @@
     "actions_run_number": 694,
     "report_path": "research/reports/2026/11/04/180326Z-live-first-gstat-date-reconciliation-and-actions-694-audit.md"
   },
-  "queue_utf8_bytes": 5310923,
+  "queue_utf8_bytes": 5310918,
   "latest_queue_metadata_reconciliation_20261104_181847Z": {
     "checked_at_utc": "2026-11-04T18:19:37Z",
     "previous_queue_character_count": 1424209,
@@ -81896,7 +81896,7 @@
     "actions_run": "45038291084 attempt 2 failed before first job step; underlying cause unavailable"
   },
   "queue_integrity": {
-    "checked_at_utc": "2026-12-25T23:00:22Z",
+    "checked_at_utc": "2026-12-26T03:08:06Z",
     "records": 1259,
     "unique_ids": 1259,
     "duplicate_ids": 0,
@@ -81916,10 +81916,10 @@
     "without_any_pdf_url_count": 714,
     "queue_with_pdf_url_count": 445,
     "queue_without_pdf_url_count": 814,
-    "utf8_bytes": 5310923,
-    "serialized_utf8_bytes": 5310923,
-    "character_count_compatibility_alias": 5310923,
-    "unicode_code_points": 5305446
+    "utf8_bytes": 5310918,
+    "serialized_utf8_bytes": 5310918,
+    "character_count_compatibility_alias": 5310918,
+    "unicode_code_points": 5305441
   },
   "queue_candidate_only_pdf_url_count": 100,
   "previous_latest_official_release_sweep_20261108T043954Z": {
