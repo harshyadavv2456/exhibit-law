@@ -146,7 +146,11 @@ def _tess_env() -> dict:
     import os
     keep = ("PATH", "HOME", "TMPDIR", "TEMP", "TMP", "LANG", "LC_ALL", "LC_CTYPE", "SYSTEMROOT", "WINDIR", "SYSTEMDRIVE", "COMSPEC",
             "PATHEXT", "USERPROFILE", "APPDATA", "LOCALAPPDATA", "TESSDATA_PREFIX", "OMP_THREAD_LIMIT")
-    return {k: v for k, v in os.environ.items() if k in keep}
+    env = {k: v for k, v in os.environ.items() if k in keep}
+    # one OpenMP thread unless the machine sets its own: Tesseract's threads busy-wait, so with anything else running a page took
+    # 26-70 s instead of under 1 s (triage, 12 Dec 2026; Tesseract's own advice for running beside other work)
+    env.setdefault("OMP_THREAD_LIMIT", "1")
+    return env
 
 
 @__import__("functools").lru_cache(maxsize=1)
@@ -230,6 +234,18 @@ def engine() -> str:
     except ImportError:
         import shutil
         return "tesseract" if shutil.which("tesseract") else ""
+
+
+def start_problem(cfg: dict) -> str:
+    """Why a firm install must not start: "" when it may (end-to-end gap, 11 Dec 2026). Windows refuses to install without Tesseract;
+    a Mac firm install had no check at all and only failed when a scan or a photo came in. ocr_not_needed is set on the firm's own
+    machine (the Windows installer's -NoTesseract), never by a pushed config, for a computer that will never read a scan or a photo."""
+    from .. import config
+    if not config.is_firm(cfg) or cfg.get("ocr_not_needed") is True or engine():
+        return ""
+    return ("No OCR engine is installed, so scans and phone photos could not be read. On a Mac, install Apple Vision for Python "
+            "(the pyobjc-framework-Vision package, which the installer adds); on Windows or Linux, install Tesseract. Then start again. "
+            'If this computer will never read a scan or a photo, set "ocr_not_needed": true in its settings file.')
 
 
 def ocr_image(img, min_height: float = 0.004, correction: bool = False) -> tuple:
@@ -348,7 +364,8 @@ def _variants(img):
     yield "base", _prep(img)
     den = ImageOps.autocontrast(g.filter(ImageFilter.MedianFilter(3)), cutoff=0)          # kills salt-and-pepper speckle from photocopies
     yield "denoised", den.resize((den.width * 3 // 2, den.height * 3 // 2))
-    thr = den.point(lambda p: 255 if p > sum(den.getdata()) / (den.width * den.height) * 0.78 else 0)   # crude binarisation
+    mean = sum(i * n for i, n in enumerate(den.histogram())) / (den.width * den.height)   # once: point() calls its function per grey level
+    thr = den.point(lambda p: 255 if p > mean * 0.78 else 0)   # crude binarisation
     yield "binarised", thr
     yield "sharpened", base.filter(ImageFilter.UnsharpMask(radius=2, percent=180, threshold=3)).resize((base.width * 2, base.height * 2))
 

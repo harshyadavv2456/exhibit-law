@@ -123,10 +123,14 @@ def fetch_page(url: str, doc_id: str, title: str, area: str, year: str, identity
 
 
 def reindex() -> int:
-    """Run the archive indexer now (the hourly `index` stage runs the same script)."""
+    """Run the archive indexer now, where this module sits beside it (the law repo). Exhibit itself builds no index: it reads the signed
+    law bundle, so here the script is absent and this refuses plainly instead of running a missing file (cleanup, 12 Dec 2026)."""
     import subprocess
     import sys
-    return subprocess.run([sys.executable, str(config.ROOT / "scripts" / "build_regulatory_search_db.py")], cwd=config.ROOT, timeout=3600).returncode
+    script = config.ROOT / "scripts" / "build_regulatory_search_db.py"
+    if not script.exists():
+        raise FileNotFoundError(f"no indexer here ({script.name}): this machine reads the signed law bundle (stage law) and builds no index")
+    return subprocess.run([sys.executable, str(script)], cwd=config.ROOT, timeout=3600).returncode
 
 
 # A copy of an official text (an Order, a notification) published by a CA-practice site, used only when every official host refuses or lacks it.

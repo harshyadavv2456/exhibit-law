@@ -61,14 +61,15 @@ def allowed(url: str) -> bool:
     return bool(rp and rp.can_fetch(UA, url))
 
 
-def fetch(url: str, accept: str = "text/html") -> tuple:
-    """(status, text). Returns (0, reason) when refused or failed; never raises."""
+def fetch(url: str, accept: str = "text/html", gap: float | None = None) -> tuple:
+    """(status, text). Returns (0, reason) when refused or failed; never raises. gap: seconds since the last read of the same site
+    for this one call (a live search while a CA waits); other calls keep MIN_GAP."""
     if not url.startswith("https://"):
         return 0, "only https is fetched"
     if not allowed(url):
         return 0, "disallowed by robots.txt"
     host = urlparse(url).netloc
-    wait = MIN_GAP - (time.time() - _last.get(host, 0))
+    wait = (MIN_GAP if gap is None else gap) - (time.time() - _last.get(host, 0))
     if wait > 0:
         time.sleep(wait)
     _last[host] = time.time()
