@@ -2,9 +2,99 @@
   "schema_version": 1,
   "created_by": "NeuroTrom AI Tax-Law Collector",
   "created_at_utc": "2026-10-14T18:40:00Z",
-  "updated_at_utc": "2026-12-28T06:45:45Z",
+  "updated_at_utc": "2026-12-28T17:57:30Z",
   "instructions": "Idempotent official eGazette queue. Recent official candidates carry explicit recent priority; historical backfill remains secondary. Metadata-only/unclassified entries are not PDF media or legal conclusions. Remove an item only after manifest status=downloaded, repository path, actual positive byte count, SHA-256 and first-page identity verification are recorded. Failures remain queued with a retry cooldown. The ingestion workflow is the only PDF media archival path; never bypass verified TLS or mark inaccessible/nonmatching files archived.",
   "documents": [
+    {
+      "document_id": "dgtr-saccharin-20-20oh-ceadc3ce",
+      "title": "27 Jan 2027 - 4:00 PM IST Initiation of Countervailing Duty/ Anti-subsidy investigation concerning imports of Saccharin originating in the People’s Republic of China Oral Hearing Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Oral Hearing Saccharin%20-%20OH.pdf",
+      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
+      "document_type": "DGTR official trade-remedy proceeding document",
+      "document_class": "trade-remedy-procedural",
+      "category": "customs",
+      "publication_date": "2027-01-27",
+      "effective_date": "",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-12/Saccharin%20-%20OH.pdf",
+      "source_page_url": "https://dgtr.gov.in/en",
+      "primary_source_verified": true,
+      "collection_permission": "permission_required_before_reproduction",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "permission_basis": "written_permission_required",
+      "permission_evidence_url": "",
+      "collection_permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "collection_permission_note": "DGTR Website Policy section 1 requires prior email permission before reproduction; direct links are permitted. Keep media pending until permission or an exact Official Gazette copy is verified.",
+      "identity_terms": [],
+      "identity_groups": [
+        [
+          "Saccharin"
+        ]
+      ],
+      "is_historical_reference": false,
+      "priority": "recent-official-release",
+      "legal_status_note": "Official DGTR procedural document for a trade-remedy investigation. It does not itself impose duty; preserve any deadline and verify identity from the PDF first page."
+    },
+    {
+      "document_id": "dgtr-certain-20azepine-20-20oh-20-281-29-18074d72",
+      "title": "22 Jan 2027 - 4:30 PM IST Anti-dumping investigation concerning imports of “Certain azepine intermediates, viz. ISBCC and 10 MISB and their precursor, IDB” originating in or exported from China PR Oral Hearing Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Oral Hearing Certain%20azepine%20-%20OH%20%281%29.pdf",
+      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
+      "document_type": "DGTR official trade-remedy proceeding document",
+      "document_class": "trade-remedy-procedural",
+      "category": "customs",
+      "publication_date": "2027-01-22",
+      "effective_date": "",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-12/Certain%20azepine%20-%20OH%20%281%29.pdf",
+      "source_page_url": "https://dgtr.gov.in/en",
+      "primary_source_verified": true,
+      "collection_permission": "permission_required_before_reproduction",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "permission_basis": "written_permission_required",
+      "permission_evidence_url": "",
+      "collection_permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "collection_permission_note": "DGTR Website Policy section 1 requires prior email permission before reproduction; direct links are permitted. Keep media pending until permission or an exact Official Gazette copy is verified.",
+      "identity_terms": [],
+      "identity_groups": [
+        [
+          "Certain azepine intermediates, viz. ISBCC and 10 MISB and their precursor, IDB"
+        ]
+      ],
+      "is_historical_reference": false,
+      "priority": "recent-official-release",
+      "legal_status_note": "Official DGTR procedural document for a trade-remedy investigation. It does not itself impose duty; preserve any deadline and verify identity from the PDF first page."
+    },
+    {
+      "document_id": "dgtr-ptfe-20oh-5a53d27d",
+      "title": "22 Jan 2027 - 3:00 PM IST Anti-dumping investigation concerning imports of \"Polytetrafluoroethylene (PTFE)\" originating in or exported from China PR and Russia. Oral Hearing Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Oral Hearing PTFE-%20OH.pdf",
+      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
+      "document_type": "DGTR official trade-remedy proceeding document",
+      "document_class": "trade-remedy-procedural",
+      "category": "customs",
+      "publication_date": "2027-01-22",
+      "effective_date": "",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-12/PTFE-%20OH.pdf",
+      "source_page_url": "https://dgtr.gov.in/en",
+      "primary_source_verified": true,
+      "collection_permission": "permission_required_before_reproduction",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "permission_basis": "written_permission_required",
+      "permission_evidence_url": "",
+      "collection_permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "collection_permission_note": "DGTR Website Policy section 1 requires prior email permission before reproduction; direct links are permitted. Keep media pending until permission or an exact Official Gazette copy is verified.",
+      "identity_terms": [],
+      "identity_groups": [
+        [
+          "Polytetrafluoroethylene (PTFE)"
+        ],
+        [
+          "China PR and Russia"
+        ]
+      ],
+      "is_historical_reference": false,
+      "priority": "recent-official-release",
+      "legal_status_note": "Official DGTR procedural document for a trade-remedy investigation. It does not itself impose duty; preserve any deadline and verify identity from the PDF first page."
+    },
     {
       "document_id": "dgtr-oh-20notification-20solar-20encapsulants-20china-0-7d0d99dc",
       "title": "21 Jan 2027 - 3:00 PM IST Anti-dumping investigation concerning imports of “Solar Encapsulants excluding EVA Encapsulants” originating in or exported from China PR. Second Oral Hearing Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Second Oral Hearing OH%20Notification%20Solar%20Encapsulants%20China_0.pdf",
@@ -249,6 +339,73 @@
       "identity_groups": [
         [
           "Nylon 6 Chips and Granules with relative viscosity (RV) below 3"
+        ]
+      ],
+      "is_historical_reference": false,
+      "priority": "recent-official-release",
+      "legal_status_note": "Official DGTR procedural document for a trade-remedy investigation. It does not itself impose duty; preserve any deadline and verify identity from the PDF first page."
+    },
+    {
+      "document_id": "dgtr-extension-20letter-20nylon-206-203-0-20to-203-6-20rv-20-281-29-2397e334",
+      "title": "28 Dec 2026 Anti-dumping investigation concerning imports of Nylon 6 in any form, with relative viscosity of RV- 3.0 to 3.6, originating in or exported from China PR, Russia, Taiwan and Thailand. Extension of Statutory Deadline for Completion of the Investigation Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Extension of Statutory Deadline for Completion of the Investigation Extension%20Letter%20Nylon%206%203.0%20to%203.6%20RV%20%281%29.pdf",
+      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
+      "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+      "document_class": "trade-remedy-procedural-notice",
+      "category": "customs",
+      "publication_date": "2026-12-28",
+      "effective_date": "",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-12/Extension%20Letter%20Nylon%206%203.0%20to%203.6%20RV%20%281%29.pdf",
+      "source_page_url": "https://dgtr.gov.in/en",
+      "primary_source_verified": true,
+      "collection_permission": "permission_required_before_reproduction",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "permission_basis": "written_permission_required",
+      "permission_evidence_url": "",
+      "collection_permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "collection_permission_note": "DGTR Website Policy section 1 requires prior email permission before reproduction; direct links are permitted. Keep media pending until permission or an exact Official Gazette copy is verified.",
+      "identity_terms": [],
+      "identity_groups": [
+        [
+          "Nylon 6 in any form, with relative viscosity of RV- 3.0 to 3.6"
+        ],
+        [
+          "China PR"
+        ],
+        [
+          "extension"
+        ]
+      ],
+      "is_historical_reference": false,
+      "priority": "recent-official-release",
+      "legal_status_note": "Official DGTR procedural document for a trade-remedy investigation. It does not itself impose duty; preserve any deadline and verify identity from the PDF first page."
+    },
+    {
+      "document_id": "dgtr-extension-20letter-20nylon-206-20below-203-20-281-29-9c6eca53",
+      "title": "28 Dec 2026 Anti-dumping investigation concerning imports of Nylon 6 Chips and Granules with relative viscosity (RV) below 3” originating in or exported from China PR and Russia Extension of Statutory Deadline for Completion of the Investigation Directorate General of Trade Remedies (DGTR) | Trade Defence Authority of India Extension of Statutory Deadline for Completion of the Investigation Extension%20Letter%20Nylon%206%20Below%203%20%281%29.pdf",
+      "publisher": "Directorate General of Trade Remedies, Ministry of Commerce & Industry, Government of India",
+      "document_type": "DGTR procedural extension notice (not a duty-imposition notification)",
+      "document_class": "trade-remedy-procedural-notice",
+      "category": "customs",
+      "publication_date": "2026-12-28",
+      "effective_date": "",
+      "pdf_url": "https://dgtr.gov.in/sites/default/files/2026-12/Extension%20Letter%20Nylon%206%20Below%203%20%281%29.pdf",
+      "source_page_url": "https://dgtr.gov.in/en",
+      "primary_source_verified": true,
+      "collection_permission": "permission_required_before_reproduction",
+      "collection_permission_status": "permission_required",
+      "permission_granted": false,
+      "permission_basis": "written_permission_required",
+      "permission_evidence_url": "",
+      "collection_permission_evidence_url": "https://dgtr.gov.in/en/website-policy",
+      "collection_permission_note": "DGTR Website Policy section 1 requires prior email permission before reproduction; direct links are permitted. Keep media pending until permission or an exact Official Gazette copy is verified.",
+      "identity_terms": [],
+      "identity_groups": [
+        [
+          "Nylon 6 Chips and Granules with relative viscosity (RV) below 3"
+        ],
+        [
+          "extension"
         ]
       ],
       "is_historical_reference": false,
@@ -20651,7 +20808,7 @@
       "publication_time_status": "official listing date only; exact posting time unavailable",
       "discovered_at_utc": "2026-11-22T16:50:09Z",
       "queued_at_utc": "2026-11-22T16:50:09Z",
-      "last_attempt_at_utc": "2026-12-27T14:42:07Z",
+      "last_attempt_at_utc": "2026-12-28T17:55:32Z",
       "next_action": "Fetch only the exact canonical eGazette PDF with strict TLS. Verify final URL, raw %PDF- signature, parsed first-page identity, actual byte count and SHA-256, then archive through Git LFS. Do not use a third-party mirror or weaken TLS.",
       "queue_note": "Previously discovered but not persisted after the prior queue-write transport error. The official PDF text identity and effective date are verified; statutory reproduction exception is recorded for this executive Gazette notification. No raw PDF binary or LFS media is claimed."
     },
@@ -20775,7 +20932,7 @@
       "publication_date_evidence": "Official eGazette PDF text at the canonical URL identifies Gazette ID CG-DL-E-19112026-278058 and Notification No. 94/2026-Customs (N.T.), S.O. 6293(E), dated 19-Nov-2026; the instrument invokes section 14(2) of the Customs Act, 1962 and states that it takes effect on 20-Nov-2026.",
       "source_resolution_status": "official_pdf_text_extraction_identity_confirmed_raw_binary_unverified",
       "publication_time_status": "official Gazette publication date verified; exact posting time unavailable",
-      "last_attempt_at_utc": "2026-12-27T14:42:19Z",
+      "last_attempt_at_utc": "2026-12-28T17:55:41Z",
       "discovered_at_utc": "2026-11-19T17:06:48Z",
       "queued_at_utc": "2026-11-19T17:06:48Z",
       "carry_forward_from_previous_discovery": false,
@@ -23727,8 +23884,8 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "last_attempt_at_utc": "2026-12-27T14:42:21Z",
-      "source_cooldown_until_utc": "2026-12-28T14:42:21Z",
+      "last_attempt_at_utc": "2026-12-28T17:55:45Z",
+      "source_cooldown_until_utc": "2026-12-29T17:55:46Z",
       "source_cooldown_reason": "HTTP 403 Forbidden"
     },
     {
@@ -23779,7 +23936,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "source_cooldown_until_utc": "2026-12-28T14:42:21Z",
+      "source_cooldown_until_utc": "2026-12-29T17:55:46Z",
       "source_cooldown_reason": "HTTP 403 Forbidden"
     },
     {
@@ -23830,7 +23987,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "source_cooldown_until_utc": "2026-12-28T14:42:21Z",
+      "source_cooldown_until_utc": "2026-12-29T17:55:46Z",
       "source_cooldown_reason": "HTTP 403 Forbidden"
     },
     {
@@ -24824,7 +24981,9 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "last_attempt_at_utc": "2026-12-27T14:42:22Z"
+      "last_attempt_at_utc": "2026-12-28T17:55:46Z",
+      "source_cooldown_until_utc": "2026-12-28T19:56:26Z",
+      "source_cooldown_reason": "URLError: timed out"
     },
     {
       "document_id": "income-tax-rules-1962-consolidated-itd",
@@ -25379,7 +25538,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "direct_pdf_url_reconciled_at_utc": "2026-12-28T06:45:16Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-28T17:54:02Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -25532,7 +25691,7 @@
       "metadata_alias_document_ids": [
         "dgtr-extension-20of-20timeline-20pentaerythritol-20-281-29-14706f99"
       ],
-      "direct_pdf_url_reconciled_at_utc": "2026-12-28T06:45:16Z",
+      "direct_pdf_url_reconciled_at_utc": "2026-12-28T17:54:02Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -25802,7 +25961,7 @@
       "collection_permission_note": "Supreme Court of India Copyright Policy permits reproduction of website contents with due and prominent source acknowledgement; material identified as third-party copyright is excluded. The judgment itself is the Court's judicial decision and no separately identified third-party copyrighted material was found in the official PDF. Preserve prominent attribution and do not reproduce any separately identified third-party material.",
       "third_party_copyright_review_required": true,
       "third_party_copyright": false,
-      "last_attempt_at_utc": "2026-12-27T14:43:02Z"
+      "last_attempt_at_utc": "2026-12-28T17:56:26Z"
     },
     {
       "document_id": "sc-order-diary-13584-2026-hp-india-sales-customs-2026-10-28",
@@ -33441,7 +33600,7 @@
       "third_party_copyright_review_status": "reviewed_no_identified_third_party_copyright_in_official_pdf_text_layer; binary_recheck_required",
       "third_party_copyright_review_note": "The complete text layer extracted from the official-host PDF was searched for copyright, reproduced-material and third-party-copyright notices; none identifying third-party copyrighted material was found. The official NAA/GSTAT copyright policy permits accurate reproduction with prominent source acknowledgement, while excluding material identified as third-party copyright. This text-layer review does not replace the ingestion workflow's binary validation; re-check the actual PDF binary for any non-text or separately identified third-party material before archival.",
       "third_party_copyright_reviewed_at_utc": "2026-11-07T17:19:30Z",
-      "last_attempt_at_utc": "2026-12-27T14:43:09Z"
+      "last_attempt_at_utc": "2026-12-28T17:56:29Z"
     },
     {
       "document_id": "gstat-naa-final-order-napa-152-pb-2025-2026-01-16",
@@ -71047,7 +71206,7 @@
       "is_historical_reference": true,
       "priority": "historical-backfill",
       "legal_status_note": "Direct PDF link found in an official government catalogue. Confirm instrument identity, legal status and dates from the PDF; catalogue metadata alone is not a legal conclusion.",
-      "last_attempt_at_utc": "2026-12-27T14:43:11Z"
+      "last_attempt_at_utc": "2026-12-28T17:56:31Z"
     },
     {
       "document_id": "incometax-notification-no-162-2026-799bb66c",
@@ -71076,7 +71235,7 @@
       "is_historical_reference": true,
       "priority": "historical-backfill",
       "legal_status_note": "Direct PDF link found in an official government catalogue. Confirm instrument identity, legal status and dates from the PDF; catalogue metadata alone is not a legal conclusion.",
-      "last_attempt_at_utc": "2026-12-27T14:43:13Z"
+      "last_attempt_at_utc": "2026-12-28T17:56:33Z"
     },
     {
       "document_id": "incometax-notification-no-163-2026-6bf33d05",
@@ -71105,7 +71264,7 @@
       "is_historical_reference": true,
       "priority": "historical-backfill",
       "legal_status_note": "Direct PDF link found in an official government catalogue. Confirm instrument identity, legal status and dates from the PDF; catalogue metadata alone is not a legal conclusion.",
-      "last_attempt_at_utc": "2026-12-27T14:43:15Z"
+      "last_attempt_at_utc": "2026-12-28T17:56:34Z"
     },
     {
       "document_id": "incometax-notification682016-20b837e7",
@@ -73825,9 +73984,9 @@
     }
   ],
   "portal_discovery_summary": {
-    "checked_at_utc": "2026-12-28T06:45:45Z",
+    "checked_at_utc": "2026-12-28T17:55:19Z",
     "pages_checked": 60,
-    "new_candidates_queued": 0,
+    "new_candidates_queued": 5,
     "existing_metadata_candidates_enriched": 2,
     "index_failures": 4,
     "failure_samples": [
@@ -73916,15 +74075,8 @@
     "income_tax_rss_direct_candidates": 0,
     "income_tax_rss_feed_failures": 0,
     "manual_source_cooldown_details": [],
-    "manual_source_cooldown_provenance": {
-      "www.mca.gov.in": "existing_queue_manual_cooldown"
-    },
-    "manual_source_cooldowns_active": {
-      "www.mca.gov.in": {
-        "until_utc": "2026-12-28T14:42:21Z",
-        "reason": "HTTP 403 Forbidden"
-      }
-    },
+    "manual_source_cooldown_provenance": {},
+    "manual_source_cooldowns_active": {},
     "source_families": [
       "Income Tax e-Filing latest news/downloads",
       "CBDT official RSS feeds for notifications/circulars/press releases/miscellaneous communications (metadata discovery only)",
@@ -74789,7 +74941,7 @@
     "runner_probe_status": "not_run_no_runner_execution_evidenced",
     "note": "No new publication was discovered after the previous 2026-11-22T15:16:10Z checkpoint. This write persists previously surfaced but unpersisted candidates: two eGazette records, 12 explicit tax/revenue Supreme Court order listings, and one Supreme Court scope-review lead. All court entries remain metadata-only. No PDF binary or LFS payload was added."
   },
-  "queue_count": 1261,
+  "queue_count": 1266,
   "queue_integrity_audit": "{\"checked_at_utc\":\"2026-11-17T13:44:35Z\",\"records\":955,\"unique_ids\":955,\"duplicate_ids\":0,\"blank_document_id_count\":0,\"duplicate_document_ids\":[],\"direct_pdf_url_count\":367,\"candidate_pdf_url_count\":79,\"candidate_only_pdf_url_count\":74,\"no_pdf_url_count\":514,\"queue_with_pdf_url_count\":367,\"queue_without_pdf_url_count\":588,\"without_any_pdf_url_count\":514,\"queue_count\":955,\"queue_records\":955,\"unique_candidate_ids\":955,\"unique_candidate_count\":955,\"with_pdf_url\":367,\"without_pdf_url\":588,\"verified\":true,\"queue_writer_integrity_sync_pending_code_fix\":false,\"main_sha_at_check\":\"2750db42435c741736394f3e0215e14eaddf04dd\",\"tree_sha_at_check\":\"40c045c49c5ff6105756cd4da7284d1853217a32\",\"queue_blob_sha_at_check\":\"e4f60a874701e1a68b52bd443174fa145aa20a87\",\"manifest_blob_sha_at_check\":\"2a695d9cf67b539fa3d7420e2674d75620f8b0d8\",\"source_registry_blob_sha_at_check\":\"e015e2d08f4de892f5d735f227246bc96f207e1a\",\"coverage_blob_sha_at_check\":\"d9efdfd7c9161a38080419294d3270da93d1d17a\",\"backfill_plan_blob_sha_at_check\":\"b6ed743f4f5415deb9fd44cda067f5fdbfd5e590\",\"latest_blob_sha_at_check\":\"6a7e58faf01c509817488b65b0c96d515513087f\",\"document_records_changed_since_previous_checkpoint\":true,\"serialized_utf8_bytes\":3655213,\"utf8_bytes\":3655213,\"character_count_compatibility_alias\":3650993,\"character_count\":3650993,\"unicode_code_points\":3650993,\"note\":\"Queue audit after idempotent insertion of official Supreme Court tax-relevant order-listing candidates. These records have no direct PDF URL and are metadata-only; no media is claimed.\"}",
   "latest_historical_backfill_discovery": {
     "checked_at_utc": "2026-11-22T16:50:09Z",
@@ -74819,30 +74971,30 @@
     "note": "Historical work was limited to re-confirming an existing official India Code candidate. No new historical item or verified media was added."
   },
   "latest_queue_integrity_check": {
-    "checked_at_utc": "2026-12-28T06:45:45Z",
-    "records": 1261,
-    "unique_ids": 1261,
+    "checked_at_utc": "2026-12-28T17:57:30Z",
+    "records": 1266,
+    "unique_ids": 1266,
     "duplicate_ids": 0,
     "blank_document_id_count": 0,
     "verified": true,
-    "queue_count": 1261,
-    "queue_records": 1261,
-    "unique_candidate_ids": 1261,
-    "unique_candidate_count": 1261,
+    "queue_count": 1266,
+    "queue_records": 1266,
+    "unique_candidate_ids": 1266,
+    "unique_candidate_count": 1266,
     "duplicate_document_ids": [],
-    "with_pdf_url": 445,
+    "with_pdf_url": 450,
     "without_pdf_url": 816,
-    "direct_pdf_url_count": 445,
+    "direct_pdf_url_count": 450,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
     "no_pdf_url_count": 716,
     "without_any_pdf_url_count": 716,
-    "queue_with_pdf_url_count": 445,
+    "queue_with_pdf_url_count": 450,
     "queue_without_pdf_url_count": 816,
-    "utf8_bytes": 5316394,
-    "serialized_utf8_bytes": 5316394,
-    "character_count_compatibility_alias": 5316394,
-    "unicode_code_points": 5310913,
+    "utf8_bytes": 5326514,
+    "serialized_utf8_bytes": 5326514,
+    "character_count_compatibility_alias": 5326514,
+    "unicode_code_points": 5321025,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "previous_historical_backfill_discovery": {
@@ -74859,7 +75011,7 @@
     "notes": "Added the Indian-notified India–USA DTAA Convention/Protocol as a distinct HTML-only historical candidate after official Income Tax Department search-index text exposed G.S.R. 992(E), 20-Dec-1990 and correction G.S.R. 342(E), 12-Jul-1991. Treaty text says signed 12-Sep-1989 and entered into force 18-Dec-1990, while page metadata shows 1990 / 31-Aug-2015; effective date unresolved. Direct PDF not resolved; legacy host terms pending. Kept separate from the IRS-hosted foreign counterpart."
   },
   "latest_queue_update_note": "Enriched existing Gazette 278058 candidate with the exact CBIC Notification No. 94/2026-Customs (N.T.), S.O. 6293(E), official PDF URL, effective date and item-specific Copyright Act section 52(1)(q)(i) basis. No PDF binary or LFS payload was added.",
-  "queue_character_count": 5316394,
+  "queue_character_count": 5326514,
   "latest_queue_integrity_fix": {
     "checked_at_utc": "2026-11-08T05:16:34Z",
     "verified": true,
@@ -75040,34 +75192,34 @@
     "collector_failures": 0,
     "note": "No new in-scope tax-law publication was verified in the 10:04–11:12 UTC window. Income Tax e-Filing latest-news remained at 06-Nov; CBIC Tax Information Portal latest updates remained at 28-Oct; the official eGazette 17-Nov latest rows surfaced no tax instrument; Supreme Court latest listings added no tax case in this window; ITAT direct listing retrieval timed out and no substantive order body was verified. One missed 16-Nov eGazette Ministry of Finance listing (277958) was added metadata-only with scope unclassified. Existing 277959 was enriched with the exact official PDF URL and parsed official text for Notifications 57/2026 and 58/2026-Central Excise; it predates this window and remains raw-binary pending. No PDF was archived."
   },
-  "unique_candidate_count": 1261,
+  "unique_candidate_count": 1266,
   "latest_queue_integrity_audit": {
-    "checked_at_utc": "2026-12-28T06:45:45Z",
-    "records": 1261,
-    "unique_ids": 1261,
+    "checked_at_utc": "2026-12-28T17:57:30Z",
+    "records": 1266,
+    "unique_ids": 1266,
     "duplicates": 0,
     "blank_document_id_count": 0,
     "verified": true,
     "note": "Full live queue parsed before update; one existing record enriched, no candidate IDs added or removed.",
-    "queue_count": 1261,
-    "queue_records": 1261,
-    "unique_candidate_ids": 1261,
-    "unique_candidate_count": 1261,
+    "queue_count": 1266,
+    "queue_records": 1266,
+    "unique_candidate_ids": 1266,
+    "unique_candidate_count": 1266,
     "duplicate_document_ids": [],
     "duplicate_ids": 0,
-    "with_pdf_url": 445,
+    "with_pdf_url": 450,
     "without_pdf_url": 816,
-    "direct_pdf_url_count": 445,
+    "direct_pdf_url_count": 450,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
     "no_pdf_url_count": 716,
     "without_any_pdf_url_count": 716,
-    "queue_with_pdf_url_count": 445,
+    "queue_with_pdf_url_count": 450,
     "queue_without_pdf_url_count": 816,
-    "utf8_bytes": 5316394,
-    "character_count_compatibility_alias": 5316394,
-    "serialized_utf8_bytes": 5316394,
-    "unicode_code_points": 5310913,
+    "utf8_bytes": 5326514,
+    "character_count_compatibility_alias": 5326514,
+    "serialized_utf8_bytes": 5326514,
+    "unicode_code_points": 5321025,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "live_gazette_discovery_summary": {
@@ -77326,7 +77478,7 @@
     "actions_run_number": 694,
     "report_path": "research/reports/2026/11/04/180326Z-live-first-gstat-date-reconciliation-and-actions-694-audit.md"
   },
-  "queue_utf8_bytes": 5316394,
+  "queue_utf8_bytes": 5326514,
   "latest_queue_metadata_reconciliation_20261104_181847Z": {
     "checked_at_utc": "2026-11-04T18:19:37Z",
     "previous_queue_character_count": 1424209,
@@ -78088,7 +78240,7 @@
     "full_lfs_payload_hash_audit_complete": false,
     "note": "Pointer-sized Git blobs are not a verified LFS object count; raw Git PDF blobs are not LFS payload bytes."
   },
-  "queue_with_pdf_url_count": 445,
+  "queue_with_pdf_url_count": 450,
   "queue_without_pdf_url_count": 816,
   "latest_live_first_checkpoint_20261105_131832Z": {
     "checked_at_utc": "2026-11-05T13:18:32Z",
@@ -79874,7 +80026,7 @@
     "actual_lfs_bytes": 0,
     "report_path": "research/reports/2026/11/07/000742Z-live-first-gstn-advisory-catchup.md"
   },
-  "direct_pdf_url_count": 445,
+  "direct_pdf_url_count": 450,
   "latest_live_reconciliation_20261107T120313Z": {
     "checked_at_utc": "2026-11-07T12:03:13Z",
     "main_sha_at_start": "54461e12065d40f4d4fd197236ffe1850b4f81fb",
@@ -81979,30 +82131,30 @@
     "actions_run": "45038291084 attempt 2 failed before first job step; underlying cause unavailable"
   },
   "queue_integrity": {
-    "checked_at_utc": "2026-12-28T06:45:45Z",
-    "records": 1261,
-    "unique_ids": 1261,
+    "checked_at_utc": "2026-12-28T17:57:30Z",
+    "records": 1266,
+    "unique_ids": 1266,
     "duplicate_ids": 0,
     "blank_document_id_count": 0,
     "verified": true,
-    "queue_count": 1261,
-    "queue_records": 1261,
-    "unique_candidate_ids": 1261,
-    "unique_candidate_count": 1261,
+    "queue_count": 1266,
+    "queue_records": 1266,
+    "unique_candidate_ids": 1266,
+    "unique_candidate_count": 1266,
     "duplicate_document_ids": [],
-    "with_pdf_url": 445,
+    "with_pdf_url": 450,
     "without_pdf_url": 816,
-    "direct_pdf_url_count": 445,
+    "direct_pdf_url_count": 450,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
     "no_pdf_url_count": 716,
     "without_any_pdf_url_count": 716,
-    "queue_with_pdf_url_count": 445,
+    "queue_with_pdf_url_count": 450,
     "queue_without_pdf_url_count": 816,
-    "utf8_bytes": 5316394,
-    "serialized_utf8_bytes": 5316394,
-    "character_count_compatibility_alias": 5316394,
-    "unicode_code_points": 5310913
+    "utf8_bytes": 5326514,
+    "serialized_utf8_bytes": 5326514,
+    "character_count_compatibility_alias": 5326514,
+    "unicode_code_points": 5321025
   },
   "queue_candidate_only_pdf_url_count": 100,
   "previous_latest_official_release_sweep_20261108T043954Z": {
@@ -84560,11 +84712,5 @@
     "historical_catalogue_families_reconciled": 0,
     "note": "One existing official candidate enriched; no media ingestion occurred because no Actions runner executed."
   },
-  "queue_without_direct_pdf_url_count": 658,
-  "manual_source_cooldowns": {
-    "www.mca.gov.in": {
-      "until_utc": "2026-12-28T14:42:21Z",
-      "reason": "HTTP 403 Forbidden"
-    }
-  }
+  "queue_without_direct_pdf_url_count": 658
 }
