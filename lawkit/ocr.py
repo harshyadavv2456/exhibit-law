@@ -113,8 +113,26 @@ def _vision(img, min_height: float, correction: bool) -> list:
         if not cand:
             continue
         box = obs.boundingBox()
-        out.append((str(cand[0].string()), float(cand[0].confidence()), (box.origin.x, box.origin.y, box.size.width, box.size.height)))
+        a, b = obs.topLeft(), obs.topRight()                  # the direction the words run in: tells a page lying on its side or its head
+        out.append((str(cand[0].string()), float(cand[0].confidence()), (box.origin.x, box.origin.y, box.size.width, box.size.height),
+                    ((b.x - a.x) * img.width, (b.y - a.y) * img.height)))
     return out
+
+
+def page_turn(res: list) -> int:
+    """How far to turn the page (90, 180, 270 degrees anticlockwise) for its words to run left to right; 0 when they do. Decided by the
+    longer pieces of text together, never by one (29 Dec 2026: a sideways Form 16 or an upside-down bank statement gave nothing or rows in
+    the wrong order)."""
+    votes: dict = {}
+    for r in res:
+        if len(r) > 3 and len(r[0].strip()) >= 4:
+            x, y = r[3]
+            way = (0 if x > 0 else 180) if abs(x) >= abs(y) else (270 if y > 0 else 90)
+            votes[way] = votes.get(way, 0) + len(r[0])
+    if not votes:
+        return 0
+    way = max(votes, key=votes.get)
+    return way if votes[way] > 0.7 * sum(votes.values()) else 0
 
 
 def _tessdata() -> Path:
@@ -165,7 +183,20 @@ def tesseract_langs() -> frozenset:
 
 
 def script_of(img) -> str:
-    """Tesseract's orientation-and-script detection: 'Devanagari', 'Latin', … or '' when it cannot tell (needs osd.traineddata)."""
+    """'Devanagari', 'Latin', … or '' when it cannot tell."""
+    m = re.search(r"Script:\s*(\w+)", _osd(img))
+    return m.group(1) if m else ""
+
+
+def _osd_turn(img) -> int:
+    """page_turn where Tesseract is the engine; only a confident answer turns a page."""
+    t = _osd(img)
+    m, sure = re.search(r"Rotate:\s*(\d+)", t), re.search(r"Orientation confidence:\s*([\d.]+)", t)
+    return (360 - int(m[1])) % 360 if m and sure and float(sure[1]) >= 2 else 0
+
+
+def _osd(img) -> str:
+    """Tesseract's own words on the page's orientation and script, or '' (needs osd.traineddata)."""
     import shutil
     import subprocess
     import tempfile
@@ -176,8 +207,7 @@ def script_of(img) -> str:
         png = str(Path(td) / "page.png")
         img.save(png, "PNG")
         out = subprocess.run([exe, *_tess_args(), png, "-", "--psm", "0"], env=_tess_env(), capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
-    m = re.search(r"Script:\s*(\w+)", out.stdout + out.stderr)
-    return m.group(1) if m else ""
+    return out.stdout + out.stderr
 
 
 def _tesseract(img, langs: str = "eng") -> list:
@@ -252,6 +282,10 @@ def ocr_image(img, min_height: float = 0.004, correction: bool = False) -> tuple
     """(text, mean_confidence) for a PIL image. Language correction is OFF by default: tax documents are numbers and identifiers, not prose.
     Apple Vision on a Mac; Tesseract elsewhere (same output shape, same confidence flags)."""
     res = _vision(img, min_height, correction) if engine() == "vision" else _tesseract(img)
+    turn = page_turn(res) if engine() == "vision" else _osd_turn(img) if not res or sum(r[1] for r in res) / len(res) < 0.8 else 0
+    if turn:
+        img = img.rotate(turn, expand=True)
+        res = _vision(img, min_height, correction) if engine() == "vision" else _tesseract(img)
     import math
     try:
         ang = skew_angle(img)
