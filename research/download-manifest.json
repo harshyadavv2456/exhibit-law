@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T21:31:27Z",
+  "updated_at_utc": "2026-12-31T11:05:35Z",
   "documents": [
     {
       "document_id": "income-tax-act-2025-as-amended-finance-act-2026",
@@ -83742,29 +83742,38 @@
       "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf",
       "error": "identity check failed: first page does not identify the expected instrument",
       "attempted_at_utc": "2026-12-30T21:30:03Z"
+    },
+    {
+      "document_id": "incometax-notification-20no-20169-66e4f618",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification%20No.%20169.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification%20No.%20169.pdf",
+      "error": "identity check failed: first page does not identify the expected instrument",
+      "attempted_at_utc": "2026-12-31T11:04:49Z"
     }
   ],
   "last_run_summary": {
-    "time_utc": "2026-12-30T21:31:27Z",
-    "queued_entries": 1273,
-    "attempted_entries": 9,
-    "remaining_queue_entries": 1273,
+    "time_utc": "2026-12-31T11:05:35Z",
+    "queued_entries": 1276,
+    "attempted_entries": 1,
+    "remaining_queue_entries": 1276,
     "new_files": 0,
     "bytes_downloaded": 0,
     "bytes_archived": 0,
     "duplicate_content_skips": 0,
     "duplicate_content_bytes": 0,
     "duplicate_content_details": [],
-    "failures_this_run": 9,
+    "failures_this_run": 1,
     "verified_title_metadata_fixes": 0,
     "verified_document_type_metadata_fixes": 0,
-    "source_cooldown_skips": 2,
+    "source_cooldown_skips": 3,
     "source_cooldown_skipped_hosts": [
       "www.mca.gov.in"
     ],
-    "manual_source_cooldown_skips": 0,
-    "manual_source_cooldown_hosts": [],
-    "permission_skips": 1128,
+    "manual_source_cooldown_skips": 3,
+    "manual_source_cooldown_hosts": [
+      "www.mca.gov.in"
+    ],
+    "permission_skips": 1130,
     "permission_skip_document_ids": [
       "dgtr-oral-20hearing-20-289-29-f5df3fa3",
       "dgtr-saccharin-20-20oh-ceadc3ce",
@@ -83778,6 +83787,7 @@
       "dgtr-oral-20hearing-cvd-al-2080-5a06d1eb",
       "dgtr-oral-20hearing-ad-nylon-206-20rv-203-0-20to-203-6-423a7a82",
       "dgtr-oral-20hearing-ad-nylon-206-20below-203-29a60c1c",
+      "dgtr-postponement-20of-20oh-20of-20ecf-20add-20investigation-20-281-29-8edde587",
       "dgtr-extension-20of-20statutory-20deadline-decor-20paper-2029-12-2026-20-281-29-c84b3a61",
       "dgtr-letter-20regarding-20scope-20of-20puc-20-20adoption-20of-20pcn-20methodolog-2f67ecda",
       "dgtr-extension-20letter-20nylon-206-203-0-20to-203-6-20rv-20-281-29-2397e334",
@@ -83864,23 +83874,23 @@
       "sc-order-diary-65646-2026-2026-12-07",
       "sc-order-diary-70345-2026-2026-12-07",
       "dgtr-list-of-interested-party-amoxycillin-e82e1512",
-      "sc-order-diary-17281-2023-2026-12-04",
-      "sc-order-diary-25162-2026-2026-12-04"
+      "sc-order-diary-17281-2023-2026-12-04"
     ],
-    "item_retry_cooldown_skips": 0,
-    "item_retry_cooldown_skipped_hosts": [],
-    "source_cooldown_hosts": [
+    "item_retry_cooldown_skips": 8,
+    "item_retry_cooldown_skipped_hosts": [
+      "egazette.gov.in",
       "lddashboard.legislative.gov.in",
+      "www.incometax.gov.in",
+      "www.naa.gov.in",
+      "www.sci.gov.in"
+    ],
+    "source_cooldown_hosts": [
       "www.mca.gov.in"
     ],
     "active_source_cooldowns": {
       "www.mca.gov.in": {
         "until_utc": "2026-12-31T21:29:10Z",
         "reason": "HTTP 403 Forbidden"
-      },
-      "lddashboard.legislative.gov.in": {
-        "until_utc": "2026-12-30T23:29:50Z",
-        "reason": "URLError: timed out"
       }
     }
   },
