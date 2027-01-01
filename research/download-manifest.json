@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T11:05:35Z",
+  "updated_at_utc": "2027-01-01T00:47:36Z",
   "documents": [
     {
       "document_id": "income-tax-act-2025-as-amended-finance-act-2026",
@@ -64432,6 +64432,146 @@
       ],
       "first_page_identity_verified": true,
       "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-itr-201-schema-20change-20document-ay2026-27-v1-2-5be05fb1",
+      "title": "Schema Change Document",
+      "document_type": "Income-tax official document",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%201_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%201_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "path": "documents/official/income-tax/undated/incometax-itr-201-schema-20change-20document-ay2026-27-v1-2-5be05fb1-e29928616774.pdf",
+      "bytes": 237022,
+      "sha256": "e29928616774c5869936edfb5dcf9cb3ee0edea661462f98b8c2c05f379ef322",
+      "status": "downloaded",
+      "archived_at_utc": "2027-01-01T00:45:53Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%201_Schema%20change%20document_AY2026-27_V1.2.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%201_Schema%20change%20document_AY2026-27_V1.2.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-itr-202-schema-20change-20document-ay2026-27-v1-3-37130bc9",
+      "title": "Schema Change Document",
+      "document_type": "Income-tax official document",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%202_Schema%20change%20document_AY2026-27_V1.3.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%202_Schema%20change%20document_AY2026-27_V1.3.pdf",
+      "path": "documents/official/income-tax/undated/incometax-itr-202-schema-20change-20document-ay2026-27-v1-3-37130bc9-2b9aae0b7fc0.pdf",
+      "bytes": 243570,
+      "sha256": "2b9aae0b7fc08fbea951158bf9eb6143035aa5d2940144b596ca601fd6a15481",
+      "status": "downloaded",
+      "archived_at_utc": "2027-01-01T00:45:54Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%202_Schema%20change%20document_AY2026-27_V1.3.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%202_Schema%20change%20document_AY2026-27_V1.3.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-itr-203-schema-20change-20document-ay2026-27-v1-2-af894698",
+      "title": "Schema Change Document",
+      "document_type": "Income-tax official document",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%203_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%203_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "path": "documents/official/income-tax/undated/incometax-itr-203-schema-20change-20document-ay2026-27-v1-2-af894698-bf8760cb1501.pdf",
+      "bytes": 231294,
+      "sha256": "bf8760cb15019795572c862a43000b4dfdb59b597a39795c4316d03c346dca96",
+      "status": "downloaded",
+      "archived_at_utc": "2027-01-01T00:45:55Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%203_Schema%20change%20document_AY2026-27_V1.2.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%203_Schema%20change%20document_AY2026-27_V1.2.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-itr-204-schema-20change-20document-ay2026-27-v1-2-2aa590f4",
+      "title": "Schema Change Document",
+      "document_type": "Income-tax official document",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%204_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%204_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "path": "documents/official/income-tax/undated/incometax-itr-204-schema-20change-20document-ay2026-27-v1-2-2aa590f4-1bf8a503d5ce.pdf",
+      "bytes": 234154,
+      "sha256": "1bf8a503d5cef7f41a69c046b5427c6bd5fef1106b572796ebaf6cec51852ac4",
+      "status": "downloaded",
+      "archived_at_utc": "2027-01-01T00:45:57Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%204_Schema%20change%20document_AY2026-27_V1.2.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%204_Schema%20change%20document_AY2026-27_V1.2.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-itr-205-schema-20change-20document-ay2026-27-v1-2-c5bf8c20",
+      "title": "Schema Change Document",
+      "document_type": "Income-tax official document",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%205_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%205_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "path": "documents/official/income-tax/undated/incometax-itr-205-schema-20change-20document-ay2026-27-v1-2-c5bf8c20-e899b49b2cd2.pdf",
+      "bytes": 224926,
+      "sha256": "e899b49b2cd23b394aec4f83983fabc2d83766c5068100c2dac8238db4d5bfb5",
+      "status": "downloaded",
+      "archived_at_utc": "2027-01-01T00:45:59Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%205_Schema%20change%20document_AY2026-27_V1.2.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%205_Schema%20change%20document_AY2026-27_V1.2.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-itr-206-schema-20change-20document-ay2026-27-v1-1-0bc8f4bc",
+      "title": "Schema Change Document",
+      "document_type": "Income-tax official document",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%206_Schema%20change%20document_AY2026-27_V1.1.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%206_Schema%20change%20document_AY2026-27_V1.1.pdf",
+      "path": "documents/official/income-tax/undated/incometax-itr-206-schema-20change-20document-ay2026-27-v1-1-0bc8f4bc-ab3c3bd3e976.pdf",
+      "bytes": 217205,
+      "sha256": "ab3c3bd3e9765790945988efcd8ac2bee2542ddd083a16f1f59d568c07ffb3e9",
+      "status": "downloaded",
+      "archived_at_utc": "2027-01-01T00:46:00Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%206_Schema%20change%20document_AY2026-27_V1.1.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%206_Schema%20change%20document_AY2026-27_V1.1.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
+    },
+    {
+      "document_id": "incometax-itr-207-schema-20change-20document-ay2026-27-v1-1-dd93f4d2",
+      "title": "Schema Change Document",
+      "document_type": "Income-tax official document",
+      "category": "income-tax",
+      "publication_date": "",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%207_Schema%20change%20document_AY2026-27_V1.1.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%207_Schema%20change%20document_AY2026-27_V1.1.pdf",
+      "path": "documents/official/income-tax/undated/incometax-itr-207-schema-20change-20document-ay2026-27-v1-1-dd93f4d2-be1016f4030e.pdf",
+      "bytes": 216906,
+      "sha256": "be1016f4030e84e4d5beacc0cb334dbc70c5fc0b2b1ecdd79ef71acd4f2d94b1",
+      "status": "downloaded",
+      "archived_at_utc": "2027-01-01T00:46:01Z",
+      "source_urls": [
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%207_Schema%20change%20document_AY2026-27_V1.1.pdf",
+        "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%207_Schema%20change%20document_AY2026-27_V1.1.pdf"
+      ],
+      "first_page_identity_verified": true,
+      "verification_note": "Verified by strict-TLS retrieval, PDF signature, parsed identity check, actual byte count and SHA-256."
     }
   ],
   "attempts": [
@@ -83749,31 +83889,92 @@
       "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification%20No.%20169.pdf",
       "error": "identity check failed: first page does not identify the expected instrument",
       "attempted_at_utc": "2026-12-31T11:04:49Z"
+    },
+    {
+      "document_id": "egazette-cg-dl-e-20112026-278098-cbic-notification-37-2026-customs-diamond-imprest",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278098.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2026/278098.pdf",
+      "error": "identity check failed: first-page identity missing required groups [['S.O. 6337(E)'], ['Notification No. 37/2026-Customs']]; Gazette ID/title metadata alone is insufficient",
+      "attempted_at_utc": "2027-01-01T00:44:50Z"
+    },
+    {
+      "document_id": "egazette-live-cgdle19112026278058-tariff-value-candidate",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "final_url": "https://egazette.gov.in/WriteReadData/2026/278058.pdf",
+      "error": "identity check failed: first-page identity missing required groups [['S.O. 6293(E)'], ['Notification No. 94/2026-Customs (N.T.)']]; Gazette ID/title metadata alone is insufficient",
+      "attempted_at_utc": "2027-01-01T00:45:00Z"
+    },
+    {
+      "document_id": "companies-act-2013-mca",
+      "url": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "final_url": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "error": "HTTP 403 Forbidden",
+      "attempted_at_utc": "2027-01-01T00:45:00Z"
+    },
+    {
+      "document_id": "ibc-2016-legislative-department",
+      "url": "https://lddashboard.legislative.gov.in/sites/default/files/The%20Insolvency%20and%20Bankruptcy%20Code%2C%202016..pdf",
+      "final_url": "https://lddashboard.legislative.gov.in/sites/default/files/The%20Insolvency%20and%20Bankruptcy%20Code%2C%202016..pdf",
+      "error": "URLError: timed out",
+      "attempted_at_utc": "2027-01-01T00:45:41Z"
+    },
+    {
+      "document_id": "sc-order-diary-10607-2023-orissa-mining-income-tax-uploaded-2026-10-28",
+      "url": "https://www.sci.gov.in/sci-get-pdf/?diary_no=106072023&from=latest_judgements_order&order_date=2026-10-28&type=j",
+      "final_url": "https://www.sci.gov.in/sci-get-pdf/?diary_no=106072023&from=latest_judgements_order&order_date=2026-10-28&type=j",
+      "error": "not a PDF (missing %PDF- or bad content-type)",
+      "attempted_at_utc": "2027-01-01T00:45:48Z"
+    },
+    {
+      "document_id": "gstat-naa-final-order-napa-110-pb-2025-bollineni-developers-2026-01-16",
+      "url": "https://www.naa.gov.in/docs/1768563259BOLLINENI%20DEVELOPERS%20signed.pdf",
+      "final_url": "https://www.naa.gov.in/docs/1768563259BOLLINENI%20DEVELOPERS%20signed.pdf",
+      "error": "not a PDF (missing %PDF- or bad content-type)",
+      "attempted_at_utc": "2027-01-01T00:45:51Z"
+    },
+    {
+      "document_id": "incometax-notification-no-155-2026-93f74dd7",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
+      "error": "HTTP 404 Not Found",
+      "attempted_at_utc": "2027-01-01T00:46:02Z"
+    },
+    {
+      "document_id": "incometax-notification-no-162-2026-799bb66c",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
+      "error": "identity check failed: first page does not identify the expected instrument",
+      "attempted_at_utc": "2027-01-01T00:46:04Z"
+    },
+    {
+      "document_id": "incometax-notification-no-163-2026-6bf33d05",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf",
+      "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf",
+      "error": "identity check failed: first page does not identify the expected instrument",
+      "attempted_at_utc": "2027-01-01T00:46:06Z"
     }
   ],
   "last_run_summary": {
-    "time_utc": "2026-12-31T11:05:35Z",
-    "queued_entries": 1276,
-    "attempted_entries": 1,
-    "remaining_queue_entries": 1276,
-    "new_files": 0,
-    "bytes_downloaded": 0,
-    "bytes_archived": 0,
+    "time_utc": "2027-01-01T00:47:36Z",
+    "queued_entries": 1285,
+    "attempted_entries": 16,
+    "remaining_queue_entries": 1278,
+    "new_files": 7,
+    "bytes_downloaded": 1605077,
+    "bytes_archived": 1605077,
     "duplicate_content_skips": 0,
     "duplicate_content_bytes": 0,
     "duplicate_content_details": [],
-    "failures_this_run": 1,
+    "failures_this_run": 9,
     "verified_title_metadata_fixes": 0,
     "verified_document_type_metadata_fixes": 0,
-    "source_cooldown_skips": 3,
+    "source_cooldown_skips": 2,
     "source_cooldown_skipped_hosts": [
       "www.mca.gov.in"
     ],
-    "manual_source_cooldown_skips": 3,
-    "manual_source_cooldown_hosts": [
-      "www.mca.gov.in"
-    ],
-    "permission_skips": 1130,
+    "manual_source_cooldown_skips": 0,
+    "manual_source_cooldown_hosts": [],
+    "permission_skips": 1131,
     "permission_skip_document_ids": [
       "dgtr-oral-20hearing-20-289-29-f5df3fa3",
       "dgtr-saccharin-20-20oh-ceadc3ce",
@@ -83787,6 +83988,7 @@
       "dgtr-oral-20hearing-cvd-al-2080-5a06d1eb",
       "dgtr-oral-20hearing-ad-nylon-206-20rv-203-0-20to-203-6-423a7a82",
       "dgtr-oral-20hearing-ad-nylon-206-20below-203-29a60c1c",
+      "dgtr-opal-20glassware-initiation-20notification-20-2031-12-26-20-28signed-29-20-afb41a22",
       "dgtr-postponement-20of-20oh-20of-20ecf-20add-20investigation-20-281-29-8edde587",
       "dgtr-extension-20of-20statutory-20deadline-decor-20paper-2029-12-2026-20-281-29-c84b3a61",
       "dgtr-letter-20regarding-20scope-20of-20puc-20-20adoption-20of-20pcn-20methodolog-2f67ecda",
@@ -83873,24 +84075,24 @@
       "sc-order-diary-616-2024-2026-12-07",
       "sc-order-diary-65646-2026-2026-12-07",
       "sc-order-diary-70345-2026-2026-12-07",
-      "dgtr-list-of-interested-party-amoxycillin-e82e1512",
-      "sc-order-diary-17281-2023-2026-12-04"
+      "dgtr-list-of-interested-party-amoxycillin-e82e1512"
     ],
-    "item_retry_cooldown_skips": 8,
+    "item_retry_cooldown_skips": 1,
     "item_retry_cooldown_skipped_hosts": [
-      "egazette.gov.in",
-      "lddashboard.legislative.gov.in",
-      "www.incometax.gov.in",
-      "www.naa.gov.in",
-      "www.sci.gov.in"
+      "www.incometax.gov.in"
     ],
     "source_cooldown_hosts": [
+      "lddashboard.legislative.gov.in",
       "www.mca.gov.in"
     ],
     "active_source_cooldowns": {
       "www.mca.gov.in": {
-        "until_utc": "2026-12-31T21:29:10Z",
+        "until_utc": "2027-01-02T00:45:00Z",
         "reason": "HTTP 403 Forbidden"
+      },
+      "lddashboard.legislative.gov.in": {
+        "until_utc": "2027-01-01T02:45:41Z",
+        "reason": "URLError: timed out"
       }
     }
   },

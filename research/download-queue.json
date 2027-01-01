@@ -2,7 +2,7 @@
   "schema_version": 1,
   "created_by": "NeuroTrom AI Tax-Law Collector",
   "created_at_utc": "2026-10-14T18:40:00Z",
-  "updated_at_utc": "2026-12-31T18:53:07Z",
+  "updated_at_utc": "2027-01-01T00:47:36Z",
   "instructions": "Idempotent official eGazette queue. Recent official candidates carry explicit recent priority; historical backfill remains secondary. Metadata-only/unclassified entries are not PDF media or legal conclusions. Remove an item only after manifest status=downloaded, repository path, actual positive byte count, SHA-256 and first-page identity verification are recorded. Failures remain queued with a retry cooldown. The ingestion workflow is the only PDF media archival path; never bypass verified TLS or mark inaccessible/nonmatching files archived.",
   "documents": [
     {
@@ -21194,7 +21194,7 @@
       "publication_time_status": "official listing date only; exact posting time unavailable",
       "discovered_at_utc": "2026-11-22T16:50:09Z",
       "queued_at_utc": "2026-11-22T16:50:09Z",
-      "last_attempt_at_utc": "2026-12-30T21:29:05Z",
+      "last_attempt_at_utc": "2027-01-01T00:44:36Z",
       "next_action": "Fetch only the exact canonical eGazette PDF with strict TLS. Verify final URL, raw %PDF- signature, parsed first-page identity, actual byte count and SHA-256, then archive through Git LFS. Do not use a third-party mirror or weaken TLS.",
       "queue_note": "Previously discovered but not persisted after the prior queue-write transport error. The official PDF text identity and effective date are verified; statutory reproduction exception is recorded for this executive Gazette notification. No raw PDF binary or LFS media is claimed."
     },
@@ -21318,7 +21318,7 @@
       "publication_date_evidence": "Official eGazette PDF text at the canonical URL identifies Gazette ID CG-DL-E-19112026-278058 and Notification No. 94/2026-Customs (N.T.), S.O. 6293(E), dated 19-Nov-2026; the instrument invokes section 14(2) of the Customs Act, 1962 and states that it takes effect on 20-Nov-2026.",
       "source_resolution_status": "official_pdf_text_extraction_identity_confirmed_raw_binary_unverified",
       "publication_time_status": "official Gazette publication date verified; exact posting time unavailable",
-      "last_attempt_at_utc": "2026-12-30T21:29:07Z",
+      "last_attempt_at_utc": "2027-01-01T00:44:50Z",
       "discovered_at_utc": "2026-11-19T17:06:48Z",
       "queued_at_utc": "2026-11-19T17:06:48Z",
       "carry_forward_from_previous_discovery": false,
@@ -24270,8 +24270,8 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "last_attempt_at_utc": "2026-12-30T21:29:09Z",
-      "source_cooldown_until_utc": "2026-12-31T21:29:10Z",
+      "last_attempt_at_utc": "2027-01-01T00:45:00Z",
+      "source_cooldown_until_utc": "2027-01-02T00:45:00Z",
       "source_cooldown_reason": "HTTP 403 Forbidden"
     },
     {
@@ -24322,7 +24322,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "source_cooldown_until_utc": "2026-12-31T21:29:10Z",
+      "source_cooldown_until_utc": "2027-01-02T00:45:00Z",
       "source_cooldown_reason": "HTTP 403 Forbidden"
     },
     {
@@ -24373,7 +24373,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "source_cooldown_until_utc": "2026-12-31T21:29:10Z",
+      "source_cooldown_until_utc": "2027-01-02T00:45:00Z",
       "source_cooldown_reason": "HTTP 403 Forbidden"
     },
     {
@@ -25367,7 +25367,9 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "last_attempt_at_utc": "2026-12-30T21:29:10Z"
+      "last_attempt_at_utc": "2027-01-01T00:45:00Z",
+      "source_cooldown_until_utc": "2027-01-01T02:45:41Z",
+      "source_cooldown_reason": "URLError: timed out"
     },
     {
       "document_id": "income-tax-rules-1962-consolidated-itd",
@@ -25922,7 +25924,7 @@
       "actual_pdf_binary_downloaded": false,
       "direct_pdf_binary_verified": false,
       "first_page_identity_verified": false,
-      "direct_pdf_url_reconciled_at_utc": "2026-12-31T18:50:41Z",
+      "direct_pdf_url_reconciled_at_utc": "2027-01-01T00:43:22Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -26075,7 +26077,7 @@
       "metadata_alias_document_ids": [
         "dgtr-extension-20of-20timeline-20pentaerythritol-20-281-29-14706f99"
       ],
-      "direct_pdf_url_reconciled_at_utc": "2026-12-31T18:50:41Z",
+      "direct_pdf_url_reconciled_at_utc": "2027-01-01T00:43:22Z",
       "direct_pdf_url_reconciliation": "DGTR PDF URL merged into one stable identity; raw binary, %PDF- signature, actual bytes, SHA-256 and LFS validation remain pending."
     },
     {
@@ -26345,7 +26347,7 @@
       "collection_permission_note": "Supreme Court of India Copyright Policy permits reproduction of website contents with due and prominent source acknowledgement; material identified as third-party copyright is excluded. The judgment itself is the Court's judicial decision and no separately identified third-party copyrighted material was found in the official PDF. Preserve prominent attribution and do not reproduce any separately identified third-party material.",
       "third_party_copyright_review_required": true,
       "third_party_copyright": false,
-      "last_attempt_at_utc": "2026-12-30T21:29:50Z"
+      "last_attempt_at_utc": "2027-01-01T00:45:41Z"
     },
     {
       "document_id": "sc-order-diary-13584-2026-hp-india-sales-customs-2026-10-28",
@@ -33984,7 +33986,7 @@
       "third_party_copyright_review_status": "reviewed_no_identified_third_party_copyright_in_official_pdf_text_layer; binary_recheck_required",
       "third_party_copyright_review_note": "The complete text layer extracted from the official-host PDF was searched for copyright, reproduced-material and third-party-copyright notices; none identifying third-party copyrighted material was found. The official NAA/GSTAT copyright policy permits accurate reproduction with prominent source acknowledgement, while excluding material identified as third-party copyright. This text-layer review does not replace the ingestion workflow's binary validation; re-check the actual PDF binary for any non-text or separately identified third-party material before archival.",
       "third_party_copyright_reviewed_at_utc": "2026-11-07T17:19:30Z",
-      "last_attempt_at_utc": "2026-12-30T21:29:57Z"
+      "last_attempt_at_utc": "2027-01-01T00:45:48Z"
     },
     {
       "document_id": "gstat-naa-final-order-napa-152-pb-2025-2026-01-16",
@@ -71617,7 +71619,7 @@
       "is_historical_reference": true,
       "priority": "historical-backfill",
       "legal_status_note": "Direct PDF link found in an official government catalogue. Confirm instrument identity, legal status and dates from the PDF; catalogue metadata alone is not a legal conclusion.",
-      "last_attempt_at_utc": "2026-12-30T21:29:59Z"
+      "last_attempt_at_utc": "2027-01-01T00:46:01Z"
     },
     {
       "document_id": "incometax-notification-no-162-2026-799bb66c",
@@ -71646,7 +71648,7 @@
       "is_historical_reference": true,
       "priority": "historical-backfill",
       "legal_status_note": "Direct PDF link found in an official government catalogue. Confirm instrument identity, legal status and dates from the PDF; catalogue metadata alone is not a legal conclusion.",
-      "last_attempt_at_utc": "2026-12-30T21:30:00Z"
+      "last_attempt_at_utc": "2027-01-01T00:46:02Z"
     },
     {
       "document_id": "incometax-notification-no-163-2026-6bf33d05",
@@ -71675,7 +71677,7 @@
       "is_historical_reference": true,
       "priority": "historical-backfill",
       "legal_status_note": "Direct PDF link found in an official government catalogue. Confirm instrument identity, legal status and dates from the PDF; catalogue metadata alone is not a legal conclusion.",
-      "last_attempt_at_utc": "2026-12-30T21:30:02Z"
+      "last_attempt_at_utc": "2027-01-01T00:46:04Z"
     },
     {
       "document_id": "incometax-notification682016-20b837e7",
@@ -74395,9 +74397,9 @@
     }
   ],
   "portal_discovery_summary": {
-    "checked_at_utc": "2026-12-31T18:51:53Z",
+    "checked_at_utc": "2027-01-01T00:44:20Z",
     "pages_checked": 60,
-    "new_candidates_queued": 1,
+    "new_candidates_queued": 7,
     "existing_metadata_candidates_enriched": 2,
     "index_failures": 4,
     "failure_samples": [
@@ -74486,15 +74488,8 @@
     "income_tax_rss_direct_candidates": 0,
     "income_tax_rss_feed_failures": 0,
     "manual_source_cooldown_details": [],
-    "manual_source_cooldown_provenance": {
-      "www.mca.gov.in": "existing_queue_manual_cooldown"
-    },
-    "manual_source_cooldowns_active": {
-      "www.mca.gov.in": {
-        "until_utc": "2026-12-31T21:29:10Z",
-        "reason": "HTTP 403 Forbidden"
-      }
-    },
+    "manual_source_cooldown_provenance": {},
+    "manual_source_cooldowns_active": {},
     "source_families": [
       "Income Tax e-Filing latest news/downloads",
       "CBDT official RSS feeds for notifications/circulars/press releases/miscellaneous communications (metadata discovery only)",
@@ -75389,7 +75384,7 @@
     "note": "Historical work was limited to re-confirming an existing official India Code candidate. No new historical item or verified media was added."
   },
   "latest_queue_integrity_check": {
-    "checked_at_utc": "2026-12-31T18:53:07Z",
+    "checked_at_utc": "2027-01-01T00:47:36Z",
     "records": 1278,
     "unique_ids": 1278,
     "duplicate_ids": 0,
@@ -75409,10 +75404,10 @@
     "without_any_pdf_url_count": 721,
     "queue_with_pdf_url_count": 457,
     "queue_without_pdf_url_count": 821,
-    "utf8_bytes": 5354021,
-    "serialized_utf8_bytes": 5354021,
-    "character_count_compatibility_alias": 5354021,
-    "unicode_code_points": 5348514,
+    "utf8_bytes": 5353804,
+    "serialized_utf8_bytes": 5353804,
+    "character_count_compatibility_alias": 5353804,
+    "unicode_code_points": 5348297,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "previous_historical_backfill_discovery": {
@@ -75429,7 +75424,7 @@
     "notes": "Added the Indian-notified India–USA DTAA Convention/Protocol as a distinct HTML-only historical candidate after official Income Tax Department search-index text exposed G.S.R. 992(E), 20-Dec-1990 and correction G.S.R. 342(E), 12-Jul-1991. Treaty text says signed 12-Sep-1989 and entered into force 18-Dec-1990, while page metadata shows 1990 / 31-Aug-2015; effective date unresolved. Direct PDF not resolved; legacy host terms pending. Kept separate from the IRS-hosted foreign counterpart."
   },
   "latest_queue_update_note": "Enriched existing Gazette 278058 candidate with the exact CBIC Notification No. 94/2026-Customs (N.T.), S.O. 6293(E), official PDF URL, effective date and item-specific Copyright Act section 52(1)(q)(i) basis. No PDF binary or LFS payload was added.",
-  "queue_character_count": 5354021,
+  "queue_character_count": 5353804,
   "latest_queue_integrity_fix": {
     "checked_at_utc": "2026-11-08T05:16:34Z",
     "verified": true,
@@ -75612,7 +75607,7 @@
   },
   "unique_candidate_count": 1278,
   "latest_queue_integrity_audit": {
-    "checked_at_utc": "2026-12-31T18:53:07Z",
+    "checked_at_utc": "2027-01-01T00:47:36Z",
     "records": 1278,
     "unique_ids": 1278,
     "duplicates": 0,
@@ -75634,10 +75629,10 @@
     "without_any_pdf_url_count": 721,
     "queue_with_pdf_url_count": 457,
     "queue_without_pdf_url_count": 821,
-    "utf8_bytes": 5354021,
-    "character_count_compatibility_alias": 5354021,
-    "serialized_utf8_bytes": 5354021,
-    "unicode_code_points": 5348514,
+    "utf8_bytes": 5353804,
+    "character_count_compatibility_alias": 5353804,
+    "serialized_utf8_bytes": 5353804,
+    "unicode_code_points": 5348297,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "live_gazette_discovery_summary": {
@@ -77895,7 +77890,7 @@
     "actions_run_number": 694,
     "report_path": "research/reports/2026/11/04/180326Z-live-first-gstat-date-reconciliation-and-actions-694-audit.md"
   },
-  "queue_utf8_bytes": 5354021,
+  "queue_utf8_bytes": 5353804,
   "latest_queue_metadata_reconciliation_20261104_181847Z": {
     "checked_at_utc": "2026-11-04T18:19:37Z",
     "previous_queue_character_count": 1424209,
@@ -82548,7 +82543,7 @@
     "actions_run": "45038291084 attempt 2 failed before first job step; underlying cause unavailable"
   },
   "queue_integrity": {
-    "checked_at_utc": "2026-12-31T18:53:07Z",
+    "checked_at_utc": "2027-01-01T00:47:36Z",
     "records": 1278,
     "unique_ids": 1278,
     "duplicate_ids": 0,
@@ -82568,10 +82563,10 @@
     "without_any_pdf_url_count": 721,
     "queue_with_pdf_url_count": 457,
     "queue_without_pdf_url_count": 821,
-    "utf8_bytes": 5354021,
-    "serialized_utf8_bytes": 5354021,
-    "character_count_compatibility_alias": 5354021,
-    "unicode_code_points": 5348514
+    "utf8_bytes": 5353804,
+    "serialized_utf8_bytes": 5353804,
+    "character_count_compatibility_alias": 5353804,
+    "unicode_code_points": 5348297
   },
   "queue_candidate_only_pdf_url_count": 100,
   "previous_latest_official_release_sweep_20261108T043954Z": {
@@ -85129,11 +85124,5 @@
     "historical_catalogue_families_reconciled": 0,
     "note": "One existing official candidate enriched; no media ingestion occurred because no Actions runner executed."
   },
-  "queue_without_direct_pdf_url_count": 658,
-  "manual_source_cooldowns": {
-    "www.mca.gov.in": {
-      "until_utc": "2026-12-31T21:29:10Z",
-      "reason": "HTTP 403 Forbidden"
-    }
-  }
+  "queue_without_direct_pdf_url_count": 658
 }
