@@ -2,7 +2,7 @@
   "schema_version": 1,
   "created_by": "NeuroTrom AI Tax-Law Collector",
   "created_at_utc": "2026-10-14T18:40:00Z",
-  "updated_at_utc": "2027-01-01T00:47:36Z",
+  "updated_at_utc": "2027-01-01T07:42:25Z",
   "instructions": "Idempotent official eGazette queue. Recent official candidates carry explicit recent priority; historical backfill remains secondary. Metadata-only/unclassified entries are not PDF media or legal conclusions. Remove an item only after manifest status=downloaded, repository path, actual positive byte count, SHA-256 and first-page identity verification are recorded. Failures remain queued with a retry cooldown. The ingestion workflow is the only PDF media archival path; never bypass verified TLS or mark inaccessible/nonmatching files archived.",
   "documents": [
     {
@@ -74394,6 +74394,26 @@
         "permission_granted": false,
         "classification": "official India Code partial/consolidated excerpt; not a complete Act and not the original as-enacted text"
       }
+    },
+    {
+      "document_id": "cbic-notfctn-76-central-tax-english-2018",
+      "title": "76/2018-Central Tax dated 31.12.2018: late fee for delay in furnishing FORM GSTR-3B (per-day amounts and waivers)",
+      "publisher": "Central Board of Indirect Taxes and Customs, Ministry of Finance",
+      "document_type": "CGST notification",
+      "category": "gst",
+      "publication_date": "2018-12-31",
+      "pdf_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-76-central-tax-english-2018.pdf",
+      "source_page_url": "https://cbic-gst.gov.in/central-tax-notifications.html",
+      "identity_terms": [
+        "76/2018"
+      ],
+      "collection_permission": "public_official_document",
+      "collection_permission_basis": "Official notification published by CBIC on its government website; the same basis as the CGST notifications already archived.",
+      "priority": "needed-by-engine: GSTR-3B late fee per day (gstr3b._late_table)",
+      "queued_at_utc": "2027-01-01T07:42:25Z",
+      "primary_source_verified": false,
+      "next_action": "hourly ingest: strict-TLS download, first-page identity check, archive",
+      "queued_by": "daily discovery"
     }
   ],
   "portal_discovery_summary": {
@@ -75203,7 +75223,7 @@
     },
     "Persisted 15 previously surfaced but unpersisted official-source candidates at 2026-11-22T16:50:09Z. No PDF binary or LFS payload was added."
   ],
-  "last_queue_update_note": "Enriched existing Gazette 278058 candidate with the exact CBIC Notification No. 94/2026-Customs (N.T.), S.O. 6293(E), official PDF URL, effective date and item-specific Copyright Act section 52(1)(q)(i) basis. No PDF binary or LFS payload was added.",
+  "last_queue_update_note": "daily discovery queued 1 official document(s)",
   "scope_exclusion_audit": [
     {
       "document_id": "gstcouncil-document-339-5832d81e",
@@ -75354,7 +75374,7 @@
     "runner_probe_status": "not_run_no_runner_execution_evidenced",
     "note": "No new publication was discovered after the previous 2026-11-22T15:16:10Z checkpoint. This write persists previously surfaced but unpersisted candidates: two eGazette records, 12 explicit tax/revenue Supreme Court order listings, and one Supreme Court scope-review lead. All court entries remain metadata-only. No PDF binary or LFS payload was added."
   },
-  "queue_count": 1278,
+  "queue_count": 1279,
   "queue_integrity_audit": "{\"checked_at_utc\":\"2026-11-17T13:44:35Z\",\"records\":955,\"unique_ids\":955,\"duplicate_ids\":0,\"blank_document_id_count\":0,\"duplicate_document_ids\":[],\"direct_pdf_url_count\":367,\"candidate_pdf_url_count\":79,\"candidate_only_pdf_url_count\":74,\"no_pdf_url_count\":514,\"queue_with_pdf_url_count\":367,\"queue_without_pdf_url_count\":588,\"without_any_pdf_url_count\":514,\"queue_count\":955,\"queue_records\":955,\"unique_candidate_ids\":955,\"unique_candidate_count\":955,\"with_pdf_url\":367,\"without_pdf_url\":588,\"verified\":true,\"queue_writer_integrity_sync_pending_code_fix\":false,\"main_sha_at_check\":\"2750db42435c741736394f3e0215e14eaddf04dd\",\"tree_sha_at_check\":\"40c045c49c5ff6105756cd4da7284d1853217a32\",\"queue_blob_sha_at_check\":\"e4f60a874701e1a68b52bd443174fa145aa20a87\",\"manifest_blob_sha_at_check\":\"2a695d9cf67b539fa3d7420e2674d75620f8b0d8\",\"source_registry_blob_sha_at_check\":\"e015e2d08f4de892f5d735f227246bc96f207e1a\",\"coverage_blob_sha_at_check\":\"d9efdfd7c9161a38080419294d3270da93d1d17a\",\"backfill_plan_blob_sha_at_check\":\"b6ed743f4f5415deb9fd44cda067f5fdbfd5e590\",\"latest_blob_sha_at_check\":\"6a7e58faf01c509817488b65b0c96d515513087f\",\"document_records_changed_since_previous_checkpoint\":true,\"serialized_utf8_bytes\":3655213,\"utf8_bytes\":3655213,\"character_count_compatibility_alias\":3650993,\"character_count\":3650993,\"unicode_code_points\":3650993,\"note\":\"Queue audit after idempotent insertion of official Supreme Court tax-relevant order-listing candidates. These records have no direct PDF URL and are metadata-only; no media is claimed.\"}",
   "latest_historical_backfill_discovery": {
     "checked_at_utc": "2026-11-22T16:50:09Z",
@@ -75384,30 +75404,30 @@
     "note": "Historical work was limited to re-confirming an existing official India Code candidate. No new historical item or verified media was added."
   },
   "latest_queue_integrity_check": {
-    "checked_at_utc": "2027-01-01T00:47:36Z",
-    "records": 1278,
-    "unique_ids": 1278,
+    "checked_at_utc": "2027-01-01T07:42:25Z",
+    "records": 1279,
+    "unique_ids": 1279,
     "duplicate_ids": 0,
     "blank_document_id_count": 0,
     "verified": true,
-    "queue_count": 1278,
-    "queue_records": 1278,
-    "unique_candidate_ids": 1278,
-    "unique_candidate_count": 1278,
+    "queue_count": 1279,
+    "queue_records": 1279,
+    "unique_candidate_ids": 1279,
+    "unique_candidate_count": 1279,
     "duplicate_document_ids": [],
-    "with_pdf_url": 457,
+    "with_pdf_url": 458,
     "without_pdf_url": 821,
-    "direct_pdf_url_count": 457,
+    "direct_pdf_url_count": 458,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
     "no_pdf_url_count": 721,
     "without_any_pdf_url_count": 721,
-    "queue_with_pdf_url_count": 457,
+    "queue_with_pdf_url_count": 458,
     "queue_without_pdf_url_count": 821,
-    "utf8_bytes": 5353804,
-    "serialized_utf8_bytes": 5353804,
-    "character_count_compatibility_alias": 5353804,
-    "unicode_code_points": 5348297,
+    "utf8_bytes": 5354771,
+    "serialized_utf8_bytes": 5354771,
+    "character_count_compatibility_alias": 5354771,
+    "unicode_code_points": 5349264,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "previous_historical_backfill_discovery": {
@@ -75424,7 +75444,7 @@
     "notes": "Added the Indian-notified India–USA DTAA Convention/Protocol as a distinct HTML-only historical candidate after official Income Tax Department search-index text exposed G.S.R. 992(E), 20-Dec-1990 and correction G.S.R. 342(E), 12-Jul-1991. Treaty text says signed 12-Sep-1989 and entered into force 18-Dec-1990, while page metadata shows 1990 / 31-Aug-2015; effective date unresolved. Direct PDF not resolved; legacy host terms pending. Kept separate from the IRS-hosted foreign counterpart."
   },
   "latest_queue_update_note": "Enriched existing Gazette 278058 candidate with the exact CBIC Notification No. 94/2026-Customs (N.T.), S.O. 6293(E), official PDF URL, effective date and item-specific Copyright Act section 52(1)(q)(i) basis. No PDF binary or LFS payload was added.",
-  "queue_character_count": 5353804,
+  "queue_character_count": 5354771,
   "latest_queue_integrity_fix": {
     "checked_at_utc": "2026-11-08T05:16:34Z",
     "verified": true,
@@ -75605,34 +75625,34 @@
     "collector_failures": 0,
     "note": "No new in-scope tax-law publication was verified in the 10:04–11:12 UTC window. Income Tax e-Filing latest-news remained at 06-Nov; CBIC Tax Information Portal latest updates remained at 28-Oct; the official eGazette 17-Nov latest rows surfaced no tax instrument; Supreme Court latest listings added no tax case in this window; ITAT direct listing retrieval timed out and no substantive order body was verified. One missed 16-Nov eGazette Ministry of Finance listing (277958) was added metadata-only with scope unclassified. Existing 277959 was enriched with the exact official PDF URL and parsed official text for Notifications 57/2026 and 58/2026-Central Excise; it predates this window and remains raw-binary pending. No PDF was archived."
   },
-  "unique_candidate_count": 1278,
+  "unique_candidate_count": 1279,
   "latest_queue_integrity_audit": {
-    "checked_at_utc": "2027-01-01T00:47:36Z",
-    "records": 1278,
-    "unique_ids": 1278,
+    "checked_at_utc": "2027-01-01T07:42:25Z",
+    "records": 1279,
+    "unique_ids": 1279,
     "duplicates": 0,
     "blank_document_id_count": 0,
     "verified": true,
     "note": "Full live queue parsed before update; one existing record enriched, no candidate IDs added or removed.",
-    "queue_count": 1278,
-    "queue_records": 1278,
-    "unique_candidate_ids": 1278,
-    "unique_candidate_count": 1278,
+    "queue_count": 1279,
+    "queue_records": 1279,
+    "unique_candidate_ids": 1279,
+    "unique_candidate_count": 1279,
     "duplicate_document_ids": [],
     "duplicate_ids": 0,
-    "with_pdf_url": 457,
+    "with_pdf_url": 458,
     "without_pdf_url": 821,
-    "direct_pdf_url_count": 457,
+    "direct_pdf_url_count": 458,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
     "no_pdf_url_count": 721,
     "without_any_pdf_url_count": 721,
-    "queue_with_pdf_url_count": 457,
+    "queue_with_pdf_url_count": 458,
     "queue_without_pdf_url_count": 821,
-    "utf8_bytes": 5353804,
-    "character_count_compatibility_alias": 5353804,
-    "serialized_utf8_bytes": 5353804,
-    "unicode_code_points": 5348297,
+    "utf8_bytes": 5354771,
+    "character_count_compatibility_alias": 5354771,
+    "serialized_utf8_bytes": 5354771,
+    "unicode_code_points": 5349264,
     "queue_writer_integrity_sync_pending_code_fix": false
   },
   "live_gazette_discovery_summary": {
@@ -77890,7 +77910,7 @@
     "actions_run_number": 694,
     "report_path": "research/reports/2026/11/04/180326Z-live-first-gstat-date-reconciliation-and-actions-694-audit.md"
   },
-  "queue_utf8_bytes": 5353804,
+  "queue_utf8_bytes": 5354771,
   "latest_queue_metadata_reconciliation_20261104_181847Z": {
     "checked_at_utc": "2026-11-04T18:19:37Z",
     "previous_queue_character_count": 1424209,
@@ -78652,7 +78672,7 @@
     "full_lfs_payload_hash_audit_complete": false,
     "note": "Pointer-sized Git blobs are not a verified LFS object count; raw Git PDF blobs are not LFS payload bytes."
   },
-  "queue_with_pdf_url_count": 457,
+  "queue_with_pdf_url_count": 458,
   "queue_without_pdf_url_count": 821,
   "latest_live_first_checkpoint_20261105_131832Z": {
     "checked_at_utc": "2026-11-05T13:18:32Z",
@@ -80438,7 +80458,7 @@
     "actual_lfs_bytes": 0,
     "report_path": "research/reports/2026/11/07/000742Z-live-first-gstn-advisory-catchup.md"
   },
-  "direct_pdf_url_count": 457,
+  "direct_pdf_url_count": 458,
   "latest_live_reconciliation_20261107T120313Z": {
     "checked_at_utc": "2026-11-07T12:03:13Z",
     "main_sha_at_start": "54461e12065d40f4d4fd197236ffe1850b4f81fb",
@@ -82543,30 +82563,30 @@
     "actions_run": "45038291084 attempt 2 failed before first job step; underlying cause unavailable"
   },
   "queue_integrity": {
-    "checked_at_utc": "2027-01-01T00:47:36Z",
-    "records": 1278,
-    "unique_ids": 1278,
+    "checked_at_utc": "2027-01-01T07:42:25Z",
+    "records": 1279,
+    "unique_ids": 1279,
     "duplicate_ids": 0,
     "blank_document_id_count": 0,
     "verified": true,
-    "queue_count": 1278,
-    "queue_records": 1278,
-    "unique_candidate_ids": 1278,
-    "unique_candidate_count": 1278,
+    "queue_count": 1279,
+    "queue_records": 1279,
+    "unique_candidate_ids": 1279,
+    "unique_candidate_count": 1279,
     "duplicate_document_ids": [],
-    "with_pdf_url": 457,
+    "with_pdf_url": 458,
     "without_pdf_url": 821,
-    "direct_pdf_url_count": 457,
+    "direct_pdf_url_count": 458,
     "candidate_pdf_url_count": 105,
     "candidate_only_pdf_url_count": 100,
     "no_pdf_url_count": 721,
     "without_any_pdf_url_count": 721,
-    "queue_with_pdf_url_count": 457,
+    "queue_with_pdf_url_count": 458,
     "queue_without_pdf_url_count": 821,
-    "utf8_bytes": 5353804,
-    "serialized_utf8_bytes": 5353804,
-    "character_count_compatibility_alias": 5353804,
-    "unicode_code_points": 5348297
+    "utf8_bytes": 5354771,
+    "serialized_utf8_bytes": 5354771,
+    "character_count_compatibility_alias": 5354771,
+    "unicode_code_points": 5349264
   },
   "queue_candidate_only_pdf_url_count": 100,
   "previous_latest_official_release_sweep_20261108T043954Z": {

@@ -1,0 +1,23 @@
+{
+  "queued_at_utc": "2027-01-01T07:42:25Z",
+  "added": [
+    {
+      "document_id": "cbic-notfctn-76-central-tax-english-2018",
+      "title": "76/2018-Central Tax dated 31.12.2018: late fee for delay in furnishing FORM GSTR-3B (per-day amounts and waivers)",
+      "publisher": "Central Board of Indirect Taxes and Customs, Ministry of Finance",
+      "document_type": "CGST notification",
+      "category": "gst",
+      "publication_date": "2018-12-31",
+      "pdf_url": "https://cbic-gst.gov.in/pdf/central-tax/notfctn-76-central-tax-english-2018.pdf",
+      "source_page_url": "https://cbic-gst.gov.in/central-tax-notifications.html",
+      "identity_terms": [
+        "76/2018"
+      ],
+      "collection_permission": "public_official_document",
+      "collection_permission_basis": "Official notification published by CBIC on its government website; the same basis as the CGST notifications already archived.",
+      "priority": "needed-by-engine: GSTR-3B late fee per day (gstr3b._late_table)"
+    }
+  ],
+  "refused": [],
+  "duplicates": []
+}
